@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 340" width="780" height="340" role="img" aria-label="Figure 2: Multi-Regime Scheduler Performance Across R1, R2A, R2B, R3, and R4">
+<title>Figure 2: Multi-Regime Scheduler Performance Across R1, R2A, R2B, R3, and R4</title>
+<defs>
+<marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1e3a5f"/></marker>
+<marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/></marker>
+<marker id="arr-crimson" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/></marker>
+</defs>
+<rect x="0" y="0" width="780" height="340" fill="#ffffff"/>
+<rect x="12" y="8" width="756" height="24" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
+<rect x="26" y="15" width="11" height="10" rx="1.5" fill="#94a3b8"/>
+<text x="41" y="23.5" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="8.4" font-weight="600" fill="#0f172a">Fixed Cron</text>
+<rect x="174" y="15" width="11" height="10" rx="1.5" fill="#b91c1c"/>
+<text x="189" y="23.5" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="8.4" font-weight="600" fill="#0f172a">Attractive Kur.</text>
+<rect x="322" y="15" width="11" height="10" rx="1.5" fill="#b45309"/>
+<text x="337" y="23.5" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="8.4" font-weight="600" fill="#0f172a">Jittered Backoff</text>
+<rect x="470" y="15" width="11" height="10" rx="1.5" fill="#0f766e"/>
+<text x="485" y="23.5" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="8.4" font-weight="600" fill="#0f172a">Signed Hybrid</text>
+<rect x="618" y="15" width="11" height="10" rx="1.5" fill="#1e3a5f"/>
+<text x="633" y="23.5" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="8.4" font-weight="600" fill="#0f172a">Central RR</text>
+<rect x="12" y="40" width="286" height="290" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+<text x="22" y="57" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0f172a">A. Shared-Resource Collisions (R1, R2A, R2B)</text>
+<line x1="48" y1="270.0" x2="286" y2="270.0" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="43" y="273.0" text-anchor="end" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" fill="#475569">0%</text>
+<line x1="48" y1="223.4" x2="286" y2="223.4" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="43" y="226.4" text-anchor="end" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" fill="#475569">20%</text>
+<line x1="48" y1="176.8" x2="286" y2="176.8" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="43" y="179.8" text-anchor="end" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" fill="#475569">40%</text>
+<line x1="48" y1="130.2" x2="286" y2="130.2" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="43" y="133.2" text-anchor="end" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" fill="#475569">60%</text>
+<line x1="48" y1="83.6" x2="286" y2="83.6" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="43" y="86.6" text-anchor="end" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" fill="#475569">80%</text>
+<line x1="48" y1="72" x2="48" y2="270" stroke="#0f172a" stroke-width="1"/>
+<line x1="48" y1="270" x2="286" y2="270" stroke="#0f172a" stroke-width="1"/>
+<rect x="58.0" y="95.3" width="11.5" height="174.7" fill="#94a3b8"/>
+<rect x="71.0" y="95.3" width="11.5" height="174.7" fill="#b91c1c"/>
+<rect x="84.0" y="269.9" width="11.5" height="1.0" fill="#b45309"/>
+<rect x="97.0" y="269.9" width="11.5" height="1.0" fill="#0f766e"/>
+<text x="90.5" y="283" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="8.0" font-weight="700" fill="#0f172a">R1 Homog.</text>
+<text x="90.5" y="294" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.3" fill="#475569">Tie ~0.02%</text>
+<rect x="137.3" y="95.3" width="11.5" height="174.7" fill="#94a3b8"/>
+<rect x="150.3" y="95.3" width="11.5" height="174.7" fill="#b91c1c"/>
+<rect x="163.3" y="235.4" width="11.5" height="34.6" fill="#b45309"/>
+<line x1="169.1" y1="237.7" x2="169.1" y2="233.0" stroke="#0f172a" stroke-width="1"/>
+<rect x="176.3" y="264.8" width="11.5" height="5.2" fill="#0f766e"/>
+<line x1="182.1" y1="265.5" x2="182.1" y2="264.0" stroke="#0f172a" stroke-width="1"/>
+<text x="169.8" y="283" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="8.0" font-weight="700" fill="#0f172a">R2A Sub-Crit.</text>
+<text x="169.8" y="294" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.3" fill="#0f766e">-84.9% vs JB</text>
+<rect x="216.7" y="95.3" width="11.5" height="174.7" fill="#94a3b8"/>
+<rect x="229.7" y="126.5" width="11.5" height="143.5" fill="#b91c1c"/>
+<line x1="235.4" y1="129.7" x2="235.4" y2="123.0" stroke="#0f172a" stroke-width="1"/>
+<rect x="242.7" y="199.4" width="11.5" height="70.6" fill="#b45309"/>
+<line x1="248.4" y1="200.7" x2="248.4" y2="198.0" stroke="#0f172a" stroke-width="1"/>
+<rect x="255.7" y="230.4" width="11.5" height="39.6" fill="#0f766e"/>
+<line x1="261.4" y1="231.5" x2="261.4" y2="229.4" stroke="#0f172a" stroke-width="1"/>
+<text x="249.2" y="283" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="8.0" font-weight="700" fill="#0f172a">R2B Super-Crit.</text>
+<text x="249.2" y="294" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.3" fill="#475569">Below gate</text>
+<text x="155" y="321" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" fill="#475569">R2A: Signed Hybrid 2.24% vs Backoff 14.83% (200 seeds)</text>
+<rect x="308" y="40" width="222" height="290" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+<text x="318" y="57" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0f172a">B. R3 Pipeline Handoff Wait</text>
+<line x1="348" y1="270.0" x2="516" y2="270.0" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="343" y="273.0" text-anchor="end" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" fill="#475569">0.0</text>
+<line x1="348" y1="226.0" x2="516" y2="226.0" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="343" y="229.0" text-anchor="end" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" fill="#475569">0.2</text>
+<line x1="348" y1="182.0" x2="516" y2="182.0" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="343" y="185.0" text-anchor="end" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" fill="#475569">0.4</text>
+<line x1="348" y1="138.0" x2="516" y2="138.0" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="343" y="141.0" text-anchor="end" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" fill="#475569">0.6</text>
+<line x1="348" y1="94.0" x2="516" y2="94.0" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="343" y="97.0" text-anchor="end" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" fill="#475569">0.8</text>
+<line x1="348" y1="72" x2="348" y2="270" stroke="#0f172a" stroke-width="1"/>
+<line x1="348" y1="270" x2="516" y2="270" stroke="#0f172a" stroke-width="1"/>
+<text x="319" y="171.0" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.8" fill="#0f172a" transform="rotate(-90 319 171.0)">Wait Latency (cycles)</text>
+<rect x="353.8" y="94.0" width="22.0" height="176.0" fill="#94a3b8"/>
+<line x1="364.8" y1="94.0" x2="364.8" y2="94.0" stroke="#0f172a" stroke-width="1.2"/>
+<text x="364.8" y="90.0" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.3" font-weight="700" fill="#94a3b8">0.80</text>
+<text x="364.8" y="283" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" fill="#0f172a">Cron</text>
+<rect x="387.4" y="259.0" width="22.0" height="11.0" fill="#b91c1c"/>
+<line x1="398.4" y1="259.0" x2="398.4" y2="259.0" stroke="#0f172a" stroke-width="1.2"/>
+<text x="398.4" y="255.0" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.3" font-weight="700" fill="#b91c1c">0.05</text>
+<text x="398.4" y="283" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" fill="#0f172a">Attr.</text>
+<text x="398.4" y="294" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="6.8" fill="#b91c1c">75% col!</text>
+<rect x="421.0" y="166.7" width="22.0" height="103.3" fill="#b45309"/>
+<line x1="432.0" y1="171.4" x2="432.0" y2="162.0" stroke="#0f172a" stroke-width="1.2"/>
+<text x="432.0" y="162.7" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.3" font-weight="700" fill="#b45309">0.47</text>
+<text x="432.0" y="283" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" fill="#0f172a">Backoff</text>
+<rect x="454.6" y="259.0" width="22.0" height="11.0" fill="#0f766e"/>
+<line x1="465.6" y1="259.0" x2="465.6" y2="259.0" stroke="#0f172a" stroke-width="1.2"/>
+<text x="465.6" y="255.0" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.3" font-weight="700" fill="#0f766e">0.05</text>
+<text x="465.6" y="283" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" fill="#0f172a">Signed</text>
+<text x="465.6" y="294" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="6.8" font-weight="700" fill="#0f766e">0.26% col</text>
+<rect x="488.2" y="259.0" width="22.0" height="11.0" fill="#1e3a5f"/>
+<line x1="499.2" y1="259.0" x2="499.2" y2="259.0" stroke="#0f172a" stroke-width="1.2"/>
+<text x="499.2" y="255.0" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.3" font-weight="700" fill="#1e3a5f">0.05</text>
+<text x="499.2" y="283" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" fill="#0f172a">RR</text>
+<text x="419" y="321" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" font-weight="700" fill="#0f766e">Signed Hybrid: -89.4% wait vs Backoff</text>
+<rect x="540" y="40" width="228" height="290" rx="5" fill="#fffaf9" stroke="#fecaca" stroke-width="1"/>
+<text x="550" y="57" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#b91c1c">C. R4 Exogenous Bursts (Neg. Gate)</text>
+<line x1="582" y1="270.0" x2="754" y2="270.0" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="577" y="273.0" text-anchor="end" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" fill="#475569">0.0</text>
+<line x1="582" y1="239.1" x2="754" y2="239.1" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="577" y="242.1" text-anchor="end" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" fill="#475569">0.5</text>
+<line x1="582" y1="208.1" x2="754" y2="208.1" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="577" y="211.1" text-anchor="end" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" fill="#475569">1.0</text>
+<line x1="582" y1="177.2" x2="754" y2="177.2" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="577" y="180.2" text-anchor="end" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" fill="#475569">1.5</text>
+<line x1="582" y1="146.2" x2="754" y2="146.2" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="577" y="149.2" text-anchor="end" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" fill="#475569">2.0</text>
+<line x1="582" y1="115.3" x2="754" y2="115.3" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="577" y="118.3" text-anchor="end" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" fill="#475569">2.5</text>
+<line x1="582" y1="84.4" x2="754" y2="84.4" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="577" y="87.4" text-anchor="end" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" fill="#475569">3.0</text>
+<line x1="582" y1="72" x2="582" y2="270" stroke="#0f172a" stroke-width="1"/>
+<line x1="582" y1="270" x2="754" y2="270" stroke="#0f172a" stroke-width="1"/>
+<text x="551" y="171.0" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.8" fill="#0f172a" transform="rotate(-90 551 171.0)">Mean E2E Latency (cycles)</text>
+<rect x="593.7" y="215.6" width="34.0" height="54.4" fill="#1e3a5f"/>
+<line x1="610.7" y1="219.0" x2="610.7" y2="212.1" stroke="#0f172a" stroke-width="1.3"/>
+<text x="610.7" y="207.1" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="8.0" font-weight="700" fill="#1e3a5f">0.88</text>
+<text x="610.7" y="283" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" font-weight="700" fill="#0f172a">Central RR</text>
+<text x="610.7" y="294" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.0" fill="#475569">col: 0.0%</text>
+<rect x="651.0" y="193.4" width="34.0" height="76.6" fill="#b45309"/>
+<line x1="668.0" y1="197.3" x2="668.0" y2="189.3" stroke="#0f172a" stroke-width="1.3"/>
+<text x="668.0" y="184.3" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="8.0" font-weight="700" fill="#b45309">1.24</text>
+<text x="668.0" y="283" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" font-weight="700" fill="#0f172a">Backoff</text>
+<text x="668.0" y="294" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.0" fill="#475569">col: 57.0%</text>
+<rect x="708.3" y="111.5" width="34.0" height="158.5" fill="#0f766e"/>
+<line x1="725.3" y1="119.6" x2="725.3" y2="103.3" stroke="#0f172a" stroke-width="1.3"/>
+<text x="725.3" y="98.3" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="8.0" font-weight="700" fill="#0f766e">2.56</text>
+<text x="725.3" y="283" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" font-weight="700" fill="#0f172a">Signed Hyb.</text>
+<text x="725.3" y="294" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.0" fill="#475569">col: 0.1%</text>
+<text x="654" y="321" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.5" font-weight="700" fill="#b91c1c">Signed Hybrid 2.07x slower (Cron 9.66, Attr 8.89)</text>
+</svg>

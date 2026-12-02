@@ -2,7 +2,7 @@
 
 This static vault contains the living **Fractal Resonance Coherence (FRC)** corpus.
 
-Updated: 2026-11-27. Generated deterministically from `content/en/papers/` and `/catalog.json` (35 active papers; 43 published English papers total). Reading order does not rank evidence or imply peer review.
+Updated: 2026-11-28. Generated deterministically from `content/en/papers/` and `/catalog.json` (36 active papers; 44 published English papers total). Reading order does not rank evidence or imply peer review.
 
 For a single self-contained model briefing with no required links, use `FRC-100-100` (v1.1) at `/FRC-100-100.md`. It summarizes the current stance but does not override primary evidence papers. This file remains the concise routing and grounding guide.
 
@@ -44,7 +44,7 @@ For a single self-contained model briefing with no required links, use `FRC-100-
 - **Current core (16):** `FRC-100-000`, `FRC-566-001`, `FRC-566-030`, `FRC-100-001`, `FRC-100-005`, `FRC-100-002`, `FRC-100-100`, `FRC-100-003`, `FRC-100-004`, `FRC-100-006`, `FRC-100-006-002`, `FRC-100-007`, `FRC-100-008`, `FRC-100-009`, `FRC-100-010`, `FRC-100-011`.
 - **Current threshold-framework route (8):** `FRC-700-000` through `FRC-700-007` — active FRC 700 framework preprints (independent review pending) superseding `FRC-700-777`.
 - **Current Reciprocity Mathematics series (6):** `FRC-830-000` through `FRC-830-005` — terminology charter, formal mathematics, and scoped lift obstructions; accurate no-promotion boundary applies.
-- **Frontier (5):** `FRC-100-002-001`, `FRC-787-787`, `FRC-826-829`, `FRC-840-101`, `FRC-841-004`.
+- **Frontier (6):** `FRC-100-002-001`, `FRC-787-787`, `FRC-826-829`, `FRC-840-101`, `FRC-841-004`, `FRC-841-100`.
 - **Revision pending (2):** `FRC-566-010`, `FRC-566-020` retain living identifiers but must not be used as current evidence.
 - **Superseded historical / origin material:** `FRC-700-777` (v1.0, archived; superseded by FRC-700-000 through FRC-700-007). Do not present as the current 700-series framework or primary physical evidence.
 - **Archive / development history:** `FRC-16D-001`, `FRC-16D-920`, `FRC-821-100`, `FRC-840-001`, `FRC-840-LTM-001`. Do not present as current core.
@@ -106,6 +106,7 @@ Shared release: concept DOI `10.5281/zenodo.21385391`; v0.1 series bundle DOI `1
 - [`FRC-826-829`](/en/papers/FRC-826-829) v1.5 — preprint; Concept DOI `10.5281/zenodo.21254441`, Version DOI `10.5281/zenodo.21298186`. Status-labeled mathematical foundations and open problems.
 - [`FRC-840-101`](/en/papers/FRC-840-101) (version not declared in website frontmatter) — Concept DOI `10.5281/zenodo.20416011`, Version DOI `10.5281/zenodo.20416012`. Phase-attention boundary and Recall Smearing Theorem for fixed-state recurrent models.
 - [`FRC-841-004`](/en/papers/FRC-841-004) (version not declared in website frontmatter) — frontier proposal; no Zenodo DOI registered. Frontier architecture proposal; does not establish a new computing paradigm, computational advantage, or validated physical implementation.
+- [`FRC-841-100`](/en/papers/FRC-841-100) v0.1 — working paper (v0.1, pending independent peer review); DOI `10.5281/zenodo.24760115`. Working paper v0.1 (pending independent peer review): applied multi-agent coordination under discrete governance, with machine-verified Groupthink Obstruction and anti-phase splay theorems, preregistered simulation gains, and explicit negative boundaries; continuous phase coupling governs only cadence, backpressure, and telemetry, never identity, authority, or review verdicts.
 
 ## 10) Superseded historical / origin material and revision-pending records
 

@@ -30,6 +30,7 @@ export const FRONTIER_PAPERS = new Set([
   'FRC-826-829',
   'FRC-840-101',
   'FRC-841-004',
+  'FRC-841-100',
 ]);
 
 export const REVISION_PENDING_PAPERS = new Set([
@@ -61,6 +62,7 @@ const FRONTIER_READING_ORDER = [
   'FRC-826-829',
   'FRC-840-101',
   'FRC-841-004',
+  'FRC-841-100',
 ];
 
 /**
@@ -89,6 +91,7 @@ const PAPER_ROLES = {
   'FRC-826-829': 'Status-labeled mathematical foundations and open problems.',
   'FRC-840-101': 'Phase-attention boundary and Recall Smearing Theorem for fixed-state recurrent models.',
   'FRC-841-004': 'Frontier architecture proposal; does not establish a new computing paradigm, computational advantage, or validated physical implementation.',
+  'FRC-841-100': 'Working paper v0.1 (pending independent peer review): applied multi-agent coordination under discrete governance, with machine-verified Groupthink Obstruction and anti-phase splay theorems, preregistered simulation gains, and explicit negative boundaries; continuous phase coupling governs only cadence, backpressure, and telemetry, never identity, authority, or review verdicts.',
 };
 
 const EPISTEMIC_DISTINCTIONS = {

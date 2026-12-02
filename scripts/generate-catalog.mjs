@@ -21,7 +21,7 @@ const STATUS_PRIORITY = {
   archive: 20,
 };
 
-const FRONTIER_PAPERS = new Set(['FRC-787-787', 'FRC-826-829', 'FRC-840-101', 'FRC-841-004']);
+const FRONTIER_PAPERS = new Set(['FRC-787-787', 'FRC-826-829', 'FRC-840-101', 'FRC-841-004', 'FRC-841-100']);
 const CURRENT_BOOKS = new Set(['the-open-system', 'the-mind-in-the-coupling']);
 const REVISION_PENDING_PAPERS = new Set(['FRC-566-010', 'FRC-566-020']);
 const RETIRED_MIND_CONTENT_IDS = {
