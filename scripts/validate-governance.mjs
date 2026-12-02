@@ -541,7 +541,7 @@ export function validateGovernance(root = DEFAULT_ROOT) {
   // 9. Active (non-archived) pages across papers, books, articles, concepts, blog, and topics
   // must not carry retired 2025 claims or PLACEHOLDER DOIs.
   const ARCHIVED_BOOK_IDS = ['ecr-textbook', 'the-resonance-code'];
-  const FRONTIER_PAPER_IDS = new Set(['FRC-787-787', 'FRC-826-829', 'FRC-840-101', 'FRC-841-004']);
+  const FRONTIER_PAPER_IDS = new Set(['FRC-787-787', 'FRC-826-829', 'FRC-840-101', 'FRC-841-004', 'FRC-841-100']);
 
   for (const lang of ALL_LANGS) {
     // Verify superseded 2025 books are archived + noindex across every locale

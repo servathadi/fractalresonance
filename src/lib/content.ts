@@ -456,6 +456,7 @@ const FRONTIER_PAPER_IDS = new Set([
   'FRC-826-829',
   'FRC-840-101',
   'FRC-841-004',
+  'FRC-841-100',
 ]);
 
 const PAPER_CANON_ORDER: Record<PaperCanonStatus, number> = {

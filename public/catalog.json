@@ -1,7 +1,7 @@
 {
   "$schema": "https://fractalresonance.com/catalog.schema.json",
   "version": "1.0.0",
-  "generated": "2026-11-27T22:28:51.479Z",
+  "generated": "2026-12-02T19:47:11.410Z",
   "site": {
     "url": "https://fractalresonance.com",
     "name": "Fractal Resonance Coherence",
@@ -10,9 +10,9 @@
   },
   "statistics": {
     "languages": 4,
-    "totalItems": 171,
+    "totalItems": 172,
     "byType": {
-      "papers": 73,
+      "papers": 74,
       "articles": 28,
       "concepts": 36,
       "topics": 8,
@@ -21,7 +21,7 @@
       "people": 4
     },
     "byLanguage": {
-      "en": 69,
+      "en": 70,
       "es": 34,
       "fa": 34,
       "fr": 34
@@ -1770,6 +1770,51 @@
           ],
           "status": "published",
           "wordCount": 2116
+        },
+        {
+          "id": "FRC-841-100",
+          "title": "Phase-Coupled Coordination Under Discrete Governance: Anti-Phase Pacing, Convergence Telemetry, and the Groupthink Obstruction in Multi-Agent Swarms",
+          "url": "https://fractalresonance.com/en/papers/FRC-841-100",
+          "path": "/en/papers/FRC-841-100",
+          "abstract": "Multi-agent software swarms frequently suffer synchronized resource stampedes, uncoordinated pipeline handoffs, silent retry-loop deadlocks, and correlated review failures. Guided by the Phase-Attention Boundary (FRC 840.101) and No Silent Promotion (FRC 700.006), we formulate and test a two-layer coordination architecture in which a discrete governance ledger retains identity, authority, exact artifacts, and strictly orthogonal review gates (K_rev = 0), while continuous signed phase coupling governs only operational cadence, backpressure, and telemetry. We prove and verify two formal theorems (3,603 checks and 8/8 adversarial mutation probes): (1) a Groupthink Obstruction establishing exact effective-auditor collapse m_eff < m under common-mode and Beta-Binomial verdict correlation rho > 0 (with closed-form thresholds rho* above which an m-auditor panel becomes strictly worse than 2 orthogonal auditors) alongside an exact population-density Parseval-Jensen bound tying circular review coherence R_rev > 0 to mandatory excess defect escape; and (2) an Anti-Phase Splay Stability and Breakdown Theorem showing that pure first-harmonic repulsive Kuramoto coupling (H = 1) has k - 3 neutral Watanabe-Strogatz zero modes for k >= 4, whereas decentralized multi-harmonic sawtooth-Fourier repulsion g_k achieves full-rank transverse stability lambda_n = K/2 < 0, together with an exact fixed-order cyclic adjacent-drop necessary-and-sufficient sawtooth locking criterion and damped-Newton/Jacobi continuation estimates for the linearly stable increasing-order smooth g_k branch (ratios 0.2349 to 0.2506 of the sufficient sawtooth spread bound across k in {3, 5, 8, 16}). In a preregistered 5-regime, 200-seed pure-Python benchmark with zero post-hoc tuning, signed hybrid coupling (K_c < 0 contention, K_h > 0 handoff, K_rev = 0 review) cuts collisions by 84.9% versus jittered exponential backoff under sub-critical frequency drift (R2A: 2.24% vs 14.83%), reduces periodic-polled Builder-to-Reviewer handoff wait by 89.4% (R3: 0.050 vs 0.470 cycles) while holding defect escape at 2.82% versus 22.04% (7.80x) for attractive review coupling, and achieves 97% vs 0% recall on zero-error silent lockstep (R5A) and 95% vs 37% 3-cycle SLA recall (3.75x faster censored lag) on soft-error deadlocks (R5B) on fresh holdout seeds 1000..1199. Equally importantly, preregistered negative gates establish four strict scope boundaries: homogeneous noiseless periodic swarms show a statistical tie against self-annealing jittered backoff (R1: 0.0250% vs 0.0245%, H2 contradicted on R1); super-critical frequency heterogeneity erodes the contention gain below the preregistered gate (R2B: 16.99% collisions); exogenous Poisson bursts incur a 2.07x end-to-end latency penalty versus work-conserving backoff (R4: 2.56 vs 1.24 cycles); and single-worker stall detection via order parameter R_t holds for retained stale phase beacons (R5C: AUC 0.9883, TPR 99%) but drops to an unreliable transient under silent heartbeat dropout in a post-audit ablation (R5C-dropout: AUC 0.7317, TPR 27%).",
+          "date": "2026-11-28",
+          "author": "Hadi Servat",
+          "doi": "10.5281/zenodo.24760115",
+          "version": "v0.1",
+          "muLevel": "mu4",
+          "statusLabel": "formal-theorems-verified; phase1-and-phase1p5-preregistered; negative-gates-confirmed; engineering-gates-open",
+          "statusNote": "Working paper v0.1, pending independent peer review. Zenodo version DOI 10.5281/zenodo.24760115 (v0.1 working-paper deposit); not yet submitted to alphaXiv. Applied multi-agent engineering in the physics/engineering (Coherence) register: continuous phase coupling governs only cadence, backpressure, and telemetry, never identity, authority, or review verdicts. Formal theorems are machine-verified; engineering gates (real network jitter, production agent traces, event-driven push baselines, liveness/membership protocols) remain open.",
+          "publicationState": "working paper (v0.1, pending independent peer review)",
+          "epistemicStatus": "frontier",
+          "retrievalPriority": 80,
+          "canonStatus": "frontier",
+          "tier": "applied",
+          "series": "FRC 841 - Applied Resonant Systems & Multi-Agent Coordination",
+          "tags": [
+            "multi-agent-swarms",
+            "kuramoto-dynamics",
+            "signed-coupling",
+            "anti-phase-splay",
+            "groupthink-obstruction",
+            "discrete-governance",
+            "phase-attention-boundary",
+            "convergence-telemetry",
+            "preregistered-simulation"
+          ],
+          "taxons": [
+            "multi-agent-swarms",
+            "kuramoto-dynamics",
+            "signed-coupling",
+            "anti-phase-splay",
+            "groupthink-obstruction",
+            "discrete-governance",
+            "phase-attention-boundary",
+            "convergence-telemetry",
+            "preregistered-simulation",
+            "frc-800"
+          ],
+          "status": "published",
+          "wordCount": 7522
         }
       ],
       "articles": [

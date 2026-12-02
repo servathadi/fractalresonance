@@ -29,6 +29,7 @@ const FRONTIER_PAPERS = new Set([
   'FRC-826-829',
   'FRC-840-101',
   'FRC-841-004',
+  'FRC-841-100',
 ]);
 
 const PHILOSOPHICAL_BOOKS = new Set([
