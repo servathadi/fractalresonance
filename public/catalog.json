@@ -1,7 +1,7 @@
 {
   "$schema": "https://fractalresonance.com/catalog.schema.json",
   "version": "1.0.0",
-  "generated": "2026-12-02T19:47:11.410Z",
+  "generated": "2026-12-02T21:24:47.854Z",
   "site": {
     "url": "https://fractalresonance.com",
     "name": "Fractal Resonance Coherence",
@@ -1780,10 +1780,11 @@
           "date": "2026-11-28",
           "author": "Hadi Servat",
           "doi": "10.5281/zenodo.24760115",
+          "alphaxivUrl": "https://www.alphaxiv.org/abs/2612.frc-841-100-phase-coupled-coordination-discrete-governance",
           "version": "v0.1",
           "muLevel": "mu4",
           "statusLabel": "formal-theorems-verified; phase1-and-phase1p5-preregistered; negative-gates-confirmed; engineering-gates-open",
-          "statusNote": "Working paper v0.1, pending independent peer review. Zenodo version DOI 10.5281/zenodo.24760115 (v0.1 working-paper deposit); not yet submitted to alphaXiv. Applied multi-agent engineering in the physics/engineering (Coherence) register: continuous phase coupling governs only cadence, backpressure, and telemetry, never identity, authority, or review verdicts. Formal theorems are machine-verified; engineering gates (real network jitter, production agent traces, event-driven push baselines, liveness/membership protocols) remain open.",
+          "statusNote": "Working paper v0.1, pending independent peer review. Zenodo version DOI 10.5281/zenodo.24760115 (v0.1 working-paper deposit); live on alphaXiv. Applied multi-agent engineering in the physics/engineering (Coherence) register: continuous phase coupling governs only cadence, backpressure, and telemetry, never identity, authority, or review verdicts. Formal theorems are machine-verified; engineering gates (real network jitter, production agent traces, event-driven push baselines, liveness/membership protocols) remain open.",
           "publicationState": "working paper (v0.1, pending independent peer review)",
           "epistemicStatus": "frontier",
           "retrievalPriority": 80,
@@ -1814,7 +1815,7 @@
             "frc-800"
           ],
           "status": "published",
-          "wordCount": 7522
+          "wordCount": 7511
         }
       ],
       "articles": [

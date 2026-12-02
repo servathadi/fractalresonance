@@ -12,6 +12,7 @@ import {
 const root = process.cwd();
 const ID = 'FRC-841-100';
 const RESERVED_DOI = '10.5281/zenodo.24760115';
+const ALPHAXIV_URL = 'https://www.alphaxiv.org/abs/2612.frc-841-100-phase-coupled-coordination-discrete-governance';
 // Byte-identical to servathadi/frc-program releases/FRC-841-100-v0.1/ at 76489d43951d27a8df6d58de4c95428da4bc621e.
 const PDF_SHA256 = 'e6f8e3cf9270b761f2dd9e13d7859ef89ba1a90be71f01038ead4987d3e5f181';
 const FIGURES = [
@@ -48,10 +49,12 @@ describe('FRC 841.100 v0.1 working-paper mirror', () => {
     ).toEqual({ register: 'physics', isCharterOverview: false });
   });
 
-  it('wires the reserved Zenodo DOI like a live DOI and leaves alphaXiv unset with a named slot', () => {
+  it('wires the reserved Zenodo DOI like a live DOI and the live alphaXiv URL', () => {
     const fm = paper!.frontmatter;
     expect(fm.doi).toBe(RESERVED_DOI);
-    expect(fm.alphaxivUrl).toBeUndefined();
+    expect(fm.alphaxivUrl).toBe(ALPHAXIV_URL);
+    expect(fm.statusNote).toContain('live on alphaXiv');
+    expect(fm.statusNote).not.toContain('not yet submitted');
 
     const cite = generateCitationMetadata({
       title: fm.title,
@@ -65,9 +68,11 @@ describe('FRC 841.100 v0.1 working-paper mirror', () => {
     expect(cite.citation_doi).toBe(RESERVED_DOI);
 
     const raw = fs.readFileSync(path.join(root, 'content', 'en', 'papers', `${ID}.md`), 'utf8');
-    expect(raw).toMatch(/^# alphaxivUrl: not yet submitted/m);
-    expect(raw).toContain('> - **alphaXiv Preprint:** Not yet submitted.');
-    expect(raw).not.toMatch(/alphaxiv\.org\/abs\/(?!<)/);
+    expect(raw).not.toMatch(/^# alphaxivUrl:/m);
+    expect(raw).not.toContain('Not yet submitted');
+    expect(raw).toContain(`> - **alphaXiv Preprint (Live):** [${ALPHAXIV_URL}](${ALPHAXIV_URL})`);
+    const alphaxivLinks = raw.match(/https:\/\/www\.alphaxiv\.org\/abs\/[^\s)\]"]+/g) ?? [];
+    expect(new Set(alphaxivLinks)).toEqual(new Set([ALPHAXIV_URL]));
     expect(raw).not.toContain('no DOI assigned yet).');
   });
 
@@ -87,13 +92,14 @@ describe('FRC 841.100 v0.1 working-paper mirror', () => {
     expect(entry).toBeDefined();
     expect(entry.version).toBe('v0.1');
     expect(entry.doi).toBe(RESERVED_DOI);
-    expect(entry.alphaxiv_url).toBeUndefined();
+    expect(entry.alphaxiv_url).toBe(ALPHAXIV_URL);
     expect(entry.pdf_url).toBe(`/paper-pdfs/${ID}.pdf`);
     expect(entry.publication_state).toContain('pending independent peer review');
 
     const catalog = JSON.parse(fs.readFileSync(path.join(root, 'public/catalog.json'), 'utf8'));
     const catalogEntry = catalog.content.en.papers.find((p: { id: string }) => p.id === ID);
     expect(catalogEntry?.epistemicStatus).toBe('frontier');
+    expect(catalogEntry?.alphaxivUrl).toBe(ALPHAXIV_URL);
 
     const enSearch = JSON.parse(fs.readFileSync(path.join(root, 'public/search-index-en.json'), 'utf8'));
     expect(enSearch.documents.some((d: { id: string }) => d.id === ID)).toBe(true);
