@@ -11,6 +11,7 @@ import {
 } from '@/lib/content';
 import { PapersGridClient, type PapersGridItem } from '@/components/pages/PapersGridClient';
 import { TaxonomyLink } from '@/components/TaxonomyLink';
+import { resolvePaperThumbnail } from '@/lib/paper-thumbnails';
 
 const DICT: Record<string, Record<string, string>> = {
   en: {
@@ -81,6 +82,7 @@ export function PapersIndex({
   const items: PapersGridItem[] = papers.map((paper) => {
     const fm = paper.frontmatter;
     const id = fm.id;
+    const cover = fm.cover || enPaperMap.get(id)?.frontmatter.cover;
     const series: PapersGridItem['series'] =
       id?.startsWith('FRC-100') ? '100'
       : id?.startsWith('FRC-566') ? '566'
@@ -102,7 +104,8 @@ export function PapersIndex({
       revisionPending: isRevisionPendingPaper(id) || fm.publicationState?.toLowerCase() === 'revision pending',
       muLevel: fm.muLevel,
       tier: fm.tier as PapersGridItem['tier'],
-      cover: fm.cover || enPaperMap.get(id)?.frontmatter.cover,
+      cover,
+      thumbnail: resolvePaperThumbnail(cover),
     };
   });
 

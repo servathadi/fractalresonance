@@ -12,6 +12,7 @@
     "build:falsifications": "node scripts/generate-falsification-ledger.mjs",
     "build:ai-entrypoints": "node scripts/generate-ai-entrypoints.mjs",
     "build:index": "node scripts/generate-search-index.js",
+    "images:paper-thumbs": "node scripts/generate-paper-thumbs.mjs",
     "start": "next start",
     "lint": "next lint",
     "test": "vitest",

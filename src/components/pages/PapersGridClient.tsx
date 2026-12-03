@@ -24,6 +24,8 @@ export interface PapersGridItem {
   tier?: Tier;
   /** Public path to the paper's cover poster (portrait `cover.png`) or landscape summary card (`summary.png`). */
   cover?: string;
+  /** Pre-generated list image, resolved on the server when present in public/. */
+  thumbnail?: string;
 }
 
 const DICT: Record<string, {
@@ -135,7 +137,7 @@ const DICT: Record<string, {
 
 /** Landscape summary cards (e.g. FRC 830.000–005) must not be cropped. */
 function isLandscapeSummary(cover: string): boolean {
-  return /\/summary\.png$/i.test(cover);
+  return /\/summary(?:-thumb)?\.(?:png|webp)$/i.test(cover);
 }
 
 /** Paper number used by the monogram fallback, e.g. FRC-16D-001 -> "16D.001". */
@@ -143,10 +145,11 @@ function paperNumber(id: string): string {
   return id.replace(/^FRC-/, '').replace(/-/g, '.');
 }
 
-function PaperCoverThumb({ id, cover }: { id: string; cover?: string }) {
+function PaperCoverThumb({ id, cover, thumbnail }: { id: string; cover?: string; thumbnail?: string }) {
   const frame = 'relative aspect-[2/3] w-full overflow-hidden border border-frc-blue/70 transition-colors group-hover:border-frc-gold/70';
 
-  if (!cover) {
+  const src = thumbnail || cover;
+  if (!src) {
     return (
       <div
         className={`${frame} flex flex-col items-center justify-center gap-1 bg-frc-void-light px-1 text-center font-mono`}
@@ -159,17 +162,18 @@ function PaperCoverThumb({ id, cover }: { id: string; cover?: string }) {
     );
   }
 
-  const landscape = isLandscapeSummary(cover);
+  // Use the original filename too, so switching formats preserves summary framing.
+  const landscape = isLandscapeSummary(cover || src);
   return (
     <div className={`${frame} ${landscape ? 'bg-frc-void' : 'bg-frc-void-light'}`} aria-hidden="true">
       {/* Static export: covers are pre-sized assets in public/, so a plain lazy img avoids the image optimizer. */}
       <img
-        src={cover}
+        src={src}
         alt=""
         loading="lazy"
         decoding="async"
-        width={landscape ? 1672 : 848}
-        height={landscape ? 941 : 1264}
+        width={landscape ? 320 : 240}
+        height={landscape ? 180 : 358}
         data-testid="paper-cover"
         data-cover-fit={landscape ? 'contain' : 'cover'}
         className={`absolute inset-0 h-full w-full ${landscape ? 'object-contain' : 'object-cover'}`}
@@ -343,7 +347,7 @@ export function PapersGridClient({ items, lang = 'en' }: { items: PapersGridItem
                     href={paper.href}
                     className="grid grid-cols-[64px_minmax(0,1fr)] items-start gap-4 border border-frc-blue rounded-lg px-4 py-4 sm:px-5 hover:border-frc-gold-light transition-colors group sm:grid-cols-[88px_minmax(0,1fr)_auto]"
                   >
-                    <PaperCoverThumb id={paper.id} cover={paper.cover} />
+                    <PaperCoverThumb id={paper.id} cover={paper.cover} thumbnail={paper.thumbnail} />
                     <div className="min-w-0">
                       <h3 className="text-frc-text group-hover:text-frc-gold transition-colors font-normal">
                         {paper.title}
