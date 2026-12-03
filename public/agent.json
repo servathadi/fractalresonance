@@ -515,8 +515,8 @@
     },
     {
       "id": "FRC-841-100",
-      "version": "v0.1",
-      "publication_state": "working paper (v0.1, pending independent peer review)",
+      "version": "v0.1.1",
+      "publication_state": "working paper (v0.1.1, pending independent peer review)",
       "canon_status": "frontier",
       "epistemic_status": "formal-plus-preregistered-simulation",
       "status_label": "formal-theorems-verified; phase1-and-phase1p5-preregistered; negative-gates-confirmed; engineering-gates-open",
@@ -820,16 +820,18 @@
       "id": "FRC-841-100",
       "title": "Phase-Coupled Coordination Under Discrete Governance: Anti-Phase Pacing, Convergence Telemetry, and the Groupthink Obstruction in Multi-Agent Swarms",
       "url": "/en/papers/FRC-841-100",
-      "version": "v0.1",
+      "version": "v0.1.1",
       "date": "2026-11-28",
-      "publication_state": "working paper (v0.1, pending independent peer review)",
+      "publication_state": "working paper (v0.1.1, pending independent peer review)",
       "canon_status": "frontier",
       "epistemic_status": "formal-plus-preregistered-simulation",
       "status_label": "formal-theorems-verified; phase1-and-phase1p5-preregistered; negative-gates-confirmed; engineering-gates-open",
-      "doi": "10.5281/zenodo.24760115",
+      "concept_doi": "10.5281/zenodo.24760114",
+      "doi": "10.5281/zenodo.24763781",
+      "prior_version_doi": "10.5281/zenodo.24760115",
       "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.frc-841-100-phase-coupled-coordination-discrete-governance",
       "pdf_url": "/paper-pdfs/FRC-841-100.pdf",
-      "role": "Working paper v0.1 (pending independent peer review): applied multi-agent coordination under discrete governance, with machine-verified Groupthink Obstruction and anti-phase splay theorems, preregistered simulation gains, and explicit negative boundaries; continuous phase coupling governs only cadence, backpressure, and telemetry, never identity, authority, or review verdicts."
+      "role": "Working paper v0.1.1 (pending independent peer review): applied multi-agent coordination under discrete governance, with machine-verified Groupthink Obstruction and anti-phase splay theorems, preregistered simulation gains, and explicit negative boundaries; continuous phase coupling governs only cadence, backpressure, and telemetry, never identity, authority, or review verdicts."
     }
   ],
   "threshold_route": [
