@@ -75,6 +75,8 @@ export function PapersIndex({
     ),
   );
   const t = DICT[lang] || DICT['en'];
+  // Translated papers inherit the canonical English cover poster when they do not declare their own.
+  const enPaperMap = new Map(getPapers('en').map((p) => [p.frontmatter.id, p]));
 
   const items: PapersGridItem[] = papers.map((paper) => {
     const fm = paper.frontmatter;
@@ -100,6 +102,7 @@ export function PapersIndex({
       revisionPending: isRevisionPendingPaper(id) || fm.publicationState?.toLowerCase() === 'revision pending',
       muLevel: fm.muLevel,
       tier: fm.tier as PapersGridItem['tier'],
+      cover: fm.cover || enPaperMap.get(id)?.frontmatter.cover,
     };
   });
 

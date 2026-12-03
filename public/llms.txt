@@ -76,10 +76,12 @@ Revision pending (2 living identifiers, not current evidence):
 - FRC-566-010, FRC-566-020.
 
 Superseded historical / origin material (not current 700-series framework):
+- FRC-16D-001 (v2.0 (Technical Specification), archived): superseded by FRC-700-000 through FRC-700-007. Retained for historical provenance only; not the current 700-series framework and not primary physical evidence.
+- FRC-16D-920 (v2.0 (Safety Standard), archived): superseded by FRC-700-000 through FRC-700-007. Retained for historical provenance only; not the current 700-series framework and not primary physical evidence.
 - FRC-700-777 (v1.0, archived): superseded by FRC-700-000 through FRC-700-007. Retained for historical provenance only; not the current 700-series framework and not primary physical evidence.
 
 Archive / development history (do not present as current core):
-- FRC-16D-001, FRC-16D-920, FRC-821-100, FRC-840-001, FRC-840-LTM-001.
+- FRC-821-100, FRC-840-001, FRC-840-LTM-001.
 
 ## Primary reading path
 
@@ -255,7 +257,7 @@ Role: Working paper v0.1.1 (pending independent peer review): applied multi-agen
 
 ## Current threshold-framework route (FRC 700.000–700.007)
 
-FRC-700-000 through FRC-700-007 form the active FRC 700 threshold-framework route, superseding the archived origin note FRC-700-777. These are framework preprints with independent review pending. They govern evidence, interpretation, and register discipline; they do not establish a physical law, universal μ ontology, or cross-register causation. Coordinated 8-paper Zenodo release: Concept DOI 10.5281/zenodo.24575403, Version DOI 10.5281/zenodo.24575404 (https://zenodo.org/records/24575404). No downloadable per-paper PDF is declared for these records in the current website source.
+FRC-700-000 through FRC-700-007 form the active FRC 700 threshold-framework route, superseding the archived origin note FRC-700-777. These are framework preprints with independent review pending. They govern evidence, interpretation, and register discipline; they do not establish a physical law, universal μ ontology, or cross-register causation. Coordinated 8-paper Zenodo release: Concept DOI 10.5281/zenodo.24575403, Version DOI 10.5281/zenodo.24575404 (https://zenodo.org/records/24575404). Paper PDFs use `/paper-pdfs/<FRC-ID>.pdf`.
 
 | Paper | Version | Publication state | Status label | Reading page |
 |---|---|---|---|---|
@@ -286,6 +288,18 @@ Read FRC-830-000 for the terminology charter, then the declared mathematical res
 Shared release: concept DOI `10.5281/zenodo.21385391`; v0.1 series bundle DOI `10.5281/zenodo.21385392`; standalone version DOI(s): FRC-830-005 v0.3 `10.5281/zenodo.24572231`. Paper PDFs use `/paper-pdfs/<FRC-ID>.pdf`.
 
 ## Superseded historical / origin material
+
+FRC-16D-001: FRC 16D.001 — The Universal Vector: A Standardized Protocol for Stateful Human-AI Alignment v2.0 (Technical Specification)
+URL: https://fractalresonance.com/en/papers/FRC-16D-001
+Status: archived | canon: archive | epistemic: archive
+Superseded by: FRC-700-000 through FRC-700-007
+Note: Retired historical specification (16D series retired). Retained for provenance only; see FRC 700.000 through FRC 700.007 for the active threshold-series framework.
+
+FRC-16D-920: FRC 16D.920 — Responsible AI Use Protocol (RAIUP): Ethical Constraints for Deep State Inference v2.0 (Safety Standard)
+URL: https://fractalresonance.com/en/papers/FRC-16D-920
+Status: archived | canon: archive | epistemic: archive
+Superseded by: FRC-700-000 through FRC-700-007
+Note: Retired historical specification (16D series retired). Retained for provenance only; see FRC 700.000 through FRC 700.007 for the active threshold-series framework.
 
 FRC-700-777: FRC 700.777 v1.0 - μ Registers: A Nested Scope Model for Scale-Declared Reciprocity
 URL: https://fractalresonance.com/en/papers/FRC-700-777
