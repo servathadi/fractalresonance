@@ -11,9 +11,12 @@ const COMPARISON_NOTE = 'Archived from the current research reading path (noinde
 const APPLICATION_NOTE = 'Archived from the current research reading path (noindex). This was an exploratory analogy, not a validated application or prediction of the current FRC program; see FRC 100.000.';
 const SPECULATIVE_MIND_NOTE = 'Removed from the public research path. The current corpus does not use this material as an empirical criterion for subjective experience or AI personhood.';
 const FRC_700_ORIGIN_NOTE = 'Superseded as the current FRC 700 framework. This origin note remains available for historical context; use FRC 700.000 through FRC 700.007 for the active threshold-series method and claim boundaries.';
+const FRC_16D_RETIRED_NOTE = 'Retired historical specification (16D series retired). Retained for provenance only; see FRC 700.000 through FRC 700.007 for the active threshold-series framework.';
 
 export const ARCHIVED_CONTENT_NOTES: Record<string, string> = {
   'paper:FRC-700-777': FRC_700_ORIGIN_NOTE,
+  'paper:FRC-16D-001': FRC_16D_RETIRED_NOTE,
+  'paper:FRC-16D-920': FRC_16D_RETIRED_NOTE,
 
   'article:ai-awakening': SPECULATIVE_MIND_NOTE,
   'article:FRC-EP-001': BORN_ARCHIVE_NOTE,

@@ -1,7 +1,7 @@
 {
   "$schema": "https://fractalresonance.com/catalog.schema.json",
   "version": "1.0.0",
-  "generated": "2026-12-03T02:29:09.781Z",
+  "generated": "2026-12-03T18:07:29.821Z",
   "site": {
     "url": "https://fractalresonance.com",
     "name": "Fractal Resonance Coherence",
@@ -142,6 +142,7 @@
           "epistemicStatus": "frontier",
           "retrievalPriority": 80,
           "canonStatus": "frontier",
+          "cover": "/media/en/papers/FRC-100-002-001/cover.png",
           "series": "FRC 100 — Foundational Basin Series (answer appendix)",
           "tags": [
             "chaos",
@@ -656,6 +657,7 @@
           "epistemicStatus": "primary",
           "retrievalPriority": 100,
           "canonStatus": "living-core",
+          "cover": "/media/en/papers/FRC-100-100/cover.png",
           "tier": "foundational",
           "series": "FRC 100 — Foundational Basin Series",
           "tags": [
@@ -693,9 +695,13 @@
           "date": "2026-01-26",
           "author": "Hadi Servat",
           "version": "v2.0 (Technical Specification)",
+          "supersededBy": "FRC-700-000 through FRC-700-007",
+          "statusNote": "Retired historical specification (16D series retired). Retained for provenance only; see FRC 700.000 through FRC 700.007 for the active threshold-series framework.",
+          "publicationState": "archived",
           "epistemicStatus": "archive",
           "retrievalPriority": 20,
-          "tier": "foundational",
+          "canonStatus": "archive",
+          "tier": "speculative",
           "series": "FRC 16D",
           "tags": [
             "cognitive-architecture",
@@ -712,6 +718,7 @@
             "human-ai"
           ],
           "status": "published",
+          "noindex": true,
           "wordCount": 860
         },
         {
@@ -723,9 +730,13 @@
           "date": "2026-01-26",
           "author": "Hadi Servat",
           "version": "v2.0 (Safety Standard)",
+          "supersededBy": "FRC-700-000 through FRC-700-007",
+          "statusNote": "Retired historical specification (16D series retired). Retained for provenance only; see FRC 700.000 through FRC 700.007 for the active threshold-series framework.",
+          "publicationState": "archived",
           "epistemicStatus": "archive",
           "retrievalPriority": 20,
-          "tier": "foundational",
+          "canonStatus": "archive",
+          "tier": "speculative",
           "series": "FRC 16D",
           "tags": [
             "ai-ethics",
@@ -742,6 +753,7 @@
             "protocol"
           ],
           "status": "published",
+          "noindex": true,
           "wordCount": 663
         },
         {
@@ -925,6 +937,7 @@
           "epistemicStatus": "philosophical",
           "retrievalPriority": 40,
           "canonStatus": "framework",
+          "cover": "/media/en/papers/FRC-700-000/cover.png",
           "tier": "speculative",
           "series": "FRC 700 - Threshold Papers",
           "tags": [
@@ -964,6 +977,7 @@
           "epistemicStatus": "philosophical",
           "retrievalPriority": 40,
           "canonStatus": "framework",
+          "cover": "/media/en/papers/FRC-700-001/cover.png",
           "tier": "speculative",
           "series": "FRC 700 - Threshold Papers",
           "tags": [
@@ -1003,6 +1017,7 @@
           "epistemicStatus": "philosophical",
           "retrievalPriority": 40,
           "canonStatus": "framework",
+          "cover": "/media/en/papers/FRC-700-002/cover.png",
           "tier": "speculative",
           "series": "FRC 700 - Threshold Papers",
           "tags": [
@@ -1042,6 +1057,7 @@
           "epistemicStatus": "philosophical",
           "retrievalPriority": 40,
           "canonStatus": "framework",
+          "cover": "/media/en/papers/FRC-700-003/cover.png",
           "tier": "speculative",
           "series": "FRC 700 - Threshold Papers",
           "tags": [
@@ -1081,6 +1097,7 @@
           "epistemicStatus": "philosophical",
           "retrievalPriority": 40,
           "canonStatus": "framework",
+          "cover": "/media/en/papers/FRC-700-004/cover.png",
           "tier": "speculative",
           "series": "FRC 700 - Threshold Papers",
           "tags": [
@@ -1122,6 +1139,7 @@
           "epistemicStatus": "philosophical",
           "retrievalPriority": 40,
           "canonStatus": "framework",
+          "cover": "/media/en/papers/FRC-700-005/cover.png",
           "tier": "speculative",
           "series": "FRC 700 - Threshold Papers",
           "tags": [
@@ -1161,6 +1179,7 @@
           "epistemicStatus": "philosophical",
           "retrievalPriority": 40,
           "canonStatus": "framework",
+          "cover": "/media/en/papers/FRC-700-006/cover.png",
           "tier": "speculative",
           "series": "FRC 700 - Threshold Papers",
           "tags": [
@@ -1200,6 +1219,7 @@
           "epistemicStatus": "philosophical",
           "retrievalPriority": 40,
           "canonStatus": "framework",
+          "cover": "/media/en/papers/FRC-700-007/cover.png",
           "tier": "speculative",
           "series": "FRC 700 - Threshold Papers",
           "tags": [
@@ -1792,6 +1812,7 @@
           "epistemicStatus": "frontier",
           "retrievalPriority": 80,
           "canonStatus": "frontier",
+          "cover": "/media/en/papers/FRC-841-100/cover.png",
           "tier": "applied",
           "series": "FRC 841 - Applied Resonant Systems & Multi-Agent Coordination",
           "tags": [
@@ -1818,7 +1839,7 @@
             "frc-800"
           ],
           "status": "published",
-          "wordCount": 7517
+          "wordCount": 7593
         }
       ],
       "articles": [

@@ -46,8 +46,8 @@ For a single self-contained model briefing with no required links, use `FRC-100-
 - **Current Reciprocity Mathematics series (6):** `FRC-830-000` through `FRC-830-005` — terminology charter, formal mathematics, and scoped lift obstructions; accurate no-promotion boundary applies.
 - **Frontier (6):** `FRC-100-002-001`, `FRC-787-787`, `FRC-826-829`, `FRC-840-101`, `FRC-841-004`, `FRC-841-100`.
 - **Revision pending (2):** `FRC-566-010`, `FRC-566-020` retain living identifiers but must not be used as current evidence.
-- **Superseded historical / origin material:** `FRC-700-777` (v1.0, archived; superseded by FRC-700-000 through FRC-700-007). Do not present as the current 700-series framework or primary physical evidence.
-- **Archive / development history:** `FRC-16D-001`, `FRC-16D-920`, `FRC-821-100`, `FRC-840-001`, `FRC-840-LTM-001`. Do not present as current core.
+- **Superseded historical / origin material:** `FRC-16D-001` (v2.0 (Technical Specification), archived; superseded by FRC-700-000 through FRC-700-007); `FRC-16D-920` (v2.0 (Safety Standard), archived; superseded by FRC-700-000 through FRC-700-007); `FRC-700-777` (v1.0, archived; superseded by FRC-700-000 through FRC-700-007). Do not present as the current 700-series framework or primary physical evidence.
+- **Archive / development history:** `FRC-821-100`, `FRC-840-001`, `FRC-840-LTM-001`. Do not present as current core.
 
 ## 6) Primary reading path
 
@@ -70,7 +70,7 @@ For a single self-contained model briefing with no required links, use `FRC-100-
 
 ## 7) Current threshold-framework route (FRC 700.000–700.007)
 
-`FRC-700-000` through `FRC-700-007` are the active FRC 700 threshold-framework preprints (independent review pending), superseding the archived origin note `FRC-700-777`. They govern evidence, interpretation, and register discipline; they do not establish a physical law, universal μ ontology, or cross-register causation. Coordinated 8-paper Zenodo release: Concept DOI `10.5281/zenodo.24575403`, Version DOI `10.5281/zenodo.24575404` (https://zenodo.org/records/24575404). No downloadable per-paper PDF is declared for these records in the current website source.
+`FRC-700-000` through `FRC-700-007` are the active FRC 700 threshold-framework preprints (independent review pending), superseding the archived origin note `FRC-700-777`. They govern evidence, interpretation, and register discipline; they do not establish a physical law, universal μ ontology, or cross-register causation. Coordinated 8-paper Zenodo release: Concept DOI `10.5281/zenodo.24575403`, Version DOI `10.5281/zenodo.24575404` (https://zenodo.org/records/24575404). Paper PDFs use `/paper-pdfs/<FRC-ID>.pdf`.
 
 | Paper | Version | Publication state | Status label | Reading page |
 |---|---|---|---|---|
@@ -110,9 +110,11 @@ Shared release: concept DOI `10.5281/zenodo.21385391`; v0.1 series bundle DOI `1
 
 ## 10) Superseded historical / origin material and revision-pending records
 
+- **Superseded origin note:** [`FRC-16D-001`](/en/papers/FRC-16D-001) (v2.0 (Technical Specification), `archived`, `canonStatus: archive`, superseded by `FRC-700-000 through FRC-700-007`). Retired historical specification (16D series retired). Retained for provenance only; see FRC 700.000 through FRC 700.007 for the active threshold-series framework.
+- **Superseded origin note:** [`FRC-16D-920`](/en/papers/FRC-16D-920) (v2.0 (Safety Standard), `archived`, `canonStatus: archive`, superseded by `FRC-700-000 through FRC-700-007`). Retired historical specification (16D series retired). Retained for provenance only; see FRC 700.000 through FRC 700.007 for the active threshold-series framework.
 - **Superseded origin note:** [`FRC-700-777`](/en/papers/FRC-700-777) (v1.0, `archived`, `canonStatus: archive`, superseded by `FRC-700-000 through FRC-700-007`). Superseded as the current FRC 700 framework. This origin note remains available for historical context; use FRC 700.000 through FRC 700.007 for the active threshold-series method and claim boundaries.
 - **Revision pending (not current evidence):** [`FRC-566-010`](/en/papers/FRC-566-010), [`FRC-566-020`](/en/papers/FRC-566-020).
-- **Archive / development history:** [`FRC-16D-001`](/en/papers/FRC-16D-001), [`FRC-16D-920`](/en/papers/FRC-16D-920), [`FRC-821-100`](/en/papers/FRC-821-100), [`FRC-840-001`](/en/papers/FRC-840-001), [`FRC-840-LTM-001`](/en/papers/FRC-840-LTM-001).
+- **Archive / development history:** [`FRC-821-100`](/en/papers/FRC-821-100), [`FRC-840-001`](/en/papers/FRC-840-001), [`FRC-840-LTM-001`](/en/papers/FRC-840-LTM-001).
 
 ## 11) Grounding rules
 

@@ -22,6 +22,8 @@ export interface PapersGridItem {
   revisionPending?: boolean;
   muLevel?: MuLevel;
   tier?: Tier;
+  /** Public path to the paper's cover poster (portrait `cover.png`) or landscape summary card (`summary.png`). */
+  cover?: string;
 }
 
 const DICT: Record<string, {
@@ -42,6 +44,8 @@ const DICT: Record<string, {
   currentScope: string;
   allScope: string;
   archiveScope: string;
+  thresholdBadge: string;
+  thresholdSeriesTitle: string;
 }> = {
   en: {
     search: 'Search papers…',
@@ -54,13 +58,15 @@ const DICT: Record<string, {
     livingCoreDesc: 'Current papers that carry the framework forward.',
     frontier: 'Frontier',
     frontierDesc: 'Active research directions and open development.',
-    framework: 'Framework notes',
-    frameworkDesc: 'Philosophical and formal scope notes, not primary physical evidence.',
+    framework: 'Threshold Series & framework notes',
+    frameworkDesc: 'FRC 700.000–007, the Threshold Series, is the active framework series and replaces the retired 16D framing. These are philosophical and formal scope notes, not primary physical evidence.',
     archive: 'Archive',
     archiveDesc: 'Earlier papers retained as development history.',
     currentScope: 'Current research',
     allScope: 'Full library',
     archiveScope: 'Archive only',
+    thresholdBadge: 'Threshold',
+    thresholdSeriesTitle: 'FRC 700.000–007 Threshold Series: the active framework series',
   },
   fa: {
     search: 'جستجوی مقالات...',
@@ -73,13 +79,15 @@ const DICT: Record<string, {
     livingCoreDesc: 'مقاله‌های جاری که چارچوب را پیش می‌برند.',
     frontier: 'مرز پژوهش',
     frontierDesc: 'مسیرهای پژوهشی فعال و توسعه باز.',
-    framework: 'یادداشت‌های چارچوب',
-    frameworkDesc: 'یادداشت‌های فلسفی و صوری دامنه؛ شاهد فیزیکی اولیه نیستند.',
+    framework: 'سری آستانه و یادداشت‌های چارچوب',
+    frameworkDesc: 'FRC 700.000–007 (سری آستانه) سری فعال چارچوب است و جایگزین قالب‌بندی بازنشستهٔ 16D شده است. این‌ها یادداشت‌های فلسفی و صوری دامنه‌اند؛ شاهد فیزیکی اولیه نیستند.',
     archive: 'بایگانی',
     archiveDesc: 'مقاله‌های پیشین که به‌عنوان تاریخچه توسعه نگهداری می‌شوند.',
     currentScope: 'پژوهش کنونی',
     allScope: 'کتابخانه کامل',
     archiveScope: 'فقط بایگانی',
+    thresholdBadge: 'آستانه',
+    thresholdSeriesTitle: 'سری آستانه FRC 700.000–007: سری فعال چارچوب',
   },
   es: {
     search: 'Buscar artículos...',
@@ -92,13 +100,15 @@ const DICT: Record<string, {
     livingCoreDesc: 'Artículos actuales que hacen avanzar el marco.',
     frontier: 'Frontera',
     frontierDesc: 'Líneas de investigación activas y desarrollo abierto.',
-    framework: 'Notas de marco',
-    frameworkDesc: 'Notas filosóficas y formales de alcance; no son evidencia física primaria.',
+    framework: 'Serie Umbral y notas de marco',
+    frameworkDesc: 'FRC 700.000–007, la Serie Umbral, es la serie de marco activa y sustituye el enfoque 16D retirado. Son notas filosóficas y formales de alcance; no son evidencia física primaria.',
     archive: 'Archivo',
     archiveDesc: 'Artículos anteriores conservados como historia del desarrollo.',
     currentScope: 'Investigación actual',
     allScope: 'Biblioteca completa',
     archiveScope: 'Solo archivo',
+    thresholdBadge: 'Umbral',
+    thresholdSeriesTitle: 'Serie Umbral FRC 700.000–007: la serie de marco activa',
   },
   fr: {
     search: 'Rechercher des articles...',
@@ -111,15 +121,62 @@ const DICT: Record<string, {
     livingCoreDesc: 'Les articles actuels qui font progresser le cadre.',
     frontier: 'Frontière',
     frontierDesc: 'Axes de recherche actifs et développement ouvert.',
-    framework: 'Notes de cadre',
-    frameworkDesc: 'Notes philosophiques et formelles de portée; elles ne sont pas des preuves physiques primaires.',
+    framework: 'Série Seuil et notes de cadre',
+    frameworkDesc: 'FRC 700.000–007, la Série Seuil, est la série de cadre active et remplace le cadrage 16D retiré. Ce sont des notes philosophiques et formelles de portée; elles ne sont pas des preuves physiques primaires.',
     archive: 'Archives',
     archiveDesc: 'Anciens articles conservés comme historique du développement.',
     currentScope: 'Recherche actuelle',
     allScope: 'Bibliothèque complète',
     archiveScope: 'Archives seulement',
+    thresholdBadge: 'Seuil',
+    thresholdSeriesTitle: 'Série Seuil FRC 700.000–007 : la série de cadre active',
   },
 };
+
+/** Landscape summary cards (e.g. FRC 830.000–005) must not be cropped. */
+function isLandscapeSummary(cover: string): boolean {
+  return /\/summary\.png$/i.test(cover);
+}
+
+/** Paper number used by the monogram fallback, e.g. FRC-16D-001 -> "16D.001". */
+function paperNumber(id: string): string {
+  return id.replace(/^FRC-/, '').replace(/-/g, '.');
+}
+
+function PaperCoverThumb({ id, cover }: { id: string; cover?: string }) {
+  const frame = 'relative aspect-[2/3] w-full overflow-hidden border border-frc-blue/70 transition-colors group-hover:border-frc-gold/70';
+
+  if (!cover) {
+    return (
+      <div
+        className={`${frame} flex flex-col items-center justify-center gap-1 bg-frc-void-light px-1 text-center font-mono`}
+        aria-hidden="true"
+        data-testid="paper-cover-fallback"
+      >
+        <span className="text-[0.6rem] uppercase tracking-[0.2em] text-frc-steel">FRC</span>
+        <span className="text-[0.62rem] leading-tight text-frc-text-dim break-all">{paperNumber(id)}</span>
+      </div>
+    );
+  }
+
+  const landscape = isLandscapeSummary(cover);
+  return (
+    <div className={`${frame} ${landscape ? 'bg-frc-void' : 'bg-frc-void-light'}`} aria-hidden="true">
+      {/* Static export: covers are pre-sized assets in public/, so a plain lazy img avoids the image optimizer. */}
+      <img
+        src={cover}
+        alt=""
+        loading="lazy"
+        decoding="async"
+        width={landscape ? 1672 : 848}
+        height={landscape ? 941 : 1264}
+        data-testid="paper-cover"
+        data-cover-fit={landscape ? 'contain' : 'cover'}
+        className={`absolute inset-0 h-full w-full ${landscape ? 'object-contain' : 'object-cover'}`}
+      />
+    </div>
+  );
+}
 
 export function PapersGridClient({ items, lang = 'en' }: { items: PapersGridItem[]; lang?: string }) {
   const [query, setQuery] = useState('');
@@ -177,7 +234,7 @@ export function PapersGridClient({ items, lang = 'en' }: { items: PapersGridItem
   const seriesBadge: Record<PapersGridItem['series'], string> = {
     '100': '100',
     '566': '566',
-    '700': '700',
+    '700': `700 · ${t.thresholdBadge}`,
     '800': '800',
     other: '—',
   };
@@ -231,6 +288,7 @@ export function PapersGridClient({ items, lang = 'en' }: { items: PapersGridItem
             <Link
               key={s}
               href={filterHref({ series: s })}
+              title={s === '700' ? t.thresholdSeriesTitle : undefined}
               className={`text-[0.72rem] uppercase tracking-wider px-2.5 py-1 rounded-md border transition-colors ${
                 series === s
                   ? 'border-frc-gold text-frc-gold bg-frc-blue/20'
@@ -283,8 +341,9 @@ export function PapersGridClient({ items, lang = 'en' }: { items: PapersGridItem
                   <Link
                     key={paper.id}
                     href={paper.href}
-                    className="grid grid-cols-1 gap-4 border border-frc-blue rounded-lg px-4 py-4 sm:px-5 hover:border-frc-gold-light transition-colors group sm:grid-cols-[minmax(0,1fr)_auto]"
+                    className="grid grid-cols-[64px_minmax(0,1fr)] items-start gap-4 border border-frc-blue rounded-lg px-4 py-4 sm:px-5 hover:border-frc-gold-light transition-colors group sm:grid-cols-[88px_minmax(0,1fr)_auto]"
                   >
+                    <PaperCoverThumb id={paper.id} cover={paper.cover} />
                     <div className="min-w-0">
                       <h3 className="text-frc-text group-hover:text-frc-gold transition-colors font-normal">
                         {paper.title}

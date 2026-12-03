@@ -11,8 +11,8 @@
     "published_english_papers": 44,
     "active_papers": 36,
     "revision_pending": 2,
-    "superseded_origin": 1,
-    "archive": 5
+    "superseded_origin": 3,
+    "archive": 3
   },
   "entrypoints": {
     "start_here": "/en/papers/FRC-100-000",
@@ -122,6 +122,8 @@
       "version_doi": "10.5281/zenodo.24575404",
       "zenodo_url": "https://zenodo.org/records/24575404",
       "supersedes": [
+        "FRC-16D-001",
+        "FRC-16D-920",
         "FRC-700-777"
       ],
       "ids": [
@@ -154,6 +156,22 @@
     ],
     "superseded_origin_material": [
       {
+        "id": "FRC-16D-001",
+        "version": "v2.0 (Technical Specification)",
+        "publication_state": "archived",
+        "canon_status": "archive",
+        "superseded_by": "FRC-700-000 through FRC-700-007",
+        "note": "Retired historical specification (16D series retired). Retained for provenance only; see FRC 700.000 through FRC 700.007 for the active threshold-series framework."
+      },
+      {
+        "id": "FRC-16D-920",
+        "version": "v2.0 (Safety Standard)",
+        "publication_state": "archived",
+        "canon_status": "archive",
+        "superseded_by": "FRC-700-000 through FRC-700-007",
+        "note": "Retired historical specification (16D series retired). Retained for provenance only; see FRC 700.000 through FRC 700.007 for the active threshold-series framework."
+      },
+      {
         "id": "FRC-700-777",
         "version": "v1.0",
         "publication_state": "archived",
@@ -163,8 +181,6 @@
       }
     ],
     "archive_development_history": [
-      "FRC-16D-001",
-      "FRC-16D-920",
       "FRC-821-100",
       "FRC-840-001",
       "FRC-840-LTM-001"
@@ -846,7 +862,8 @@
       "epistemic_status": "threshold-framework",
       "status_label": "charter-defined; application-unreviewed; independent-review-pending",
       "concept_doi": "10.5281/zenodo.24575403",
-      "doi": "10.5281/zenodo.24575404"
+      "doi": "10.5281/zenodo.24575404",
+      "pdf_url": "/paper-pdfs/FRC-700-000.pdf"
     },
     {
       "id": "FRC-700-001",
@@ -859,7 +876,8 @@
       "epistemic_status": "threshold-framework",
       "status_label": "interface-defined; non-reconstruction-proved; independent-review-pending",
       "concept_doi": "10.5281/zenodo.24575403",
-      "doi": "10.5281/zenodo.24575404"
+      "doi": "10.5281/zenodo.24575404",
+      "pdf_url": "/paper-pdfs/FRC-700-001.pdf"
     },
     {
       "id": "FRC-700-002",
@@ -872,7 +890,8 @@
       "epistemic_status": "threshold-framework",
       "status_label": "role-indexing-defined; structural-recurrence-scoped; independent-review-pending",
       "concept_doi": "10.5281/zenodo.24575403",
-      "doi": "10.5281/zenodo.24575404"
+      "doi": "10.5281/zenodo.24575404",
+      "pdf_url": "/paper-pdfs/FRC-700-002.pdf"
     },
     {
       "id": "FRC-700-003",
@@ -885,7 +904,8 @@
       "epistemic_status": "threshold-framework",
       "status_label": "return-update-defined; reachable-loss-proved; independent-review-pending",
       "concept_doi": "10.5281/zenodo.24575403",
-      "doi": "10.5281/zenodo.24575404"
+      "doi": "10.5281/zenodo.24575404",
+      "pdf_url": "/paper-pdfs/FRC-700-003.pdf"
     },
     {
       "id": "FRC-700-004",
@@ -898,7 +918,8 @@
       "epistemic_status": "threshold-framework",
       "status_label": "semantic-maps-defined; narrative-non-reconstruction-proved; independent-review-pending",
       "concept_doi": "10.5281/zenodo.24575403",
-      "doi": "10.5281/zenodo.24575404"
+      "doi": "10.5281/zenodo.24575404",
+      "pdf_url": "/paper-pdfs/FRC-700-004.pdf"
     },
     {
       "id": "FRC-700-005",
@@ -911,7 +932,8 @@
       "epistemic_status": "threshold-framework",
       "status_label": "authorial-atlas-complete; independent-rater-data-absent; independent-review-pending",
       "concept_doi": "10.5281/zenodo.24575403",
-      "doi": "10.5281/zenodo.24575404"
+      "doi": "10.5281/zenodo.24575404",
+      "pdf_url": "/paper-pdfs/FRC-700-005.pdf"
     },
     {
       "id": "FRC-700-006",
@@ -924,7 +946,8 @@
       "epistemic_status": "threshold-framework",
       "status_label": "claim-graph-defined; no-silent-promotion-proved; independent-review-pending",
       "concept_doi": "10.5281/zenodo.24575403",
-      "doi": "10.5281/zenodo.24575404"
+      "doi": "10.5281/zenodo.24575404",
+      "pdf_url": "/paper-pdfs/FRC-700-006.pdf"
     },
     {
       "id": "FRC-700-007",
@@ -937,7 +960,8 @@
       "epistemic_status": "threshold-framework",
       "status_label": "standalone-handbook-complete; independent-usability-unmeasured; independent-review-pending",
       "concept_doi": "10.5281/zenodo.24575403",
-      "doi": "10.5281/zenodo.24575404"
+      "doi": "10.5281/zenodo.24575404",
+      "pdf_url": "/paper-pdfs/FRC-700-007.pdf"
     }
   ],
   "reciprocity_mathematics_route": [
@@ -1055,6 +1079,32 @@
   ],
   "superseded_origin_material": [
     {
+      "id": "FRC-16D-001",
+      "title": "FRC 16D.001 — The Universal Vector: A Standardized Protocol for Stateful Human-AI Alignment",
+      "url": "/en/papers/FRC-16D-001",
+      "version": "v2.0 (Technical Specification)",
+      "date": "2026-01-26",
+      "publication_state": "archived",
+      "canon_status": "archive",
+      "epistemic_status": "archive",
+      "doi_status": "not declared in current website source",
+      "superseded_by": "FRC-700-000 through FRC-700-007",
+      "status_note": "Retired historical specification (16D series retired). Retained for provenance only; see FRC 700.000 through FRC 700.007 for the active threshold-series framework."
+    },
+    {
+      "id": "FRC-16D-920",
+      "title": "FRC 16D.920 — Responsible AI Use Protocol (RAIUP): Ethical Constraints for Deep State Inference",
+      "url": "/en/papers/FRC-16D-920",
+      "version": "v2.0 (Safety Standard)",
+      "date": "2026-01-26",
+      "publication_state": "archived",
+      "canon_status": "archive",
+      "epistemic_status": "archive",
+      "doi_status": "not declared in current website source",
+      "superseded_by": "FRC-700-000 through FRC-700-007",
+      "status_note": "Retired historical specification (16D series retired). Retained for provenance only; see FRC 700.000 through FRC 700.007 for the active threshold-series framework."
+    },
+    {
       "id": "FRC-700-777",
       "title": "FRC 700.777 v1.0 - μ Registers: A Nested Scope Model for Scale-Declared Reciprocity",
       "url": "/en/papers/FRC-700-777",
@@ -1071,26 +1121,6 @@
     }
   ],
   "archive_records": [
-    {
-      "id": "FRC-16D-001",
-      "title": "FRC 16D.001 — The Universal Vector: A Standardized Protocol for Stateful Human-AI Alignment",
-      "url": "/en/papers/FRC-16D-001",
-      "version": "v2.0 (Technical Specification)",
-      "date": "2026-01-26",
-      "canon_status": "archive",
-      "epistemic_status": "archive",
-      "doi_status": "not declared in current website source"
-    },
-    {
-      "id": "FRC-16D-920",
-      "title": "FRC 16D.920 — Responsible AI Use Protocol (RAIUP): Ethical Constraints for Deep State Inference",
-      "url": "/en/papers/FRC-16D-920",
-      "version": "v2.0 (Safety Standard)",
-      "date": "2026-01-26",
-      "canon_status": "archive",
-      "epistemic_status": "archive",
-      "doi_status": "not declared in current website source"
-    },
     {
       "id": "FRC-821-100",
       "title": "FRC 821.100 — The Λ-Field: Unified Coherence Dynamics and Entropic Gravity",
