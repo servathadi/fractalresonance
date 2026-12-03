@@ -58,16 +58,22 @@ describe('PapersGridClient', () => {
     render(
       <PapersGridClient
         items={[
-          item('FRC-700-000', 'Threshold entry', 'framework', { cover: '/media/en/papers/FRC-700-000/cover.png' }),
+          item('FRC-700-000', 'Threshold entry', 'framework', {
+            cover: '/media/en/papers/FRC-700-000/cover.png',
+            thumbnail: '/media/en/papers/FRC-700-000/cover-thumb.webp',
+          }),
         ]}
       />,
     );
 
     const card = cardFor('Threshold entry');
     const img = within(card).getByTestId('paper-cover');
-    expect(img).toHaveAttribute('src', '/media/en/papers/FRC-700-000/cover.png');
+    expect(img).toHaveAttribute('src', '/media/en/papers/FRC-700-000/cover-thumb.webp');
     expect(img).toHaveAttribute('alt', '');
     expect(img).toHaveAttribute('loading', 'lazy');
+    expect(img).toHaveAttribute('decoding', 'async');
+    expect(img).toHaveAttribute('width', '240');
+    expect(img).toHaveAttribute('height', '358');
     expect(img).toHaveAttribute('data-cover-fit', 'cover');
     expect(img.className).toContain('object-cover');
     expect(img.parentElement?.className).toContain('aspect-[2/3]');
@@ -81,12 +87,20 @@ describe('PapersGridClient', () => {
     render(
       <PapersGridClient
         items={[
-          item('FRC-830-001', 'Reciprocity mathematics', 'frontier', { cover: '/media/en/papers/FRC-830-001/summary.png' }),
+          item('FRC-830-001', 'Reciprocity mathematics', 'frontier', {
+            cover: '/media/en/papers/FRC-830-001/summary.png',
+            thumbnail: '/media/en/papers/FRC-830-001/summary-thumb.webp',
+          }),
         ]}
       />,
     );
 
     const img = within(cardFor('Reciprocity mathematics')).getByTestId('paper-cover');
+    expect(img).toHaveAttribute('src', '/media/en/papers/FRC-830-001/summary-thumb.webp');
+    expect(img).toHaveAttribute('loading', 'lazy');
+    expect(img).toHaveAttribute('decoding', 'async');
+    expect(img).toHaveAttribute('width', '320');
+    expect(img).toHaveAttribute('height', '180');
     expect(img).toHaveAttribute('data-cover-fit', 'contain');
     expect(img.className).toContain('object-contain');
     expect(img.className).not.toContain('object-cover');
@@ -104,6 +118,23 @@ describe('PapersGridClient', () => {
     expect(fallback.className).toContain('font-mono');
     expect(fallback).toHaveTextContent('FRC');
     expect(fallback).toHaveTextContent('16D.001');
+  });
+
+  it('preserves summary framing when only the WebP thumbnail is supplied', () => {
+    render(<PapersGridClient items={[item('FRC-830-001', 'Summary only', 'frontier', {
+      thumbnail: '/media/en/papers/FRC-830-001/summary-thumb.webp',
+    })]} />);
+    expect(within(cardFor('Summary only')).getByTestId('paper-cover')).toHaveAttribute('data-cover-fit', 'contain');
+  });
+
+  it('falls back to the original cover when a thumbnail is unavailable', () => {
+    render(<PapersGridClient items={[item('FRC-100-001', 'Original cover', 'living-core', {
+      cover: '/media/en/papers/FRC-100-001/cover.png',
+    })]} />);
+    const img = within(cardFor('Original cover')).getByTestId('paper-cover');
+    expect(img).toHaveAttribute('src', '/media/en/papers/FRC-100-001/cover.png');
+    expect(img).toHaveAttribute('loading', 'lazy');
+    expect(img).toHaveAttribute('decoding', 'async');
   });
 
   it('labels the 700 series as the active Threshold Series that replaced the retired 16D framing', () => {
