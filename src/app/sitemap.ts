@@ -35,6 +35,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const b of getBooks(lang)) allContentDates.push(parseValidDate(b.frontmatter.date));
     for (const post of getBlogPosts(lang)) allContentDates.push(parseValidDate(post.frontmatter.date));
     for (const topic of getTopics(lang)) allContentDates.push(parseValidDate(topic.frontmatter.date));
+    for (const concept of getConcepts(lang)) allContentDates.push(parseValidDate(concept.frontmatter.date));
+    for (const person of getPeople(lang)) allContentDates.push(parseValidDate(person.frontmatter.date));
   }
   const siteLastModified = maxDate(allContentDates, FALLBACK_LAST_MODIFIED);
 
@@ -43,6 +45,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const lang of languages) {
     homeAlternates[lang] = `${SITE_URL}/${lang}`;
   }
+  homeAlternates['x-default'] = homeAlternates.en ?? homeAlternates[languages[0]] ?? SITE_URL;
   entries.push({
     url: SITE_URL,
     lastModified: siteLastModified,
