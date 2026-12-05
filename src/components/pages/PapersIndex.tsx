@@ -101,6 +101,7 @@ export function PapersIndex({
       doi: fm.doi,
       conceptDoi: fm.conceptDoi,
       canonStatus: getPaperCanonStatus(fm),
+      publicationState: fm.publicationState,
       revisionPending: isRevisionPendingPaper(id) || fm.publicationState?.toLowerCase() === 'revision pending',
       muLevel: fm.muLevel,
       tier: fm.tier as PapersGridItem['tier'],
@@ -120,6 +121,15 @@ export function PapersIndex({
           </a>{' '}
           {t.underLicense}
         </p>
+        {lang === 'en' && (
+          <p className="text-sm text-frc-text-dim mt-4 border-s border-frc-gold/70 ps-3.5">
+            FRC numbers are permanent coordinates, including negative results.{' '}
+            <Link href="/en/start-here#how-frc-numbers-work" className="text-frc-gold hover:underline">
+              How FRC Numbers Work
+            </Link>
+            . Working preprints are labeled separately; DOI links appear only where assigned.
+          </p>
+        )}
         <div className="flex flex-wrap gap-2 mt-5">
           <TaxonomyLink taxon="frc-100" basePath={basePath} lang={lang} className="tag hover:text-frc-gold hover:border-frc-gold transition-colors" />
           <TaxonomyLink taxon="frc-566" basePath={basePath} lang={lang} className="tag hover:text-frc-gold hover:border-frc-gold transition-colors" />

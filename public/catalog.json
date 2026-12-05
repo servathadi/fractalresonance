@@ -1,7 +1,7 @@
 {
   "$schema": "https://fractalresonance.com/catalog.schema.json",
   "version": "1.0.0",
-  "generated": "2026-12-05T18:18:07.546Z",
+  "generated": "2026-12-05T18:41:17.036Z",
   "site": {
     "url": "https://fractalresonance.com",
     "name": "Fractal Resonance Coherence",
@@ -10,9 +10,9 @@
   },
   "statistics": {
     "languages": 4,
-    "totalItems": 172,
+    "totalItems": 175,
     "byType": {
-      "papers": 74,
+      "papers": 77,
       "articles": 28,
       "concepts": 36,
       "topics": 8,
@@ -21,7 +21,7 @@
       "people": 4
     },
     "byLanguage": {
-      "en": 70,
+      "en": 73,
       "es": 34,
       "fa": 34,
       "fr": 34
@@ -921,6 +921,45 @@
           "wordCount": 840
         },
         {
+          "id": "FRC-566-031",
+          "title": "Higher-Harmonic Phase Order, Beyond-R1 Diagnostics, and an Exact Three-Phase Comparator Erratum (FRC 841.004 §4.2)",
+          "url": "https://fractalresonance.com/en/papers/FRC-566-031",
+          "path": "/en/papers/FRC-566-031",
+          "abstract": "Balanced three-phase states cancel the first harmonic while retaining the third, but harmonic magnitudes alone cannot identify temporal order or global phase orientation. We independently reproduce the supplied notebook's exact comparator, exhaustive coloring, diffusion, pulse, and standard-map forecasting examples. Adding the second harmonic to a forecast baseline with past stretching has an interval spanning zero; a future-target leakage control is explicitly invalid for forecasting. We supply a domain erratum for the cosine-based fuzzy complement in FRC 841.004 and distinguish finite numerical checks from the separately reserved formal-proof coordinate FRC 830.006.",
+          "date": "2026-12-05",
+          "author": "Hadi Servat",
+          "version": "v0.1",
+          "muLevel": "mu4",
+          "statusLabel": "r2-null-gain; target-leakage-exposed; comparator-domain-erratum; independent-review-pending",
+          "statusNote": "Working preprint v0.1 under review in servathadi/frc-program PR #54. Independent peer review pending; no DOI assigned or release deposit claimed. Site visibility does not certify publication or empirical validity.",
+          "publicationState": "working preprint (v0.1, under review)",
+          "epistemicStatus": "frontier",
+          "retrievalPriority": 80,
+          "canonStatus": "frontier",
+          "cover": "/media/en/papers/FRC-566-031/cover.png",
+          "tier": "foundational",
+          "series": "FRC 566 — Reciprocity, Entropy & Higher-Harmonic Phase Mathematics",
+          "tags": [
+            "higher-harmonics",
+            "phase-order",
+            "comparator",
+            "forecasting",
+            "negative-results",
+            "target-leakage"
+          ],
+          "taxons": [
+            "higher-harmonics",
+            "phase-order",
+            "comparator",
+            "forecasting",
+            "negative-results",
+            "target-leakage",
+            "frc-566"
+          ],
+          "status": "published",
+          "wordCount": 2054
+        },
+        {
           "id": "FRC-700-000",
           "title": "The Threshold Charter: Evidence, Interpretation, and Register Discipline v0.1",
           "url": "https://fractalresonance.com/en/papers/FRC-700-000",
@@ -1651,6 +1690,47 @@
           "wordCount": 8047
         },
         {
+          "id": "FRC-830-006",
+          "title": "Machine-Checked Formal Core of Fractal Resonance Coherence (Lean 4 Comparator Architecture)",
+          "url": "https://fractalresonance.com/en/papers/FRC-830-006",
+          "path": "/en/papers/FRC-830-006",
+          "abstract": "We formalize seven bounded results in pure Lean 4.36.0 using Init and Std, with no external packages: order-based non-conjugacy of the ledger involution and canonical Born rotation; fiber non-reconstruction; a determinant obstruction; no silent register promotion in a declared certificate calculus; finite Whole–Unit reindexing consistency; exact rational common-mode escape inequalities and the three-auditor threshold; and a three-level equality indicator with histogram blindness and lag separation. Human-readable target propositions are separated from their proofs. Every exported theorem has its logical dependencies audited. These results concern explicit algebraic and logical models, not continuous physical dynamics, empirical quantum mechanics, or consciousness.",
+          "date": "2026-12-05",
+          "author": "Hadi Servat",
+          "version": "v0.1",
+          "muLevel": "mu4",
+          "statusLabel": "seven-scoped-formal-results; independent-review-pending; no-physical-promotion",
+          "statusNote": "Working preprint v0.1 under review in servathadi/frc-program PR #53. Independent peer review pending; no DOI assigned or release deposit claimed. Site visibility does not certify publication or empirical validity.",
+          "publicationState": "working preprint (v0.1, under review)",
+          "epistemicStatus": "frontier",
+          "retrievalPriority": 80,
+          "canonStatus": "frontier",
+          "cover": "/media/en/papers/FRC-830-006/cover.png",
+          "tier": "foundational",
+          "series": "FRC 830 - Reciprocity Mathematics",
+          "tags": [
+            "lean4",
+            "formal-verification",
+            "comparator",
+            "non-conjugacy",
+            "no-silent-promotion",
+            "finite-models",
+            "common-mode-failure"
+          ],
+          "taxons": [
+            "lean4",
+            "formal-verification",
+            "comparator",
+            "non-conjugacy",
+            "no-silent-promotion",
+            "finite-models",
+            "common-mode-failure",
+            "frc-800"
+          ],
+          "status": "published",
+          "wordCount": 1790
+        },
+        {
           "id": "FRC-840-001",
           "title": "FRC 840.001 — The Λ-Tensor Model: Beyond the Transformer Paradigm",
           "url": "https://fractalresonance.com/en/papers/FRC-840-001",
@@ -1840,6 +1920,45 @@
           ],
           "status": "published",
           "wordCount": 11478
+        },
+        {
+          "id": "FRC-841-101",
+          "title": "Live-System Multi-Agent Coordination: Empirical Audit of Contention Holds, Timeout Stalls, and Cross-Family Review Gates",
+          "url": "https://fractalresonance.com/en/papers/FRC-841-101",
+          "path": "/en/papers/FRC-841-101",
+          "abstract": "A retrospective audit of 225 sanitized production flights over 99.13 days and 48 merged repository PRs finds 42 shared-task/artifact admission holds with no launched run recorded, but 94/99 failures classified as watchdog/stalled reaps. Duration variability, bursty arrivals, and 154/225 unknown harness labels limit transfer from periodic pacing models and automated cross-family gate enforcement. Every negative result and classification discrepancy is retained.",
+          "date": "2026-12-05",
+          "author": "Hadi Servat",
+          "version": "v0.1",
+          "muLevel": "mu4",
+          "statusLabel": "negative-liveness-results; incomplete-provenance; observational-only; independent-review-pending",
+          "statusNote": "Working preprint v0.1 under review in servathadi/frc-program PR #52. Independent peer review pending; no DOI assigned or release deposit claimed. Site visibility does not certify publication or empirical validity.",
+          "publicationState": "working preprint (v0.1, under review)",
+          "epistemicStatus": "frontier",
+          "retrievalPriority": 80,
+          "canonStatus": "frontier",
+          "cover": "/media/en/papers/FRC-841-101/cover.png",
+          "tier": "applied",
+          "series": "FRC 841 - Applied Resonant Systems & Multi-Agent Coordination",
+          "tags": [
+            "multi-agent-coordination",
+            "production-traces",
+            "negative-results",
+            "liveness",
+            "review-gates",
+            "provenance"
+          ],
+          "taxons": [
+            "multi-agent-coordination",
+            "production-traces",
+            "negative-results",
+            "liveness",
+            "review-gates",
+            "provenance",
+            "frc-800"
+          ],
+          "status": "published",
+          "wordCount": 3209
         }
       ],
       "articles": [

@@ -10,7 +10,7 @@ import { buildResearchMap } from '../lib/research-map';
 const root = process.cwd();
 
 describe('Homepage and start-here current research map (#313)', () => {
-  it('builds the active research map with FRC 566.001, FRC 830.000-005, FRC 700.000-007, and empirical programs while excluding FRC 700.777 from active routes', () => {
+  it('builds the active research map with FRC 566.001, FRC 830.000-006, FRC 700.000-007, and empirical programs while excluding FRC 700.777 from active routes', () => {
     const map = buildResearchMap('en', '/en');
 
     expect(map.canonicalReciprocity?.id).toBe('FRC-566-001');
@@ -23,12 +23,13 @@ describe('Homepage and start-here current research map (#313)', () => {
       'FRC-830-003',
       'FRC-830-004',
       'FRC-830-005',
+      'FRC-830-006',
     ]);
     expect(map.reciprocityMathematics.sharedConceptDoi).toBe('10.5281/zenodo.21385391');
     expect(map.reciprocityMathematics.sharedVersionDoi).toBe('10.5281/zenodo.21385392');
     for (const p of map.reciprocityMathematics.papers) {
       expect(p.href).toBe(`/en/papers/${p.id}`);
-      expect(p.pdfHref).toBe(`/paper-pdfs/${p.id}.pdf`);
+      expect(p.pdfHref).toBe(p.id === 'FRC-830-006' ? null : `/paper-pdfs/${p.id}.pdf`);
     }
 
     expect(map.thresholdPapers.map((p) => p.id)).toEqual([

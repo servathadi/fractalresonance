@@ -64,6 +64,11 @@ const EMPIRICAL_SUMMARIES: Record<string, { statusCategory: ResearchStatusCatego
 };
 
 const RECIPROCITY_MATH_BADGES: Record<string, { statusCategory: ResearchStatusCategory; statusBadge: string; summary: string }> = {
+  'FRC-830-006': {
+    statusCategory: 'exact-mathematics',
+    statusBadge: 'Working preprint v0.1 · Under review',
+    summary: 'Seven scoped Lean 4 comparator targets. Statement-to-paper correspondence and independent review remain open; no continuous physics, empirical quantum mechanics, or scientific certificate validity is proved. Source artifacts and review: servathadi/frc-program PR #53.',
+  },
   'FRC-830-000': {
     statusCategory: 'framework-methodology',
     statusBadge: 'Framework / methodology · Terminology charter',

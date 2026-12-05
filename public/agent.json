@@ -8,8 +8,8 @@
     "generator": "scripts/generate-ai-entrypoints.mjs"
   },
   "catalog_summary": {
-    "published_english_papers": 44,
-    "active_papers": 36,
+    "published_english_papers": 47,
+    "active_papers": 39,
     "revision_pending": 2,
     "superseded_origin": 3,
     "archive": 3
@@ -113,7 +113,9 @@
       "FRC-826-829",
       "FRC-840-101",
       "FRC-841-004",
-      "FRC-841-100"
+      "FRC-841-100",
+      "FRC-566-031",
+      "FRC-841-101"
     ],
     "threshold_framework": {
       "route": "FRC-700-000 through FRC-700-007",
@@ -138,7 +140,7 @@
       ]
     },
     "reciprocity_mathematics": {
-      "route": "FRC-830-000 through FRC-830-005",
+      "route": "FRC-830-000 through FRC-830-006",
       "status": "Current FRC 830 Reciprocity Mathematics series (preprints with paper-specific status labels; exact ledger-coordinate results, typed morphisms, dimension thresholds, and sharp lift obstructions—including FRC-830-005 v0.3 live on Zenodo DOI 10.5281/zenodo.24572231 and alphaXiv, which excludes all open-set affine/CPTP qubit channels on nonempty open coherent subsets of the Bloch ball with 1D-circle sharpness and 42/42 independent Python verification checks passing—do not establish physical, categorical, Born-style, or Majid-style self-duality; empty-interior, projective-instrument, and d>=3 gates remain open alongside formal human peer review).",
       "no_promotion": true,
       "ids": [
@@ -147,7 +149,8 @@
         "FRC-830-002",
         "FRC-830-003",
         "FRC-830-004",
-        "FRC-830-005"
+        "FRC-830-005",
+        "FRC-830-006"
       ]
     },
     "revision_pending": [
@@ -372,6 +375,15 @@
       "url": "/en/papers/FRC-566-030"
     },
     {
+      "id": "FRC-566-031",
+      "version": "v0.1",
+      "publication_state": "working preprint (v0.1, under review)",
+      "canon_status": "frontier",
+      "epistemic_status": "exact-algebra-and-reproducible-simulation",
+      "status_label": "r2-null-gain; target-leakage-exposed; comparator-domain-erratum; independent-review-pending",
+      "url": "/en/papers/FRC-566-031"
+    },
+    {
       "id": "FRC-700-000",
       "version": "v0.1",
       "publication_state": "preprint",
@@ -514,6 +526,15 @@
       "url": "/en/papers/FRC-830-005"
     },
     {
+      "id": "FRC-830-006",
+      "version": "v0.1",
+      "publication_state": "working preprint (v0.1, under review)",
+      "canon_status": "frontier",
+      "epistemic_status": "machine-checked-formal-core",
+      "status_label": "seven-scoped-formal-results; independent-review-pending; no-physical-promotion",
+      "url": "/en/papers/FRC-830-006"
+    },
+    {
       "id": "FRC-840-101",
       "version": null,
       "publication_state": null,
@@ -537,6 +558,15 @@
       "epistemic_status": "analytical-plus-preregistered-simulation",
       "status_label": "v0.2-published; established-models-attributed; numerical-checks; r6-preregistered; engineering-gates-open",
       "url": "/en/papers/FRC-841-100"
+    },
+    {
+      "id": "FRC-841-101",
+      "version": "v0.1",
+      "publication_state": "working preprint (v0.1, under review)",
+      "canon_status": "frontier",
+      "epistemic_status": "retrospective-observational-audit",
+      "status_label": "negative-liveness-results; incomplete-provenance; observational-only; independent-review-pending",
+      "url": "/en/papers/FRC-841-101"
     }
   ],
   "primary_route": [
@@ -848,6 +878,32 @@
       "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.frc-841-100-phase-coupled-coordination-discrete-governance",
       "pdf_url": "/paper-pdfs/FRC-841-100.pdf",
       "role": "Working paper v0.2 (live on Zenodo and alphaXiv; pending independent peer review): signed phase pacing beneath discrete governance, with established probability and splay models attributed, analytical results checked numerically rather than formal machine-checked proofs, and preregistered R6 coordinator-degradation results. Reliable leases remain preferred when available; signed pacing loses to backoff at every R6 level and assumes reliable peer broadcasts and an available ledger. Phase dynamics govern only cadence, backpressure, and telemetry, never identity, authority, or review decisions."
+    },
+    {
+      "id": "FRC-566-031",
+      "title": "Higher-Harmonic Phase Order, Beyond-R1 Diagnostics, and an Exact Three-Phase Comparator Erratum (FRC 841.004 §4.2)",
+      "url": "/en/papers/FRC-566-031",
+      "version": "v0.1",
+      "date": "2026-12-05",
+      "publication_state": "working preprint (v0.1, under review)",
+      "canon_status": "frontier",
+      "epistemic_status": "exact-algebra-and-reproducible-simulation",
+      "status_label": "r2-null-gain; target-leakage-exposed; comparator-domain-erratum; independent-review-pending",
+      "doi_status": "not declared in current website source",
+      "role": "Working preprint v0.1 under review in servathadi/frc-program PR #54. Independent peer review pending; no DOI assigned or release deposit claimed. Site visibility does not certify publication or empirical validity."
+    },
+    {
+      "id": "FRC-841-101",
+      "title": "Live-System Multi-Agent Coordination: Empirical Audit of Contention Holds, Timeout Stalls, and Cross-Family Review Gates",
+      "url": "/en/papers/FRC-841-101",
+      "version": "v0.1",
+      "date": "2026-12-05",
+      "publication_state": "working preprint (v0.1, under review)",
+      "canon_status": "frontier",
+      "epistemic_status": "retrospective-observational-audit",
+      "status_label": "negative-liveness-results; incomplete-provenance; observational-only; independent-review-pending",
+      "doi_status": "not declared in current website source",
+      "role": "Working preprint v0.1 under review in servathadi/frc-program PR #52. Independent peer review pending; no DOI assigned or release deposit claimed. Site visibility does not certify publication or empirical validity."
     }
   ],
   "threshold_route": [
@@ -1049,6 +1105,18 @@
       "doi": "10.5281/zenodo.24572231",
       "alphaxiv_url": "https://www.alphaxiv.org/abs/2611.frc-830-005-quantum-born-reciprocity-obstruction",
       "pdf_url": "/paper-pdfs/FRC-830-005.pdf"
+    },
+    {
+      "id": "FRC-830-006",
+      "title": "Machine-Checked Formal Core of Fractal Resonance Coherence (Lean 4 Comparator Architecture)",
+      "url": "/en/papers/FRC-830-006",
+      "version": "v0.1",
+      "date": "2026-12-05",
+      "publication_state": "working preprint (v0.1, under review)",
+      "canon_status": "frontier",
+      "epistemic_status": "machine-checked-formal-core",
+      "status_label": "seven-scoped-formal-results; independent-review-pending; no-physical-promotion",
+      "doi_status": "not declared in current website source"
     }
   ],
   "revision_pending_records": [
