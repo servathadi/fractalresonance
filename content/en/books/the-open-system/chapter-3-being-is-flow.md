@@ -1,5 +1,5 @@
 ---
-title: 'Chapter 3 — Being Is Flow'
+title: "Chapter 3 — Being Is Flow"
 id: chapter-3-being-is-flow
 parent: the-open-system
 author: Hadi Servat
@@ -8,7 +8,7 @@ tags:
 - book
 - FRC
 lang: en
-version: 'v41'
+version: 'v42'
 ---
 
 # **Chapter 3 — Being Is Flow**
@@ -17,7 +17,7 @@ The ground we bowed to, we do not speak of again. The other question is the one 
 
 Take a rock. The hardest case — the thing that most insists it just sits there. Solid. The same today as yesterday. A finished noun if the world has one.
 
-Its atoms occupy quantum states; at ordinary temperatures its lattice carries thermal motion; its surface exchanges matter and energy with the world. None of this means every atom is a tiny bead literally trembling in the same way, and Chapter 1 proved no such thing. The earth pulls the rock and the rock pulls back. It warms and cools, weathers and cracks, and given enough of the clock it runs to sand and stone again somewhere downstream. The rock can be at rest on the ground and still belong to processes larger and slower than the moment in which we call it still. “Solid” is a real material description; it is not a declaration of timeless substance.
+Its atoms occupy quantum states; at ordinary temperatures its lattice carries thermal motion; its surface exchanges matter and energy with the world. The earth pulls the rock and the rock pulls back. It warms and cools, weathers and cracks, and given enough of the clock it runs to sand and stone again somewhere downstream. The rock can be at rest on the ground and still belong to processes larger and slower than the moment in which we call it still. “Solid” is a real material description; it is not a declaration of timeless substance.
 
 We do this everywhere. A thing changes slower than we do and we call it a thing. The word is honest only so long as it remembers it is a measure of speed wearing the costume of a substance.
 
@@ -33,12 +33,12 @@ This is old, and it is not mine, and it was found more than once by people who c
 
 Now the hardest objection, and we walk straight into it, because everything turns here. If it is all flow — if there are no solid things, only patterns the flow holds — then what stops the whole picture from dissolving into smear? If the rock flows and the river flows and you flow, why is there structure at all? Why is the world not one featureless current with nothing to tell apart?
 
-Because flow holds shapes. That is the heart of the answer. The whirlpool is water moving in a stable, self-feeding form. The flame keeps the shape of a flame. You keep a recognizable organization through continual exchange. Flows organize, and one philosophical word for that holding-together is *coherence*. Here it means coordinated persistence broadly: parts and processes maintaining a form together rather than dispersing independently. In the technical papers, $C$ is narrower and must be operationally declared — phase order, purity, a correlation functional, or another measurable channel. The book-level word cannot silently borrow the quantitative authority of whichever $C$ an experiment happens to choose.
+Because flow holds shapes. That is the heart of the answer. The whirlpool is water moving in a stable, self-feeding form. The flame keeps the shape of a flame. You keep a recognizable organization through continual exchange. Flows organize, and the philosophical word for that holding-together is *coherence*: coordinated persistence, parts and processes maintaining a form together rather than dispersing independently. In the technical papers, $C$ is narrower — a declared, measurable channel — and the two uses are kept apart. *(See [Appendix B.3](/en/books/the-open-system/chapter/appendix-b-the-doubts#b-3).)*
 
-And here the chapter stakes itself, plainly, without pretending the stake is already an instrument: if coordinated persistence does no explanatory work — if a better account explains stable process without anything corresponding to organization through relation — this vocabulary should yield. Until then, being as flow that has found and kept a shape remains the book's proposal.
+And here the chapter stakes itself: if coordinated persistence does no explanatory work — if a better account explains stable process without anything corresponding to organization through relation — this vocabulary yields. Until that account arrives, being is flow that has found and kept a shape.
 
-For dissipative structures, living systems, and other maintained organizations, the keeping is not free. The whirlpool keeps its funnel while the river pours; the flame keeps its form while fuel feeds and products leave; you keep your living organization by metabolism, heat, and waste. This is established open-system thermodynamics in its proper domain: internal entropy production and boundary exchange must be accounted for. It does not follow that every static pattern, crystal, quantum state, or chosen coherence measure pays one universal $k^*d\ln C$ price. The broader reciprocity is the wager in the appendix. The flame earns the image; it does not prove the law.
+For dissipative structures, living systems, and other maintained organizations, the keeping is not free. The whirlpool keeps its funnel while the river pours; the flame keeps its form while fuel feeds and products leave; you keep your living organization by metabolism, heat, and waste. This is established open-system thermodynamics: internal entropy production and boundary exchange must both be accounted for. The broader claim — that coherence and entropy trade by one reciprocity — is the wager of Appendix A. The flame earns the image; the appendix must earn the law.
 
-So, at the bottom of the stair, the philosophical claim is exact in meaning even where it is not a measured equation: to be a persisting thing is to hold an organization in a flow. Some such shapes are actively rented through dissipation; others persist through barriers, conservation laws, low-energy structure, or constraints. An event slow enough to name. A motion, relation, or maintained form we have trusted long enough to call a thing.
+So, at the bottom of the stair, the claim is exact: to be a persisting thing is to hold an organization in a flow. Some shapes are rented through dissipation, paid for moment by moment; others persist through barriers, conservation laws, low-energy structure, or constraint. An event slow enough to name. A motion, relation, or maintained form we have trusted long enough to call a thing.
 
 The rock, the river, the reader — one thing at three clocks. Nothing that wears a shape keeps it for free.

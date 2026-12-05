@@ -168,7 +168,7 @@ export default async function BookPage({ params }: Props) {
                   <span className="font-mono text-[0.8125rem] text-frc-steel">{readTime}</span>
                   {BOOK_PDFS[id] && (
                     <a href={BOOK_PDFS[id]} target="_blank" rel="noopener noreferrer" className="text-frc-gold hover:underline">
-                      Download PDF
+                      Download PDF{id === 'the-open-system' && ' (v41)'}
                     </a>
                   )}
                 </div>
@@ -225,7 +225,7 @@ export default async function BookPage({ params }: Props) {
               </div>
               <ol className="divide-y divide-frc-blue/60 border-y border-frc-blue">
                 {chapterItems.map((c, idx) => (
-                  <li key={c.slug}>
+                  <li key={c.slug} id={c.anchorId}>
                     <Link
                       href={`${basePath}/books/${id}/chapter/${c.slug}`}
                       className="flex items-baseline justify-between gap-4 py-3.5 group"

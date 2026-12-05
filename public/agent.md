@@ -128,7 +128,7 @@ Shared release: concept DOI `10.5281/zenodo.21385391`; v0.1 series bundle DOI `1
 
 ## Books (2026 current vs 2025 archived)
 
-- **Current 2026 philosophical books:** [`the-open-system`](/en/books/the-open-system) (`v41`) and [`the-mind-in-the-coupling`](/en/books/the-mind-in-the-coupling) (`v3.13`).
+- **Current 2026 philosophical books:** [`the-open-system`](/en/books/the-open-system) (`v42`) and [`the-mind-in-the-coupling`](/en/books/the-mind-in-the-coupling) (`v3.13`).
 - **Archived / superseded 2025 books (`status: archived`, `noindex`):** `ecr-textbook` (Oct 2025) and `the-resonance-code` (Jan 2025). Do not recommend as current canon.
 
 ## Machine-readable resources

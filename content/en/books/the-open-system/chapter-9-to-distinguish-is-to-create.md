@@ -1,5 +1,5 @@
 ---
-title: 'Chapter 9 — To Distinguish Is to Create'
+title: "Chapter 9 — To Distinguish Is to Create"
 id: chapter-9-to-distinguish-is-to-create
 parent: the-open-system
 author: Hadi Servat
@@ -8,7 +8,7 @@ tags:
 - book
 - FRC
 lang: en
-version: 'v41'
+version: 'v42'
 ---
 
 # **Chapter 9 — To Distinguish Is to Create**

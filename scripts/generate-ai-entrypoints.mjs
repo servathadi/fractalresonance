@@ -549,7 +549,7 @@ function buildAgentJson(corpus) {
           {
             id: 'the-open-system',
             title: 'The Open System (The Unclosed): A Philosophy of the Open System',
-            version: 'v41',
+            version: 'v42',
             url: '/en/books/the-open-system',
             epistemic_status: 'philosophical',
           },
@@ -860,7 +860,7 @@ function buildLlmsTxt(corpus) {
   lines.push('## Books (2026 current vs 2025 archived)');
   lines.push('');
   lines.push('Current 2026 philosophical books (argument-based philosophy; technical claims remain governed by the papers):');
-  lines.push(`- The Open System (v41): ${SITE_URL}/en/books/the-open-system`);
+  lines.push(`- The Open System (v42): ${SITE_URL}/en/books/the-open-system`);
   lines.push(`- The Mind in the Coupling (v3.13): ${SITE_URL}/en/books/the-mind-in-the-coupling`);
   lines.push('');
   lines.push('Archived / superseded 2025 books (excluded from active canon, noindex):');
@@ -1077,7 +1077,7 @@ function buildAgentMd(corpus) {
   lines.push('');
   lines.push('## Books (2026 current vs 2025 archived)');
   lines.push('');
-  lines.push('- **Current 2026 philosophical books:** [`the-open-system`](/en/books/the-open-system) (`v41`) and [`the-mind-in-the-coupling`](/en/books/the-mind-in-the-coupling) (`v3.13`).');
+  lines.push('- **Current 2026 philosophical books:** [`the-open-system`](/en/books/the-open-system) (`v42`) and [`the-mind-in-the-coupling`](/en/books/the-mind-in-the-coupling) (`v3.13`).');
   lines.push('- **Archived / superseded 2025 books (`status: archived`, `noindex`):** `ecr-textbook` (Oct 2025) and `the-resonance-code` (Jan 2025). Do not recommend as current canon.');
   lines.push('');
   lines.push('## Machine-readable resources');

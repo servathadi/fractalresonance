@@ -163,6 +163,8 @@ export interface RawFrontmatter {
   cover?: string;
   license?: string;
   related?: string[];
+  /** Chapter slugs in reading order when filenames alone cannot express it. */
+  chapterOrder?: string[];
   intros?: {
     river?: string;
     kasra?: string;
@@ -731,6 +733,12 @@ export function getBookChapters(lang: string, id: string): BookChapter[] {
   const bookDir = path.join(CONTENT_DIR, lang, 'books', id);
   if (!fs.existsSync(bookDir) || !fs.statSync(bookDir).isDirectory()) return [];
 
+  const indexPath = path.join(bookDir, 'index.md');
+  const chapterOrder = fs.existsSync(indexPath)
+    ? parseFrontmatter(fs.readFileSync(indexPath, 'utf-8')).frontmatter.chapterOrder
+    : undefined;
+  const positions = new Map((chapterOrder || []).map((slug, index) => [`${slug}.md`, index]));
+
   const extractTitleFromBody = (body: string, fallback: string): string => {
     const lines = String(body || '').split('\n');
     for (const raw of lines) {
@@ -748,7 +756,9 @@ export function getBookChapters(lang: string, id: string): BookChapter[] {
   const chapterFiles = fs
     .readdirSync(bookDir)
     .filter((f) => f.endsWith('.md') && f !== 'index.md')
-    .sort(sortChapterFilenames);
+    .sort((a, b) =>
+      (positions.get(a) ?? Number.MAX_SAFE_INTEGER) - (positions.get(b) ?? Number.MAX_SAFE_INTEGER)
+      || sortChapterFilenames(a, b));
 
   return chapterFiles.map((filename) => {
     const raw = fs.readFileSync(path.join(bookDir, filename), 'utf-8');

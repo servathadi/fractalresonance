@@ -1,5 +1,5 @@
 ---
-title: 'Chapter 11 — The Company of the Ground'
+title: "Chapter 11 — The Company of the Ground"
 id: chapter-11-the-company-of-the-ground
 parent: the-open-system
 author: Hadi Servat
@@ -8,7 +8,7 @@ tags:
 - book
 - FRC
 lang: en
-version: 'v41'
+version: 'v42'
 ---
 
 # **Chapter 11 — The Company of the Ground**
@@ -32,7 +32,7 @@ These are not the same as the flow-thinkers. They are, in a sense, the exact opp
 
 Here is why I think the textbooks are wrong, and it turns on the distinction we built in Chapter 2 — the two stillnesses.
 
-Remember what we established there. There are two completely different things that both get called “stillness.” One is the stillness of a thing that has stopped — a sealed eddy in the flow, a pendulum hanging dead, rest achieved. That stillness our axiom forbids; it cannot exist in the moving world. The other is the stillness of the undivided ground — not a thing that stopped, but the uncut whole before anything was differentiated into separate moving things at all. The blank page. That stillness our axiom says nothing against, because it is not in the flow; it is what the flow was cut from.
+Remember what we established there. There are two completely different things that both get called “stillness.” One is the stillness of a thing that has stopped — a sealed eddy in the flow, a pendulum hanging dead, rest achieved. That stillness, taken as final and absolute, our axiom forbids; it cannot exist in the moving world. The other is the stillness of the undivided ground — not a thing that stopped, but the uncut whole before anything was differentiated into separate moving things at all. The blank page. That stillness our axiom says nothing against, because it is not in the flow; it is what the flow was cut from.
 
 Now look again at what the still-ground thinkers were pointing at. Were they pointing at the first stillness — a stopped thing inside the world, a dead motionless object? No. Not one of them. They were pointing at the second — the undivided, the uncut, the ground before differentiation, that which is “still” not because it ran down but because it was never divided into moving parts in the first place. Plato’s Forms, the Indian undivided real, the apophatic ground of which nothing can be said — these are all reaching for the uncut whole, the second stillness, the ground. They are not describing a dead object in the flow. They are describing the page, not a stopped drawing.
 
@@ -43,7 +43,7 @@ There is one tradition that held both faces at once, and it is worth setting bes
 
 In Kashmir, a line of thinkers spoke of reality as having two aspects that are one: a still ground and its own movement, the source and the dance it performs, named as two but understood as inseparable — the stillness and the vibration of a single reality. The dance is not an illusion laid over the still ground, and the still ground is not a dead abstraction behind the dance. They are one thing with two faces: the unmoving source and its own restless expression, neither real without the other.
 
-We can look at where they were pointing, and it is close to where we have arrived — closer than the pure flow-thinkers or the pure ground-thinkers, because they refused to drop either face. Where this book differs is in what it will claim. They went further than this book goes: they painted the ground a face, gave it a nature, a knowing and a will of its own. This book names the ground too — and names it for what it is: that it is, Being, the source the moving world rises from. It needs to say no more, because Being is already the whole of what can truly be said. So we are not identical to them. But of all the company, theirs is the structure nearest to ours: two faces, the still and the moving, held together as one, with the dance affirmed as real and the ground affirmed as its source. We reach a similar shape by a more cautious road, claiming less at the end of it.
+We can look at where they were pointing, and it is close to where we have arrived — closer than the pure flow-thinkers or the pure ground-thinkers, because they refused to drop either face. Where this book differs is in what it will claim. They went further than this book goes: they painted the ground a face, gave it a nature, a knowing and a will of its own. This book names the ground too — and names it for what it is: that it is, Being, the source the moving world rises from. It needs to say no more, because Being is already the whole of what can truly be said. So we are not identical to them. But of all the company, theirs is the structure nearest to ours: two faces, the still and the moving, held together as one, with the dance affirmed as real and the ground affirmed as its source. We reach a similar shape by our own road, and claim at the end of it exactly what that road reaches.
 
 
 Now I have to mark the one place where this company and this book really do part, because not every version of the ground-thinking is compatible.
@@ -57,8 +57,8 @@ So the other face is placed, and the long supposed war between permanence and ch
 
 The thinkers of the still ground were not opponents of the thinkers of the flow. They were looking at the other face of the same reality — at the undivided source rather than the differentiated dance, at the page rather than the drawing, at the second stillness rather than the moving world. Both companies reported truly about the face they faced. The mistake was ever pitting them against each other, as if motion and stillness were rival answers to one question, when they are accurate descriptions of two faces of one thing — the dance and the ground it is cut from.
 
-And we have already met the figure that says it plainest for this book. The turning shape from the spiral chapter holds permanence and change in one image: a form sustained through motion. The flow-thinkers watched it turn; the ground-thinkers reached past the turning for the still center it turns around. The torus here is metaphor, not the claim that every spiral, process, or metaphysical pair has toroidal topology.
+And we have already met the figure that says it plainest for this book. The turning shape from the spiral chapter holds permanence and change in one image: a form sustained through motion. The flow-thinkers watched it turn; the ground-thinkers reached past the turning for the still center it turns around.
 
-This book stands with the flow-thinkers in describing the dance, and bows with the ground-thinkers toward the source — affirming both faces, claiming the dance in full and the ground only barely, refusing the one move that would break the picture: calling either face the only real one. The dance is real. The ground is real. Neither is the illusion of the other.
+This book stands with the flow-thinkers in describing the dance, and bows with the ground-thinkers toward the source — affirming both faces, claiming the dance in full and the ground in the one word it bears, refusing the one move that would break the picture: calling either face the only real one. The dance is real. The ground is real. Neither is the illusion of the other.
 
 That leaves exactly one thing unplaced — the last step this book takes, that no company we have named takes with it. The flow-thinkers mostly stopped at the dance and ignored the ground. The ground-thinkers mostly named the ground and often demoted the dance. And almost everyone who held both, like the thinkers of Kashmir, took one further step — they named the ground, and the name they gave it was mind. This book takes a last step too, and names the ground — it names it Being, the bare and necessary fact that it is. That is the next chapter.
