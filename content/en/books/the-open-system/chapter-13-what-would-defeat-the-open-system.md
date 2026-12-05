@@ -1,5 +1,5 @@
 ---
-title: 'Chapter 13 — What Would Defeat This'
+title: "Chapter 13 — What Would Defeat This"
 id: chapter-13-what-would-defeat-the-open-system
 parent: the-open-system
 author: Hadi Servat
@@ -8,7 +8,7 @@ tags:
 - book
 - FRC
 lang: en
-version: 'v41'
+version: 'v42'
 ---
 
 # **Chapter 13 — What Would Defeat This**
@@ -48,7 +48,7 @@ A way of seeing is not defeated by an experiment. It is defeated the only way a 
 
 There is a place in this book where the sharp weapons live in concentrated form, and I want to point you to it plainly, because it is where the falsifiable claims are stated precisely enough to be tested.
 
-Throughout, I have kept two things distinct without pretending they never touch: the philosophy is informed by established physics, while the specific FRC conjectures stand or fall by their own operational tests. The appendix now labels which statements are canonical, operational, exact within a model, conjectural, or merely proposed. Some candidate predictions still need quantitative preregistration before they deserve the word. Their failure costs the technical claim and may weaken the philosophy's preferred examples; it does not mechanically refute process ontology. Their success would support a scientific extension, not prove the metaphysics.
+Throughout, I have kept two things distinct without pretending they never touch: the philosophy is informed by established physics, while the specific FRC conjectures stand or fall by their own operational tests. Appendix A labels which statements are canonical, operational, exact within a model, conjectural, or merely proposed. Some candidate predictions still need quantitative preregistration before they deserve the word. Their failure costs the technical claim and may weaken the philosophy's preferred examples; it does not mechanically refute process ontology. Their success would support a scientific extension, not prove the metaphysics. And Appendix B gathers, in one place, every limit, concession, and unresolved objection the body carries, so that the claims could be stated at full strength without one honest doubt going missing.
 
 
 So I have handed you the weapons, and I will not take them back at the end.

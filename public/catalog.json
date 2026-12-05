@@ -1,7 +1,7 @@
 {
   "$schema": "https://fractalresonance.com/catalog.schema.json",
   "version": "1.0.0",
-  "generated": "2026-12-05T16:51:00.789Z",
+  "generated": "2026-12-05T18:18:07.546Z",
   "site": {
     "url": "https://fractalresonance.com",
     "name": "Fractal Resonance Coherence",
@@ -2437,11 +2437,11 @@
           "title": "The Open System (The Unclosed): A Philosophy of the Open System",
           "url": "https://fractalresonance.com/en/books/the-open-system",
           "path": "/en/books/the-open-system",
-          "abstract": "There are no closed systems and no true rest — every wall leaks, and the deepest law forbids perfect stillness. A thing is not an object but a held shape in flow, a process wearing the mask of a thing. This philosophical work asks how mind, persistence, and meaning may be read within that openness while leaving physical claims to the status-labeled papers.",
+          "abstract": "The finished v42 philosophical edition of The Open System: an argument for openness, process, and relational cognition, informed and constrained by established physics. Appendix A keeps the empirical wager separate; Appendix B gathers the objections, limits, and ways the argument could fail.",
           "date": "2026-07-08",
           "author": "Hadi Servat",
-          "version": "v41",
-          "statusNote": "Current philosophical edition (v41). Current papers govern any technical conflict.",
+          "version": "v42",
+          "statusNote": "Finished philosophical edition (v42), with Appendix A and Appendix B. Current papers govern any technical conflict.",
           "editionStatus": "current",
           "translationStatus": "original",
           "epistemicStatus": "philosophical",
@@ -2464,7 +2464,7 @@
             "frc"
           ],
           "status": "published",
-          "wordCount": 68
+          "wordCount": 98
         },
         {
           "id": "the-resonance-code",

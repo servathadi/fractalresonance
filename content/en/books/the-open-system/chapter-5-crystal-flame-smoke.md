@@ -1,5 +1,5 @@
 ---
-title: 'Chapter 5 — Crystal, Flame, Smoke'
+title: "Chapter 5 — Crystal, Flame, Smoke"
 id: chapter-5-crystal-flame-smoke
 parent: the-open-system
 author: Hadi Servat
@@ -8,7 +8,7 @@ tags:
 - book
 - FRC
 lang: en
-version: 'v41'
+version: 'v42'
 ---
 
 # **Chapter 5 — Crystal, Flame, Smoke**
@@ -48,7 +48,7 @@ Here is the thing we get wrong about the future, the mirror of what we get wrong
 So the future is real, and it is bounded, and it is not yet decided. Those three at once. Real, because the smoke is really rising. Bounded, because it rises off this fire and no other, carrying this fire’s shape. Not yet decided, because the air has not finished pushing it, because the flame is still burning and the next instant of fuel has not yet caught. The future is not a fixed thing waiting to be revealed, and it is not a free nothing open to anything. It is shaped possibility — the smoke of the present, rising along the channels the past cut, drifting toward a place you can almost, but not quite, name.
 
 
-Put the three together and the arrow of time falls out of them — and this matters, because the arrow has been a puzzle, and the crystal-flame-smoke picture dissolves it.
+Put the three together and the arrow of time falls out of them — and this matters, because the arrow has been a puzzle, and the crystal-flame-smoke picture shows where it lives.
 
 People have long asked why time has a direction. Why we remember the past and not the future. Why the cup shatters but never reassembles. Statistical mechanics often begins with an isolated model and entropy increasing toward equilibrium. That model is not a metaphysical sealed box; it is an enormously successful controlled description. The question for this book is how the same asymmetry is accounted for when system and environment are kept explicit.
 
@@ -56,13 +56,13 @@ It comes from the difference between the three states of flow. The arrow of time
 
 But what is that cooling? If I cannot say what it is, I am only renaming the puzzle. Why does the flame make ash and never unmake it? Why does crystallization have a direction at all? The usual answer is not wrong here — only mislocated, and worth meeting head-on. The reason the log does not un-burn is that burning spreads what was concentrated. The fuel held its energy gathered, ordered, in a few tight bonds; the fire scatters that energy out into heat and light and the wild motion of smoke, spread across far more ways of being arranged than the fuel ever had. And a thing scattered across many arrangements does not, on its own, gather back into the few — not because a law forbids it outright, but because the gathered arrangements are so vastly outnumbered by the scattered ones that the return would be a coincidence beyond all reach of time. That is the real asymmetry, and it is the same asymmetry the textbooks call the second law.
 
-What I am claiming is smaller: the asymmetry does not require us to believe that an isolated model is the ultimate ontology. Entropy maxima and equilibrium states are not fictions; they are valid relative to constraints, conserved quantities, coarse graining, and boundaries. For an open system the accounting extends rather than disappears: system entropy changes through internal production and boundary exchange. The flame exports heat and matter while producing entropy; the room and wider environment belong to the enlarged ledger. Take away the metaphysical box and the arrow does not vanish. The statistical asymmetry and thermodynamic accounting remain, now with the boundary visible.
+So here is the claim: the asymmetry does not require us to believe that an isolated model is the ultimate ontology. Entropy maxima and equilibrium states are not fictions; they are valid relative to constraints, conserved quantities, coarse graining, and boundaries. For an open system the accounting extends rather than disappears: system entropy changes through internal production and boundary exchange. The flame exports heat and matter while producing entropy; the room and wider environment belong to the enlarged ledger. Take away the metaphysical box and the arrow does not vanish. It stands — with the boundary visible.
 
-So the honest version is this. Scattering toward overwhelmingly more numerous macrostates is one source of temporal asymmetry, and it is real whether the model uses an isolated total or an open subsystem. Chapter 1 removed neither equilibrium nor the second law. It removed only the promotion of a useful boundary into an absolute metaphysics. The crystal, flame, and smoke remain a philosophical picture of time; they supplement statistical mechanics rather than replace it.
+So the arrow is the real arrow. Scattering toward overwhelmingly more numerous macrostates is a source of temporal asymmetry, and it holds whether the model uses an isolated total or an open subsystem. Chapter 1 took nothing from equilibrium or the second law; it took only the promotion of a useful boundary into an absolute metaphysics. The crystal, the flame, and the smoke are the philosophy of time that stands on that physics. *(See [Appendix B.5](/en/books/the-open-system/chapter/appendix-b-the-doubts#b-5).)*
 
 
 The past is crystal — finished flow, set hard, not gone and not dead, but constraint: the riverbed, the grain in the log, the piping that steers without itself moving. The present is flame — the one narrow place where anything actually burns, fed by the crystal, the live edge where the world is being made. The future is smoke — shaped possibility, rising off this fire, bounded by the channels the past cut, real and drifting and not yet decided. And the arrow that runs through all three is just flow crystallizing in one direction, the molten now cooling into the fixed then, ash from fuel and never back.
 
 None of it is the tidy line we started with — dead past, empty future, thin present sliding between. It is a fire. History set into the riverbed, burning at its live edge, throwing shaped smoke toward a future it has already half-decided and not yet fixed. We live in the flame, fed by the crystal, watching the smoke. That is what it is to be a thing in time, when time is a burning and not a line.
 
-We have looked at what a thing is, whether its events are caused, and how its time is built. Now we can ask about the shapes such a thing takes when it lasts — when a flow goes on long enough to hold a form across time. One family keeps returning to the eye: the turning form. This chapter asks why spirals and vortices recur, while keeping open the many lasting forms that do not take their shape.
+We have looked at what a thing is, whether its events are caused, and how its time is built. Now we can ask about the shapes such a thing takes when it lasts — when a flow goes on long enough to hold a form across time. One family keeps returning to the eye: the turning form. The next chapter asks why spirals and vortices recur.

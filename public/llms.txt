@@ -317,7 +317,7 @@ Note: Superseded as the current FRC 700 framework. This origin note remains avai
 ## Books (2026 current vs 2025 archived)
 
 Current 2026 philosophical books (argument-based philosophy; technical claims remain governed by the papers):
-- The Open System (v41): https://fractalresonance.com/en/books/the-open-system
+- The Open System (v42): https://fractalresonance.com/en/books/the-open-system
 - The Mind in the Coupling (v3.13): https://fractalresonance.com/en/books/the-mind-in-the-coupling
 
 Archived / superseded 2025 books (excluded from active canon, noindex):

@@ -116,7 +116,7 @@ const DICT: Record<string, BookLabels> = {
 
 const CURRENT_BOOK_IDS = new Set(['the-open-system', 'the-mind-in-the-coupling']);
 const ENGLISH_EDITIONS: Record<string, string> = {
-  'the-open-system': 'v41',
+  'the-open-system': 'v42',
   'the-mind-in-the-coupling': 'v3.13',
 };
 
@@ -239,7 +239,7 @@ export function BooksIndex({
                 rel="noopener noreferrer"
                 className="text-frc-text-dim hover:text-frc-gold transition-colors"
               >
-                {t.downloadPdf}
+                {t.downloadPdf}{fm.id === 'the-open-system' && ' (v41)'}
               </a>
             )}
             {(isPartialTranslation || forceEnglishHref) && englishVersion && !forceEnglishHref && (
