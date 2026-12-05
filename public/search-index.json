@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T20:45:10.021Z",
+  "generated": "2026-12-05T21:56:21.985Z",
   "documents": [
     {
       "id": "FRC-100-000",
@@ -171,8 +171,8 @@
       "id": "FRC-100-003",
       "type": "papers",
       "lang": "en",
-      "title": "Collapse as Open-System Phase-Locking v3.3: A Conditional Basin Mechanism",
-      "abstract": "FRC 100.003 v3.3 presents finite-time phase-locking into coherence basins as a candidate collapse mechanism, not an established ontology. The pilot checks a Langevin microstate-distribution flow conditional on a stipulated Born-weighted landscape; it does not derive the Born weights. The microstate route remains admissible only if operationally equivalent preparations give identical observable predictions and a bipartite extension passes no-signaling. SME, system-plus-bath, and other norm-controlled realizations remain open alternatives. The paper distinguishes Lambda_obs, observation-derived Lambda_eq, and optional latent Lambda_dyn; a fundamental field is a separate conjecture. The canonical reciprocity law is dS + k* d ln C = 0; this paper uses a predeclared indexed realization only for its local ledger. Boundary-relative lambda=-d_eS is neither imposed universally nor rejected by fiat. The three gates remain open: admissible dynamics, Born-weight origin, and explicit environment accounting.",
+      "title": "Collapse as Open-System Phase-Locking v3.4: A Conditional Basin Mechanism",
+      "abstract": "FRC 100.003 v3.4 retains finite-time phase-locking into coherence basins as a conditional collapse candidate. FRC 100.006 v2.0 proves conditional equilibrium, KL relaxation, and exponent uniqueness on S^1; it does not derive the inserted Born weights or close admissibility gates. The direct geometry comparison in FRC 100.002.001 v1.5 retains a coarse magnitude correspondence but closes the registered dense Gate 4 negatively. FRC 100.005 v2.4 integrates the exact Fokker-Planck reanalysis of constant-diffusion Model A: the tested unlocking erasure floor fails, with no universal replacement law established. FRC 830.005 v0.3 constrains possible state-space lifts, and FRC 787.787 v1.2 requires held-out prediction beyond equal-access baselines. The canonical reciprocity conjecture and boundary-relative local ledger remain distinct. Admissible dynamics, non-circular Born-weight origin, and independently measured environment accounting remain open.",
       "tags": [
         "collapse",
         "measurement-problem",
@@ -198,12 +198,12 @@
         "quantum-trajectories",
         "frc-100"
       ],
-      "content": "FRC 100.003 v3.3 - Collapse as Open-System Phase-Locking 1. Position in the basin series and lineage The 100 series carries the current settled statement of each foundational claim. This document is the updated statement of 100.003. It supersedes the v1 vortex/LG paper as the carrier of the collapse claim (v1 retained as Appendix A with corrected caveats) and absorbs the direction of the 100.003.002 working draft with the corrections below. The published v2 was verified (Codex, against the...",
+      "content": "> Source and version provenance. v3.4 working preprint merged on servathadi/frc-program/main (PR #55, 1b2f06de). The Zenodo record 10.5281/zenodo.21298162 and downloadable PDF remain v3.3; this revision has no new record DOI. Merged source. FRC 100.003 v3.4 - Collapse as Open-System Phase-Locking Living-core revision — 2026-12-05. Physics/Coherence register; conditional model, not a demonstrated collapse theory. The existing v3.3 Zenodo record remains the prior published version; this working...",
       "url": "/en/papers/FRC-100-003",
-      "date": "Thu Jul 09 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
-      "version": "v3.3",
+      "date": "2026-12-05",
+      "version": "v3.4",
       "muLevel": "mu1",
-      "doi": "10.5281/zenodo.21298162",
+      "doi": null,
       "conceptDoi": "10.5281/zenodo.15079819",
       "epistemicStatus": "primary",
       "retrievalPriority": 100
@@ -251,8 +251,8 @@
       "id": "FRC-100-005",
       "type": "papers",
       "lang": "en",
-      "title": "Thermodynamics of Locking v2.3: Boundary Result Scoped to Its Declared Normalization",
-      "abstract": "FRC 100.005 v2.3 preserves the exact-free-energy Langevin boundary experiment and scopes its interpretation to the declared information-unit representation k*_{mu_nat}=1. The measured diagnostic sigma_566=sigma_ST+k*_{mu_nat} Delta ln C becomes negative on sufficiently slow unlocking. At T_down=192 the finite measurement is sigma_ST=0.0288 and Delta ln C=-0.132245, so negativity at that endpoint is established for bridge values above 0.218 in the same normalization; negativity for every fixed positive value is an asymptotic inference conditional on sigma_ST tending to zero. The experiment rejects the tested erasure floor in this model class and normalization. It does not establish a universal directional replacement for the canonical law dS + k* d ln C = 0 or determine another register's representation. The valid instrument, controls, negative result, and finite-time successor question are retained.",
+      "title": "Thermodynamics of Locking v2.4: Exact Fokker–Planck Closure of the Model A Unlocking Test",
+      "abstract": "FRC 100.005 v2.4 integrates the exact Fokker-Planck reanalysis merged in PR #47 (c10ac60). Reconstructed Model A uses constant diffusion D=1 and a linear amplitude ramp, reproducing Delta F=17.885932. Its noise-free numerical entropy production exceeds the published stochastic estimates by a fitted constant 0.0111 +/- 0.0009; the offset's cause is not identified without the original sampler. At T_down=48 the corrected sigma_566 is positive, and its sign changes near 51.33. At T_down=192, sigma_ST=0.0404014 and Delta ln C=-0.132245 give sigma_566=-0.0918436 at the declared k*=1, with finite-endpoint threshold k*>0.305504 (approximately 0.306). The exact finite-time coefficient rises toward the independent linear-response value c_infinity=8.29. The tested unlocking erasure floor remains falsified in this reconstructed model and normalization; no universal directional reciprocity law, alternative register normalization, or collapse mechanism is established.",
       "tags": [
         "thermodynamics",
         "entropy-production",
@@ -272,12 +272,12 @@
         "reciprocity",
         "frc-100"
       ],
-      "content": "FRC 100.005 v2.3 - Thermodynamics of Locking 1. Correction and retained result Versions 2.0 and 2.1 built a reproducible drive-and-bath instrument and measured an unlocking protocol. The computation stands. Versions 2.2 and 2.3 correct the framework-level interpretation and notation that followed it. The experiment used one declared information-unit representation with $k^{\\mu{\\rm nat}}=1$. It tested a specific combined diagnostic in a specified Langevin closure. It did not determine the...",
+      "content": "> Source and version provenance. v2.4 working preprint merged on servathadi/frc-program/main (PR #55, 1b2f06de). The Zenodo record 10.5281/zenodo.21298168 and downloadable PDF remain v2.3; this revision has no new record DOI. Merged source. FRC 100.005 v2.4 - Thermodynamics of Locking Living-core revision — 2026-12-05. The exact Fokker–Planck reanalysis from PR #47, commit , is now part of the primary paper. Reproducible code and numerical records are in this repository. The existing v2.3...",
       "url": "/en/papers/FRC-100-005",
-      "date": "Thu Jul 09 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
-      "version": "v2.3",
+      "date": "2026-12-05",
+      "version": "v2.4",
       "muLevel": "mu1",
-      "doi": "10.5281/zenodo.21298168",
+      "doi": null,
       "conceptDoi": "10.5281/zenodo.17438230",
       "epistemicStatus": "primary",
       "retrievalPriority": 100
@@ -364,18 +364,18 @@
       "id": "FRC-100-007",
       "type": "papers",
       "lang": "en",
-      "title": "The Lambda-Field v3.3: Narrow Rho-Drift Audit and Ontology Separation",
-      "abstract": "FRC 100.007 v3.3 preserves the narrow audit of the printed rho-level Lambda drift and removes the unsupported replacement ontology. The printed term is not trace preserving in general. The tested anticommutator completion is trace preserving and positive in the sampled qubit trajectories, but two tested coherence functionals move populations away from their initial Born weights and an ensemble-member extension is decomposition dependent. These findings exclude those implementations in the tested regime; they are not a no-go theorem for every rho-level, stochastic, instrument-level, or linear-unconditioned construction. Microstate-distribution dynamics remains one candidate route, conditional on operational equivalence and bipartite no-signaling. The paper distinguishes Lambda_obs, Lambda_eq, and optional Lambda_dyn; a fundamental field is a separate conjecture. Version 3.3 restores the canonical/operational reciprocity notation without changing the audit.",
+      "title": "The Lambda-Field v3.4: Narrow Rho-Drift Audit and Frontier Boundaries",
+      "abstract": "FRC 100.007 v3.4 retains the narrow rho-level Lambda-drift audit: the printed term is not generally trace preserving, and the anticommutator completion moves populations for two tested coherence functionals and is decomposition dependent under the tested ensemble-member extension. These are scoped exclusions, not a universal nonlinear-dynamics no-go theorem. Conditional equilibrium in FRC 100.006 v2.0 does not derive Born weights or close operational-equivalence, no-signaling, and bath gates. FRC 830.005 v0.3 constrains ledger lifts; FRC 830.006 checks bounded algebraic targets in Lean 4 without verifying continuous dynamics. The negative dense geometry Gate 4 and Model A unlocking floor are retained at their actual scopes. Observed, target, latent, and fundamental Lambda objects remain distinct. All results stay in the Physics/Coherence register; cognition interpretations add no physical evidence.",
       "tags": [],
       "taxons": [
         "frc-100"
       ],
-      "content": "1. Scope This is an audit and correction note for the Lambda-field drift in FRC 100.007. It is not a full rewrite of the Lambda-field architecture. What stands: the algebraic trace audit, the sampled population-drift result, the preparation-dependence diagnostic for the tested extension, and the usefulness of operational coherence geometry as a modeling tool. What changes: these implementations cannot be used as Born-statistics carriers in the tested regime. No replacement level is established....",
+      "content": "> Source and version provenance. v3.4 working preprint merged on servathadi/frc-program/main (PR #57, bea6dfc6). The Zenodo record 10.5281/zenodo.21298171 and downloadable PDF remain v3.3; this revision has no new record DOI. Merged source. 1. Scope Living-core revision — 2026-12-05. This working v3.4 updates the Lambda-field paper in place. Its v3.3 record DOI identifies the prior published package, not a deposit of this revision. The concept DOI is preserved. This is an audit and correction...",
       "url": "/en/papers/FRC-100-007",
-      "date": "2026-07-09",
-      "version": "v3.3",
+      "date": "2026-12-05",
+      "version": "v3.4",
       "muLevel": "mu1",
-      "doi": "10.5281/zenodo.21298171",
+      "doi": null,
       "conceptDoi": "10.5281/zenodo.17968951",
       "epistemicStatus": "primary",
       "retrievalPriority": 100
@@ -384,18 +384,18 @@
       "id": "FRC-100-008",
       "type": "papers",
       "lang": "en",
-      "title": "Computational Realization of Lambda-Field Coherence Dynamics v2.2",
-      "abstract": "FRC 100.008 v2.2 corrects the executable Lambda engine and separates Lambda_obs, Lambda_eq, and optional Lambda_dyn. It also separates the canonical starred Boltzmann bridge k* from the pilot's state-derived kernel-score normalization s_ref. The latter is selected once from a declared pre-evolution reference and frozen only to normalize the computational coherence readout; it is not k* and carries no reciprocity-law status. Lambda_obs is an instantaneous transform; Lambda_dyn is a latent model state relaxing toward Lambda_eq; a fundamental field remains a separate conjecture. The finite-difference and oscillator pilots demonstrate executable closures only and do not establish physical ontology.",
+      "title": "Computational Realization of Lambda-Field Coherence Dynamics v2.3",
+      "abstract": "FRC 100.008 v2.3 retains the executable Lambda engine, frozen kernel-score normalization, and separation of observed, target, latent, and fundamental fields. Historical finite-difference and oscillator pilots are computational closure demonstrations, not physical detections or a continuum positivity proof. The revision connects conditional Born equilibrium in 100.006 v2.0, collapse gates in 100.003 v3.4, the exact Model A unlocking negative in 100.005 v2.4, and the failed dense geometry Gate 4. Algebraic lift obstructions in 830.005 and bounded Lean 4 checks in 830.006 cannot be promoted to validation of these PDEs. Physical use requires independently specified observables and bath channels, numerical convergence, and held-out improvement over equal-information baselines. Physics/Coherence remains distinct from Philosophy/Cognition.",
       "tags": [],
       "taxons": [
         "frc-100"
       ],
-      "content": "1. Role in the 100-series FRC 100.007 introduces the Lambda-field as a scalar completion of coherence dynamics. FRC 100.009 then writes local open-system reciprocity as a transport law. This paper is the computational bridge: . The role of 100.008 is not to introduce another ontology. Its job is to type observed, target, and latent objects explicitly and test whether a latent closure adds anything beyond the observed transform. An algebraic $\\Lambda{\\rm obs}$ is legitimate as an observed...",
+      "content": "> Source and version provenance. v2.3 working preprint merged on servathadi/frc-program/main (PR #57, bea6dfc6). The Zenodo record 10.5281/zenodo.21298174 and downloadable PDF remain v2.2; this revision has no new record DOI. Merged source. 1. Role in the 100-series Living-core revision — 2026-12-05. This v2.3 working source preserves the computational-closure topic and its mu4 organization. The v2.2 record DOI identifies the prior published package; no new record or PDF is asserted. FRC...",
       "url": "/en/papers/FRC-100-008",
-      "date": "2026-07-09",
-      "version": "v2.2",
+      "date": "2026-12-05",
+      "version": "v2.3",
       "muLevel": "mu4",
-      "doi": "10.5281/zenodo.21298174",
+      "doi": null,
       "conceptDoi": "10.5281/zenodo.21266621",
       "epistemicStatus": "primary",
       "retrievalPriority": 100
@@ -404,8 +404,8 @@
       "id": "FRC-100-009",
       "type": "papers",
       "lang": "en",
-      "title": "FRC 100.009 v2.6: Operational Local Reciprocity Dynamics",
-      "abstract": "FRC 100.009 v2.6 localizes the canonical relation dS + k* d ln C = 0 through an explicitly indexed operational realization. The representation k*_mu, entropy channel, coherence channel, units, and boundary are declared before evolution and are never refitted to evolving states. The local balance contains explicit environmental source and sink channels; the residual delta_R measures unresolved closure error or transient departure after represented exchange is included. It is not synonymous with openness or with a universal reciprocity current. The ARF throttle is a model-defined activation rule using the residual magnitude, so its pilot illustrates localized gating but cannot establish directional reciprocity.",
+      "title": "FRC 100.009 v2.7: Operational Local Reciprocity Dynamics",
+      "abstract": "FRC 100.009 v2.7 retains the operational local balance and residual-magnitude ARF throttle while separating storage, boundary flux, represented sources/sinks, and unresolved closure error. Historical toy runs illustrate the chosen activation rule; they do not establish mass conservation for a spatially varying prefactor, PDE regularity, thermodynamic production, or directional reciprocity. The exact Model A unlocking negative in 100.005 v2.4 rules out importing a universal coherence-destruction floor. Conditional Born equilibrium, the failed dense geometry gate, 830.005 ledger-lift obstructions, and the bounded 830.006 Lean core constrain promotion without validating this transport model. Physics/Coherence predictions require independent exchange measurements and held-out equal-information comparisons; Philosophy/Cognition remains explicitly separate.",
       "tags": [
         "reciprocity-dynamics",
         "adaptive-resonance",
@@ -421,12 +421,12 @@
         "numerical-simulation",
         "frc-100"
       ],
-      "content": "FRC 100.009 v2.6 - Local Reciprocity Dynamics 1. Introduction The canonical FRC relation is $$ dS+k^d\\ln C=0. $$ At a declared operating scale and boundary $\\mu$, the same law is instantiated as $dS\\mu+k^\\mu d\\ln C\\mu=0$. Its use as a scale- and boundary-specific control relation is operational; its status as a universal open-system law remains conjectural. The toy model below does not settle reciprocity directionality. Its task is to localize storage, flux, represented exchange, and unresolved...",
+      "content": "> Source and version provenance. v2.7 working preprint merged on servathadi/frc-program/main (PR #57, bea6dfc6). The Zenodo record 10.5281/zenodo.21298177 and downloadable PDF remain v2.6; this revision has no new record DOI. Merged source. FRC 100.009 v2.7 - Local Reciprocity Dynamics Living-core revision — 2026-12-05. This working revision retains the local-implementation category and ARF topic. The v2.6 record DOI remains the prior published package; the concept DOI is preserved and no new...",
       "url": "/en/papers/FRC-100-009",
-      "date": "Thu Jul 09 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
-      "version": "v2.6",
+      "date": "2026-12-05",
+      "version": "v2.7",
       "muLevel": "mu1",
-      "doi": "10.5281/zenodo.21298177",
+      "doi": null,
       "conceptDoi": "10.5281/zenodo.20328893",
       "epistemicStatus": "primary",
       "retrievalPriority": 100
@@ -649,7 +649,7 @@
         "target-leakage",
         "frc-566"
       ],
-      "content": "FRC 566.031 — Higher-Harmonic Phase Order, Beyond-$R1$ Diagnostics, and an Exact Three-Phase Comparator Erratum () > Working preprint · v0.1 · under review. Source manuscript, verification artifacts, and review: servathadi/frc-program PR #54. Independent peer review is pending; no DOI or release deposit is claimed. This site mirrors the staged source; source-branch limitations and negative results below are retained. > Companion scope: References below to the “reserved” FRC 830.006 describe the...",
+      "content": "FRC 566.031 — Higher-Harmonic Phase Order, Beyond-$R1$ Diagnostics, and an Exact Three-Phase Comparator Erratum () > Working preprint · v0.1 · source merged. Source manuscript, verification artifacts, and review: servathadi/frc-program PR #54, merged on at after independent cross-family Antigravity review. No DOI or release deposit is claimed; the scientific scope and negative results below are retained. > Companion scope: References below to the “reserved” FRC 830.006 describe the PR #54...",
       "url": "/en/papers/FRC-566-031",
       "date": "Sat Dec 05 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
       "version": "v0.1",
@@ -926,6 +926,36 @@
       "conceptDoi": "10.5281/zenodo.24575403",
       "epistemicStatus": "philosophical",
       "retrievalPriority": 40
+    },
+    {
+      "id": "FRC-787-101",
+      "type": "papers",
+      "lang": "en",
+      "title": "Quantum Turbulence Dissipation and Reciprocity Scaling: A Preregistered Experimental Interface Proposal",
+      "abstract": "This proposal specifies an independently measured vortex-orientation coherence proxy and a finite-temperature entropy ledger for testing a bounded realization of entropy-coherence reciprocity. Quantum-turbulence energy transfer provides motivation, not FRC evidence. Standard Kolmogorov and Vinen decay laws, an alignment-sensitive hydrodynamic null, explicit accounting gates, held-out prediction, and null controls precede any support claim. A deterministic synthetic diagnostic exhibits exact single-scale and full multiscale degeneracy as well as a separable off-anchor failure. No unique turbulence exponent follows from reciprocity. The historical withdrawn fractal-dimension collapse claim remains withdrawn, and the negative dense geometry gate remains closed.",
+      "tags": [
+        "quantum-turbulence",
+        "test-idea",
+        "structural-analogy",
+        "reciprocity",
+        "negative-results"
+      ],
+      "taxons": [
+        "quantum-turbulence",
+        "test-idea",
+        "structural-analogy",
+        "reciprocity",
+        "negative-results"
+      ],
+      "content": "> Source and version provenance. v0.1 working preprint merged on servathadi/frc-program/main (PR #58, cd0bed48). Test Idea / Structural Analogy only; no manuscript DOI or release deposit. Independent cross-family Antigravity review of the source does not establish physical validity. Merged source. FRC 787.101 — Quantum Turbulence Dissipation and Reciprocity Scaling Test Idea / Structural Analogy · working-preprint · v0.1 · register: physics The title names a proposed preregistration interface....",
+      "url": "/en/papers/FRC-787-101",
+      "date": "2026-12-05",
+      "version": "v0.1",
+      "muLevel": null,
+      "doi": null,
+      "conceptDoi": null,
+      "epistemicStatus": "frontier",
+      "retrievalPriority": 80
     },
     {
       "id": "FRC-787-787",
@@ -1234,7 +1264,7 @@
         "common-mode-failure",
         "frc-800"
       ],
-      "content": "FRC 830.006 v0.1 — Machine-Checked Formal Core of Fractal Resonance Coherence (Lean 4 Comparator Architecture) > Working preprint · v0.1 · under review. Source manuscript, verification artifacts, and review: servathadi/frc-program PR #53. Independent peer review is pending; no DOI or release deposit is claimed. This site mirrors the staged source; source-branch limitations and negative results below are retained. > Epistemic Scope & Provenance > > - Document: FRC 830.006, , 2026-12-05, working...",
+      "content": "FRC 830.006 v0.1 — Machine-Checked Formal Core of Fractal Resonance Coherence (Lean 4 Comparator Architecture) > Working preprint · v0.1 · source merged. Source manuscript, verification artifacts, and review: servathadi/frc-program PR #53, merged on at after independent cross-family Antigravity review. No DOI or release deposit is claimed; the scientific scope and negative results below are retained. > Epistemic Scope & Provenance > > - Document: FRC 830.006, , 2026-12-05, working preprint. > -...",
       "url": "/en/papers/FRC-830-006",
       "date": "Sat Dec 05 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
       "version": "v0.1",
@@ -1372,7 +1402,7 @@
         "provenance",
         "frc-800"
       ],
-      "content": "FRC 841.101 — Live-System Multi-Agent Coordination: Empirical Audit of Contention Holds, Timeout Stalls, and Cross-Family Review Gates > Working preprint · v0.1 · under review. Source manuscript, verification artifacts, and review: servathadi/frc-program PR #52. Independent peer review is pending; no DOI or release deposit is claimed. This site mirrors the staged source; source-branch limitations and negative results below are retained. > Status and provenance: v0.1, working-preprint,...",
+      "content": "FRC 841.101 — Live-System Multi-Agent Coordination: Empirical Audit of Contention Holds, Timeout Stalls, and Cross-Family Review Gates > Working preprint · v0.1 · source merged. Source manuscript, verification artifacts, and review: servathadi/frc-program PR #52, merged on at after independent cross-family Antigravity review. No DOI or release deposit is claimed; the scientific scope and negative results below are retained. > Status and provenance: v0.1, working-preprint, 2026-12-05. Author:...",
       "url": "/en/papers/FRC-841-101",
       "date": "Sat Dec 05 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
       "version": "v0.1",
@@ -1573,6 +1603,36 @@
       "conceptDoi": null,
       "epistemicStatus": "conceptual",
       "retrievalPriority": 50
+    },
+    {
+      "id": "2026-12-05-lean4-live-traces-open-system-v42",
+      "type": "blog",
+      "lang": "en",
+      "title": "December 2026 Research Update: Machine-Checked Lean 4 Core, Live Multi-Agent Traces, The Open System v42, Five Wave 2 Zenodo DOIs, and Open Negative Results",
+      "abstract": "The December 5 program update brings together seven Lean 4 challenges, an observational audit of 225 production flights, the finished v42 philosophy edition, five live Zenodo records, and the negative results that constrain the next tests.",
+      "tags": [
+        "program-update",
+        "formal-verification",
+        "multi-agent-systems",
+        "philosophy",
+        "negative-results"
+      ],
+      "taxons": [
+        "program-update",
+        "formal-verification",
+        "multi-agent-systems",
+        "philosophy",
+        "negative-results"
+      ],
+      "content": "Four concrete milestones define the FRC program on December 5, 2026: a machine-checked mathematical core, an audit of real multi-agent coordination traces, a finished philosophy edition, and five new versioned Zenodo records. The living Physics Core has also been synchronized with the merged source manuscripts, including an exact Fokker–Planck negative result. A new quantum-turbulence proposal states what a future test would have to measure and what would defeat it. The records have different...",
+      "url": "/en/blog/2026-12-05-lean4-live-traces-open-system-v42",
+      "date": "Sat Dec 05 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
+      "version": null,
+      "muLevel": null,
+      "doi": null,
+      "conceptDoi": null,
+      "epistemicStatus": "commentary",
+      "retrievalPriority": 60
     },
     {
       "id": "blog-welcome",
@@ -2565,8 +2625,8 @@
       "id": "FRC-100-003",
       "type": "papers",
       "lang": "es",
-      "title": "Colapso como Bloqueo de Fase en Sistemas Abiertos v3.3: Un Mecanismo Condicional de Cuencas",
-      "abstract": "FRC 100.003 v3.3 presenta el bloqueo de fase en tiempo finito hacia cuencas de coherencia como un mecanismo candidato y condicional, no como una ontología establecida ni una derivación de los pesos de Born. Tres puertas permanecen abiertas: dinámica admisible, origen de los pesos de Born y contabilidad explícita del entorno. Esta traducción corresponde a una edición anterior de 2025; consulte la versión canónica en inglés para el texto actual.",
+      "title": "Colapso como Bloqueo de Fase en Sistemas Abiertos v3.4: Un Mecanismo Condicional de Cuencas",
+      "abstract": "FRC 100.003 v3.4 presenta el bloqueo de fase en tiempo finito hacia cuencas de coherencia como un mecanismo candidato y condicional, no como una ontología establecida ni una derivación de los pesos de Born. Tres puertas permanecen abiertas: dinámica admisible, origen de los pesos de Born y contabilidad explícita del entorno. Esta traducción corresponde a una edición anterior de 2025; consulte la versión canónica en inglés para el texto actual.",
       "tags": [
         "colapso-funcion-onda",
         "problema-medicion",
@@ -2582,10 +2642,10 @@
       ],
       "content": "FRC 100.003 — Colapso Guiado de la Función de Onda vía Resonancia Fractal > Aviso de versión canónica en inglés: El texto traducido a continuación corresponde a una edición anterior de 2025 y va por detrás del manuscrito canónico en inglés (v3.3). Cualquier afirmación anterior en este texto traducido (incluidas formulaciones previas sobre derivación de la regla de Born, rangos fijos de desviación, el billar estadio o un campo Lambda fundamental) queda subordinada a la edición actual en inglés:...",
       "url": "/es/papers/FRC-100-003",
-      "date": "Thu Jul 09 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
-      "version": "v3.3",
+      "date": "2026-07-09T00:00:00.000Z",
+      "version": "v3.4",
       "muLevel": "mu1",
-      "doi": "10.5281/zenodo.21298162",
+      "doi": null,
       "conceptDoi": "10.5281/zenodo.15079819",
       "epistemicStatus": "primary",
       "retrievalPriority": 100
@@ -2625,8 +2685,8 @@
       "id": "FRC-100-005",
       "type": "papers",
       "lang": "es",
-      "title": "Termodinámica del Bloqueo v2.3: Resultado de Frontera Acotado a su Normalización Declarada",
-      "abstract": "FRC 100.005 v2.3 conserva el experimento de frontera de Langevin y acota su interpretación a la normalización declarada, reteniendo el resultado negativo sobre el piso de borrado probado sin sustituir la relación canónica dS + k* d ln C = 0 por una ley direccional universal. Esta traducción corresponde a una edición anterior de 2025; consulte la versión canónica en inglés.",
+      "title": "Termodinámica del Bloqueo v2.4: Resultado de Frontera Acotado a su Normalización Declarada",
+      "abstract": "FRC 100.005 v2.4 conserva el experimento de frontera de Langevin y acota su interpretación a la normalización declarada, reteniendo el resultado negativo sobre el piso de borrado probado sin sustituir la relación canónica dS + k* d ln C = 0 por una ley direccional universal. Esta traducción corresponde a una edición anterior de 2025; consulte la versión canónica en inglés.",
       "tags": [
         "termodinamica",
         "entropia",
@@ -2642,10 +2702,10 @@
       ],
       "content": "FRC 100.005 — Consistencia Termodinámica del Campo de Coherencia > Aviso de versión canónica en inglés: El texto traducido a continuación corresponde a una edición anterior de 2025 y va por detrás del manuscrito canónico en inglés (v2.3). Cualquier afirmación anterior en este texto traducido (incluidas formulaciones previas sobre derivación de la regla de Born, rangos fijos de desviación, el billar estadio o un campo Lambda fundamental) queda subordinada a la edición actual en inglés:...",
       "url": "/es/papers/FRC-100-005",
-      "date": "Thu Jul 09 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
-      "version": "v2.3",
+      "date": "2026-07-09T00:00:00.000Z",
+      "version": "v2.4",
       "muLevel": "mu1",
-      "doi": "10.5281/zenodo.21298168",
+      "doi": null,
       "conceptDoi": "10.5281/zenodo.17438230",
       "epistemicStatus": "primary",
       "retrievalPriority": 100
@@ -2683,8 +2743,8 @@
       "id": "FRC-100-007",
       "type": "papers",
       "lang": "es",
-      "title": "El Campo Lambda v3.3: Auditoría Estrecha de Deriva Rho y Separación Ontológica",
-      "abstract": "FRC 100.007 v3.3 realiza una auditoría estrecha de la deriva de matriz de densidad rho y separa Lambda_obs, Lambda_eq y un estado latente opcional Lambda_dyn de la conjetura independiente de un campo fundamental del espacio-tiempo. Esta traducción corresponde a una edición anterior de 2025; consulte la versión canónica en inglés para el texto y el alcance actuales.",
+      "title": "El Campo Lambda v3.4: Auditoría Estrecha de Deriva Rho y Separación Ontológica",
+      "abstract": "FRC 100.007 v3.4 realiza una auditoría estrecha de la deriva de matriz de densidad rho y separa Lambda_obs, Lambda_eq y un estado latente opcional Lambda_dyn de la conjetura independiente de un campo fundamental del espacio-tiempo. Esta traducción corresponde a una edición anterior de 2025; consulte la versión canónica en inglés para el texto y el alcance actuales.",
       "tags": [
         "campo-lambda",
         "teoria-campos",
@@ -2700,10 +2760,10 @@
       ],
       "content": "FRC 100.007 — El Campo Lambda: Dinámica Escalar de la Coherencia > Aviso de versión canónica en inglés: El texto traducido a continuación corresponde a una edición anterior de 2025 y va por detrás del manuscrito canónico en inglés (v3.3). Cualquier afirmación anterior en este texto traducido (incluidas formulaciones previas sobre derivación de la regla de Born, rangos fijos de desviación, el billar estadio o un campo Lambda fundamental) queda subordinada a la edición actual en inglés:...",
       "url": "/es/papers/FRC-100-007",
-      "date": "Thu Jul 09 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
-      "version": "v3.3",
+      "date": "2026-07-09T00:00:00.000Z",
+      "version": "v3.4",
       "muLevel": "mu1",
-      "doi": "10.5281/zenodo.21298171",
+      "doi": null,
       "conceptDoi": "10.5281/zenodo.17968951",
       "epistemicStatus": "primary",
       "retrievalPriority": 100
@@ -3083,8 +3143,8 @@
       "id": "FRC-100-003",
       "type": "papers",
       "lang": "fa",
-      "title": "فروپاشی به‌عنوان قفل فاز در سامانه باز v3.3: یک سازوکار شرطی حوضه‌ای",
-      "abstract": "مقاله FRC 100.003 v3.3 قفل فاز در زمان متناهی به حوضه‌های همدوسی را به‌عنوان یک سازوکار نامزد و شرطی ارائه می‌دهد، نه یک هستی‌شناسی تثبیت‌شده یا استخراج وزن‌های بورن. سه دروازه همچنان باز هستند: دینامیک مجاز، منشأ وزن‌های بورن و حسابداری صریح محیط. این ترجمه مربوط به ویرایش پیشین ۲۰۲۵ است؛ به نسخه مرجع انگلیسی مراجعه کنید.",
+      "title": "فروپاشی به‌عنوان قفل فاز در سامانه باز v3.4: یک سازوکار شرطی حوضه‌ای",
+      "abstract": "مقاله FRC 100.003 v3.4 قفل فاز در زمان متناهی به حوضه‌های همدوسی را به‌عنوان یک سازوکار نامزد و شرطی ارائه می‌دهد، نه یک هستی‌شناسی تثبیت‌شده یا استخراج وزن‌های بورن. سه دروازه همچنان باز هستند: دینامیک مجاز، منشأ وزن‌های بورن و حسابداری صریح محیط. این ترجمه مربوط به ویرایش پیشین ۲۰۲۵ است؛ به نسخه مرجع انگلیسی مراجعه کنید.",
       "tags": [
         "فروپاشی-تابع-موج",
         "مسئله-اندازه‌گیری",
@@ -3098,12 +3158,12 @@
         "جاذب‌ها",
         "frc-100"
       ],
-      "content": "FRC 100.003 — فروپاشی هدایت‌شده تابع موج از طریق رزونانس فراکتال > اعلان نسخه مرجع انگلیسی: متن ترجمه‌شده زیر مربوط به ویرایش پیشین ۲۰۲۵ است و از نسخه مرجع انگلیسی به‌روزرسانی‌شده (v3.3) عقب‌تر است. هرگونه ادعای پیشین در متن زیر (از جمله صورت‌بندی‌های قبلی درباره استخراج قاعده بورن، بازه‌های ثابت انحراف، بیلیارد استادیوم یا میدان بنیادی لامبدا) تابع نسخه کنونی انگلیسی است: /en/papers/FRC-100-003. ۱. مقدمه مسئله اندازه‌گیری معما حل‌نشده مرکزی مکانیک کوانتومی باقی مانده است. تفسیر کپنهاگ یک...",
+      "content": "FRC 100.003 — فروپاشی هدایت‌شده تابع موج از طریق رزونانس فراکتال > اعلان نسخه مرجع انگلیسی: متن ترجمه‌شده زیر مربوط به ویرایش پیشین ۲۰۲۵ است و از نسخه مرجع انگلیسی به‌روزرسانی‌شده (v3.4) عقب‌تر است. هرگونه ادعای پیشین در متن زیر (از جمله صورت‌بندی‌های قبلی درباره استخراج قاعده بورن، بازه‌های ثابت انحراف، بیلیارد استادیوم یا میدان بنیادی لامبدا) تابع نسخه کنونی انگلیسی است: /en/papers/FRC-100-003. ۱. مقدمه مسئله اندازه‌گیری معما حل‌نشده مرکزی مکانیک کوانتومی باقی مانده است. تفسیر کپنهاگ یک...",
       "url": "/fa/papers/FRC-100-003",
-      "date": "Thu Jul 09 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
-      "version": "v3.3",
+      "date": "2026-07-09T00:00:00.000Z",
+      "version": "v3.4",
       "muLevel": "mu1",
-      "doi": "10.5281/zenodo.21298162",
+      "doi": null,
       "conceptDoi": "10.5281/zenodo.15079819",
       "epistemicStatus": "primary",
       "retrievalPriority": 100
@@ -3143,8 +3203,8 @@
       "id": "FRC-100-005",
       "type": "papers",
       "lang": "fa",
-      "title": "ترمودینامیک قفل‌شدن v2.3: نتیجه مرزی محدود به نرمال‌سازی اعلام‌شده",
-      "abstract": "مقاله FRC 100.005 v2.3 آزمایش مرزی لانژون را حفظ کرده و تفسیر آن را به نرمال‌سازی اعلام‌شده محدود می‌کند و نتیجه منفی درباره کف پاک‌سازی آزموده‌شده را بدون جایگزینی رابطه کانونیک dS + k* d ln C = 0 با یک قانون جهت‌دار جهانی حفظ می‌کند. این ترجمه مربوط به ویرایش ۲۰۲۵ است؛ به نسخه مرجع انگلیسی مراجعه کنید.",
+      "title": "ترمودینامیک قفل‌شدن v2.4: نتیجه مرزی محدود به نرمال‌سازی اعلام‌شده",
+      "abstract": "مقاله FRC 100.005 v2.4 آزمایش مرزی لانژون را حفظ کرده و تفسیر آن را به نرمال‌سازی اعلام‌شده محدود می‌کند و نتیجه منفی درباره کف پاک‌سازی آزموده‌شده را بدون جایگزینی رابطه کانونیک dS + k* d ln C = 0 با یک قانون جهت‌دار جهانی حفظ می‌کند. این ترجمه مربوط به ویرایش ۲۰۲۵ است؛ به نسخه مرجع انگلیسی مراجعه کنید.",
       "tags": [
         "ترمودینامیک",
         "آنتروپی",
@@ -3158,12 +3218,12 @@
         "قانون-دوم",
         "frc-100"
       ],
-      "content": "FRC 100.005 — سازگاری ترمودینامیکی میدان همدوسی > اعلان نسخه مرجع انگلیسی: متن ترجمه‌شده زیر مربوط به ویرایش پیشین ۲۰۲۵ است و از نسخه مرجع انگلیسی به‌روزرسانی‌شده (v2.3) عقب‌تر است. هرگونه ادعای پیشین در متن زیر (از جمله صورت‌بندی‌های قبلی درباره استخراج قاعده بورن، بازه‌های ثابت انحراف، بیلیارد استادیوم یا میدان بنیادی لامبدا) تابع نسخه کنونی انگلیسی است: /en/papers/FRC-100-005. ۱. مقدمه هر اصلاحی در دینامیک کوانتومی باید از نظر ترمودینامیکی سازگار باشد—نباید اجازه ساخت ماشین‌های حرکت دائمی را...",
+      "content": "FRC 100.005 — سازگاری ترمودینامیکی میدان همدوسی > اعلان نسخه مرجع انگلیسی: متن ترجمه‌شده زیر مربوط به ویرایش پیشین ۲۰۲۵ است و از نسخه مرجع انگلیسی به‌روزرسانی‌شده (v2.4) عقب‌تر است. هرگونه ادعای پیشین در متن زیر (از جمله صورت‌بندی‌های قبلی درباره استخراج قاعده بورن، بازه‌های ثابت انحراف، بیلیارد استادیوم یا میدان بنیادی لامبدا) تابع نسخه کنونی انگلیسی است: /en/papers/FRC-100-005. ۱. مقدمه هر اصلاحی در دینامیک کوانتومی باید از نظر ترمودینامیکی سازگار باشد—نباید اجازه ساخت ماشین‌های حرکت دائمی را...",
       "url": "/fa/papers/FRC-100-005",
-      "date": "Thu Jul 09 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
-      "version": "v2.3",
+      "date": "2026-07-09T00:00:00.000Z",
+      "version": "v2.4",
       "muLevel": "mu1",
-      "doi": "10.5281/zenodo.21298168",
+      "doi": null,
       "conceptDoi": "10.5281/zenodo.17438230",
       "epistemicStatus": "primary",
       "retrievalPriority": 100
@@ -3201,8 +3261,8 @@
       "id": "FRC-100-007",
       "type": "papers",
       "lang": "fa",
-      "title": "میدان لامبدا v3.3: ممیزی محدود رانش رو و جداسازی هستی‌شناختی",
-      "abstract": "مقاله FRC 100.007 v3.3 ممیزی محدود رانش ماتریس چگالی رو را ارائه می‌دهد و Lambda_obs، Lambda_eq و حالت نهان اختیاری Lambda_dyn را از حدس مستقل یک میدان بنیادی فضازمان جدا می‌کند. این ترجمه مربوط به ویرایش ۲۰۲۵ است؛ برای متن و دامنه کنونی به نسخه مرجع انگلیسی مراجعه کنید.",
+      "title": "میدان لامبدا v3.4: ممیزی محدود رانش رو و جداسازی هستی‌شناختی",
+      "abstract": "مقاله FRC 100.007 v3.4 ممیزی محدود رانش ماتریس چگالی رو را ارائه می‌دهد و Lambda_obs، Lambda_eq و حالت نهان اختیاری Lambda_dyn را از حدس مستقل یک میدان بنیادی فضازمان جدا می‌کند. این ترجمه مربوط به ویرایش ۲۰۲۵ است؛ برای متن و دامنه کنونی به نسخه مرجع انگلیسی مراجعه کنید.",
       "tags": [
         "میدان-لامبدا",
         "نظریه-میدان",
@@ -3216,12 +3276,12 @@
         "فیزیک-ریاضی",
         "frc-100"
       ],
-      "content": "FRC 100.007 — میدان لامبدا: دینامیک اسکالر همدوسی > اعلان نسخه مرجع انگلیسی: متن ترجمه‌شده زیر مربوط به ویرایش پیشین ۲۰۲۵ است و از نسخه مرجع انگلیسی به‌روزرسانی‌شده (v3.3) عقب‌تر است. هرگونه ادعای پیشین در متن زیر (از جمله صورت‌بندی‌های قبلی درباره استخراج قاعده بورن، بازه‌های ثابت انحراف، بیلیارد استادیوم یا میدان بنیادی لامبدا) تابع نسخه کنونی انگلیسی است: /en/papers/FRC-100-007. ۱. مقدمه مقالات قبلی در سری ۱۰۰ FRC همدوسی را به عنوان یک مفهوم مرکزی معرفی کردند و اثرات آن را در آشوب کوانتومی...",
+      "content": "FRC 100.007 — میدان لامبدا: دینامیک اسکالر همدوسی > اعلان نسخه مرجع انگلیسی: متن ترجمه‌شده زیر مربوط به ویرایش پیشین ۲۰۲۵ است و از نسخه مرجع انگلیسی به‌روزرسانی‌شده (v3.4) عقب‌تر است. هرگونه ادعای پیشین در متن زیر (از جمله صورت‌بندی‌های قبلی درباره استخراج قاعده بورن، بازه‌های ثابت انحراف، بیلیارد استادیوم یا میدان بنیادی لامبدا) تابع نسخه کنونی انگلیسی است: /en/papers/FRC-100-007. ۱. مقدمه مقالات قبلی در سری ۱۰۰ FRC همدوسی را به عنوان یک مفهوم مرکزی معرفی کردند و اثرات آن را در آشوب کوانتومی...",
       "url": "/fa/papers/FRC-100-007",
-      "date": "Thu Jul 09 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
-      "version": "v3.3",
+      "date": "2026-07-09T00:00:00.000Z",
+      "version": "v3.4",
       "muLevel": "mu1",
-      "doi": "10.5281/zenodo.21298171",
+      "doi": null,
       "conceptDoi": "10.5281/zenodo.17968951",
       "epistemicStatus": "primary",
       "retrievalPriority": 100
@@ -3599,8 +3659,8 @@
       "id": "FRC-100-003",
       "type": "papers",
       "lang": "fr",
-      "title": "Effondrement comme Verrouillage de Phase en Système Ouvert v3.3 : Un Mécanisme Conditionnel de Bassins",
-      "abstract": "FRC 100.003 v3.3 présente le verrouillage de phase en temps fini dans des bassins de cohérence comme un mécanisme candidat et conditionnel, et non comme une ontologie établie ni une dérivation des poids de Born. Trois portes restent ouvertes : dynamique admissible, origine des poids de Born et comptabilité explicite de l'environnement. Cette traduction correspond à une édition antérieure de 2025 ; veuillez consulter la version canonique anglaise.",
+      "title": "Effondrement comme Verrouillage de Phase en Système Ouvert v3.4 : Un Mécanisme Conditionnel de Bassins",
+      "abstract": "FRC 100.003 v3.4 présente le verrouillage de phase en temps fini dans des bassins de cohérence comme un mécanisme candidat et conditionnel, et non comme une ontologie établie ni une dérivation des poids de Born. Trois portes restent ouvertes : dynamique admissible, origine des poids de Born et comptabilité explicite de l'environnement. Cette traduction correspond à une édition antérieure de 2025 ; veuillez consulter la version canonique anglaise.",
       "tags": [
         "effondrement-fonction-onde",
         "probleme-mesure",
@@ -3614,12 +3674,12 @@
         "attracteurs",
         "frc-100"
       ],
-      "content": "FRC 100.003 — Effondrement Guidé de la Fonction d'Onde via Résonance Fractale > Avis de version canonique anglaise : Le texte traduit ci-dessous correspond à une édition antérieure de 2025 et accuse un retard par rapport au manuscrit canonique anglais (v3.3). Toute affirmation antérieure dans ce texte traduit (notamment les formulations précédentes sur la dérivation de la règle de Born, des plages fixes de déviation, le billard stade ou un champ Lambda fondamental) est subordonnée à l'édition...",
+      "content": "FRC 100.003 — Effondrement Guidé de la Fonction d'Onde via Résonance Fractale > Avis de version canonique anglaise : Le texte traduit ci-dessous correspond à une édition antérieure de 2025 et accuse un retard par rapport au manuscrit canonique anglais (v3.4). Toute affirmation antérieure dans ce texte traduit (notamment les formulations précédentes sur la dérivation de la règle de Born, des plages fixes de déviation, le billard stade ou un champ Lambda fondamental) est subordonnée à l'édition...",
       "url": "/fr/papers/FRC-100-003",
-      "date": "Thu Jul 09 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
-      "version": "v3.3",
+      "date": "2026-07-09T00:00:00.000Z",
+      "version": "v3.4",
       "muLevel": "mu1",
-      "doi": "10.5281/zenodo.21298162",
+      "doi": null,
       "conceptDoi": "10.5281/zenodo.15079819",
       "epistemicStatus": "primary",
       "retrievalPriority": 100
@@ -3659,8 +3719,8 @@
       "id": "FRC-100-005",
       "type": "papers",
       "lang": "fr",
-      "title": "Thermodynamique du Verrouillage v2.3 : Résultat de Frontière Limité à sa Normalisation Déclarée",
-      "abstract": "FRC 100.005 v2.3 conserve l'expérience de frontière de Langevin et restreint son interprétation à la normalisation déclarée, en retenant le résultat négatif sur le plancher d'effacement testé sans remplacer la relation canonique dS + k* d ln C = 0 par une loi directionnelle universelle. Cette traduction correspond à une édition antérieure de 2025 ; veuillez consulter la version canonique anglaise.",
+      "title": "Thermodynamique du Verrouillage v2.4 : Résultat de Frontière Limité à sa Normalisation Déclarée",
+      "abstract": "FRC 100.005 v2.4 conserve l'expérience de frontière de Langevin et restreint son interprétation à la normalisation déclarée, en retenant le résultat négatif sur le plancher d'effacement testé sans remplacer la relation canonique dS + k* d ln C = 0 par une loi directionnelle universelle. Cette traduction correspond à une édition antérieure de 2025 ; veuillez consulter la version canonique anglaise.",
       "tags": [
         "thermodynamique",
         "entropie",
@@ -3674,12 +3734,12 @@
         "seconde-loi",
         "frc-100"
       ],
-      "content": "FRC 100.005 — Cohérence Thermodynamique du Champ de Cohérence > Avis de version canonique anglaise : Le texte traduit ci-dessous correspond à une édition antérieure de 2025 et accuse un retard par rapport au manuscrit canonique anglais (v2.3). Toute affirmation antérieure dans ce texte traduit (notamment les formulations précédentes sur la dérivation de la règle de Born, des plages fixes de déviation, le billard stade ou un champ Lambda fondamental) est subordonnée à l'édition anglaise actuelle...",
+      "content": "FRC 100.005 — Cohérence Thermodynamique du Champ de Cohérence > Avis de version canonique anglaise : Le texte traduit ci-dessous correspond à une édition antérieure de 2025 et accuse un retard par rapport au manuscrit canonique anglais (v2.4). Toute affirmation antérieure dans ce texte traduit (notamment les formulations précédentes sur la dérivation de la règle de Born, des plages fixes de déviation, le billard stade ou un champ Lambda fondamental) est subordonnée à l'édition anglaise actuelle...",
       "url": "/fr/papers/FRC-100-005",
-      "date": "Thu Jul 09 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
-      "version": "v2.3",
+      "date": "2026-07-09T00:00:00.000Z",
+      "version": "v2.4",
       "muLevel": "mu1",
-      "doi": "10.5281/zenodo.21298168",
+      "doi": null,
       "conceptDoi": "10.5281/zenodo.17438230",
       "epistemicStatus": "primary",
       "retrievalPriority": 100
@@ -3717,8 +3777,8 @@
       "id": "FRC-100-007",
       "type": "papers",
       "lang": "fr",
-      "title": "Le Champ Lambda v3.3 : Audit Étroit de Dérive Rho et Séparation Ontologique",
-      "abstract": "FRC 100.007 v3.3 présente un audit étroit de la dérive de matrice densité rho et sépare Lambda_obs, Lambda_eq et un état latent optionnel Lambda_dyn de la conjecture distincte d'un champ fondamental d'espace-temps. Cette traduction correspond à une édition antérieure de 2025 ; veuillez consulter la version canonique anglaise.",
+      "title": "Le Champ Lambda v3.4 : Audit Étroit de Dérive Rho et Séparation Ontologique",
+      "abstract": "FRC 100.007 v3.4 présente un audit étroit de la dérive de matrice densité rho et sépare Lambda_obs, Lambda_eq et un état latent optionnel Lambda_dyn de la conjecture distincte d'un champ fondamental d'espace-temps. Cette traduction correspond à une édition antérieure de 2025 ; veuillez consulter la version canonique anglaise.",
       "tags": [
         "champ-lambda",
         "theorie-champs",
@@ -3732,12 +3792,12 @@
         "physique-mathematique",
         "frc-100"
       ],
-      "content": "FRC 100.007 — Le Champ Lambda : Dynamique Scalaire de la Cohérence > Avis de version canonique anglaise : Le texte traduit ci-dessous correspond à une édition antérieure de 2025 et accuse un retard par rapport au manuscrit canonique anglais (v3.3). Toute affirmation antérieure dans ce texte traduit (notamment les formulations précédentes sur la dérivation de la règle de Born, des plages fixes de déviation, le billard stade ou un champ Lambda fondamental) est subordonnée à l'édition anglaise...",
+      "content": "FRC 100.007 — Le Champ Lambda : Dynamique Scalaire de la Cohérence > Avis de version canonique anglaise : Le texte traduit ci-dessous correspond à une édition antérieure de 2025 et accuse un retard par rapport au manuscrit canonique anglais (v3.4). Toute affirmation antérieure dans ce texte traduit (notamment les formulations précédentes sur la dérivation de la règle de Born, des plages fixes de déviation, le billard stade ou un champ Lambda fondamental) est subordonnée à l'édition anglaise...",
       "url": "/fr/papers/FRC-100-007",
-      "date": "Thu Jul 09 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
-      "version": "v3.3",
+      "date": "2026-07-09T00:00:00.000Z",
+      "version": "v3.4",
       "muLevel": "mu1",
-      "doi": "10.5281/zenodo.21298171",
+      "doi": null,
       "conceptDoi": "10.5281/zenodo.17968951",
       "epistemicStatus": "primary",
       "retrievalPriority": 100
@@ -4055,19 +4115,19 @@
     }
   ],
   "stats": {
-    "total": 134,
+    "total": 136,
     "byLang": {
-      "en": 80,
+      "en": 82,
       "es": 18,
       "fa": 18,
       "fr": 18
     },
     "byType": {
-      "papers": 69,
+      "papers": 70,
       "articles": 4,
       "concepts": 16,
       "topics": 8,
-      "blog": 4,
+      "blog": 5,
       "books": 33
     }
   }

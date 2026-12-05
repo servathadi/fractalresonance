@@ -21,16 +21,17 @@ const papers = [
 const readPublic = (name: string) => JSON.parse(fs.readFileSync(path.join(process.cwd(), 'public', name), 'utf8'));
 
 describe('Wave 4 working preprints and permanent coordinates', () => {
-  it.each(papers)('keeps %s visible as an under-review preprint without a publication receipt', (id, pr) => {
+  it.each(papers)('keeps %s visible as a source-merged preprint without a publication receipt', (id, pr) => {
     const paper = getPaper('en', id)!;
     const fm = paper.frontmatter;
     expect(isCurrentReadingContent('paper', fm)).toBe(true);
     expect(fm.status).toBe('published'); // CMS visibility, separate from publicationState.
     expect(fm.version).toBe('v0.1');
-    expect(fm.publicationState).toBe('working preprint (v0.1, under review)');
+    expect(fm.publicationState).toBe('working preprint (v0.1, source merged)');
     expect(fm.canonStatus).toBe('frontier');
     expect(fm.register).toBe('physics');
-    expect(fm.statusNote).toContain(`servathadi/frc-program PR #${pr}`);
+    expect(fm.statusNote).toContain(`servathadi/frc-program/main (PR #${pr},`);
+    expect(fm.statusNote).toContain('independent cross-family Antigravity review');
     expect(fm.doi).toBeUndefined();
     expect(fm.conceptDoi).toBeUndefined();
     expect(paper.raw).not.toMatch(/DOI pending|zenodoDepositStatus:/i);
@@ -86,10 +87,10 @@ describe('Wave 4 working preprints and permanent coordinates', () => {
       const entry = catalog.content.en.papers.find((item: { id: string }) => item.id === id);
       expect(entry.epistemicStatus).toBe('frontier');
       expect(entry.doi).toBeUndefined();
-      expect(entry.publicationState).toContain('under review');
+      expect(entry.publicationState).toContain('source merged');
       expect(search.documents.find((item: { id: string }) => item.id === id).epistemicStatus).toBe('frontier');
       const ai = routes.find((item: { id: string }) => item.id === id);
-      expect(ai.publication_state).toContain('under review');
+      expect(ai.publication_state).toContain('source merged');
       expect(ai.doi).toBeUndefined();
       expect(ai.pdf_url).toBeUndefined();
     }
@@ -112,7 +113,7 @@ describe('Wave 4 working preprints and permanent coordinates', () => {
     expect(container.querySelector('a[href="/en/start-here#how-frc-numbers-work"]')).not.toBeNull();
     for (const [id] of papers) {
       const card = container.querySelector(`a[href="/en/papers/${id}"]`)!;
-      expect(card.textContent).toContain('working preprint (v0.1, under review)');
+      expect(card.textContent).toContain('working preprint (v0.1, source merged)');
       const image = card.querySelector('img')!;
       const src = `/media/en/papers/${id}/cover-thumb.webp`;
       expect(image).toHaveAttribute('src', src);

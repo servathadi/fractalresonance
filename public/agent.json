@@ -8,8 +8,8 @@
     "generator": "scripts/generate-ai-entrypoints.mjs"
   },
   "catalog_summary": {
-    "published_english_papers": 47,
-    "active_papers": 39,
+    "published_english_papers": 48,
+    "active_papers": 40,
     "revision_pending": 2,
     "superseded_origin": 3,
     "archive": 3
@@ -115,6 +115,7 @@
       "FRC-841-004",
       "FRC-841-100",
       "FRC-566-031",
+      "FRC-787-101",
       "FRC-841-101"
     ],
     "threshold_framework": {
@@ -263,8 +264,8 @@
     },
     {
       "id": "FRC-100-003",
-      "version": "v3.3",
-      "publication_state": "preprint",
+      "version": "v3.4",
+      "publication_state": "working preprint",
       "canon_status": "living-core",
       "epistemic_status": "primary",
       "url": "/en/papers/FRC-100-003"
@@ -280,11 +281,11 @@
     },
     {
       "id": "FRC-100-005",
-      "version": "v2.3",
-      "publication_state": "preprint",
+      "version": "v2.4",
+      "publication_state": "working preprint",
       "canon_status": "living-core",
       "epistemic_status": "primary",
-      "status_label": "core-corrected; model-specific negative result retained",
+      "status_label": "exact-fp-reanalysis-integrated; model-specific-negative-result-retained",
       "url": "/en/papers/FRC-100-005"
     },
     {
@@ -307,24 +308,24 @@
     },
     {
       "id": "FRC-100-007",
-      "version": "v3.3",
-      "publication_state": "preprint",
+      "version": "v3.4",
+      "publication_state": "working preprint",
       "canon_status": "living-core",
       "epistemic_status": "primary",
       "url": "/en/papers/FRC-100-007"
     },
     {
       "id": "FRC-100-008",
-      "version": "v2.2",
-      "publication_state": "preprint",
+      "version": "v2.3",
+      "publication_state": "working preprint",
       "canon_status": "living-core",
       "epistemic_status": "primary",
       "url": "/en/papers/FRC-100-008"
     },
     {
       "id": "FRC-100-009",
-      "version": "v2.6",
-      "publication_state": "preprint",
+      "version": "v2.7",
+      "publication_state": "working preprint",
       "canon_status": "living-core",
       "epistemic_status": "primary",
       "url": "/en/papers/FRC-100-009"
@@ -377,10 +378,10 @@
     {
       "id": "FRC-566-031",
       "version": "v0.1",
-      "publication_state": "working preprint (v0.1, under review)",
+      "publication_state": "working preprint (v0.1, source merged)",
       "canon_status": "frontier",
       "epistemic_status": "exact-algebra-and-reproducible-simulation",
-      "status_label": "r2-null-gain; target-leakage-exposed; comparator-domain-erratum; independent-review-pending",
+      "status_label": "r2-null-gain; target-leakage-exposed; comparator-domain-erratum; independent-cross-family-review-completed",
       "url": "/en/papers/FRC-566-031"
     },
     {
@@ -456,6 +457,14 @@
       "url": "/en/papers/FRC-700-007"
     },
     {
+      "id": "FRC-787-101",
+      "version": "v0.1",
+      "publication_state": "working preprint",
+      "canon_status": "frontier",
+      "epistemic_status": "Test Idea / Structural Analogy",
+      "url": "/en/papers/FRC-787-101"
+    },
+    {
       "id": "FRC-787-787",
       "version": "v1.2",
       "publication_state": "preprint",
@@ -528,10 +537,10 @@
     {
       "id": "FRC-830-006",
       "version": "v0.1",
-      "publication_state": "working preprint (v0.1, under review)",
+      "publication_state": "working preprint (v0.1, source merged)",
       "canon_status": "frontier",
       "epistemic_status": "machine-checked-formal-core",
-      "status_label": "seven-scoped-formal-results; independent-review-pending; no-physical-promotion",
+      "status_label": "seven-scoped-formal-results; independent-cross-family-review-completed; no-physical-promotion",
       "url": "/en/papers/FRC-830-006"
     },
     {
@@ -562,10 +571,10 @@
     {
       "id": "FRC-841-101",
       "version": "v0.1",
-      "publication_state": "working preprint (v0.1, under review)",
+      "publication_state": "working preprint (v0.1, source merged)",
       "canon_status": "frontier",
       "epistemic_status": "retrospective-observational-audit",
-      "status_label": "negative-liveness-results; incomplete-provenance; observational-only; independent-review-pending",
+      "status_label": "negative-liveness-results; incomplete-provenance; observational-only; independent-cross-family-review-completed",
       "url": "/en/papers/FRC-841-101"
     }
   ],
@@ -618,17 +627,19 @@
     },
     {
       "id": "FRC-100-005",
-      "title": "Thermodynamics of Locking v2.3: Boundary Result Scoped to Its Declared Normalization",
+      "title": "Thermodynamics of Locking v2.4: Exact Fokker–Planck Closure of the Model A Unlocking Test",
       "url": "/en/papers/FRC-100-005",
-      "version": "v2.3",
-      "date": "2026-07-09",
-      "publication_state": "preprint",
+      "version": "v2.4",
+      "date": "2026-12-05",
+      "publication_state": "working preprint",
       "canon_status": "living-core",
       "epistemic_status": "primary",
-      "status_label": "core-corrected; model-specific negative result retained",
+      "status_label": "exact-fp-reanalysis-integrated; model-specific-negative-result-retained",
       "concept_doi": "10.5281/zenodo.17438230",
-      "doi": "10.5281/zenodo.21298168",
+      "prior_version_doi": "10.5281/zenodo.21298168",
+      "doi_status": "v2.4 has no new Zenodo record",
       "pdf_url": "/paper-pdfs/FRC-100-005.pdf",
+      "pdf_version": "v2.3",
       "role": "Closure-specific thermodynamic boundary experiment; not a universal replacement law."
     },
     {
@@ -678,16 +689,18 @@
     },
     {
       "id": "FRC-100-003",
-      "title": "Collapse as Open-System Phase-Locking v3.3: A Conditional Basin Mechanism",
+      "title": "Collapse as Open-System Phase-Locking v3.4: A Conditional Basin Mechanism",
       "url": "/en/papers/FRC-100-003",
-      "version": "v3.3",
-      "date": "2026-07-09",
-      "publication_state": "preprint",
+      "version": "v3.4",
+      "date": "2026-12-05",
+      "publication_state": "working preprint",
       "canon_status": "living-core",
       "epistemic_status": "primary",
       "concept_doi": "10.5281/zenodo.15079819",
-      "doi": "10.5281/zenodo.21298162",
+      "prior_version_doi": "10.5281/zenodo.21298162",
+      "doi_status": "v3.4 has no new Zenodo record",
       "pdf_url": "/paper-pdfs/FRC-100-003.pdf",
+      "pdf_version": "v3.3",
       "role": "Candidate finite-time basin mechanism with open dynamics, Born-weight, and environment gates."
     },
     {
@@ -741,44 +754,50 @@
     },
     {
       "id": "FRC-100-007",
-      "title": "The Lambda-Field v3.3: Narrow Rho-Drift Audit and Ontology Separation",
+      "title": "The Lambda-Field v3.4: Narrow Rho-Drift Audit and Frontier Boundaries",
       "url": "/en/papers/FRC-100-007",
-      "version": "v3.3",
-      "date": "2026-07-09",
-      "publication_state": "preprint",
+      "version": "v3.4",
+      "date": "2026-12-05",
+      "publication_state": "working preprint",
       "canon_status": "living-core",
       "epistemic_status": "primary",
       "concept_doi": "10.5281/zenodo.17968951",
-      "doi": "10.5281/zenodo.21298171",
+      "prior_version_doi": "10.5281/zenodo.21298171",
+      "doi_status": "v3.4 has no new Zenodo record",
       "pdf_url": "/paper-pdfs/FRC-100-007.pdf",
+      "pdf_version": "v3.3",
       "role": "Narrow density-matrix drift audit and ontology separation."
     },
     {
       "id": "FRC-100-008",
-      "title": "Computational Realization of Lambda-Field Coherence Dynamics v2.2",
+      "title": "Computational Realization of Lambda-Field Coherence Dynamics v2.3",
       "url": "/en/papers/FRC-100-008",
-      "version": "v2.2",
-      "date": "2026-07-09",
-      "publication_state": "preprint",
+      "version": "v2.3",
+      "date": "2026-12-05",
+      "publication_state": "working preprint",
       "canon_status": "living-core",
       "epistemic_status": "primary",
       "concept_doi": "10.5281/zenodo.21266621",
-      "doi": "10.5281/zenodo.21298174",
+      "prior_version_doi": "10.5281/zenodo.21298174",
+      "doi_status": "v2.3 has no new Zenodo record",
       "pdf_url": "/paper-pdfs/FRC-100-008.pdf",
+      "pdf_version": "v2.2",
       "role": "Declared executable closures; no fundamental ontology claim."
     },
     {
       "id": "FRC-100-009",
-      "title": "FRC 100.009 v2.6: Operational Local Reciprocity Dynamics",
+      "title": "FRC 100.009 v2.7: Operational Local Reciprocity Dynamics",
       "url": "/en/papers/FRC-100-009",
-      "version": "v2.6",
-      "date": "2026-07-09",
-      "publication_state": "preprint",
+      "version": "v2.7",
+      "date": "2026-12-05",
+      "publication_state": "working preprint",
       "canon_status": "living-core",
       "epistemic_status": "primary",
       "concept_doi": "10.5281/zenodo.20328893",
-      "doi": "10.5281/zenodo.21298177",
+      "prior_version_doi": "10.5281/zenodo.21298177",
+      "doi_status": "v2.7 has no new Zenodo record",
       "pdf_url": "/paper-pdfs/FRC-100-009.pdf",
+      "pdf_version": "v2.6",
       "role": "Declared local implementation with explicit source, sink, and residual terms."
     },
     {
@@ -890,12 +909,24 @@
       "url": "/en/papers/FRC-566-031",
       "version": "v0.1",
       "date": "2026-12-05",
-      "publication_state": "working preprint (v0.1, under review)",
+      "publication_state": "working preprint (v0.1, source merged)",
       "canon_status": "frontier",
       "epistemic_status": "exact-algebra-and-reproducible-simulation",
-      "status_label": "r2-null-gain; target-leakage-exposed; comparator-domain-erratum; independent-review-pending",
+      "status_label": "r2-null-gain; target-leakage-exposed; comparator-domain-erratum; independent-cross-family-review-completed",
       "doi_status": "not declared in current website source",
-      "role": "Working preprint v0.1 under review in servathadi/frc-program PR #54. Independent peer review pending; no DOI assigned or release deposit claimed. Site visibility does not certify publication or empirical validity."
+      "role": "Working preprint v0.1 merged on servathadi/frc-program/main (PR #54, 46866344) after independent cross-family Antigravity review. No DOI or release deposit; human peer review and physical validation are not claimed."
+    },
+    {
+      "id": "FRC-787-101",
+      "title": "Quantum Turbulence Dissipation and Reciprocity Scaling: A Preregistered Experimental Interface Proposal",
+      "url": "/en/papers/FRC-787-101",
+      "version": "v0.1",
+      "date": "2026-12-05",
+      "publication_state": "working preprint",
+      "canon_status": "frontier",
+      "epistemic_status": "Test Idea / Structural Analogy",
+      "doi_status": "not declared in current website source",
+      "role": "A proposed quantum-turbulence test with independent channels, G0–G6 kill conditions, and an exact-mimic identifiability boundary; no experimental validation."
     },
     {
       "id": "FRC-841-101",
@@ -903,12 +934,12 @@
       "url": "/en/papers/FRC-841-101",
       "version": "v0.1",
       "date": "2026-12-05",
-      "publication_state": "working preprint (v0.1, under review)",
+      "publication_state": "working preprint (v0.1, source merged)",
       "canon_status": "frontier",
       "epistemic_status": "retrospective-observational-audit",
-      "status_label": "negative-liveness-results; incomplete-provenance; observational-only; independent-review-pending",
+      "status_label": "negative-liveness-results; incomplete-provenance; observational-only; independent-cross-family-review-completed",
       "doi_status": "not declared in current website source",
-      "role": "Working preprint v0.1 under review in servathadi/frc-program PR #52. Independent peer review pending; no DOI assigned or release deposit claimed. Site visibility does not certify publication or empirical validity."
+      "role": "Working preprint v0.1 merged on servathadi/frc-program/main (PR #52, 99bfc5fd) after independent cross-family Antigravity review. No DOI or release deposit; human peer review and physical validation are not claimed."
     }
   ],
   "threshold_route": [
@@ -1117,10 +1148,10 @@
       "url": "/en/papers/FRC-830-006",
       "version": "v0.1",
       "date": "2026-12-05",
-      "publication_state": "working preprint (v0.1, under review)",
+      "publication_state": "working preprint (v0.1, source merged)",
       "canon_status": "frontier",
       "epistemic_status": "machine-checked-formal-core",
-      "status_label": "seven-scoped-formal-results; independent-review-pending; no-physical-promotion",
+      "status_label": "seven-scoped-formal-results; independent-cross-family-review-completed; no-physical-promotion",
       "doi_status": "not declared in current website source"
     }
   ],

@@ -157,6 +157,8 @@ export interface RawFrontmatter {
   doi?: string;
   conceptDoi?: string;
   priorVersionDoi?: string;
+  // A retained download can predate the current working manuscript.
+  pdfVersion?: string;
   alphaxivUrl?: string;
   canonStatus?: PaperCanonStatus;
   muLevel?: MuLevel;

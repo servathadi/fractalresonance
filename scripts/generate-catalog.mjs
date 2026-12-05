@@ -283,6 +283,7 @@ function buildCatalog() {
         if (item.doi) entry.doi = item.doi;
         if (item.conceptDoi) entry.conceptDoi = item.conceptDoi;
         if (item.priorVersionDoi) entry.priorVersionDoi = item.priorVersionDoi;
+        if (item.pdfVersion) entry.pdfVersion = item.pdfVersion;
         if (item.alphaxivUrl) entry.alphaxivUrl = item.alphaxivUrl;
         if (item.version) entry.version = item.version;
         if (item.muLevel) entry.muLevel = item.muLevel;

@@ -266,6 +266,7 @@ export function loadCanonicalPapers(root = DEFAULT_ROOT) {
       doi: fm.doi ? String(fm.doi) : null,
       conceptDoi: fm.conceptDoi ? String(fm.conceptDoi) : null,
       priorVersionDoi: fm.priorVersionDoi ? String(fm.priorVersionDoi) : null,
+      pdfVersion: fm.pdfVersion ? String(fm.pdfVersion) : null,
       alphaxivUrl: fm.alphaxivUrl ? String(fm.alphaxivUrl) : null,
       series: fm.series ? String(fm.series) : null,
       muLevel: fm.muLevel ? String(fm.muLevel) : null,
@@ -387,11 +388,12 @@ function formatJsonPaperEntry(paper, { includeRole = false, includeStatusNote = 
   if (paper.priorVersionDoi) entry.prior_version_doi = paper.priorVersionDoi;
   if (paper.alphaxivUrl) entry.alphaxiv_url = paper.alphaxivUrl;
   if (!paper.doi && paper.priorVersionDoi) {
-    entry.doi_status = `${paper.version || 'new version'} Zenodo deposit pending`;
+    entry.doi_status = `${paper.version || 'current revision'} has no new Zenodo record`;
   } else if (!paper.doi && !paper.conceptDoi) {
     entry.doi_status = 'not declared in current website source';
   }
   if (paper.pdfUrl) entry.pdf_url = paper.pdfUrl;
+  if (paper.pdfUrl && paper.pdfVersion) entry.pdf_version = paper.pdfVersion;
   if (paper.supersededBy) entry.superseded_by = paper.supersededBy;
   if (includeRole) {
     const role = getPaperRole(paper);
@@ -664,7 +666,7 @@ function buildLlmsTxt(corpus) {
   if (corpus.startHere.doi) {
     lines.push(`Version DOI: ${corpus.startHere.doi}`);
   } else if (corpus.startHere.priorVersionDoi) {
-    lines.push(`Prior published version DOI: ${corpus.startHere.priorVersionDoi} (${corpus.startHere.version} Zenodo deposit pending)`);
+    lines.push(`Prior published version DOI: ${corpus.startHere.priorVersionDoi} (${corpus.startHere.version} has no new Zenodo record)`);
   }
   lines.push('');
   lines.push('FRC-100-000 is the version-aware router, not a substitute for primary papers. After reading it, follow its current reading path and cite the relevant primary pages.');
@@ -743,7 +745,7 @@ function buildLlmsTxt(corpus) {
     if (p.doi) {
       lines.push(`Version DOI: ${p.doi}`);
     } else if (p.priorVersionDoi) {
-      lines.push(`Prior published version DOI: ${p.priorVersionDoi} (${p.version} Zenodo deposit pending)`);
+      lines.push(`Prior published version DOI: ${p.priorVersionDoi} (${p.version} has no new Zenodo record)`);
     }
     if (p.alphaxivUrl) lines.push(`alphaXiv: ${p.alphaxivUrl}`);
     if (p.pdfUrl) lines.push(`PDF: ${SITE_URL}${p.pdfUrl}`);
@@ -848,7 +850,7 @@ function buildLlmsTxt(corpus) {
     if (p.doi) {
       lines.push(`Version DOI: ${p.doi}`);
     } else if (p.priorVersionDoi) {
-      lines.push(`Prior published version DOI: ${p.priorVersionDoi} (${p.version} Zenodo deposit pending)`);
+      lines.push(`Prior published version DOI: ${p.priorVersionDoi} (${p.version} has no new Zenodo record)`);
     }
     if (p.statusNote) lines.push(`Note: ${p.statusNote}`);
     lines.push('');
@@ -929,7 +931,7 @@ function buildAgentMd(corpus) {
   const startHereDoiNote = corpus.startHere.doi
     ? `Concept DOI \`${corpus.startHere.conceptDoi}\`, Version DOI \`${corpus.startHere.doi}\``
     : corpus.startHere.priorVersionDoi
-      ? `Concept DOI \`${corpus.startHere.conceptDoi}\`, prior published version DOI \`${corpus.startHere.priorVersionDoi}\` (${corpus.startHere.version} Zenodo deposit pending)`
+      ? `Concept DOI \`${corpus.startHere.conceptDoi}\`, prior published version DOI \`${corpus.startHere.priorVersionDoi}\` (${corpus.startHere.version} has no new Zenodo record)`
       : `Concept DOI \`${corpus.startHere.conceptDoi}\``;
   lines.push(`1. Read **${corpus.startHere.id}** (${corpus.startHere.version}, ${corpus.startHere.publicationState}) first: \`${corpus.startHere.url}\` (${startHereDoiNote}).`);
   lines.push('2. Follow its current reading path into the cited primary papers. Do not treat the router as a substitute for them.');

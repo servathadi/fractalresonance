@@ -251,11 +251,13 @@ export default async function PaperPage({ params }: Props) {
                     <a
                       href={`/paper-pdfs/${canonicalId}.pdf`}
                       download
-                      title="Download the DOI-stamped PDF (also permanently archived on Zenodo via the DOI)"
+                      title={fm.pdfVersion && fm.pdfVersion !== fm.version
+                        ? `Download the prior ${fm.pdfVersion} PDF; current manuscript is ${fm.version}`
+                        : 'Download the DOI-stamped PDF (also permanently archived on Zenodo via the DOI)'}
                       className="inline-flex items-center gap-2 text-xs font-mono px-3 py-1.5 border border-frc-blue rounded-md text-frc-text-dim hover:text-frc-gold hover:border-frc-gold transition-colors"
                     >
                       <span>PDF</span>
-                      <span className="text-frc-text">Download</span>
+                      <span className="text-frc-text">{fm.pdfVersion && fm.pdfVersion !== fm.version ? `${fm.pdfVersion} · prior version` : 'Download'}</span>
                     </a>
                   )}
                   <DownloadMarkdown

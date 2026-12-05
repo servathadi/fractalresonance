@@ -1,7 +1,7 @@
 {
   "name": "Fractal Resonance Coherence (FRC) Public Falsification & Negative-Gate Ledger",
   "version": "1.0.0",
-  "updated": "2026-11-26",
+  "updated": "2026-12-05",
   "url": "https://fractalresonance.com/en/falsifications",
   "jsonUrl": "https://fractalresonance.com/falsification-ledger.json",
   "generator": "scripts/generate-falsification-ledger.mjs",
@@ -59,27 +59,30 @@
     },
     {
       "id": "FL-100-005-ERASURE",
-      "title": "Langevin Unlocking Boundary Experiment: Erasure-Floor Bound",
+      "title": "Exact Fokker–Planck Unlocking Reanalysis: Erasure-Floor Bound",
       "sourceIds": [
         "FRC-100-005"
       ],
       "sourceVersions": [
-        "v2.3"
+        "v2.4"
       ],
-      "dateRecorded": "2026-07-09",
+      "dateRecorded": "2026-12-05",
       "disposition": "CONTRADICTED",
       "domain": "Stochastic Thermodynamics",
       "claimTested": "Strong directional erasure floor sigma_ST >= k*_{mu_nat} |Delta ln C| (equivalently sigma_566 = sigma_ST + k*_{mu_nat} Delta ln C >= 0) on a slow overdamped Langevin unlocking ramp in a three-basin potential at declared information-unit normalization k*_{mu_nat} = 1.",
-      "evidenceSummary": "With exact quadrature free-energy anchor Delta F = 17.885932 and Delta ln C = -0.132245 (N = 48,000 walkers), the combined diagnostic crossed negative at T_down = 96 (sigma_566 = -0.0659) and T_down = 192 (sigma_ST = 0.0288 +/- 0.0012, sigma_566 = -0.1034), establishing negativity at the finite endpoint for all k*_{mu_nat} > 0.218 in the same normalization.",
+      "evidenceSummary": "Exact Fokker–Planck reanalysis of reconstructed constant-diffusion Model A (D = 1, linear amplitude ramp; source PR #47, c10ac60) retains Delta F = 17.885932 and Delta ln C = -0.132245. At T_down = 192, corrected sigma_ST = 0.0404014 and sigma_566 = -0.0918436, with threshold k* > 0.305504 (about 0.306) and c_infinity about 8.29. The prior v2.3 stochastic estimates (48,000 walkers; sigma_ST = 0.0288 +/- 0.0012, sigma_566 = -0.1034, threshold 0.218) remain historical evidence; the fitted offset 0.0111 +/- 0.0009 has no identified cause without the original sampler.",
       "metrics": {
         "T_down": 192,
-        "sigma_ST": 0.0288,
-        "sigma_ST_se": 0.0012,
+        "delta_F": 17.885932,
+        "sigma_ST": 0.0404014,
         "delta_ln_C": -0.132245,
-        "sigma_566_at_k1": -0.1034,
-        "k_star_negativity_threshold": 0.218
+        "sigma_566_at_k1": -0.0918436,
+        "k_star_negativity_threshold": 0.305504,
+        "c_infinity": 8.29,
+        "prior_v2_3_sigma_ST": 0.0288,
+        "prior_v2_3_sigma_ST_se": 0.0012
       },
-      "scopeBoundary": "Rejects the tested erasure floor in this instrumented Langevin closure and declared k*_{mu_nat} = 1 normalization. Does not establish a universal directional replacement law for dS + k* d ln C = 0 or determine k* in another register.",
+      "scopeBoundary": "Rejects the tested erasure floor in reconstructed Model A at declared k*_{mu_nat} = 1 normalization. Does not establish a universal directional replacement law for dS + k* d ln C = 0 or determine k* in another register. The DOI below preserves deposited v2.3; working v2.4 has no new Zenodo record.",
       "urls": [
         "/en/papers/FRC-100-005"
       ],
