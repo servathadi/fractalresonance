@@ -532,10 +532,10 @@
     {
       "id": "FRC-841-100",
       "version": "v0.2",
-      "publication_state": "working paper (v0.2 release candidate, pending independent peer review)",
+      "publication_state": "working paper (v0.2, pending independent peer review)",
       "canon_status": "frontier",
       "epistemic_status": "analytical-plus-preregistered-simulation",
-      "status_label": "v0.2-release-candidate; established-models-attributed; numerical-checks; r6-preregistered; engineering-gates-open",
+      "status_label": "v0.2-published; established-models-attributed; numerical-checks; r6-preregistered; engineering-gates-open",
       "url": "/en/papers/FRC-841-100"
     }
   ],
@@ -838,16 +838,16 @@
       "url": "/en/papers/FRC-841-100",
       "version": "v0.2",
       "date": "2026-12-05",
-      "publication_state": "working paper (v0.2 release candidate, pending independent peer review)",
+      "publication_state": "working paper (v0.2, pending independent peer review)",
       "canon_status": "frontier",
       "epistemic_status": "analytical-plus-preregistered-simulation",
-      "status_label": "v0.2-release-candidate; established-models-attributed; numerical-checks; r6-preregistered; engineering-gates-open",
+      "status_label": "v0.2-published; established-models-attributed; numerical-checks; r6-preregistered; engineering-gates-open",
       "concept_doi": "10.5281/zenodo.24760114",
       "doi": "10.5281/zenodo.24867488",
       "prior_version_doi": "10.5281/zenodo.24763781",
       "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.frc-841-100-phase-coupled-coordination-discrete-governance",
       "pdf_url": "/paper-pdfs/FRC-841-100.pdf",
-      "role": "Working paper v0.2 release candidate (reserved DOI; pending independent peer review): signed phase pacing beneath discrete governance, with established probability and splay models attributed, analytical results checked numerically rather than formal machine-checked proofs, and preregistered R6 coordinator-degradation results. Reliable leases remain preferred when available; signed pacing loses to backoff at every R6 level and assumes reliable peer broadcasts and an available ledger. Phase dynamics govern only cadence, backpressure, and telemetry, never identity, authority, or review decisions."
+      "role": "Working paper v0.2 (live on Zenodo and alphaXiv; pending independent peer review): signed phase pacing beneath discrete governance, with established probability and splay models attributed, analytical results checked numerically rather than formal machine-checked proofs, and preregistered R6 coordinator-degradation results. Reliable leases remain preferred when available; signed pacing loses to backoff at every R6 level and assumes reliable peer broadcasts and an available ledger. Phase dynamics govern only cadence, backpressure, and telemetry, never identity, authority, or review decisions."
     }
   ],
   "threshold_route": [

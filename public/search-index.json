@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T16:36:04.471Z",
+  "generated": "2026-12-05T16:51:00.407Z",
   "documents": [
     {
       "id": "FRC-100-000",
@@ -1271,7 +1271,7 @@
         "preregistered-simulation",
         "frc-800"
       ],
-      "content": "FRC 841.100 v0.2 — Phase-Coupled Coordination Under Discrete Governance: Anti-Phase Pacing, Convergence Telemetry, and the Groupthink Obstruction in Multi-Agent Swarms > Epistemic Scope & Provenance > > - Document: FRC 841.100, Version (2026-12-05); release candidate, not yet published > - Author: Hadi Servat (ORCID: 0009-0004-7412-5129) > - Canonical Web URL: https://fractalresonance.com/en/papers/FRC-841-100 > - Zenodo Status: Reserved version DOI 10.5281/zenodo.24867488 for unpublished draft...",
+      "content": "FRC 841.100 v0.2 — Phase-Coupled Coordination Under Discrete Governance: Anti-Phase Pacing, Convergence Telemetry, and the Groupthink Obstruction in Multi-Agent Swarms > Epistemic Scope & Provenance > > - Document: FRC 841.100, Version (2026-12-05); published on Zenodo and live on alphaXiv (new version); pending independent peer review > - Author: Hadi Servat (ORCID: 0009-0004-7412-5129) > - Canonical Web URL: https://fractalresonance.com/en/papers/FRC-841-100 > - Zenodo Status: Live version...",
       "url": "/en/papers/FRC-841-100",
       "date": "Sat Dec 05 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
       "version": "v0.2",

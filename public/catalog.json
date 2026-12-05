@@ -1,7 +1,7 @@
 {
   "$schema": "https://fractalresonance.com/catalog.schema.json",
   "version": "1.0.0",
-  "generated": "2026-12-05T16:36:04.673Z",
+  "generated": "2026-12-05T16:51:00.789Z",
   "site": {
     "url": "https://fractalresonance.com",
     "name": "Fractal Resonance Coherence",
@@ -1806,9 +1806,9 @@
           "version": "v0.2",
           "muLevel": "mu4",
           "supersedes": "FRC 841.100 v0.1.1",
-          "statusLabel": "v0.2-release-candidate; established-models-attributed; numerical-checks; r6-preregistered; engineering-gates-open",
-          "statusNote": "Working paper v0.2 release candidate, pending independent peer review. Reserved Zenodo Version DOI 10.5281/zenodo.24867488, not yet published; Concept DOI 10.5281/zenodo.24760114; supersedes v0.1.1, DOI 10.5281/zenodo.24763781. Existing alphaXiv destination; no v0.2 submission or publication is claimed. Analytical results have numerical verification, not formal machine-checked proofs. R6 is a preregistered toy coordinator-degradation benchmark with a separate reliable peer network and available ledger. Real asynchronous networks, production traces, event-driven push baselines, replicated coordinator comparisons, and explicit liveness/membership protocols remain open.",
-          "publicationState": "working paper (v0.2 release candidate, pending independent peer review)",
+          "statusLabel": "v0.2-published; established-models-attributed; numerical-checks; r6-preregistered; engineering-gates-open",
+          "statusNote": "Working paper v0.2, pending independent peer review. Live on Zenodo (v0.2), Version DOI 10.5281/zenodo.24867488; Concept DOI 10.5281/zenodo.24760114 (current version: v0.2); supersedes v0.1.1, DOI 10.5281/zenodo.24763781; live on alphaXiv (new version). Analytical results have numerical verification, not formal machine-checked proofs. R6 is a preregistered toy coordinator-degradation benchmark with a separate reliable peer network and available ledger. Real asynchronous networks, production traces, event-driven push baselines, replicated coordinator comparisons, and explicit liveness/membership protocols remain open.",
+          "publicationState": "working paper (v0.2, pending independent peer review)",
           "epistemicStatus": "frontier",
           "retrievalPriority": 80,
           "canonStatus": "frontier",
@@ -1839,7 +1839,7 @@
             "frc-800"
           ],
           "status": "published",
-          "wordCount": 11479
+          "wordCount": 11478
         }
       ],
       "articles": [

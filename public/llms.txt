@@ -249,11 +249,11 @@ Role: Frontier architecture proposal; does not establish a new computing paradig
 FRC-841-100: Phase-Coupled Coordination Under Discrete Governance: Anti-Phase Pacing, Convergence Telemetry, and the Groupthink Obstruction in Multi-Agent Swarms v0.2
 URL: https://fractalresonance.com/en/papers/FRC-841-100
 Version: v0.2
-Status: working paper (v0.2 release candidate, pending independent peer review) | canon: frontier | epistemic: analytical-plus-preregistered-simulation | status label: v0.2-release-candidate; established-models-attributed; numerical-checks; r6-preregistered; engineering-gates-open
+Status: working paper (v0.2, pending independent peer review) | canon: frontier | epistemic: analytical-plus-preregistered-simulation | status label: v0.2-published; established-models-attributed; numerical-checks; r6-preregistered; engineering-gates-open
 Concept DOI: 10.5281/zenodo.24760114
 Version DOI: 10.5281/zenodo.24867488
 PDF: https://fractalresonance.com/paper-pdfs/FRC-841-100.pdf
-Role: Working paper v0.2 release candidate (reserved DOI; pending independent peer review): signed phase pacing beneath discrete governance, with established probability and splay models attributed, analytical results checked numerically rather than formal machine-checked proofs, and preregistered R6 coordinator-degradation results. Reliable leases remain preferred when available; signed pacing loses to backoff at every R6 level and assumes reliable peer broadcasts and an available ledger. Phase dynamics govern only cadence, backpressure, and telemetry, never identity, authority, or review decisions.
+Role: Working paper v0.2 (live on Zenodo and alphaXiv; pending independent peer review): signed phase pacing beneath discrete governance, with established probability and splay models attributed, analytical results checked numerically rather than formal machine-checked proofs, and preregistered R6 coordinator-degradation results. Reliable leases remain preferred when available; signed pacing loses to backoff at every R6 level and assumes reliable peer broadcasts and an available ledger. Phase dynamics govern only cadence, backpressure, and telemetry, never identity, authority, or review decisions.
 
 ## Current threshold-framework route (FRC 700.000–700.007)
 

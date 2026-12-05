@@ -18,7 +18,7 @@ const ALPHAXIV_URL = 'https://www.alphaxiv.org/abs/2612.frc-841-100-phase-couple
 // Byte-identical to servathadi/frc-program releases/FRC-841-100-v0.2/ at a53b6205ef6bb88fde5d5a10a911c277ebc1c377.
 const PDF_SHA256 = '8c6de7e0e7945fde2a64e3b21185ec3f1f7007f55a0a1a86df6124cfad1207a1';
 const AI_DISCLOSURE = '> - **AI assistance:** AI disclosure: idea human; literature, experiments, analysis and writing mixed human/AI. Models: v0.1/v0.1.1 baseline — Claude Opus 5.5 (`claude-opus-5-5`, Claude Code via Orca), OpenAI `gpt-6.1-sol` (Codex CLI via Orca), Google Antigravity (model not recorded); v0.2 revision, prior-art integration, R6 benchmark and PDF build — OpenAI `gpt-6.1-sol` (Codex CLI via Orca); v0.2 independent review gate and release orchestration — Google Antigravity (`Gemini 4 Neon`). Human author and editorial responsibility: Hadi Servat (ORCID 0009-0004-7412-5129).';
-const MANUSCRIPT_BODY_SHA256 = '82b871c482741f68d3524095fda8100a2735faf4e17d701dcfb4f1ea68c11a8d';
+const MANUSCRIPT_BODY_SHA256 = '03719d653f4e569a31b8af58c7f146e52cd936347a8ae253ee9bd3fe5cbe141a';
 const FIGURES = [
   'fig1_groupthink_architecture.svg',
   'fig2_regime_phase_diagram.svg',
@@ -54,16 +54,16 @@ describe('FRC 841.100 v0.2 working-paper mirror', () => {
     ).toEqual({ register: 'physics', isCharterOverview: false });
   });
 
-  it('wires the reserved v0.2 DOI, concept and prior v0.1.1 DOI without claiming publication', () => {
+  it('wires live Zenodo v0.2 and the published alphaXiv new version', () => {
     const fm = paper!.frontmatter;
     expect(fm.doi).toBe(VERSION_DOI);
     expect(fm.conceptDoi).toBe(CONCEPT_DOI);
     expect(fm.priorVersionDoi).toBe(PRIOR_VERSION_DOI);
     for (const doi of [VERSION_DOI, CONCEPT_DOI, PRIOR_VERSION_DOI]) expect(fm.statusNote).toContain(doi);
     expect(fm.alphaxivUrl).toBe(ALPHAXIV_URL);
-    expect(fm.statusNote).toContain('no v0.2 submission or publication is claimed');
-    expect(fm.statusNote).toContain('not yet published');
-    expect(fm.statusNote).not.toContain('not yet submitted');
+    expect(fm.statusNote).toContain('Live on Zenodo (v0.2)');
+    expect(fm.statusNote).toContain('live on alphaXiv (new version)');
+    expect(fm.publicationState).toBe('working paper (v0.2, pending independent peer review)');
 
     const cite = generateCitationMetadata({
       title: fm.title,
@@ -77,13 +77,13 @@ describe('FRC 841.100 v0.2 working-paper mirror', () => {
     expect(cite.citation_doi).toBe(VERSION_DOI);
 
     const raw = fs.readFileSync(path.join(root, 'content', 'en', 'papers', `${ID}.md`), 'utf8');
-    expect(raw).toContain('zenodoDepositStatus: "reserved"');
+    expect(raw).toContain('zenodoDepositStatus: "published"');
     expect(raw).not.toMatch(/^# alphaxivUrl:/m);
-    expect(raw).toContain(`alphaXiv version destination: [${ALPHAXIV_URL}](${ALPHAXIV_URL})`);
+    expect(raw).toContain(`> - **alphaXiv Preprint (Live):** [${ALPHAXIV_URL}](${ALPHAXIV_URL}) (new version, published).`);
     const alphaxivLinks = raw.match(/https:\/\/www\.alphaxiv\.org\/abs\/[^\s)\]"]+/g) ?? [];
     expect(new Set(alphaxivLinks)).toEqual(new Set([ALPHAXIV_URL]));
     expect(raw).not.toContain('no DOI assigned yet');
-    expect(raw).toContain(`Reserved version DOI [${VERSION_DOI}](https://doi.org/${VERSION_DOI}) for unpublished draft`);
+    expect(raw).toContain(`Live version DOI [${VERSION_DOI}](https://doi.org/${VERSION_DOI})`);
     expect(raw).toContain(`concept DOI [${CONCEPT_DOI}](https://doi.org/${CONCEPT_DOI})`);
     expect(raw).toContain(`prior v0.1.1 DOI [${PRIOR_VERSION_DOI}](https://doi.org/${PRIOR_VERSION_DOI})`);
     expect(raw).toContain('> - **Changelog:** v0.2 (2026-12-05): expanded prior art, corrected novelty and benchmark scope, and added preregistered R6 coordinator-degradation experiments.');
@@ -99,10 +99,12 @@ describe('FRC 841.100 v0.2 working-paper mirror', () => {
     }
   });
 
-  it('mirrors the entire pinned v0.2 manuscript body with only media paths and the retained poster section adapted', () => {
+  it('preserves pinned v0.2 research content while updating publication status and site assets', () => {
     const raw = fs.readFileSync(path.join(root, 'content', 'en', 'papers', `${ID}.md`), 'utf8');
     const body = raw.slice(raw.indexOf('\n---\n') + '\n---\n'.length)
-      .replace(/## Research Poster \(A0 Landscape\)[\s\S]*?(?=## 1\. Introduction)/, '');
+      .replace(/## Research Poster \(A0 Landscape\)[\s\S]*?(?=## 1\. Introduction)/, '')
+      .replace(/^> - \*\*(?:Document|Zenodo Status|alphaXiv Preprint \(Live\)):\*\*.*\n/gm, '')
+      .replace(/The final v0\.2 A4 PDF,[^\n]+/, '');
     expect(crypto.createHash('sha256').update(body).digest('hex')).toBe(MANUSCRIPT_BODY_SHA256);
     expect(raw).toContain('Poster v2 is a single-page visual summary of the v0.1.1 Phase 1/1.5 results');
     expect(paper!.frontmatter.cover).toBe('/media/en/papers/FRC-841-100/cover.png');
@@ -119,7 +121,7 @@ describe('FRC 841.100 v0.2 working-paper mirror', () => {
     expect(entry.alphaxiv_url).toBe(ALPHAXIV_URL);
     expect(entry.pdf_url).toBe(`/paper-pdfs/${ID}.pdf`);
     expect(entry.publication_state).toContain('pending independent peer review');
-    expect(entry.role).toContain('Working paper v0.2 release candidate');
+    expect(entry.role).toContain('Working paper v0.2 (live on Zenodo and alphaXiv; pending independent peer review)');
     expect(entry.role).toContain('signed pacing loses to backoff at every R6 level');
     expect(entry.role).not.toContain('machine-verified');
 
@@ -134,6 +136,10 @@ describe('FRC 841.100 v0.2 working-paper mirror', () => {
     const llms = fs.readFileSync(path.join(root, 'public/llms.txt'), 'utf8');
     expect(llms).toContain(`Version DOI: ${VERSION_DOI}`);
     expect(llms).toContain(`Concept DOI: ${CONCEPT_DOI}`);
+    for (const file of ['catalog.json', 'agent.json', 'agent.md', 'llms.txt', 'search-index.json', 'search-index-en.json']) {
+      expect(fs.readFileSync(path.join(root, 'public', file), 'utf8')).not.toMatch(/\breserved\b|unpublished(?:[- ]draft)?|release[- ]candidate|not yet published|unsubmitted|no v0\.2 submission/i);
+    }
+    expect(paper!.raw).not.toMatch(/\breserved\b|unpublished(?:[- ]draft)?|release[- ]candidate|not yet published|unsubmitted|no v0\.2 submission/i);
   });
 
   it('passes physics-register governance and limits model names to the exact AI disclosure', () => {
