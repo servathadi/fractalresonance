@@ -1,7 +1,7 @@
 {
   "$schema": "https://fractalresonance.com/catalog.schema.json",
   "version": "1.0.0",
-  "generated": "2026-12-03T18:07:29.821Z",
+  "generated": "2026-12-05T15:18:17.228Z",
   "site": {
     "url": "https://fractalresonance.com",
     "name": "Fractal Resonance Coherence",
@@ -1719,7 +1719,7 @@
             "frc-800"
           ],
           "status": "published",
-          "wordCount": 3930
+          "wordCount": 3909
         },
         {
           "id": "FRC-840-LTM-001",

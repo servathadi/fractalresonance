@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
+import { resolveCoverThumbnail } from '@/lib/cover-thumbnails';
 import { getBooks, getContentEpistemicStatus, matchesPerspectiveView, type PerspectiveView } from '@/lib/content';
 
 interface BookPresentationStatus {
@@ -168,11 +169,14 @@ export function BooksIndex({
           {fm.cover ? (
             <div className="relative aspect-[2/3] w-full">
               <Image
-                src={fm.cover}
+                src={resolveCoverThumbnail(fm.cover) ?? fm.cover}
                 alt={`Cover of ${fm.title}`}
-                fill
+                width={320}
+                height={480}
+                loading="lazy"
+                decoding="async"
                 sizes="(min-width: 640px) 164px, 144px"
-                className="object-cover object-top"
+                className="absolute inset-0 h-full w-full object-cover object-top"
               />
             </div>
           ) : (
@@ -265,7 +269,16 @@ export function BooksIndex({
         <Link href={href} className="block border border-frc-blue/70 bg-frc-void-light">
           {fm.cover ? (
             <div className="relative aspect-[2/3] w-full">
-              <Image src={fm.cover} alt={`Cover of ${fm.title}`} fill sizes="72px" className="object-cover object-top" />
+              <Image
+                src={resolveCoverThumbnail(fm.cover) ?? fm.cover}
+                alt={`Cover of ${fm.title}`}
+                width={320}
+                height={480}
+                loading="lazy"
+                decoding="async"
+                sizes="72px"
+                className="absolute inset-0 h-full w-full object-cover object-top"
+              />
             </div>
           ) : (
             <div className="aspect-[2/3] w-full flex items-center justify-center text-frc-steel font-mono text-sm" aria-hidden="true">
