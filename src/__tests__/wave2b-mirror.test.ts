@@ -19,31 +19,34 @@ describe('Wave 2B mirror: FRC 100.001 v2.0, FRC 100.004 v2.0 & FRC 100.010 v2.0'
   const EXPECTED = [
     {
       id: 'FRC-100-001',
+      doi: '10.5281/zenodo.24874058',
       title: 'Fractal Resonance Coherence: A Framework for Complex Systems Analysis',
       priorVersionDoi: '10.5281/zenodo.15073056',
       register: 'physics',
       isCharterOverview: true,
-      pdfSha256: '246d3442bd752788526b33b0af29f0bb0e909e050a8e319255907f32a1e33567',
+      pdfSha256: '348bfa442bdea7734cad4f60618309fed73907325b752362798942d82d756472',
     },
     {
       id: 'FRC-100-004',
+      doi: '10.5281/zenodo.24874059',
       title: 'Quantum Foundations in the FRC Framework: Open-System Dynamics, Obstructions, and Admissibility Gates',
       priorVersionDoi: '10.5281/zenodo.17438174',
       register: 'physics',
       isCharterOverview: false,
-      pdfSha256: 'ce6f6142ede8029e741c600267bde65519d507e67672a41e825dc43a5fe9904f',
+      pdfSha256: 'a3be05088d5b671ea63bedd3e6e4fea9af5d07506fee26aa343ef5fc13b2f3f1',
     },
     {
       id: 'FRC-100-010',
+      doi: '10.5281/zenodo.24874069',
       title: 'Foundational Questions in Fractal Resonance: The Two Registers of Coherence and Cognition',
       priorVersionDoi: '10.5281/zenodo.17982555',
       register: 'philosophy',
       isCharterOverview: false,
-      pdfSha256: 'd4938c7cdbbb1063e7969876e60cfd0a834ec20e2dce4e623ba25db7da3b9037',
+      pdfSha256: '71aaba7ece66ce0f463939819b099461ef6d66a080b62005b827baef1ad9dfd7',
     },
   ] as const;
 
-  it('mirrors exact v2.0 frontmatters, prior v1 DOI distinction (zero premature citation_doi), register governance, and verified PDF SHA-256s', () => {
+  it('mirrors exact v2.0 frontmatters, live v2.0 and prior v1 DOI distinction, register governance, and verified PDF SHA-256s', () => {
     for (const item of EXPECTED) {
       const paper = getPaper('en', item.id);
       expect(paper, `${item.id} should exist`).not.toBeNull();
@@ -53,7 +56,7 @@ describe('Wave 2B mirror: FRC 100.001 v2.0, FRC 100.004 v2.0 & FRC 100.010 v2.0'
       expect(paper!.frontmatter.publicationState).toBe('preprint');
       expect(paper!.frontmatter.canonStatus).toBe('living-core');
       expect(paper!.frontmatter.priorVersionDoi).toBe(item.priorVersionDoi);
-      expect(paper!.frontmatter.doi).toBeUndefined();
+      expect(paper!.frontmatter.doi).toBe(item.doi);
       expect(paper!.frontmatter.register).toBe(item.register);
       expect(isCurrentReadingContent('paper', paper!.frontmatter)).toBe(true);
 
@@ -77,7 +80,7 @@ describe('Wave 2B mirror: FRC 100.001 v2.0, FRC 100.004 v2.0 & FRC 100.010 v2.0'
         lang: 'en',
         url: `https://fractalresonance.com/en/papers/${item.id}`,
       });
-      expect(cite.citation_doi).toBeUndefined();
+      expect(cite.citation_doi).toBe(item.doi);
 
       expect(sha256File(path.join(root, 'public', 'paper-pdfs', `${item.id}.pdf`))).toBe(item.pdfSha256);
     }
@@ -87,7 +90,7 @@ describe('Wave 2B mirror: FRC 100.001 v2.0, FRC 100.004 v2.0 & FRC 100.010 v2.0'
       const tr010 = getPaper(lang, 'FRC-100-010');
       expect(tr010?.frontmatter.register).toBe('philosophy');
       expect(tr010?.frontmatter.priorVersionDoi).toBe('10.5281/zenodo.17982555');
-      expect(tr010?.frontmatter.doi).toBeUndefined();
+      expect(tr010?.frontmatter.doi).toBe('10.5281/zenodo.24874069');
     }
   });
 
@@ -104,7 +107,7 @@ describe('Wave 2B mirror: FRC 100.001 v2.0, FRC 100.004 v2.0 & FRC 100.010 v2.0'
       const entry = primaryById.get(item.id);
       expect(entry, `${item.id} must be in primary_route`).toBeDefined();
       expect(entry?.version).toBe('v2.0');
-      expect(entry?.doi).toBeUndefined();
+      expect(entry?.doi).toBe(item.doi);
       expect(entry?.prior_version_doi).toBe(item.priorVersionDoi);
       expect(entry?.pdf_url).toBe(`/paper-pdfs/${item.id}.pdf`);
       expect(agentJson.canon.revision_pending).not.toContain(item.id);
@@ -172,8 +175,10 @@ describe('Wave 2B mirror: FRC 100.001 v2.0, FRC 100.004 v2.0 & FRC 100.010 v2.0'
     const philInfo = resolveContentRegister({
       type: 'papers',
       id: 'FRC-100-010',
+      doi: '10.5281/zenodo.24874069',
       rel: 'content/en/papers/FRC-100-010.md',
-      frontmatter: { id: 'FRC-100-010', register: 'philosophy' },
+      frontmatter: { id: 'FRC-100-010',
+      doi: '10.5281/zenodo.24874069', register: 'philosophy' },
     });
     expect(philInfo).toEqual({ register: 'philosophy', isCharterOverview: false });
 

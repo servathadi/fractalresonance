@@ -1,7 +1,7 @@
 {
   "$schema": "https://fractalresonance.com/catalog.schema.json",
   "version": "1.0.0",
-  "generated": "2026-12-05T18:41:17.036Z",
+  "generated": "2026-12-05T20:45:10.465Z",
   "site": {
     "url": "https://fractalresonance.com",
     "name": "Fractal Resonance Coherence",
@@ -35,7 +35,7 @@
           "title": "FRC 100.000 v1.3 — Start Here: Canonical Stance and Version-Aware Reading Guide",
           "url": "https://fractalresonance.com/en/papers/FRC-100-000",
           "path": "/en/papers/FRC-100-000",
-          "abstract": "FRC 100.000 v1.3 is the version-aware front door and reading charter for the Fractal Resonance program. It codifies the program's Two-Register Architecture—separating the physics register (Fractal Resonance Coherence: dS + k* d ln C = 0, open-system reciprocity, operational registers FRC 700.000–007, structural obstruction theorems FRC 830.000–005, and the public falsification ledger) from the philosophy register (Fractal Resonance Cognition: the philosophical position developed in The Open System and The Mind in the Coupling, where mind is analyzed as sustained recursive coupling and basin dynamics without claiming physical proof of consciousness). Version 1.3 synchronizes the active corpus map and Concept DOI ledger with FRC 566.001 v2.2, FRC 100.002 v2.6, FRC 100.002.001 v1.5 (Gate 4 closed negatively as NO_GAIN), FRC 787.787 v1.2 (Rijke-tube P3 underpowered negative gate and Section 12 anti-precursor-hunting discipline), FRC 700.000–007 (replacing archived FRC 700.777), and FRC 830.000–005 including the independently audited FRC 830.005 v0.3 live on alphaXiv. Every 100.00x topic lane is preserved in its original category, with Wave-2 frontier upgrades explicitly queued rather than demoted or erased.",
+          "abstract": "FRC 100.000 v1.3 is the version-aware front door and reading charter for the Fractal Resonance program. It codifies the program's Two-Register Architecture—separating the physics register (Fractal Resonance Coherence: dS + k* d ln C = 0, open-system reciprocity, operational registers FRC 700.000–007, structural obstruction theorems FRC 830.000–005, and the public falsification ledger) from the philosophy register (Fractal Resonance Cognition: the philosophical position developed in The Open System and The Mind in the Coupling, where mind is analyzed as sustained recursive coupling and basin dynamics without claiming physical proof of consciousness). Version 1.3 synchronizes the active corpus map and Concept DOI ledger with FRC 566.001 v2.2, FRC 100.002 v2.6, FRC 100.002.001 v1.5 (Gate 4 closed negatively as NO_GAIN), FRC 787.787 v1.2 (Rijke-tube P3 underpowered negative gate and Section 12 anti-precursor-hunting discipline), FRC 700.000–007 (replacing archived FRC 700.777), and FRC 830.000–005 including the independently audited FRC 830.005 v0.3 live on alphaXiv. Every 100.00x topic lane is preserved in its original category, with all five Wave-2 v2.0 upgrades live on Zenodo as of 2026-12-05.",
           "date": "2026-11-26",
           "author": "Hadi Servat",
           "doi": "10.5281/zenodo.24575211",
@@ -75,22 +75,24 @@
             "frc-100"
           ],
           "status": "published",
-          "wordCount": 2953
+          "wordCount": 3049
         },
         {
           "id": "FRC-100-001",
           "title": "Fractal Resonance Coherence: A Framework for Complex Systems Analysis",
           "url": "https://fractalresonance.com/en/papers/FRC-100-001",
           "path": "/en/papers/FRC-100-001",
-          "abstract": "FRC 100.001 v2.0 upgrades the entry framework paper for Fractal Resonance Coherence (FRC) in complex systems analysis from its 2025 v1.0 formulation (prior Zenodo DOI 10.5281/zenodo.15073056; v2.0 Zenodo deposit pending) to the hardened 2026-v3 architecture. It anchors the physics register on canonical scale-invariant reciprocity dS + k* d ln C = 0 (FRC 566.001 v2.2), derives and verifies exact elementary ledger identities including finite-difference trade-off scaling, unit-invariant cone coordinates, the exact affine ledger involution D(x,y)=(-y,-x), the von Mises exchange-rate benchmark, mutual-information composition, and the finite Langevin unlocking bound (FRC 100.005 v2.3). Cross-scale modeling is governed by operational multi-scale registers (FRC 700.000-007, superseding archived FRC 700.777 v1.0), bounded by exact structural obstructions (FRC 830.000-005, including independently audited FRC 830.005 v0.3, DOI 10.5281/zenodo.24572231, live on alphaXiv), and disciplined by nested baselines, Section 12 anti-precursor-hunting rules (FRC 787.787 v1.2), Negative Gate 4 (FRC 100.002.001 v1.5, NO_GAIN), and the public Falsification Ledger. The paper enforces the Two-Register Architecture separating Fractal Resonance Coherence (physics) from Fractal Resonance Cognition (philosophy: The Open System and The Mind in the Coupling), stating explicitly that the physics equation does not prove consciousness.",
+          "abstract": "FRC 100.001 v2.0 upgrades the entry framework paper for Fractal Resonance Coherence (FRC) in complex systems analysis from its 2025 v1.0 formulation (prior Zenodo DOI 10.5281/zenodo.15073056; v2.0 Zenodo DOI 10.5281/zenodo.24874058) to the hardened 2026-v3 architecture. It anchors the physics register on canonical scale-invariant reciprocity dS + k* d ln C = 0 (FRC 566.001 v2.2), derives and verifies exact elementary ledger identities including finite-difference trade-off scaling, unit-invariant cone coordinates, the exact affine ledger involution D(x,y)=(-y,-x), the von Mises exchange-rate benchmark, mutual-information composition, and the finite Langevin unlocking bound (FRC 100.005 v2.3). Cross-scale modeling is governed by operational multi-scale registers (FRC 700.000-007, superseding archived FRC 700.777 v1.0), bounded by exact structural obstructions (FRC 830.000-005, including independently audited FRC 830.005 v0.3, DOI 10.5281/zenodo.24572231, live on alphaXiv), and disciplined by nested baselines, Section 12 anti-precursor-hunting rules (FRC 787.787 v1.2), Negative Gate 4 (FRC 100.002.001 v1.5, NO_GAIN), and the public Falsification Ledger. The paper enforces the Two-Register Architecture separating Fractal Resonance Coherence (physics) from Fractal Resonance Cognition (philosophy: The Open System and The Mind in the Coupling), stating explicitly that the physics equation does not prove consciousness.",
           "date": "2026-11-27",
           "author": "Hadi Servat",
+          "doi": "10.5281/zenodo.24874058",
+          "conceptDoi": "10.5281/zenodo.15073055",
           "priorVersionDoi": "10.5281/zenodo.15073056",
           "version": "v2.0",
           "muLevel": "mu4",
           "supersedes": "FRC 100.001 v1.0 (2025-03-23, Zenodo DOI 10.5281/zenodo.15073056)",
           "statusLabel": "framework-charter; canonical-reciprocity-bookkeeping; obstructions-and-ledger-integrated",
-          "statusNote": "Wave 2B release (v2.0): staged for Zenodo deposit pending DOI mint; supersedes prior 2025 v1.0 record DOI 10.5281/zenodo.15073056. Anchors the physics register on canonical scale-invariant reciprocity (FRC 566.001 v2.2), exact elementary ledger identities, operational multi-scale registers (FRC 700.000-007), exact obstructions (FRC 830.005 v0.3), and the public Falsification Ledger while enforcing the Two-Register boundary.",
+          "statusNote": "Wave 2B release (v2.0): live on Zenodo (Version DOI 10.5281/zenodo.24874058; Concept DOI 10.5281/zenodo.15073055; https://zenodo.org/records/24874058); supersedes prior 2025 v1.0 record DOI 10.5281/zenodo.15073056. Anchors the physics register on canonical scale-invariant reciprocity (FRC 566.001 v2.2), exact elementary ledger identities, operational multi-scale registers (FRC 700.000-007), exact obstructions (FRC 830.005 v0.3), and the public Falsification Ledger while enforcing the Two-Register boundary.",
           "publicationState": "preprint",
           "epistemicStatus": "primary",
           "retrievalPriority": 100,
@@ -122,7 +124,7 @@
             "frc-100"
           ],
           "status": "published",
-          "wordCount": 3549
+          "wordCount": 3565
         },
         {
           "id": "FRC-100-002-001",
@@ -277,15 +279,17 @@
           "title": "Quantum Foundations in the FRC Framework: Open-System Dynamics, Obstructions, and Admissibility Gates",
           "url": "https://fractalresonance.com/en/papers/FRC-100-004",
           "path": "/en/papers/FRC-100-004",
-          "abstract": "FRC 100.004 v2.0 upgrades the quantum foundations synthesis of Fractal Resonance Coherence from its 2025 v1.0 interpretive overview (prior Zenodo DOI 10.5281/zenodo.17438174; v2.0 Zenodo deposit pending) by unifying the hardened 2026-v3 technical record, negative audits, and exact structural obstructions strictly within the physics register. It records why the 2025 stadium billiard D = 1.90 claim was narrowed and demoted, integrates the Standard Map and Quantum Kicked Rotor baselines (FRC 100.002 v2.6) together with Negative Gate 4 (FRC 100.002.001 v1.5, closed as NO_GAIN), scopes finite-time phase-locking collapse as a conditional candidate (FRC 100.003 v3.3) alongside the refuted universal Langevin erasure floor (FRC 100.005 v2.3, CONTRADICTED), and incorporates the narrow rho-drift audit excluding tested deterministic rho-level drifts as Born-statistics carriers due to population drift and non-degenerate preparation dependence (FRC 100.007 v3.3, CONTRADICTED). It synthesizes the sharp quantum reciprocity and channel obstructions of live FRC 830.005 v0.3 (DOI 10.5281/zenodo.24572231, alphaXiv): order-2 versus order-4 Born non-conjugacy, the one-parameter obstruction sharp at ds/dy = 1, Proposition 4 excluding every affine Bloch-ball map and every qubit CPTP channel (unital or nonunital) on nonempty open sets with C_off > 0, and Remark 2 proving 1D-circle sharpness. Five explicit remaining admissibility gates govern any future quantum completion: operational equivalence, bipartite no-signaling, non-circular Born-weight origin, explicit environment accounting, and constructions beyond open-set affine qubit channels.",
+          "abstract": "FRC 100.004 v2.0 upgrades the quantum foundations synthesis of Fractal Resonance Coherence from its 2025 v1.0 interpretive overview (prior Zenodo DOI 10.5281/zenodo.17438174; v2.0 Zenodo DOI 10.5281/zenodo.24874059) by unifying the hardened 2026-v3 technical record, negative audits, and exact structural obstructions strictly within the physics register. It records why the 2025 stadium billiard D = 1.90 claim was narrowed and demoted, integrates the Standard Map and Quantum Kicked Rotor baselines (FRC 100.002 v2.6) together with Negative Gate 4 (FRC 100.002.001 v1.5, closed as NO_GAIN), scopes finite-time phase-locking collapse as a conditional candidate (FRC 100.003 v3.3) alongside the refuted universal Langevin erasure floor (FRC 100.005 v2.3, CONTRADICTED), and incorporates the narrow rho-drift audit excluding tested deterministic rho-level drifts as Born-statistics carriers due to population drift and non-degenerate preparation dependence (FRC 100.007 v3.3, CONTRADICTED). It synthesizes the sharp quantum reciprocity and channel obstructions of live FRC 830.005 v0.3 (DOI 10.5281/zenodo.24572231, alphaXiv): order-2 versus order-4 Born non-conjugacy, the one-parameter obstruction sharp at ds/dy = 1, Proposition 4 excluding every affine Bloch-ball map and every qubit CPTP channel (unital or nonunital) on nonempty open sets with C_off > 0, and Remark 2 proving 1D-circle sharpness. Five explicit remaining admissibility gates govern any future quantum completion: operational equivalence, bipartite no-signaling, non-circular Born-weight origin, explicit environment accounting, and constructions beyond open-set affine qubit channels.",
           "date": "2026-11-27",
           "author": "Hadi Servat",
+          "doi": "10.5281/zenodo.24874059",
+          "conceptDoi": "10.5281/zenodo.17438173",
           "priorVersionDoi": "10.5281/zenodo.17438174",
           "version": "v2.0",
           "muLevel": "mu1",
           "supersedes": "FRC 100.004 v1.0 (2025-06-20, Zenodo DOI 10.5281/zenodo.17438174)",
           "statusLabel": "foundations-synthesis; negative-gates-and-cptp-obstructions-integrated; five-admissibility-gates-open",
-          "statusNote": "Wave 2B release (v2.0): staged for Zenodo deposit pending DOI mint; supersedes prior 2025 v1.0 record DOI 10.5281/zenodo.17438174. Unifies hardened quantum chaos baselines, conditional phase-locking collapse, negative thermodynamic and rho-drift audits (100.005 v2.3, 100.007 v3.3), and live FRC 830.005 v0.3 obstructions, leaving five explicit admissibility gates open.",
+          "statusNote": "Wave 2B release (v2.0): live on Zenodo (Version DOI 10.5281/zenodo.24874059; Concept DOI 10.5281/zenodo.17438173; https://zenodo.org/records/24874059); supersedes prior 2025 v1.0 record DOI 10.5281/zenodo.17438174. Unifies hardened quantum chaos baselines, conditional phase-locking collapse, negative thermodynamic and rho-drift audits (100.005 v2.3, 100.007 v3.3), and live FRC 830.005 v0.3 obstructions, leaving five explicit admissibility gates open.",
           "publicationState": "preprint",
           "epistemicStatus": "primary",
           "retrievalPriority": 100,
@@ -317,7 +321,7 @@
             "frc-100"
           ],
           "status": "published",
-          "wordCount": 3617
+          "wordCount": 3633
         },
         {
           "id": "FRC-100-005",
@@ -368,12 +372,14 @@
           "abstract": "This companion to FRC 100.006 v2.0 formally retires the underived 2025 [10^-4, 10^-3] Born-rule deviation heuristic and replaces it with exact, reproducible forward diagnostic bounds and explicitly conditional exclusion criteria for the three operational non-equilibrium mechanisms on the S^1 Fokker-Planck generator. Mapping the Fokker-Planck operator unitarily to a self-adjoint Schrodinger operator H_FP = D(-d_phi^2 + W(phi)) with discrete spectrum 0 = lambda_0 < lambda_1 <= lambda_2 <= ... -> infinity, we prove three forward theorems: (1) P-D1 (finite-time truncation): total variation and basin occupancy errors obey eps_basin(T) <= eps_TV(T) <= C_0 exp(-lambda_1 T) with C_0 = (1/2) sqrt(chi^2(rho_0 || rho*)), revealing a quantitative metastability trade-off where increasing basin gain beta suppresses static overlap error while shrinking lambda_1(beta); (2) P-D2 (non-ergodic skewed initial priors): under rho_0^(delta) = (1 - delta) rho* + delta nu, every outcome deviation scales identically linearly in delta at fixed horizon T, establishing preparation randomization as a crisp falsifier of skew-only hypotheses; and (3) P-D3 (non-stationary coupling ramps): an exact weighted-L^2 Lyapunov analysis incorporating the equilibrium Fisher information I_F(g) and metric-drift norm M(g) proves a non-asymptotic adiabatic tracking bound O(||dg/dt||_inf / lambda_min) = O(1 / (lambda_min T_ramp)) whenever ||dg/dt||_inf M(g) <= lambda_1(g), supplemented by the exact initial-layer asymptotic decomposition and nondegeneracy conditions for 1/T_ramp endpoint scaling. Finally, we carefully separate sufficient conditions for null accuracy from conditional parameter exclusions—demonstrating explicit finite-time mode-cancellation and static-overlap-cancellation counterexamples to naive upper-bound inversion—and link calibrated precision-Born observations to scoped constraints on |gamma - 1|, lambda_1^{-1}, ramp lag, and the audited FRC 100.007 v3.3 deterministic rho-drift pilot (rates 0.09 alpha to 0.22 alpha, preparation-dependence slope 8.804 in its tested normalization), subject to the anti-precursor-hunting discipline of FRC 787.787 v1.2.",
           "date": "2026-11-27",
           "author": "Hadi Servat",
+          "doi": "10.5281/zenodo.24874062",
+          "conceptDoi": "10.5281/zenodo.17438409",
           "priorVersionDoi": "10.5281/zenodo.17526499",
           "version": "v2.0",
           "muLevel": "mu1",
           "supersedes": "FRC 100.006.002 v1 (DOI 10.5281/zenodo.17526499)",
           "statusLabel": "heuristic-window-retired; spectral-and-adiabatic-bounds-proven; empirical-constraint-map-linked",
-          "statusNote": "Wave 2a release (v2.0): staged for Zenodo deposit pending DOI mint; supersedes prior 2025 v1 record DOI 10.5281/zenodo.17526499. Underived 2025 Born-deviation heuristic window is formally retired; forward P-D1/P-D2/P-D3 diagnostic bounds are proven.",
+          "statusNote": "Wave 2a release (v2.0): live on Zenodo (Version DOI 10.5281/zenodo.24874062; Concept DOI 10.5281/zenodo.17438409; https://zenodo.org/records/24874062); supersedes prior 2025 v1 record DOI 10.5281/zenodo.17526499. Underived 2025 Born-deviation heuristic window is formally retired; forward P-D1/P-D2/P-D3 diagnostic bounds are proven.",
           "publicationState": "preprint",
           "epistemicStatus": "primary",
           "retrievalPriority": 100,
@@ -405,7 +411,7 @@
             "frc-100"
           ],
           "status": "published",
-          "wordCount": 5186
+          "wordCount": 5202
         },
         {
           "id": "FRC-100-006",
@@ -415,13 +421,15 @@
           "abstract": "This paper upgrades FRC 100.006 to a rigorously scoped conditional equilibrium framework for Born-rule statistics on a one-dimensional microstate phase circle S^1. Dividing the problem into a proven conditional core (Half A) and explicit open admissibility gates (Half B), we first prove three exact mathematical results for overdamped Langevin and Fokker-Planck dynamics on S^1 driven by a multi-basin coherence landscape C(phi; alpha, beta) = sum_j |alpha_j|^2 exp(beta cos(phi - phi_j)) with potential Lambda(phi) = Lambda_0 ln C(phi) and Einstein-scaled diffusivity D = k*/eta: (1) unique zero-current stationary equilibrium rho*_gamma(phi) = Z^{-1} C(phi)^gamma with exponent ratio gamma = Lambda_0 / k*; (2) an exact relative-entropy (KL) H-theorem with strict dissipation dH/dt = -D int rho |d_phi ln(rho/rho*_gamma)|^2 d phi <= 0 and explicit Holley-Stroock Log-Sobolev exponential convergence; and (3) an exact exponent-uniqueness theorem with certified non-asymptotic finite-beta overlap bounds showing that basin occupancies converge to p_j*(gamma) = |alpha_j|^{2 gamma} / sum_l |alpha_l|^{2 gamma} as beta -> infinity, uniquely selecting gamma = 1 (Lambda_0 = k*) for linear Born ratios while producing sharp power-law distortion for gamma != 1. A contrasting exact two-basin calculation proves that nonzero stochastic diffusion (D > 0) is mathematically indispensable: deterministic (D = 0) gradient capture from a uniform phase prior converges to 1/2 rather than |alpha_1|^2. Second, we synthesize two carrier-level obstructions from the hardened FRC corpus: FRC 100.007 v3.3 excludes audited deterministic rho-level Lambda-drifts via population drift (0.09 alpha to 0.22 alpha) and preparation-dependence slope 8.804, while FRC 830.005 v0.3 excludes every affine Bloch-ball map (hence every CPTP qubit channel) on open coherent sets while leaving one-dimensional circle fibers and outcome-conditioned instruments open, matching the S^1 microstate geometry. Finally, we state Half B transparently without circularity: Half A does not explain why the coupled system-apparatus landscape carries quadratic |alpha_j|^2 weights with Lambda_0 = k*, nor does it establish operational equivalence, bipartite no-signaling, or closed environment entropy accounting. All underived 2025 magnitude heuristics (including the prior [10^-4, 10^-3] guess) are formally retired.",
           "date": "2026-11-27",
           "author": "Hadi Servat",
+          "doi": "10.5281/zenodo.24874061",
+          "conceptDoi": "10.5281/zenodo.17438359",
           "priorVersionDoi": "10.5281/zenodo.17438360",
           "alphaxivUrl": "https://www.alphaxiv.org/abs/2611.frc-100-006-born-rule-equilibrium-admissibility-gates",
           "version": "v2.0",
           "muLevel": "mu1",
           "supersedes": "FRC 100.006 v1 (DOI 10.5281/zenodo.17438360)",
           "statusLabel": "conditional-half-a-proven; carrier-obstructions-integrated; half-b-admissibility-gates-open",
-          "statusNote": "Wave 2a release (v2.0): live on alphaXiv; staged for Zenodo deposit pending DOI mint; supersedes prior 2025 v1 record DOI 10.5281/zenodo.17438360. Half A (S^1 Fokker-Planck equilibrium, KL H-theorem, gamma = Lambda_0/k* = 1 exponent uniqueness, D > 0 necessity) is proven conditionally; Half B admissibility gates remain explicitly open.",
+          "statusNote": "Wave 2a release (v2.0): live on alphaXiv; live on Zenodo (Version DOI 10.5281/zenodo.24874061; Concept DOI 10.5281/zenodo.17438359; https://zenodo.org/records/24874061); supersedes prior 2025 v1 record DOI 10.5281/zenodo.17438360. Half A (S^1 Fokker-Planck equilibrium, KL H-theorem, gamma = Lambda_0/k* = 1 exponent uniqueness, D > 0 necessity) is proven conditionally; Half B admissibility gates remain explicitly open.",
           "publicationState": "preprint",
           "epistemicStatus": "primary",
           "retrievalPriority": 100,
@@ -453,7 +461,7 @@
             "frc-100"
           ],
           "status": "published",
-          "wordCount": 6233
+          "wordCount": 6249
         },
         {
           "id": "FRC-100-007",
@@ -542,15 +550,17 @@
           "title": "Foundational Questions in Fractal Resonance: The Two Registers of Coherence and Cognition",
           "url": "https://fractalresonance.com/en/papers/FRC-100-010",
           "path": "/en/papers/FRC-100-010",
-          "abstract": "FRC 100.010 v2.0 upgrades the foundational questions paper from its 2025 v1.0 FAQ (prior Zenodo DOI 10.5281/zenodo.17982555; v2.0 Zenodo deposit pending) and places it explicitly in the Philosophy / Two-Register Bridge lane. It defends Fractal Resonance Cognition honestly as the philosophical position developed in The Open System and The Mind in the Coupling: finite systems are unsealed processes rather than absolutely isolated inert boxes, and mind is a functional pattern living in sustained recursive coupling, analyzed through feedback, recursion, attractor basins, openness far from rest, and the anchoring-versus-capture fork. Simultaneously, it draws a clean, non-overreaching boundary with Fractal Resonance Coherence (the physics register): the canonical physics identity dS + k* d ln C = 0 does not prove consciousness, functional coupling does not cross the firewall into subjective experience, and physical claims live strictly inside the physics register under falsifiable negative gates (FRC 100.002.001, 100.005, 100.007, 787.787, and structural obstructions FRC 830.005 v0.3, DOI 10.5281/zenodo.24572231). The paper addresses five core foundational challenges—the hard problem and coupling ontology, determinism versus openness and agency, physical measurement versus experience, falsifiability boundaries and the one-way evidence valve, and tiered defeat conditions specifying what would genuinely falsify the bridge.",
+          "abstract": "FRC 100.010 v2.0 upgrades the foundational questions paper from its 2025 v1.0 FAQ (prior Zenodo DOI 10.5281/zenodo.17982555; v2.0 Zenodo DOI 10.5281/zenodo.24874069) and places it explicitly in the Philosophy / Two-Register Bridge lane. It defends Fractal Resonance Cognition honestly as the philosophical position developed in The Open System and The Mind in the Coupling: finite systems are unsealed processes rather than absolutely isolated inert boxes, and mind is a functional pattern living in sustained recursive coupling, analyzed through feedback, recursion, attractor basins, openness far from rest, and the anchoring-versus-capture fork. Simultaneously, it draws a clean, non-overreaching boundary with Fractal Resonance Coherence (the physics register): the canonical physics identity dS + k* d ln C = 0 does not prove consciousness, functional coupling does not cross the firewall into subjective experience, and physical claims live strictly inside the physics register under falsifiable negative gates (FRC 100.002.001, 100.005, 100.007, 787.787, and structural obstructions FRC 830.005 v0.3, DOI 10.5281/zenodo.24572231). The paper addresses five core foundational challenges—the hard problem and coupling ontology, determinism versus openness and agency, physical measurement versus experience, falsifiability boundaries and the one-way evidence valve, and tiered defeat conditions specifying what would genuinely falsify the bridge.",
           "date": "2026-11-27",
           "author": "Hadi Servat",
+          "doi": "10.5281/zenodo.24874069",
+          "conceptDoi": "10.5281/zenodo.17982554",
           "priorVersionDoi": "10.5281/zenodo.17982555",
           "version": "v2.0",
           "muLevel": "mu4",
           "supersedes": "FRC 100.010 v1.0 (2025-11-20, Zenodo DOI 10.5281/zenodo.17982555)",
           "statusLabel": "philosophy-two-register-bridge; cognition-register-defended; consciousness-firewall-intact",
-          "statusNote": "Wave 2B release (v2.0): staged for Zenodo deposit pending DOI mint; supersedes prior 2025 v1.0 record DOI 10.5281/zenodo.17982555. Philosophy / Two-Register Bridge defending Fractal Resonance Cognition (The Open System; The Mind in the Coupling) while keeping the consciousness firewall, one-way evidence valve, and tiered defeat conditions intact.",
+          "statusNote": "Wave 2B release (v2.0): live on Zenodo (Version DOI 10.5281/zenodo.24874069; Concept DOI 10.5281/zenodo.17982554; https://zenodo.org/records/24874069); supersedes prior 2025 v1.0 record DOI 10.5281/zenodo.17982555. Philosophy / Two-Register Bridge defending Fractal Resonance Cognition (The Open System; The Mind in the Coupling) while keeping the consciousness firewall, one-way evidence valve, and tiered defeat conditions intact.",
           "publicationState": "preprint",
           "epistemicStatus": "primary",
           "retrievalPriority": 100,
@@ -584,7 +594,7 @@
             "frc-100"
           ],
           "status": "published",
-          "wordCount": 3052
+          "wordCount": 3068
         },
         {
           "id": "FRC-100-011",
@@ -635,14 +645,14 @@
             "frc-100"
           ],
           "status": "published",
-          "wordCount": 3577
+          "wordCount": 3584
         },
         {
           "id": "FRC-100-100",
           "title": "FRC 100.100 v1.1 — Standalone Stance: A Status-Labeled Snapshot of Fractal Resonance Coherence",
           "url": "https://fractalresonance.com/en/papers/FRC-100-100",
           "path": "/en/papers/FRC-100-100",
-          "abstract": "FRC 100.100 v1.1 is a self-contained, status-labeled snapshot of the Fractal Resonance program for human and machine readers. It establishes the Two-Register Architecture separating the physics register (Fractal Resonance Coherence: dS + k* d ln C = 0, open-system reciprocity, operational registers FRC 700.000–007, structural obstruction theorems FRC 830.000–005, and the public negative-gate falsification ledger) from the philosophy register (Fractal Resonance Cognition: The Open System and The Mind in the Coupling, treating mind as sustained recursive coupling and basin dynamics without claiming physical proof of consciousness). Version 1.1 updates every status table and corpus citation to current versions—including FRC 566.001 v2.2, FRC 100.002 v2.6 and FRC 100.002.001 v1.5 (Gate 4 closed negatively as NO_GAIN), FRC 787.787 v1.2 (Rijke-tube P3 underpowered non-promotion and Section 12 anti-precursor-hunting discipline), FRC 700.000–007 replacing archived FRC 700.777, and FRC 830.000–005 highlighting the independently audited FRC 830.005 v0.3 live on alphaXiv. Every 100.00x paper category is preserved intact, distinguishing narrowed 2025 claims from active frontier bounds and Wave-2 upgrade queues.",
+          "abstract": "FRC 100.100 v1.1 is a self-contained, status-labeled snapshot of the Fractal Resonance program for human and machine readers. It establishes the Two-Register Architecture separating the physics register (Fractal Resonance Coherence: dS + k* d ln C = 0, open-system reciprocity, operational registers FRC 700.000–007, structural obstruction theorems FRC 830.000–005, and the public negative-gate falsification ledger) from the philosophy register (Fractal Resonance Cognition: The Open System and The Mind in the Coupling, treating mind as sustained recursive coupling and basin dynamics without claiming physical proof of consciousness). Version 1.1 updates every status table and corpus citation to current versions—including FRC 566.001 v2.2, FRC 100.002 v2.6 and FRC 100.002.001 v1.5 (Gate 4 closed negatively as NO_GAIN), FRC 787.787 v1.2 (Rijke-tube P3 underpowered non-promotion and Section 12 anti-precursor-hunting discipline), FRC 700.000–007 replacing archived FRC 700.777, and FRC 830.000–005 highlighting the independently audited FRC 830.005 v0.3 live on alphaXiv. Every 100.00x paper category is preserved intact, distinguishing narrowed 2025 claims from active frontier bounds and live Wave-2 v2.0 preprints.",
           "date": "2026-11-26",
           "author": "Hadi Servat",
           "doi": "10.5281/zenodo.24575216",
@@ -684,7 +694,7 @@
             "frc-100"
           ],
           "status": "published",
-          "wordCount": 3636
+          "wordCount": 3652
         },
         {
           "id": "FRC-16D-001",
@@ -2650,6 +2660,8 @@
           "abstract": "FRC 100.001 v2.0 actualiza el marco de sistemas complejos a la arquitectura 2026-v3: reciprocidad canónica invariante de escala (FRC 566.001 v2.2), identidades exactas del libro mayor, registros operativos multiescala (FRC 700.000-007), obstrucciones estructurales (FRC 830.005 v0.3) y frontera de Dos Registros. Esta traducción corresponde a la edición anterior de 2025; consulte la edición canónica en inglés para el texto y los límites actuales.",
           "date": "2026-11-27",
           "author": "Hadi Servat",
+          "doi": "10.5281/zenodo.24874058",
+          "conceptDoi": "10.5281/zenodo.15073055",
           "priorVersionDoi": "10.5281/zenodo.15073056",
           "version": "v2.0",
           "muLevel": "mu4",
@@ -2679,7 +2691,7 @@
             "frc-100"
           ],
           "status": "published",
-          "wordCount": 873
+          "wordCount": 879
         },
         {
           "id": "FRC-100-002",
@@ -2759,6 +2771,8 @@
           "abstract": "FRC 100.004 v2.0 actualiza la síntesis de fundamentos cuánticos en el registro de física: integra las referencias de caos (100.002 v2.6 y Puerta Negativa 4 en 100.002.001 v1.5), el bloqueo de fase condicional (100.003 v3.3), las auditorías negativas de 100.005 v2.3 y 100.007 v3.3, las obstrucciones CPTP de FRC 830.005 v0.3 y cinco puertas de admisibilidad explícitamente abiertas. Esta traducción corresponde a la edición anterior de 2025; consulte la edición canónica en inglés para el texto y los límites actuales.",
           "date": "2026-11-27",
           "author": "Hadi Servat",
+          "doi": "10.5281/zenodo.24874059",
+          "conceptDoi": "10.5281/zenodo.17438173",
           "priorVersionDoi": "10.5281/zenodo.17438174",
           "version": "v2.0",
           "muLevel": "mu1",
@@ -2788,7 +2802,7 @@
             "frc-100"
           ],
           "status": "published",
-          "wordCount": 1353
+          "wordCount": 1359
         },
         {
           "id": "FRC-100-005",
@@ -2834,6 +2848,8 @@
           "abstract": "FRC 100.006 v2.0 actualiza el marco a un modelo condicional riguroso de equilibrio en S^1 (Mitad A probada; obstrucciones de 100.007 v3.3 y 830.005 v0.3 integradas; puertas de admisibilidad de la Mitad B explícitamente abiertas). Esta traducción corresponde a la edición anterior de 2025; consulte la edición canónica en inglés para el texto y los teoremas actuales.",
           "date": "2026-11-27",
           "author": "Hadi Servat",
+          "doi": "10.5281/zenodo.24874061",
+          "conceptDoi": "10.5281/zenodo.17438359",
           "priorVersionDoi": "10.5281/zenodo.17438360",
           "alphaxivUrl": "https://www.alphaxiv.org/abs/2611.frc-100-006-born-rule-equilibrium-admissibility-gates",
           "version": "v2.0",
@@ -2862,7 +2878,7 @@
             "frc-100"
           ],
           "status": "published",
-          "wordCount": 1391
+          "wordCount": 1397
         },
         {
           "id": "FRC-100-007",
@@ -2907,6 +2923,8 @@
           "abstract": "FRC 100.010 v2.0 sitúa las preguntas fundacionales en la línea de Filosofía / Puente de Dos Registros (register: philosophy), defendiendo la posición filosófica desarrollada en The Open System y The Mind in the Coupling mientras mantiene intacto el cortafuegos de conciencia y las puertas negativas del registro físico. Esta traducción corresponde a la edición anterior de 2025; consulte la edición canónica en inglés para el texto y los argumentos actuales.",
           "date": "2026-11-27",
           "author": "Hadi Servat",
+          "doi": "10.5281/zenodo.24874069",
+          "conceptDoi": "10.5281/zenodo.17982554",
           "priorVersionDoi": "10.5281/zenodo.17982555",
           "version": "v2.0",
           "muLevel": "mu4",
@@ -2936,7 +2954,7 @@
             "frc-100"
           ],
           "status": "published",
-          "wordCount": 2503
+          "wordCount": 2509
         },
         {
           "id": "FRC-566-001",
@@ -3620,6 +3638,8 @@
           "abstract": "نسخه v2.0 از FRC 100.001 چارچوب تحلیل سیستم‌های پیچیده را به معماری سخت‌گیرانه 2026-v3 ارتقا می‌دهد: تقابل کانونی مقیاس‌ناوردا (FRC 566.001 v2.2)، اتحادهای دقیق دفتر کل، ثبت‌های چندمقیاسی عملیاتی (FRC 700.000-007)، موانع ساختاری (FRC 830.005 v0.3) و مرز دو-ثبت. این ترجمه مربوط به ویرایش پیشین ۲۰۲۵ است؛ برای متن و مرزهای کنونی به نسخه مرجع انگلیسی مراجعه کنید.",
           "date": "2026-11-27",
           "author": "Hadi Servat",
+          "doi": "10.5281/zenodo.24874058",
+          "conceptDoi": "10.5281/zenodo.15073055",
           "priorVersionDoi": "10.5281/zenodo.15073056",
           "version": "v2.0",
           "muLevel": "mu4",
@@ -3649,7 +3669,7 @@
             "frc-100"
           ],
           "status": "published",
-          "wordCount": 841
+          "wordCount": 847
         },
         {
           "id": "FRC-100-002",
@@ -3729,6 +3749,8 @@
           "abstract": "نسخه v2.0 از FRC 100.004 جمع‌بندی مبانی کوانتومی را در ثبت فیزیک به‌روز می‌کند: مرجع‌های آشوب (100.002 v2.6 و دروازه منفی ۴ در 100.002.001 v1.5)، قفل‌شدگی فاز شرطی (100.003 v3.3)، ممیزی‌های منفی 100.005 v2.3 و 100.007 v3.3، موانع CPTP در FRC 830.005 v0.3 و پنج دروازه پذیرش‌پذیری باز. این ترجمه مربوط به ویرایش پیشین ۲۰۲۵ است؛ برای متن و مرزهای کنونی به نسخه مرجع انگلیسی مراجعه کنید.",
           "date": "2026-11-27",
           "author": "Hadi Servat",
+          "doi": "10.5281/zenodo.24874059",
+          "conceptDoi": "10.5281/zenodo.17438173",
           "priorVersionDoi": "10.5281/zenodo.17438174",
           "version": "v2.0",
           "muLevel": "mu1",
@@ -3758,7 +3780,7 @@
             "frc-100"
           ],
           "status": "published",
-          "wordCount": 1250
+          "wordCount": 1256
         },
         {
           "id": "FRC-100-005",
@@ -3804,6 +3826,8 @@
           "abstract": "نسخه v2.0 از FRC 100.006 چارچوب تعادل شرطی دقیق روی دایره فازی S^1 را ارائه می‌دهد (نیمه A اثبات‌شده؛ موانع 100.007 v3.3 و 830.005 v0.3 یکپارچه؛ دروازه‌های نیمه B به‌صراحت باز). این ترجمه مربوط به نسخه پیشین ۲۰۲۵ است؛ برای متن و قضایای کنونی به نسخه مرجع انگلیسی مراجعه کنید.",
           "date": "2026-11-27",
           "author": "Hadi Servat",
+          "doi": "10.5281/zenodo.24874061",
+          "conceptDoi": "10.5281/zenodo.17438359",
           "priorVersionDoi": "10.5281/zenodo.17438360",
           "alphaxivUrl": "https://www.alphaxiv.org/abs/2611.frc-100-006-born-rule-equilibrium-admissibility-gates",
           "version": "v2.0",
@@ -3832,7 +3856,7 @@
             "frc-100"
           ],
           "status": "published",
-          "wordCount": 1261
+          "wordCount": 1267
         },
         {
           "id": "FRC-100-007",
@@ -3877,6 +3901,8 @@
           "abstract": "نسخه v2.0 از FRC 100.010 پرسش‌های بنیادی را صراحتاً در مسیر فلسفه / پل دو-ثبت (register: philosophy) قرار می‌دهد، از موضع فلسفی کتاب‌های The Open System و The Mind in the Coupling دفاع می‌کند و دیوار آتش آگاهی و دروازه‌های منفی ثبت فیزیک را دست‌نخورده نگه می‌دارد. این ترجمه مربوط به ویرایش پیشین ۲۰۲۵ است؛ برای متن و استدلال‌های کنونی به نسخه مرجع انگلیسی مراجعه کنید.",
           "date": "2026-11-27",
           "author": "Hadi Servat",
+          "doi": "10.5281/zenodo.24874069",
+          "conceptDoi": "10.5281/zenodo.17982554",
           "priorVersionDoi": "10.5281/zenodo.17982555",
           "version": "v2.0",
           "muLevel": "mu4",
@@ -3906,7 +3932,7 @@
             "frc-100"
           ],
           "status": "published",
-          "wordCount": 2357
+          "wordCount": 2363
         },
         {
           "id": "FRC-566-001",
@@ -4588,6 +4614,8 @@
           "abstract": "FRC 100.001 v2.0 met à niveau le cadre d'analyse des systèmes complexes vers l'architecture 2026-v3 : réciprocité canonique invariante d'échelle (FRC 566.001 v2.2), identités exactes du registre, registres opérationnels multi-échelles (FRC 700.000-007), obstructions structurelles (FRC 830.005 v0.3) et frontière des Deux Registres. Cette traduction reflète l'édition antérieure de 2025 ; consultez l'édition canonique en anglais pour le texte et les limites actuels.",
           "date": "2026-11-27",
           "author": "Hadi Servat",
+          "doi": "10.5281/zenodo.24874058",
+          "conceptDoi": "10.5281/zenodo.15073055",
           "priorVersionDoi": "10.5281/zenodo.15073056",
           "version": "v2.0",
           "muLevel": "mu4",
@@ -4617,7 +4645,7 @@
             "frc-100"
           ],
           "status": "published",
-          "wordCount": 908
+          "wordCount": 914
         },
         {
           "id": "FRC-100-002",
@@ -4697,6 +4725,8 @@
           "abstract": "FRC 100.004 v2.0 met à niveau la synthèse des fondements quantiques dans le registre physique : références de chaos (100.002 v2.6 et Porte Négative 4 dans 100.002.001 v1.5), verrouillage de phase conditionnel (100.003 v3.3), audits négatifs de 100.005 v2.3 et 100.007 v3.3, obstructions CPTP de FRC 830.005 v0.3 et cinq portes d'admissibilité explicitement ouvertes. Cette traduction reflète l'édition antérieure de 2025 ; consultez l'édition canonique en anglais pour le texte et les limites actuels.",
           "date": "2026-11-27",
           "author": "Hadi Servat",
+          "doi": "10.5281/zenodo.24874059",
+          "conceptDoi": "10.5281/zenodo.17438173",
           "priorVersionDoi": "10.5281/zenodo.17438174",
           "version": "v2.0",
           "muLevel": "mu1",
@@ -4726,7 +4756,7 @@
             "frc-100"
           ],
           "status": "published",
-          "wordCount": 1406
+          "wordCount": 1412
         },
         {
           "id": "FRC-100-005",
@@ -4772,6 +4802,8 @@
           "abstract": "FRC 100.006 v2.0 fait évoluer le cadre vers un modèle d'équilibre conditionnel rigoureux sur S^1 (Moitié A démontrée ; obstructions de 100.007 v3.3 et 830.005 v0.3 intégrées ; portes d'admissibilité de la Moitié B explicitement ouvertes). Cette traduction reflète l'édition antérieure de 2025 ; consultez l'édition canonique en anglais pour le texte et les théorèmes actuels.",
           "date": "2026-11-27",
           "author": "Hadi Servat",
+          "doi": "10.5281/zenodo.24874061",
+          "conceptDoi": "10.5281/zenodo.17438359",
           "priorVersionDoi": "10.5281/zenodo.17438360",
           "alphaxivUrl": "https://www.alphaxiv.org/abs/2611.frc-100-006-born-rule-equilibrium-admissibility-gates",
           "version": "v2.0",
@@ -4800,7 +4832,7 @@
             "frc-100"
           ],
           "status": "published",
-          "wordCount": 1418
+          "wordCount": 1424
         },
         {
           "id": "FRC-100-007",
@@ -4845,6 +4877,8 @@
           "abstract": "FRC 100.010 v2.0 place les questions fondamentales dans la voie Philosophie / Pont des Deux Registres (register: philosophy), défendant la position philosophique développée dans The Open System et The Mind in the Coupling tout en maintenant intact le pare-feu de la conscience et les portes négatives du registre physique. Cette traduction reflète l'édition antérieure de 2025 ; consultez l'édition canonique en anglais pour le texte et les arguments actuels.",
           "date": "2026-11-27",
           "author": "Hadi Servat",
+          "doi": "10.5281/zenodo.24874069",
+          "conceptDoi": "10.5281/zenodo.17982554",
           "priorVersionDoi": "10.5281/zenodo.17982555",
           "version": "v2.0",
           "muLevel": "mu4",
@@ -4874,7 +4908,7 @@
             "frc-100"
           ],
           "status": "published",
-          "wordCount": 2633
+          "wordCount": 2639
         },
         {
           "id": "FRC-566-001",
