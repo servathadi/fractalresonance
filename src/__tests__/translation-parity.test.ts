@@ -139,11 +139,16 @@ lang: es
       expect(p002?.frontmatter.publicationState).toBe('preprint');
       expect(p002?.frontmatter.translationStatus).toBe('lags-canonical-english');
 
-      for (const id of ['FRC-100-001', 'FRC-100-004', 'FRC-100-010']) {
+      for (const id of ['FRC-100-001', 'FRC-100-004', 'FRC-100-006', 'FRC-100-010'] as const) {
         const p = getPaper(lang, id);
         expect(p, `${lang}/${id} should exist`).not.toBeNull();
         expect(p!.frontmatter.version).toBe('v2.0');
-        expect(p!.frontmatter.doi).toBeUndefined();
+        expect(p!.frontmatter.doi).toBe({
+          'FRC-100-001': '10.5281/zenodo.24874058',
+          'FRC-100-004': '10.5281/zenodo.24874059',
+          'FRC-100-006': '10.5281/zenodo.24874061',
+          'FRC-100-010': '10.5281/zenodo.24874069',
+        }[id]);
         expect(p!.frontmatter.publicationState).toBe('preprint');
         expect(p!.frontmatter.translationStatus).toBe('lags-canonical-english');
         expect(isCurrentReadingContent('paper', p!.frontmatter)).toBe(true);

@@ -13,7 +13,7 @@ function sha256File(filePath: string): string {
 }
 
 describe('Wave 2a mirror: FRC 100.006 v2.0 & FRC 100.006.002 v2.0', () => {
-  it('mirrors exact v2.0 frontmatter, prior v1 DOI distinction (no premature citation_doi), and verified PDF SHA-256s', () => {
+  it('mirrors exact v2.0 frontmatter, live v2.0 and prior v1 DOI distinction, and verified PDF SHA-256s', () => {
     const p006 = getPaper('en', 'FRC-100-006');
     const p006002 = getPaper('en', 'FRC-100-006-002');
 
@@ -26,7 +26,7 @@ describe('Wave 2a mirror: FRC 100.006 v2.0 & FRC 100.006.002 v2.0', () => {
     expect(p006!.frontmatter.publicationState).toBe('preprint');
     expect(p006!.frontmatter.canonStatus).toBe('living-core');
     expect(p006!.frontmatter.priorVersionDoi).toBe('10.5281/zenodo.17438360');
-    expect(p006!.frontmatter.doi).toBeUndefined();
+    expect(p006!.frontmatter.doi).toBe('10.5281/zenodo.24874061');
     expect(isCurrentReadingContent('paper', p006!.frontmatter)).toBe(true);
 
     const cite006 = generateCitationMetadata({
@@ -38,7 +38,7 @@ describe('Wave 2a mirror: FRC 100.006 v2.0 & FRC 100.006.002 v2.0', () => {
       lang: 'en',
       url: 'https://fractalresonance.com/en/papers/FRC-100-006',
     });
-    expect(cite006.citation_doi).toBeUndefined();
+    expect(cite006.citation_doi).toBe('10.5281/zenodo.24874061');
 
     expect(p006002).not.toBeNull();
     expect(p006002!.frontmatter.title).toBe(
@@ -49,7 +49,7 @@ describe('Wave 2a mirror: FRC 100.006 v2.0 & FRC 100.006.002 v2.0', () => {
     expect(p006002!.frontmatter.publicationState).toBe('preprint');
     expect(p006002!.frontmatter.canonStatus).toBe('living-core');
     expect(p006002!.frontmatter.priorVersionDoi).toBe('10.5281/zenodo.17526499');
-    expect(p006002!.frontmatter.doi).toBeUndefined();
+    expect(p006002!.frontmatter.doi).toBe('10.5281/zenodo.24874062');
     expect(isCurrentReadingContent('paper', p006002!.frontmatter)).toBe(true);
 
     const cite006002 = generateCitationMetadata({
@@ -61,13 +61,13 @@ describe('Wave 2a mirror: FRC 100.006 v2.0 & FRC 100.006.002 v2.0', () => {
       lang: 'en',
       url: 'https://fractalresonance.com/en/papers/FRC-100-006-002',
     });
-    expect(cite006002.citation_doi).toBeUndefined();
+    expect(cite006002.citation_doi).toBe('10.5281/zenodo.24874062');
 
     expect(sha256File(path.join(root, 'public/paper-pdfs/FRC-100-006.pdf'))).toBe(
-      '0f463b40483cb3b8137985bc71197f0bd886ca382ecf56bcf8d49b303383ebdd',
+      'fe95893f2a1e56d8934ef5875bcc3f5c65896582b1868f7f89396a055d820f66',
     );
     expect(sha256File(path.join(root, 'public/paper-pdfs/FRC-100-006-002.pdf'))).toBe(
-      'c282145abc754100aa263893aa51b0433d662c9e023dfbb1efd332b1a5a8e4d3',
+      '6e5ebc6a0fc291e9a9c4da1cbb0174c32940b73b8ec81de995a9a9774978df41',
     );
   });
 
@@ -80,12 +80,12 @@ describe('Wave 2a mirror: FRC 100.006 v2.0 & FRC 100.006.002 v2.0', () => {
     const a006 = primaryById.get('FRC-100-006');
     const a006002 = primaryById.get('FRC-100-006-002');
     expect(a006?.version).toBe('v2.0');
-    expect(a006?.doi).toBeUndefined();
+    expect(a006?.doi).toBe('10.5281/zenodo.24874061');
     expect(a006?.prior_version_doi).toBe('10.5281/zenodo.17438360');
     expect(a006?.pdf_url).toBe('/paper-pdfs/FRC-100-006.pdf');
 
     expect(a006002?.version).toBe('v2.0');
-    expect(a006002?.doi).toBeUndefined();
+    expect(a006002?.doi).toBe('10.5281/zenodo.24874062');
     expect(a006002?.prior_version_doi).toBe('10.5281/zenodo.17526499');
     expect(a006002?.pdf_url).toBe('/paper-pdfs/FRC-100-006-002.pdf');
 

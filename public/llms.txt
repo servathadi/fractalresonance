@@ -104,7 +104,8 @@ Role: Exact von Mises/Kuramoto identity and scoped system-only result.
 FRC-100-001: Fractal Resonance Coherence: A Framework for Complex Systems Analysis v2.0
 URL: https://fractalresonance.com/en/papers/FRC-100-001
 Status: preprint | canon: living-core | epistemic: framework-charter | status label: framework-charter; canonical-reciprocity-bookkeeping; obstructions-and-ledger-integrated
-Prior published version DOI: 10.5281/zenodo.15073056 (v2.0 Zenodo deposit pending)
+Concept DOI: 10.5281/zenodo.15073055
+Version DOI: 10.5281/zenodo.24874058
 PDF: https://fractalresonance.com/paper-pdfs/FRC-100-001.pdf
 Role: Technical entry framework charter for complex systems analysis: anchors canonical scale-invariant reciprocity (FRC 566.001 v2.2), exact elementary ledger identities, operational multi-scale registers (FRC 700.000–007), exact obstructions (FRC 830.005 v0.3), empirical baseline discipline, and the Two-Register boundary.
 
@@ -151,14 +152,16 @@ Role: Candidate finite-time basin mechanism with open dynamics, Born-weight, and
 FRC-100-004: Quantum Foundations in the FRC Framework: Open-System Dynamics, Obstructions, and Admissibility Gates v2.0
 URL: https://fractalresonance.com/en/papers/FRC-100-004
 Status: preprint | canon: living-core | epistemic: foundations-synthesis | status label: foundations-synthesis; negative-gates-and-cptp-obstructions-integrated; five-admissibility-gates-open
-Prior published version DOI: 10.5281/zenodo.17438174 (v2.0 Zenodo deposit pending)
+Concept DOI: 10.5281/zenodo.17438173
+Version DOI: 10.5281/zenodo.24874059
 PDF: https://fractalresonance.com/paper-pdfs/FRC-100-004.pdf
 Role: Quantum foundations synthesis integrating chaos baselines, Negative Gate 4 (NO_GAIN), conditional phase-locking collapse, negative thermodynamic and rho-drift audits (100.005 v2.3, 100.007 v3.3), live FRC 830.005 v0.3 obstructions, and five explicit remaining admissibility gates.
 
 FRC-100-006: Born-Rule Equilibrium, Coherence Landscapes, and the Admissibility Gates for Resonant Relaxation v2.0
 URL: https://fractalresonance.com/en/papers/FRC-100-006
 Status: preprint | canon: living-core | epistemic: conditional-model | status label: conditional-half-a-proven; carrier-obstructions-integrated; half-b-admissibility-gates-open
-Prior published version DOI: 10.5281/zenodo.17438360 (v2.0 Zenodo deposit pending)
+Concept DOI: 10.5281/zenodo.17438359
+Version DOI: 10.5281/zenodo.24874061
 alphaXiv: https://www.alphaxiv.org/abs/2611.frc-100-006-born-rule-equilibrium-admissibility-gates
 PDF: https://fractalresonance.com/paper-pdfs/FRC-100-006.pdf
 Role: Conditional S^1 Fokker-Planck Born-equilibrium core (Half A: unique equilibrium, KL H-theorem, gamma = Lambda_0/k* = 1 exponent uniqueness, D > 0 necessity) with carrier obstructions integrated and Half B admissibility gates explicitly open.
@@ -166,7 +169,8 @@ Role: Conditional S^1 Fokker-Planck Born-equilibrium core (Half A: unique equili
 FRC-100-006-002: Finite-Time, Non-Ergodic, and Non-Stationary Diagnostic Bounds on Resonant Equilibrium v2.0
 URL: https://fractalresonance.com/en/papers/FRC-100-006-002
 Status: preprint | canon: living-core | epistemic: conditional-model | status label: heuristic-window-retired; spectral-and-adiabatic-bounds-proven; empirical-constraint-map-linked
-Prior published version DOI: 10.5281/zenodo.17526499 (v2.0 Zenodo deposit pending)
+Concept DOI: 10.5281/zenodo.17438409
+Version DOI: 10.5281/zenodo.24874062
 PDF: https://fractalresonance.com/paper-pdfs/FRC-100-006-002.pdf
 Role: Retires the underived 2025 Born-deviation heuristic and proves forward spectral-gap (P-D1), linear-skew (P-D2), and Fisher-information adiabatic (P-D3) diagnostic bounds with explicit sufficiency vs. conditional exclusion discipline.
 
@@ -197,7 +201,8 @@ Role: Declared local implementation with explicit source, sink, and residual ter
 FRC-100-010: Foundational Questions in Fractal Resonance: The Two Registers of Coherence and Cognition v2.0
 URL: https://fractalresonance.com/en/papers/FRC-100-010
 Status: preprint | canon: living-core | epistemic: philosophy-two-register-bridge | status label: philosophy-two-register-bridge; cognition-register-defended; consciousness-firewall-intact
-Prior published version DOI: 10.5281/zenodo.17982555 (v2.0 Zenodo deposit pending)
+Concept DOI: 10.5281/zenodo.17982554
+Version DOI: 10.5281/zenodo.24874069
 PDF: https://fractalresonance.com/paper-pdfs/FRC-100-010.pdf
 Role: Philosophy / Two-Register Bridge (register: philosophy) defending Fractal Resonance Cognition (The Open System; The Mind in the Coupling) while keeping the consciousness firewall, one-way evidence valve, and tiered defeat conditions intact.
 
