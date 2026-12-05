@@ -3,7 +3,7 @@
 # Author: Hadi Servat (ORCID: 0009-0004-7412-5129)
 # License: CC BY-NC-ND 4.0
 # Updated: 2026-12-05
-# Source: Derived deterministically from content/en/papers/ and public/catalog.json (39 active papers; 47 published English papers total)
+# Source: Derived deterministically from content/en/papers/ and public/catalog.json (40 active papers; 48 published English papers total)
 
 ## Standalone stance file
 
@@ -69,8 +69,8 @@ Current threshold-framework route (8 papers):
 Current Reciprocity Mathematics series (7 papers):
 - FRC-830-000 through FRC-830-006: terminology charter, formal mathematics, and sharp lift obstructions. FRC-830-005 v0.3 (Zenodo DOI 10.5281/zenodo.24572231, live on alphaXiv; 42/42 independent Python verification checks passing, formal human peer review pending) excludes every affine/CPTP qubit channel on any nonempty open coherent subset of the Bloch ball (1D-circle sharp); empty-interior, projective-instrument, and d>=3 gates remain open, and no physical, categorical, Born-style, or Majid-style self-duality is established.
 
-Frontier (8 papers):
-- FRC-100-002-001, FRC-787-787, FRC-826-829, FRC-840-101, FRC-841-004, FRC-841-100, FRC-566-031, FRC-841-101.
+Frontier (9 papers):
+- FRC-100-002-001, FRC-787-787, FRC-826-829, FRC-840-101, FRC-841-004, FRC-841-100, FRC-566-031, FRC-787-101, FRC-841-101.
 
 Revision pending (2 living identifiers, not current evidence):
 - FRC-566-010, FRC-566-020.
@@ -109,11 +109,11 @@ Version DOI: 10.5281/zenodo.24874058
 PDF: https://fractalresonance.com/paper-pdfs/FRC-100-001.pdf
 Role: Technical entry framework charter for complex systems analysis: anchors canonical scale-invariant reciprocity (FRC 566.001 v2.2), exact elementary ledger identities, operational multi-scale registers (FRC 700.000–007), exact obstructions (FRC 830.005 v0.3), empirical baseline discipline, and the Two-Register boundary.
 
-FRC-100-005: Thermodynamics of Locking v2.3: Boundary Result Scoped to Its Declared Normalization
+FRC-100-005: Thermodynamics of Locking v2.4: Exact Fokker–Planck Closure of the Model A Unlocking Test
 URL: https://fractalresonance.com/en/papers/FRC-100-005
-Status: preprint | canon: living-core | epistemic: primary | status label: core-corrected; model-specific negative result retained
+Status: working preprint | canon: living-core | epistemic: primary | status label: exact-fp-reanalysis-integrated; model-specific-negative-result-retained
 Concept DOI: 10.5281/zenodo.17438230
-Version DOI: 10.5281/zenodo.21298168
+Prior published version DOI: 10.5281/zenodo.21298168 (v2.4 has no new Zenodo record)
 PDF: https://fractalresonance.com/paper-pdfs/FRC-100-005.pdf
 Role: Closure-specific thermodynamic boundary experiment; not a universal replacement law.
 
@@ -141,11 +141,11 @@ Version DOI: 10.5281/zenodo.24575216
 PDF: https://fractalresonance.com/paper-pdfs/FRC-100-100.pdf
 Role: Self-contained status-labeled snapshot for grounding human and machine readers; not a substitute for primary evidence papers.
 
-FRC-100-003: Collapse as Open-System Phase-Locking v3.3: A Conditional Basin Mechanism
+FRC-100-003: Collapse as Open-System Phase-Locking v3.4: A Conditional Basin Mechanism
 URL: https://fractalresonance.com/en/papers/FRC-100-003
-Status: preprint | canon: living-core | epistemic: primary
+Status: working preprint | canon: living-core | epistemic: primary
 Concept DOI: 10.5281/zenodo.15079819
-Version DOI: 10.5281/zenodo.21298162
+Prior published version DOI: 10.5281/zenodo.21298162 (v3.4 has no new Zenodo record)
 PDF: https://fractalresonance.com/paper-pdfs/FRC-100-003.pdf
 Role: Candidate finite-time basin mechanism with open dynamics, Born-weight, and environment gates.
 
@@ -174,27 +174,27 @@ Version DOI: 10.5281/zenodo.24874062
 PDF: https://fractalresonance.com/paper-pdfs/FRC-100-006-002.pdf
 Role: Retires the underived 2025 Born-deviation heuristic and proves forward spectral-gap (P-D1), linear-skew (P-D2), and Fisher-information adiabatic (P-D3) diagnostic bounds with explicit sufficiency vs. conditional exclusion discipline.
 
-FRC-100-007: The Lambda-Field v3.3: Narrow Rho-Drift Audit and Ontology Separation
+FRC-100-007: The Lambda-Field v3.4: Narrow Rho-Drift Audit and Frontier Boundaries
 URL: https://fractalresonance.com/en/papers/FRC-100-007
-Status: preprint | canon: living-core | epistemic: primary
+Status: working preprint | canon: living-core | epistemic: primary
 Concept DOI: 10.5281/zenodo.17968951
-Version DOI: 10.5281/zenodo.21298171
+Prior published version DOI: 10.5281/zenodo.21298171 (v3.4 has no new Zenodo record)
 PDF: https://fractalresonance.com/paper-pdfs/FRC-100-007.pdf
 Role: Narrow density-matrix drift audit and ontology separation.
 
-FRC-100-008: Computational Realization of Lambda-Field Coherence Dynamics v2.2
+FRC-100-008: Computational Realization of Lambda-Field Coherence Dynamics v2.3
 URL: https://fractalresonance.com/en/papers/FRC-100-008
-Status: preprint | canon: living-core | epistemic: primary
+Status: working preprint | canon: living-core | epistemic: primary
 Concept DOI: 10.5281/zenodo.21266621
-Version DOI: 10.5281/zenodo.21298174
+Prior published version DOI: 10.5281/zenodo.21298174 (v2.3 has no new Zenodo record)
 PDF: https://fractalresonance.com/paper-pdfs/FRC-100-008.pdf
 Role: Declared executable closures; no fundamental ontology claim.
 
-FRC-100-009: FRC 100.009 v2.6: Operational Local Reciprocity Dynamics
+FRC-100-009: FRC 100.009 v2.7: Operational Local Reciprocity Dynamics
 URL: https://fractalresonance.com/en/papers/FRC-100-009
-Status: preprint | canon: living-core | epistemic: primary
+Status: working preprint | canon: living-core | epistemic: primary
 Concept DOI: 10.5281/zenodo.20328893
-Version DOI: 10.5281/zenodo.21298177
+Prior published version DOI: 10.5281/zenodo.21298177 (v2.7 has no new Zenodo record)
 PDF: https://fractalresonance.com/paper-pdfs/FRC-100-009.pdf
 Role: Declared local implementation with explicit source, sink, and residual terms.
 
@@ -263,16 +263,23 @@ Role: Working paper v0.2 (live on Zenodo and alphaXiv; pending independent peer 
 FRC-566-031: Higher-Harmonic Phase Order, Beyond-R1 Diagnostics, and an Exact Three-Phase Comparator Erratum (FRC 841.004 §4.2) v0.1
 URL: https://fractalresonance.com/en/papers/FRC-566-031
 Version: v0.1
-Status: working preprint (v0.1, under review) | canon: frontier | epistemic: exact-algebra-and-reproducible-simulation | status label: r2-null-gain; target-leakage-exposed; comparator-domain-erratum; independent-review-pending
+Status: working preprint (v0.1, source merged) | canon: frontier | epistemic: exact-algebra-and-reproducible-simulation | status label: r2-null-gain; target-leakage-exposed; comparator-domain-erratum; independent-cross-family-review-completed
 DOI: not currently declared.
-Role: Working preprint v0.1 under review in servathadi/frc-program PR #54. Independent peer review pending; no DOI assigned or release deposit claimed. Site visibility does not certify publication or empirical validity.
+Role: Working preprint v0.1 merged on servathadi/frc-program/main (PR #54, 46866344) after independent cross-family Antigravity review. No DOI or release deposit; human peer review and physical validation are not claimed.
+
+FRC-787-101: Quantum Turbulence Dissipation and Reciprocity Scaling: A Preregistered Experimental Interface Proposal v0.1
+URL: https://fractalresonance.com/en/papers/FRC-787-101
+Version: v0.1
+Status: working preprint | canon: frontier | epistemic: Test Idea / Structural Analogy
+DOI: not currently declared.
+Role: A proposed quantum-turbulence test with independent channels, G0–G6 kill conditions, and an exact-mimic identifiability boundary; no experimental validation.
 
 FRC-841-101: Live-System Multi-Agent Coordination: Empirical Audit of Contention Holds, Timeout Stalls, and Cross-Family Review Gates v0.1
 URL: https://fractalresonance.com/en/papers/FRC-841-101
 Version: v0.1
-Status: working preprint (v0.1, under review) | canon: frontier | epistemic: retrospective-observational-audit | status label: negative-liveness-results; incomplete-provenance; observational-only; independent-review-pending
+Status: working preprint (v0.1, source merged) | canon: frontier | epistemic: retrospective-observational-audit | status label: negative-liveness-results; incomplete-provenance; observational-only; independent-cross-family-review-completed
 DOI: not currently declared.
-Role: Working preprint v0.1 under review in servathadi/frc-program PR #52. Independent peer review pending; no DOI assigned or release deposit claimed. Site visibility does not certify publication or empirical validity.
+Role: Working preprint v0.1 merged on servathadi/frc-program/main (PR #52, 99bfc5fd) after independent cross-family Antigravity review. No DOI or release deposit; human peer review and physical validation are not claimed.
 
 ## Current threshold-framework route (FRC 700.000–700.007)
 
@@ -295,7 +302,7 @@ Shared release: concept DOI `10.5281/zenodo.24575403`; version DOI `10.5281/zeno
 
 Read FRC-830-000 for the terminology charter, then the declared mathematical results and sharp lift obstructions in FRC-830-001 through FRC-830-005. FRC-830-005 v0.3 has completed independent symbolic/numerical Python verification (42/42 checks) and is live on Zenodo (DOI 10.5281/zenodo.24572231) and alphaXiv (formal human peer review pending). No-promotion boundary: exact ledger-coordinate involutions, typed morphisms, dimension thresholds, one-parameter (ds/dy < 1, sharp at ds/dy = 1), and open-set no-affine/CPTP qubit obstructions (1D-circle sharp) do not establish physical, categorical, Born-style, or Majid-style self-duality; residual empty-interior, projective-instrument, and d>=3 gates remain open.
 
-FRC-830-006: working preprint (v0.1, under review). Working preprint v0.1 under review in servathadi/frc-program PR #53. Independent peer review pending; no DOI assigned or release deposit claimed. Site visibility does not certify publication or empirical validity.
+FRC-830-006: working preprint (v0.1, source merged). Working preprint v0.1 merged on servathadi/frc-program/main (PR #53, 175c5556) after independent cross-family Antigravity review. No DOI or release deposit; human peer review and physical validation are not claimed.
 
 | Paper | Version | Epistemic status | Status label | Reading page |
 |---|---|---|---|---|
@@ -305,7 +312,7 @@ FRC-830-006: working preprint (v0.1, under review). Working preprint v0.1 under 
 | FRC-830-003 — Exact Phase-Family Test of FRC Duality v0.1: A Lift Obstruction on the von Mises Manifold | v0.1 | exact-mathematical-candidate | exact-lift-obstruction-internal-review; independent-proof-review-pending; physical-duality-rejected-for-this-family | [Read](https://fractalresonance.com/en/papers/FRC-830-003) |
 | FRC-830-004 — Dimension Threshold for FRC Reciprocity v0.1: One-Parameter and Qubit Lift Obstructions | v0.1 | exact-mathematical-candidate | general-one-parameter-nonidentity-lift-obstruction; qubit-set-theoretic-lifts-nonunique; incoherent-unital-wigner-classes-obstructed; general-cptp-open; independent-proof-review-pending | [Read](https://fractalresonance.com/en/papers/FRC-830-004) |
 | FRC-830-005 — FRC and Quantum Born Reciprocity v0.3: A Present-Structure Obstruction to Majid-Style Self-Duality | v0.3 | formal-obstruction | present-structure-no-promotion; open-set-cptp-excluded; symbolic-numerical-audit-completed | [Read](https://fractalresonance.com/en/papers/FRC-830-005) · [DOI 10.5281/zenodo.24572231](https://doi.org/10.5281/zenodo.24572231) · [alphaXiv](https://www.alphaxiv.org/abs/2611.frc-830-005-quantum-born-reciprocity-obstruction) |
-| FRC-830-006 — Machine-Checked Formal Core of Fractal Resonance Coherence (Lean 4 Comparator Architecture) | v0.1 | machine-checked-formal-core | seven-scoped-formal-results; independent-review-pending; no-physical-promotion | [Read](https://fractalresonance.com/en/papers/FRC-830-006) |
+| FRC-830-006 — Machine-Checked Formal Core of Fractal Resonance Coherence (Lean 4 Comparator Architecture) | v0.1 | machine-checked-formal-core | seven-scoped-formal-results; independent-cross-family-review-completed; no-physical-promotion | [Read](https://fractalresonance.com/en/papers/FRC-830-006) |
 
 Prior series release (does not include later preprints without DOIs): concept DOI `10.5281/zenodo.21385391`; v0.1 series bundle DOI `10.5281/zenodo.21385392`; standalone version DOI(s): FRC-830-005 v0.3 `10.5281/zenodo.24572231`. Paper PDFs use `/paper-pdfs/<FRC-ID>.pdf`.
 
