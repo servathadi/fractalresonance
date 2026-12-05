@@ -2,7 +2,7 @@
 
 This static vault contains the living **Fractal Resonance Coherence (FRC)** corpus.
 
-Updated: 2026-11-28. Generated deterministically from `content/en/papers/` and `/catalog.json` (36 active papers; 44 published English papers total). Reading order does not rank evidence or imply peer review.
+Updated: 2026-12-05. Generated deterministically from `content/en/papers/` and `/catalog.json` (36 active papers; 44 published English papers total). Reading order does not rank evidence or imply peer review.
 
 For a single self-contained model briefing with no required links, use `FRC-100-100` (v1.1) at `/FRC-100-100.md`. It summarizes the current stance but does not override primary evidence papers. This file remains the concise routing and grounding guide.
 
@@ -106,7 +106,7 @@ Shared release: concept DOI `10.5281/zenodo.21385391`; v0.1 series bundle DOI `1
 - [`FRC-826-829`](/en/papers/FRC-826-829) v1.5 — preprint; Concept DOI `10.5281/zenodo.21254441`, Version DOI `10.5281/zenodo.21298186`. Status-labeled mathematical foundations and open problems.
 - [`FRC-840-101`](/en/papers/FRC-840-101) (version not declared in website frontmatter) — Concept DOI `10.5281/zenodo.20416011`, Version DOI `10.5281/zenodo.20416012`. Phase-attention boundary and Recall Smearing Theorem for fixed-state recurrent models.
 - [`FRC-841-004`](/en/papers/FRC-841-004) (version not declared in website frontmatter) — frontier proposal; no Zenodo DOI registered. Frontier architecture proposal; does not establish a new computing paradigm, computational advantage, or validated physical implementation.
-- [`FRC-841-100`](/en/papers/FRC-841-100) v0.1.1 — working paper (v0.1.1, pending independent peer review); Concept DOI `10.5281/zenodo.24760114`, Version DOI `10.5281/zenodo.24763781`. Working paper v0.1.1 (pending independent peer review): applied multi-agent coordination under discrete governance, with machine-verified Groupthink Obstruction and anti-phase splay theorems, preregistered simulation gains, and explicit negative boundaries; continuous phase coupling governs only cadence, backpressure, and telemetry, never identity, authority, or review verdicts.
+- [`FRC-841-100`](/en/papers/FRC-841-100) v0.2 — working paper (v0.2 release candidate, pending independent peer review); Concept DOI `10.5281/zenodo.24760114`, Version DOI `10.5281/zenodo.24867488`. Working paper v0.2 release candidate (reserved DOI; pending independent peer review): signed phase pacing beneath discrete governance, with established probability and splay models attributed, analytical results checked numerically rather than formal machine-checked proofs, and preregistered R6 coordinator-degradation results. Reliable leases remain preferred when available; signed pacing loses to backoff at every R6 level and assumes reliable peer broadcasts and an available ledger. Phase dynamics govern only cadence, backpressure, and telemetry, never identity, authority, or review decisions.
 
 ## 10) Superseded historical / origin material and revision-pending records
 

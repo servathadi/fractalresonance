@@ -16,8 +16,8 @@
 <text x="83.0" y="107" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.8" fill="#475569">Task state, locks,</text>
 <text x="83.0" y="120" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.8" fill="#475569">exact artifacts</text>
 <rect x="142" y="73" width="96" height="62" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="0.9"/>
-<text x="190.0" y="91" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#1e3a5f">Audit Gate (K=0)</text>
-<text x="190.0" y="107" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.8" fill="#475569">m orthogonal</text>
+<text x="190.0" y="91" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#1e3a5f">Audit Gate (K_rev ≤ 0)</text>
+<text x="190.0" y="107" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.8" fill="#475569">m auditors</text>
 <text x="190.0" y="120" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.8" fill="#475569">verdicts (rho=0)</text>
 <rect x="250" y="73" width="94" height="62" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="0.9"/>
 <text x="297.0" y="91" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#1e3a5f">No Silent Promo</text>
@@ -25,7 +25,7 @@
 <text x="297.0" y="120" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.8" fill="#475569">commit ledger</text>
 <line x1="26" y1="164" x2="354" y2="164" stroke="#b91c1c" stroke-width="1.3" stroke-dasharray="5,3"/>
 <rect x="34" y="154" width="312" height="19" rx="3" fill="#fef2f2" stroke="#fca5a5" stroke-width="0.8"/>
-<text x="190" y="166.5" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.7" font-weight="700" fill="#b91c1c">BOUNDARY: No continuous coupling across audit verdicts (K_rev = 0)</text>
+<text x="190" y="166.5" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.7" font-weight="700" fill="#b91c1c">BOUNDARY: No attractive judgment coupling (K_rev ≤ 0); independence is assumed</text>
 <rect x="26" y="182" width="328" height="150" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="1.4"/>
 <rect x="26" y="182" width="328" height="22" rx="4" fill="#0f766e"/>
 <text x="36" y="197" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff">CONTINUOUS PHASE LAYER (Cadence &amp; Telemetry Only)</text>
@@ -80,7 +80,7 @@
 <polyline fill="none" stroke="#b45309" stroke-width="1.6" stroke-dasharray="4,2" points="428.0,183.1 451.3,181.0 474.6,179.5 497.9,178.3 521.1,177.3 544.4,176.5 567.7,175.8 591.0,175.1 614.3,174.6 637.6,174.0 660.9,173.6 684.1,173.1 707.4,172.7 730.7,172.3 754.0,172.0"/>
 <polyline fill="none" stroke="#b91c1c" stroke-width="1.8" points="428.0,181.7 451.3,179.4 474.6,178.6 497.9,178.3 521.1,178.3 544.4,178.2 567.7,178.2 591.0,178.2 614.3,178.2 637.6,178.2 660.9,178.2 684.1,178.2 707.4,178.2 730.7,178.2 754.0,178.2"/>
 <rect x="608" y="179.0" width="144" height="11.5" rx="2" fill="#ffffff" fill-opacity="0.92"/>
-<text x="750" y="187.5" text-anchor="end" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.3" font-weight="700" fill="#b91c1c">m_eff = 2 (2 orthogonal reviewers)</text>
+<text x="750" y="187.5" text-anchor="end" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.3" font-weight="700" fill="#b91c1c">m_eff = 2 (2 independent reviewers)</text>
 <rect x="432" y="48" width="150" height="58" rx="3" fill="#ffffff" fill-opacity="0.92" stroke="#cbd5e1" stroke-width="0.7"/>
 <line x1="436" y1="58" x2="454" y2="58" stroke="#1e3a5f" stroke-width="1.8"/>
 <text x="459" y="61" font-family="Liberation Sans, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="7.6" fill="#0f172a">Orthogonal (rho=0)</text>
