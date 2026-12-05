@@ -1,0 +1,11 @@
+out/en/papers/FRC-830-006.html: 332270 bytes; under-review status, no citation DOI, original cover, sitemap URL, list WebP verified
+out/media/en/papers/FRC-830-006/cover.png: 1191050 bytes; byte-identical to public/; SHA256 334b0b1db33336f5fe5fe3174eb4a9f0df3ec503256270dd9584414a8a3d5e3a
+out/media/en/papers/FRC-830-006/cover-thumb.webp: 8562 bytes; byte-identical to public/; SHA256 85b47e13f38d8abf5ec6b202fb9a20a594faf6042230710477f663360526af74
+out/en/papers/FRC-841-101.html: 338149 bytes; under-review status, no citation DOI, original cover, sitemap URL, list WebP verified
+out/media/en/papers/FRC-841-101/cover.png: 888354 bytes; byte-identical to public/; SHA256 0f6f4d5ec78947ba1b6e1ec408a62c460be3e3fe04af0c611c4e691262937787
+out/media/en/papers/FRC-841-101/cover-thumb.webp: 9870 bytes; byte-identical to public/; SHA256 2f4b3f5cd9684e42dfe8e5366f195962e5c954affafd667259ccce744c863356
+out/en/papers/FRC-566-031.html: 328053 bytes; under-review status, no citation DOI, original cover, sitemap URL, list WebP verified
+out/media/en/papers/FRC-566-031/cover.png: 1281792 bytes; byte-identical to public/; SHA256 b7f36f635cc72079674a75799e932b7db4ad7d8bf0ceff716dd8cb0484cfb17d
+out/media/en/papers/FRC-566-031/cover-thumb.webp: 9234 bytes; byte-identical to public/; SHA256 f6129a32118798638f2bd21e366d7a041320ee36bc6e6b141951a11e6c88eda6
+out/en/start-here.html: numbering anchor verified in export payload
+Exit: 0

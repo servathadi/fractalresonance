@@ -136,8 +136,21 @@ describe('FRC 841.100 v0.2 working-paper mirror', () => {
     const llms = fs.readFileSync(path.join(root, 'public/llms.txt'), 'utf8');
     expect(llms).toContain(`Version DOI: ${VERSION_DOI}`);
     expect(llms).toContain(`Concept DOI: ${CONCEPT_DOI}`);
-    for (const file of ['catalog.json', 'agent.json', 'agent.md', 'llms.txt', 'search-index.json', 'search-index-en.json']) {
-      expect(fs.readFileSync(path.join(root, 'public', file), 'utf8')).not.toMatch(/\breserved\b|unpublished(?:[- ]draft)?|release[- ]candidate|not yet published|unsubmitted|no v0\.2 submission/i);
+    // This release-status invariant belongs to 841.100; other papers may retain
+    // source-branch reservations or genuinely unpublished companion material.
+    const search = JSON.parse(fs.readFileSync(path.join(root, 'public/search-index.json'), 'utf8'));
+    const agentMd = fs.readFileSync(path.join(root, 'public/agent.md'), 'utf8');
+    const paperRecords = [
+      JSON.stringify(entry),
+      JSON.stringify(catalogEntry),
+      JSON.stringify(enSearch.documents.find((d: { id: string }) => d.id === ID)),
+      JSON.stringify(search.documents.find((d: { id: string }) => d.id === ID)),
+      llms.match(/^FRC-841-100:[\s\S]*?(?=\n\n)/m)?.[0],
+      agentMd.split('\n').find((line) => line.startsWith('- [`FRC-841-100`]')),
+    ];
+    for (const record of paperRecords) {
+      expect(record).toBeTruthy();
+      expect(record).not.toMatch(/\breserved\b|unpublished(?:[- ]draft)?|release[- ]candidate|not yet published|unsubmitted|no v0\.2 submission/i);
     }
     expect(paper!.raw).not.toMatch(/\breserved\b|unpublished(?:[- ]draft)?|release[- ]candidate|not yet published|unsubmitted|no v0\.2 submission/i);
   });

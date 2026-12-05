@@ -20,6 +20,7 @@ export interface PapersGridItem {
   conceptDoi?: string;
   canonStatus: PaperCanonStatus;
   revisionPending?: boolean;
+  publicationState?: string;
   muLevel?: MuLevel;
   tier?: Tier;
   /** Public path to the paper's cover poster (portrait `cover.png`) or landscape summary card (`summary.png`). */
@@ -354,6 +355,9 @@ export function PapersGridClient({ items, lang = 'en' }: { items: PapersGridItem
                       </h3>
                       <div className="flex flex-wrap items-center gap-x-3 gap-y-1 mt-1 text-xs text-frc-text-dim">
                         {paper.date && <span>{paper.date}</span>}
+                        {paper.publicationState?.startsWith('working preprint') && (
+                          <span className="text-frc-gold">{paper.publicationState}</span>
+                        )}
                         {(paper.conceptDoi || paper.doi) && (
                           <span className="font-mono break-all">
                             {paper.conceptDoi ? 'Concept DOI' : 'DOI'}: {(paper.conceptDoi || paper.doi)?.split('/').pop()}

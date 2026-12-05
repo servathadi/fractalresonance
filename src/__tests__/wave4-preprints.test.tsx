@@ -1,0 +1,123 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { render } from '@testing-library/react';
+import renderMathInElement from 'katex/contrib/auto-render';
+import { describe, expect, it, vi } from 'vitest';
+import { getPaper, getSitePage, isCurrentReadingContent } from '@/lib/content';
+import { renderMarkdown } from '@/lib/markdown';
+import { generateCitationMetadata } from '@/lib/metadata';
+import { PapersIndex } from '@/components/pages/PapersIndex';
+
+vi.mock('next/navigation', () => ({
+  usePathname: () => '/en/papers',
+  useSearchParams: () => new URLSearchParams(),
+}));
+
+const papers = [
+  ['FRC-830-006', 53],
+  ['FRC-841-101', 52],
+  ['FRC-566-031', 54],
+] as const;
+const readPublic = (name: string) => JSON.parse(fs.readFileSync(path.join(process.cwd(), 'public', name), 'utf8'));
+
+describe('Wave 4 working preprints and permanent coordinates', () => {
+  it.each(papers)('keeps %s visible as an under-review preprint without a publication receipt', (id, pr) => {
+    const paper = getPaper('en', id)!;
+    const fm = paper.frontmatter;
+    expect(isCurrentReadingContent('paper', fm)).toBe(true);
+    expect(fm.status).toBe('published'); // CMS visibility, separate from publicationState.
+    expect(fm.version).toBe('v0.1');
+    expect(fm.publicationState).toBe('working preprint (v0.1, under review)');
+    expect(fm.canonStatus).toBe('frontier');
+    expect(fm.register).toBe('physics');
+    expect(fm.statusNote).toContain(`servathadi/frc-program PR #${pr}`);
+    expect(fm.doi).toBeUndefined();
+    expect(fm.conceptDoi).toBeUndefined();
+    expect(paper.raw).not.toMatch(/DOI pending|zenodoDepositStatus:/i);
+    expect(paper.body).toContain(`https://github.com/servathadi/frc-program/pull/${pr}`);
+    expect(generateCitationMetadata({ title: fm.title, author: fm.author!, date: fm.date, id, lang: 'en', url: fm.canonicalUrl }).citation_doi).toBeUndefined();
+  });
+
+  it.each(papers)('renders %s math and resolves every site link without repository-relative paths', (id) => {
+    const paper = getPaper('en', id)!;
+    const element = document.createElement('div');
+    element.innerHTML = renderMarkdown(paper.body, 'en');
+    renderMathInElement(element, {
+      delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }],
+      throwOnError: true,
+      strict: false,
+    });
+    expect(element.querySelector('.katex-error')).toBeNull();
+    const prose = element.cloneNode(true) as HTMLElement;
+    prose.querySelectorAll('pre, code').forEach((node) => node.remove());
+    expect(prose.textContent).not.toContain('$');
+    for (const anchor of element.querySelectorAll('a')) {
+      const href = anchor.getAttribute('href')!;
+      expect(href).toMatch(/^(?:https:\/\/|\/en\/|#)/);
+      if (!href.startsWith('/en/')) continue;
+      const [target, fragment] = href.split('#');
+      const linked = target.startsWith('/en/papers/')
+        ? getPaper('en', target.split('/').pop()!)
+        : getSitePage('en', target.split('/').pop()!);
+      expect(linked, href).not.toBeNull();
+      if (fragment) expect(renderMarkdown(linked!.body, 'en'), href).toContain(`id="${fragment}"`);
+    }
+  });
+
+  it('retains the negative results and distinguishes scheduled failures from classified timeouts', () => {
+    const audit = getPaper('en', 'FRC-841-101')!.body;
+    for (const text of ['94/99', '154/225', '44/47', '46/47', '0/47', 'Classification discrepancy', 'Measurement-Limited', 'No independently timestamped preregistration']) expect(audit).toContain(text);
+    const harmonics = getPaper('en', 'FRC-566-031')!.body;
+    for (const text of ['[-0.000262, 0.000467]', '`next = y`', 'future-target leakage control', 'FRC 841.004 §4.2', 'not generally a fuzzy degree', 'no Lean']) expect(harmonics).toContain(text);
+    const formal = getPaper('en', 'FRC-830-006')!.body;
+    for (const text of ['What Is NOT Machine-Checked', 'Continuous physical PDEs', 'not continuous physical dynamics', 'validity,\nauthenticity, signatures']) {
+      // Frontmatter also carries the explicit physical-scope boundary.
+      expect(getPaper('en', 'FRC-830-006')!.raw).toContain(text);
+    }
+    expect(formal).toContain('proposition faithfully translates a manuscript');
+  });
+
+  it('carries all three frontier preprints into catalog, search, and AI routes with no DOI', () => {
+    const catalog = readPublic('catalog.json');
+    const search = readPublic('search-index-en.json');
+    const agent = readPublic('agent.json');
+    const routes = [...agent.frontier_route, ...agent.reciprocity_mathematics_route];
+    for (const [id] of papers) {
+      const entry = catalog.content.en.papers.find((item: { id: string }) => item.id === id);
+      expect(entry.epistemicStatus).toBe('frontier');
+      expect(entry.doi).toBeUndefined();
+      expect(entry.publicationState).toContain('under review');
+      expect(search.documents.find((item: { id: string }) => item.id === id).epistemicStatus).toBe('frontier');
+      const ai = routes.find((item: { id: string }) => item.id === id);
+      expect(ai.publication_state).toContain('under review');
+      expect(ai.doi).toBeUndefined();
+      expect(ai.pdf_url).toBeUndefined();
+    }
+  });
+
+  it('surfaces permanent coordinates, the complete series map, and the living-core exception', () => {
+    const body = getSitePage('en', 'start-here')!.body;
+    const html = renderMarkdown(body, 'en');
+    expect(html).toContain('id="how-frc-numbers-work"');
+    expect(body).toContain('Only `100.xxx` updates in place');
+    expect(body).toContain('Never erase, reuse, or silently redirect');
+    expect(body).toContain('Outside `100.xxx`, a new concept needs a new FRC number');
+    expect(body).toContain('`.Yxx`');
+    for (const series of ['100', '566', '622', '700', '787', '820', '830', '840', '841', '900']) expect(body).toContain(`\`${series}.xxx\``);
+    for (const [id] of papers) expect(html).toContain(`/en/papers/${id}`);
+  });
+
+  it('renders working-preprint status, tiny WebPs, and the numbering-guide link on the English paper list', () => {
+    const { container } = render(<PapersIndex lang="en" basePath="/en" view="kasra" />);
+    expect(container.querySelector('a[href="/en/start-here#how-frc-numbers-work"]')).not.toBeNull();
+    for (const [id] of papers) {
+      const card = container.querySelector(`a[href="/en/papers/${id}"]`)!;
+      expect(card.textContent).toContain('working preprint (v0.1, under review)');
+      const image = card.querySelector('img')!;
+      const src = `/media/en/papers/${id}/cover-thumb.webp`;
+      expect(image).toHaveAttribute('src', src);
+      expect(image).toHaveAttribute('loading', 'lazy');
+      expect(fs.statSync(path.join(process.cwd(), 'public', src)).size).toBeLessThan(16_000);
+    }
+  });
+});

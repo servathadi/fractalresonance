@@ -3,7 +3,7 @@
 # Author: Hadi Servat (ORCID: 0009-0004-7412-5129)
 # License: CC BY-NC-ND 4.0
 # Updated: 2026-12-05
-# Source: Derived deterministically from content/en/papers/ and public/catalog.json (36 active papers; 44 published English papers total)
+# Source: Derived deterministically from content/en/papers/ and public/catalog.json (39 active papers; 47 published English papers total)
 
 ## Standalone stance file
 
@@ -66,11 +66,11 @@ Current core (16 active papers):
 Current threshold-framework route (8 papers):
 - FRC-700-000 through FRC-700-007: active FRC 700 threshold-framework preprints (independent review pending), superseding FRC-700-777. They govern evidence, interpretation, and register discipline; they do not establish a physical law, universal μ ontology, or cross-register causation.
 
-Current Reciprocity Mathematics series (6 papers):
-- FRC-830-000 through FRC-830-005: terminology charter, formal mathematics, and sharp lift obstructions. FRC-830-005 v0.3 (Zenodo DOI 10.5281/zenodo.24572231, live on alphaXiv; 42/42 independent Python verification checks passing, formal human peer review pending) excludes every affine/CPTP qubit channel on any nonempty open coherent subset of the Bloch ball (1D-circle sharp); empty-interior, projective-instrument, and d>=3 gates remain open, and no physical, categorical, Born-style, or Majid-style self-duality is established.
+Current Reciprocity Mathematics series (7 papers):
+- FRC-830-000 through FRC-830-006: terminology charter, formal mathematics, and sharp lift obstructions. FRC-830-005 v0.3 (Zenodo DOI 10.5281/zenodo.24572231, live on alphaXiv; 42/42 independent Python verification checks passing, formal human peer review pending) excludes every affine/CPTP qubit channel on any nonempty open coherent subset of the Bloch ball (1D-circle sharp); empty-interior, projective-instrument, and d>=3 gates remain open, and no physical, categorical, Born-style, or Majid-style self-duality is established.
 
-Frontier (6 papers):
-- FRC-100-002-001, FRC-787-787, FRC-826-829, FRC-840-101, FRC-841-004, FRC-841-100.
+Frontier (8 papers):
+- FRC-100-002-001, FRC-787-787, FRC-826-829, FRC-840-101, FRC-841-004, FRC-841-100, FRC-566-031, FRC-841-101.
 
 Revision pending (2 living identifiers, not current evidence):
 - FRC-566-010, FRC-566-020.
@@ -255,6 +255,20 @@ Version DOI: 10.5281/zenodo.24867488
 PDF: https://fractalresonance.com/paper-pdfs/FRC-841-100.pdf
 Role: Working paper v0.2 (live on Zenodo and alphaXiv; pending independent peer review): signed phase pacing beneath discrete governance, with established probability and splay models attributed, analytical results checked numerically rather than formal machine-checked proofs, and preregistered R6 coordinator-degradation results. Reliable leases remain preferred when available; signed pacing loses to backoff at every R6 level and assumes reliable peer broadcasts and an available ledger. Phase dynamics govern only cadence, backpressure, and telemetry, never identity, authority, or review decisions.
 
+FRC-566-031: Higher-Harmonic Phase Order, Beyond-R1 Diagnostics, and an Exact Three-Phase Comparator Erratum (FRC 841.004 §4.2) v0.1
+URL: https://fractalresonance.com/en/papers/FRC-566-031
+Version: v0.1
+Status: working preprint (v0.1, under review) | canon: frontier | epistemic: exact-algebra-and-reproducible-simulation | status label: r2-null-gain; target-leakage-exposed; comparator-domain-erratum; independent-review-pending
+DOI: not currently declared.
+Role: Working preprint v0.1 under review in servathadi/frc-program PR #54. Independent peer review pending; no DOI assigned or release deposit claimed. Site visibility does not certify publication or empirical validity.
+
+FRC-841-101: Live-System Multi-Agent Coordination: Empirical Audit of Contention Holds, Timeout Stalls, and Cross-Family Review Gates v0.1
+URL: https://fractalresonance.com/en/papers/FRC-841-101
+Version: v0.1
+Status: working preprint (v0.1, under review) | canon: frontier | epistemic: retrospective-observational-audit | status label: negative-liveness-results; incomplete-provenance; observational-only; independent-review-pending
+DOI: not currently declared.
+Role: Working preprint v0.1 under review in servathadi/frc-program PR #52. Independent peer review pending; no DOI assigned or release deposit claimed. Site visibility does not certify publication or empirical validity.
+
 ## Current threshold-framework route (FRC 700.000–700.007)
 
 FRC-700-000 through FRC-700-007 form the active FRC 700 threshold-framework route, superseding the archived origin note FRC-700-777. These are framework preprints with independent review pending. They govern evidence, interpretation, and register discipline; they do not establish a physical law, universal μ ontology, or cross-register causation. Coordinated 8-paper Zenodo release: Concept DOI 10.5281/zenodo.24575403, Version DOI 10.5281/zenodo.24575404 (https://zenodo.org/records/24575404). Paper PDFs use `/paper-pdfs/<FRC-ID>.pdf`.
@@ -272,9 +286,11 @@ FRC-700-000 through FRC-700-007 form the active FRC 700 threshold-framework rout
 
 Shared release: concept DOI `10.5281/zenodo.24575403`; version DOI `10.5281/zenodo.24575404` (https://zenodo.org/records/24575404).
 
-## Current Reciprocity Mathematics series (FRC 830.000–830.005)
+## Current Reciprocity Mathematics series (FRC 830.000–830.006)
 
 Read FRC-830-000 for the terminology charter, then the declared mathematical results and sharp lift obstructions in FRC-830-001 through FRC-830-005. FRC-830-005 v0.3 has completed independent symbolic/numerical Python verification (42/42 checks) and is live on Zenodo (DOI 10.5281/zenodo.24572231) and alphaXiv (formal human peer review pending). No-promotion boundary: exact ledger-coordinate involutions, typed morphisms, dimension thresholds, one-parameter (ds/dy < 1, sharp at ds/dy = 1), and open-set no-affine/CPTP qubit obstructions (1D-circle sharp) do not establish physical, categorical, Born-style, or Majid-style self-duality; residual empty-interior, projective-instrument, and d>=3 gates remain open.
+
+FRC-830-006: working preprint (v0.1, under review). Working preprint v0.1 under review in servathadi/frc-program PR #53. Independent peer review pending; no DOI assigned or release deposit claimed. Site visibility does not certify publication or empirical validity.
 
 | Paper | Version | Epistemic status | Status label | Reading page |
 |---|---|---|---|---|
@@ -284,8 +300,9 @@ Read FRC-830-000 for the terminology charter, then the declared mathematical res
 | FRC-830-003 — Exact Phase-Family Test of FRC Duality v0.1: A Lift Obstruction on the von Mises Manifold | v0.1 | exact-mathematical-candidate | exact-lift-obstruction-internal-review; independent-proof-review-pending; physical-duality-rejected-for-this-family | [Read](https://fractalresonance.com/en/papers/FRC-830-003) |
 | FRC-830-004 — Dimension Threshold for FRC Reciprocity v0.1: One-Parameter and Qubit Lift Obstructions | v0.1 | exact-mathematical-candidate | general-one-parameter-nonidentity-lift-obstruction; qubit-set-theoretic-lifts-nonunique; incoherent-unital-wigner-classes-obstructed; general-cptp-open; independent-proof-review-pending | [Read](https://fractalresonance.com/en/papers/FRC-830-004) |
 | FRC-830-005 — FRC and Quantum Born Reciprocity v0.3: A Present-Structure Obstruction to Majid-Style Self-Duality | v0.3 | formal-obstruction | present-structure-no-promotion; open-set-cptp-excluded; symbolic-numerical-audit-completed | [Read](https://fractalresonance.com/en/papers/FRC-830-005) · [DOI 10.5281/zenodo.24572231](https://doi.org/10.5281/zenodo.24572231) · [alphaXiv](https://www.alphaxiv.org/abs/2611.frc-830-005-quantum-born-reciprocity-obstruction) |
+| FRC-830-006 — Machine-Checked Formal Core of Fractal Resonance Coherence (Lean 4 Comparator Architecture) | v0.1 | machine-checked-formal-core | seven-scoped-formal-results; independent-review-pending; no-physical-promotion | [Read](https://fractalresonance.com/en/papers/FRC-830-006) |
 
-Shared release: concept DOI `10.5281/zenodo.21385391`; v0.1 series bundle DOI `10.5281/zenodo.21385392`; standalone version DOI(s): FRC-830-005 v0.3 `10.5281/zenodo.24572231`. Paper PDFs use `/paper-pdfs/<FRC-ID>.pdf`.
+Prior series release (does not include later preprints without DOIs): concept DOI `10.5281/zenodo.21385391`; v0.1 series bundle DOI `10.5281/zenodo.21385392`; standalone version DOI(s): FRC-830-005 v0.3 `10.5281/zenodo.24572231`. Paper PDFs use `/paper-pdfs/<FRC-ID>.pdf`.
 
 ## Superseded historical / origin material
 

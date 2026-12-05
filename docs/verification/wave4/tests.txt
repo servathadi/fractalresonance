@@ -1,0 +1,51 @@
+npm notice run fractalresonance@2.0.0 test:run
+npm notice run vitest run
+
+ RUN  v4.0.18 /home/mumega/orca/workspaces/fractalresonance/river-site-wave4-preprints
+
+ ✓ src/__tests__/wave4-preprints.test.tsx (10 tests) 2409ms
+     ✓ renders FRC-830-006 math and resolves every site link without repository-relative paths  1131ms
+     ✓ renders FRC-566-031 math and resolves every site link without repository-relative paths  807ms
+ ✓ src/__tests__/translation-parity.test.ts (7 tests) 1006ms
+ ✓ src/__tests__/phase1a-integrity.test.ts (9 tests) 5823ms
+     ✓ passes validateGovernance on the repository with zero errors  600ms
+     ✓ exits with code 1 from CLI on year-period, contrastive, and completed/passive Born repros, and exits 0 on negated controls  5146ms
+ ✓ src/__tests__/open-system-v42.test.ts (21 tests) 799ms
+     ✓ renders all book math with the site KaTeX delimiters without parse errors  727ms
+ ✓ src/components/pages/PapersGridClient.test.tsx (8 tests) 979ms
+     ✓ defaults to current research and exposes a shareable full-library route  528ms
+ ✓ src/components/pages/PapersIndex.test.tsx (6 tests) 843ms
+     ✓ uses tiny lazy WebPs for every covered paper in the en list  488ms
+ ✓ src/__tests__/phase1b-editorial-edge.test.tsx (6 tests) 1619ms
+     ✓ keeps blog-welcome, topics-intro, TopicPage, and historical people stubs free of active persona leaks across all locales  1355ms
+ ✓ src/__tests__/wave1-register-governance.test.ts (7 tests) 13697ms
+     ✓ rejects all Fractal Resonance Cognition physics-mechanism bypasses on charter papers (100.000, 100.100, 100.011) via CLI while unmodified charters exit 0  6951ms
+     ✓ proves CLI exit codes for (a) physics cognition fail, (b) philosophy cognition pass, (c) philosophy overreach fail, and (d) charter two-register pass  6541ms
+ ✓ src/__tests__/visual-abstract.test.ts (3 tests) 777ms
+     ✓ mounts VisualAbstractShowcase on both /[lang]/start-here and /[lang]/ home pages  724ms
+ ✓ src/components/OracleChat.test.tsx (2 tests) 797ms
+     ✓ ranks a matching primary paper above matching commentary and labels both results  759ms
+ ✓ src/__tests__/homepage-research-map.test.tsx (5 tests) 409ms
+ ✓ src/components/pages/BooksIndex.test.tsx (6 tests) 570ms
+ ✓ src/__tests__/live-dois-sync.test.ts (4 tests) 177ms
+ ✓ src/__tests__/ai-entrypoints.test.ts (7 tests) 245ms
+ ✓ src/__tests__/wave2b-mirror.test.ts (5 tests) 96ms
+ ✓ src/lib/taxonomy.test.ts (5 tests) 136ms
+ ✓ src/__tests__/frc-841-100-mirror.test.ts (6 tests) 99ms
+ ✓ src/__tests__/schema.test.ts (11 tests) 36ms
+ ✓ src/components/PaperStatusPanel.test.tsx (1 test) 115ms
+ ✓ src/__tests__/frc-700-governance.test.ts (7 tests) 114ms
+ ✓ src/__tests__/wave2a-born-mirror.test.ts (3 tests) 97ms
+ ✓ src/__tests__/content.test.ts (15 tests) 50ms
+ ✓ src/__tests__/markdown.test.ts (6 tests) 12ms
+ ✓ src/__tests__/paper-media-links.test.ts (2 tests) 30ms
+ ✓ src/__tests__/sitemap.test.ts (3 tests) 23ms
+ ✓ src/__tests__/responsive-table-css.test.ts (5 tests) 19ms
+ ✓ src/__tests__/paper-pdf-routing.test.ts (2 tests) 4ms
+ ✓ src/__tests__/metadata.test.ts (8 tests) 7ms
+
+ Test Files  28 passed (28)
+      Tests  180 passed (180)
+   Start at  18:41:25
+   Duration  28.19s (transform 2.67s, setup 3.29s, import 6.81s, tests 30.99s, environment 33.51s)
+

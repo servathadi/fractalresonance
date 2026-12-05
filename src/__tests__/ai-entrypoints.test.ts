@@ -105,7 +105,7 @@ describe('AI-facing entrypoints generation and drift checks', () => {
     expect(agentMd).toContain('superseded by `FRC-700-000 through FRC-700-007`');
   });
 
-  it('includes FRC 830.000-830.005 with accurate no-promotion language and preserves all six epistemic distinctions', () => {
+  it('includes FRC 830.000-830.006 with accurate no-promotion language and preserves all six epistemic distinctions', () => {
     const agentJson = JSON.parse(readPublic('agent.json'));
     const agentMd = readPublic('agent.md');
     const llmsTxt = readPublic('llms.txt');
@@ -117,6 +117,7 @@ describe('AI-facing entrypoints generation and drift checks', () => {
       ['FRC-830-003', 'v0.1'],
       ['FRC-830-004', 'v0.1'],
       ['FRC-830-005', 'v0.3'],
+      ['FRC-830-006', 'v0.1'],
     ]);
     expect(agentJson.canon.reciprocity_mathematics.no_promotion).toBe(true);
     const p830005 = agentJson.reciprocity_mathematics_route.find((p: { id: string }) => p.id === 'FRC-830-005');

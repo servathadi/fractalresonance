@@ -2,7 +2,7 @@
 
 This static vault contains the living **Fractal Resonance Coherence (FRC)** corpus.
 
-Updated: 2026-12-05. Generated deterministically from `content/en/papers/` and `/catalog.json` (36 active papers; 44 published English papers total). Reading order does not rank evidence or imply peer review.
+Updated: 2026-12-05. Generated deterministically from `content/en/papers/` and `/catalog.json` (39 active papers; 47 published English papers total). Reading order does not rank evidence or imply peer review.
 
 For a single self-contained model briefing with no required links, use `FRC-100-100` (v1.1) at `/FRC-100-100.md`. It summarizes the current stance but does not override primary evidence papers. This file remains the concise routing and grounding guide.
 
@@ -43,8 +43,8 @@ For a single self-contained model briefing with no required links, use `FRC-100-
 
 - **Current core (16):** `FRC-100-000`, `FRC-566-001`, `FRC-566-030`, `FRC-100-001`, `FRC-100-005`, `FRC-100-002`, `FRC-100-100`, `FRC-100-003`, `FRC-100-004`, `FRC-100-006`, `FRC-100-006-002`, `FRC-100-007`, `FRC-100-008`, `FRC-100-009`, `FRC-100-010`, `FRC-100-011`.
 - **Current threshold-framework route (8):** `FRC-700-000` through `FRC-700-007` — active FRC 700 framework preprints (independent review pending) superseding `FRC-700-777`.
-- **Current Reciprocity Mathematics series (6):** `FRC-830-000` through `FRC-830-005` — terminology charter, formal mathematics, and scoped lift obstructions; accurate no-promotion boundary applies.
-- **Frontier (6):** `FRC-100-002-001`, `FRC-787-787`, `FRC-826-829`, `FRC-840-101`, `FRC-841-004`, `FRC-841-100`.
+- **Current Reciprocity Mathematics series (7):** `FRC-830-000` through `FRC-830-006` — terminology charter, formal mathematics, and scoped lift obstructions; accurate no-promotion boundary applies.
+- **Frontier (8):** `FRC-100-002-001`, `FRC-787-787`, `FRC-826-829`, `FRC-840-101`, `FRC-841-004`, `FRC-841-100`, `FRC-566-031`, `FRC-841-101`.
 - **Revision pending (2):** `FRC-566-010`, `FRC-566-020` retain living identifiers but must not be used as current evidence.
 - **Superseded historical / origin material:** `FRC-16D-001` (v2.0 (Technical Specification), archived; superseded by FRC-700-000 through FRC-700-007); `FRC-16D-920` (v2.0 (Safety Standard), archived; superseded by FRC-700-000 through FRC-700-007); `FRC-700-777` (v1.0, archived; superseded by FRC-700-000 through FRC-700-007). Do not present as the current 700-series framework or primary physical evidence.
 - **Archive / development history:** `FRC-821-100`, `FRC-840-001`, `FRC-840-LTM-001`. Do not present as current core.
@@ -85,9 +85,11 @@ For a single self-contained model briefing with no required links, use `FRC-100-
 
 Shared release: concept DOI `10.5281/zenodo.24575403`; version DOI `10.5281/zenodo.24575404` (https://zenodo.org/records/24575404).
 
-## 8) Current Reciprocity Mathematics series (FRC 830.000–830.005)
+## 8) Current Reciprocity Mathematics series (FRC 830.000–830.006)
 
 Read `FRC-830-000` for the terminology charter, then the declared mathematical results and sharp lift obstructions in `FRC-830-001` through `FRC-830-005`. `FRC-830-005 v0.3` has completed independent symbolic/numerical Python verification (42/42 checks) and is live on Zenodo (DOI `10.5281/zenodo.24572231`) and alphaXiv (formal human peer review pending). **No-promotion rule:** exact ledger-coordinate involutions, typed morphisms, dimension thresholds, one-parameter (`ds/dy < 1`, sharp at `ds/dy = 1`), and open-set no-affine/CPTP qubit obstructions (1D-circle sharp) do not establish physical, categorical, Born-style, or Majid-style self-duality; residual empty-interior, projective-instrument, and `d >= 3` gates remain open.
+
+FRC-830-006: working preprint (v0.1, under review). Working preprint v0.1 under review in servathadi/frc-program PR #53. Independent peer review pending; no DOI assigned or release deposit claimed. Site visibility does not certify publication or empirical validity.
 
 | Paper | Version | Epistemic status | Status label | Reading page |
 |---|---|---|---|---|
@@ -97,8 +99,9 @@ Read `FRC-830-000` for the terminology charter, then the declared mathematical r
 | FRC-830-003 — Exact Phase-Family Test of FRC Duality v0.1: A Lift Obstruction on the von Mises Manifold | v0.1 | exact-mathematical-candidate | exact-lift-obstruction-internal-review; independent-proof-review-pending; physical-duality-rejected-for-this-family | [Read](/en/papers/FRC-830-003) |
 | FRC-830-004 — Dimension Threshold for FRC Reciprocity v0.1: One-Parameter and Qubit Lift Obstructions | v0.1 | exact-mathematical-candidate | general-one-parameter-nonidentity-lift-obstruction; qubit-set-theoretic-lifts-nonunique; incoherent-unital-wigner-classes-obstructed; general-cptp-open; independent-proof-review-pending | [Read](/en/papers/FRC-830-004) |
 | FRC-830-005 — FRC and Quantum Born Reciprocity v0.3: A Present-Structure Obstruction to Majid-Style Self-Duality | v0.3 | formal-obstruction | present-structure-no-promotion; open-set-cptp-excluded; symbolic-numerical-audit-completed | [Read](/en/papers/FRC-830-005) · [DOI 10.5281/zenodo.24572231](https://doi.org/10.5281/zenodo.24572231) · [alphaXiv](https://www.alphaxiv.org/abs/2611.frc-830-005-quantum-born-reciprocity-obstruction) |
+| FRC-830-006 — Machine-Checked Formal Core of Fractal Resonance Coherence (Lean 4 Comparator Architecture) | v0.1 | machine-checked-formal-core | seven-scoped-formal-results; independent-review-pending; no-physical-promotion | [Read](/en/papers/FRC-830-006) |
 
-Shared release: concept DOI `10.5281/zenodo.21385391`; v0.1 series bundle DOI `10.5281/zenodo.21385392`; standalone version DOI(s): FRC-830-005 v0.3 `10.5281/zenodo.24572231`. Paper PDFs use `/paper-pdfs/<FRC-ID>.pdf`.
+Prior series release (does not include later preprints without DOIs): concept DOI `10.5281/zenodo.21385391`; v0.1 series bundle DOI `10.5281/zenodo.21385392`; standalone version DOI(s): FRC-830-005 v0.3 `10.5281/zenodo.24572231`. Paper PDFs use `/paper-pdfs/<FRC-ID>.pdf`.
 
 ## 9) Frontier papers
 
@@ -107,6 +110,8 @@ Shared release: concept DOI `10.5281/zenodo.21385391`; v0.1 series bundle DOI `1
 - [`FRC-840-101`](/en/papers/FRC-840-101) (version not declared in website frontmatter) — Concept DOI `10.5281/zenodo.20416011`, Version DOI `10.5281/zenodo.20416012`. Phase-attention boundary and Recall Smearing Theorem for fixed-state recurrent models.
 - [`FRC-841-004`](/en/papers/FRC-841-004) (version not declared in website frontmatter) — frontier proposal; no Zenodo DOI registered. Frontier architecture proposal; does not establish a new computing paradigm, computational advantage, or validated physical implementation.
 - [`FRC-841-100`](/en/papers/FRC-841-100) v0.2 — working paper (v0.2, pending independent peer review); Concept DOI `10.5281/zenodo.24760114`, Version DOI `10.5281/zenodo.24867488`. Working paper v0.2 (live on Zenodo and alphaXiv; pending independent peer review): signed phase pacing beneath discrete governance, with established probability and splay models attributed, analytical results checked numerically rather than formal machine-checked proofs, and preregistered R6 coordinator-degradation results. Reliable leases remain preferred when available; signed pacing loses to backoff at every R6 level and assumes reliable peer broadcasts and an available ledger. Phase dynamics govern only cadence, backpressure, and telemetry, never identity, authority, or review decisions.
+- [`FRC-566-031`](/en/papers/FRC-566-031) v0.1 — working preprint (v0.1, under review); no Zenodo DOI registered in current source. Working preprint v0.1 under review in servathadi/frc-program PR #54. Independent peer review pending; no DOI assigned or release deposit claimed. Site visibility does not certify publication or empirical validity.
+- [`FRC-841-101`](/en/papers/FRC-841-101) v0.1 — working preprint (v0.1, under review); no Zenodo DOI registered in current source. Working preprint v0.1 under review in servathadi/frc-program PR #52. Independent peer review pending; no DOI assigned or release deposit claimed. Site visibility does not certify publication or empirical validity.
 
 ## 10) Superseded historical / origin material and revision-pending records
 

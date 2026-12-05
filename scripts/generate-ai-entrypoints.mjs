@@ -801,10 +801,14 @@ function buildLlmsTxt(corpus) {
     lines.push('');
   }
 
-  lines.push('## Current Reciprocity Mathematics series (FRC 830.000–830.005)');
+  lines.push('## Current Reciprocity Mathematics series (FRC 830.000–830.006)');
   lines.push('');
   lines.push('Read FRC-830-000 for the terminology charter, then the declared mathematical results and sharp lift obstructions in FRC-830-001 through FRC-830-005. FRC-830-005 v0.3 has completed independent symbolic/numerical Python verification (42/42 checks) and is live on Zenodo (DOI 10.5281/zenodo.24572231) and alphaXiv (formal human peer review pending). No-promotion boundary: exact ledger-coordinate involutions, typed morphisms, dimension thresholds, one-parameter (ds/dy < 1, sharp at ds/dy = 1), and open-set no-affine/CPTP qubit obstructions (1D-circle sharp) do not establish physical, categorical, Born-style, or Majid-style self-duality; residual empty-interior, projective-instrument, and d>=3 gates remain open.');
   lines.push('');
+  for (const p of corpus.reciprocityMathematicsRoute.filter((paper) => paper.publicationState?.startsWith('working preprint'))) {
+    lines.push(`${p.id}: ${p.publicationState}. ${p.statusNote || 'Independent review pending.'}`);
+    lines.push('');
+  }
   lines.push('| Paper | Version | Epistemic status | Status label | Reading page |');
   lines.push('|---|---|---|---|---|');
   for (const p of corpus.reciprocityMathematicsRoute) {
@@ -829,7 +833,7 @@ function buildLlmsTxt(corpus) {
         ? `; version DOI \`${recDois.versionDoi}\``
         : `; v0.1 series bundle DOI \`${recDois.versionDoi}\`${individualPart}`
       : individualPart;
-    lines.push(`Shared release: concept DOI \`${recDois.conceptDoi}\`${versionPart}. Paper PDFs use \`/paper-pdfs/<FRC-ID>.pdf\`.`);
+    lines.push(`Prior series release (does not include later preprints without DOIs): concept DOI \`${recDois.conceptDoi}\`${versionPart}. Paper PDFs use \`/paper-pdfs/<FRC-ID>.pdf\`.`);
     lines.push('');
   }
 
@@ -1012,10 +1016,14 @@ function buildAgentMd(corpus) {
     lines.push(`Shared release: concept DOI \`${thresholdDois.conceptDoi}\`${versionPart}.`);
     lines.push('');
   }
-  lines.push('## 8) Current Reciprocity Mathematics series (FRC 830.000–830.005)');
+  lines.push('## 8) Current Reciprocity Mathematics series (FRC 830.000–830.006)');
   lines.push('');
   lines.push('Read `FRC-830-000` for the terminology charter, then the declared mathematical results and sharp lift obstructions in `FRC-830-001` through `FRC-830-005`. `FRC-830-005 v0.3` has completed independent symbolic/numerical Python verification (42/42 checks) and is live on Zenodo (DOI `10.5281/zenodo.24572231`) and alphaXiv (formal human peer review pending). **No-promotion rule:** exact ledger-coordinate involutions, typed morphisms, dimension thresholds, one-parameter (`ds/dy < 1`, sharp at `ds/dy = 1`), and open-set no-affine/CPTP qubit obstructions (1D-circle sharp) do not establish physical, categorical, Born-style, or Majid-style self-duality; residual empty-interior, projective-instrument, and `d >= 3` gates remain open.');
   lines.push('');
+  for (const p of corpus.reciprocityMathematicsRoute.filter((paper) => paper.publicationState?.startsWith('working preprint'))) {
+    lines.push(`${p.id}: ${p.publicationState}. ${p.statusNote || 'Independent review pending.'}`);
+    lines.push('');
+  }
   lines.push('| Paper | Version | Epistemic status | Status label | Reading page |');
   lines.push('|---|---|---|---|---|');
   for (const p of corpus.reciprocityMathematicsRoute) {
@@ -1040,7 +1048,7 @@ function buildAgentMd(corpus) {
         ? `; version DOI \`${recDois.versionDoi}\``
         : `; v0.1 series bundle DOI \`${recDois.versionDoi}\`${individualPart}`
       : individualPart;
-    lines.push(`Shared release: concept DOI \`${recDois.conceptDoi}\`${versionPart}. Paper PDFs use \`/paper-pdfs/<FRC-ID>.pdf\`.`);
+    lines.push(`Prior series release (does not include later preprints without DOIs): concept DOI \`${recDois.conceptDoi}\`${versionPart}. Paper PDFs use \`/paper-pdfs/<FRC-ID>.pdf\`.`);
     lines.push('');
   }
   lines.push('## 9) Frontier papers');
@@ -1249,7 +1257,7 @@ function main() {
   const { corpus, written } = writeAiEntrypoints(DEFAULT_ROOT);
   console.log(`✓ Generated ${written.join(', ')}`);
   console.log(
-    `  Published English papers: ${corpus.papers.length} | Active: ${corpus.activePapers.length} | Threshold (700.000–007): ${corpus.thresholdRoute.length} | Reciprocity Math (830.000–005): ${corpus.reciprocityMathematicsRoute.length} | Revision pending: ${corpus.revisionPending.length} | Superseded origin: ${corpus.supersededOrigin.length} | Archive: ${corpus.archiveHistory.length}`,
+    `  Published English papers: ${corpus.papers.length} | Active: ${corpus.activePapers.length} | Threshold (700.000–007): ${corpus.thresholdRoute.length} | Reciprocity Math (830.000–006): ${corpus.reciprocityMathematicsRoute.length} | Revision pending: ${corpus.revisionPending.length} | Superseded origin: ${corpus.supersededOrigin.length} | Archive: ${corpus.archiveHistory.length}`,
   );
 }
 

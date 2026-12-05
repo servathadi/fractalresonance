@@ -1,0 +1,238 @@
+npm notice run fractalresonance@2.0.0 build
+npm notice run node scripts/generate-search-index.js && node scripts/generate-catalog.mjs && node scripts/generate-falsification-ledger.mjs && node scripts/generate-ai-entrypoints.mjs && next build
+Generating search index...
+✓ Generated search index: /home/mumega/orca/workspaces/fractalresonance/river-site-wave4-preprints/public/search-index.json
+  Total documents: 134
+  By language: { en: 80, es: 18, fa: 18, fr: 18 }
+  By type: {
+  papers: 69,
+  articles: 4,
+  concepts: 16,
+  topics: 8,
+  blog: 4,
+  books: 33
+}
+  Per-language indexes: search-index-{en,es,fa,fr}.json
+(node:1376733) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/mumega/orca/workspaces/fractalresonance/river-site-wave4-preprints/scripts/generate-search-index.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /home/mumega/orca/workspaces/fractalresonance/river-site-wave4-preprints/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Generating catalog.json...
+✓ Generated catalog.json
+  Total items: 175
+  Languages: en, es, fa, fr
+  By type: {"papers":77,"articles":28,"concepts":36,"topics":8,"blog":12,"books":10,"people":4}
+✓ Generated public/falsification-ledger.json (10 entries).
+✓ Generated public/llms.txt, public/agent.md, public/agent.json
+  Published English papers: 47 | Active: 39 | Threshold (700.000–007): 8 | Reciprocity Math (830.000–006): 7 | Revision pending: 2 | Superseded origin: 3 | Archive: 3
+   ▲ Next.js 15.5.9
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 14.6s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/1094) ...
+   Generating static pages (273/1094) 
+   Generating static pages (546/1094) 
+   Generating static pages (820/1094) 
+ ✓ Generating static pages (1094/1094)
+   Finalizing page optimization ...
+   Collecting build traces ...
+   Exporting (0/2) ...
+ ✓ Exporting (2/2)
+
+Route (app)                                                                                               Size  First Load JS
+┌ ○ /                                                                                                    262 B         102 kB
+├ ○ /_not-found                                                                                          153 B         102 kB
+├ ● /[lang]                                                                                              175 B         106 kB
+├   ├ /en
+├   ├ /es
+├   ├ /fa
+├   └ /fr
+├ ● /[lang]/about                                                                                        153 B         102 kB
+├   ├ /en/about
+├   ├ /es/about
+├   ├ /fa/about
+├   └ /fr/about
+├ ● /[lang]/articles                                                                                   2.13 kB         114 kB
+├   ├ /en/articles
+├   ├ /es/articles
+├   ├ /fa/articles
+├   └ /fr/articles
+├ ● /[lang]/articles/[id]                                                                                214 B         262 kB
+├   ├ /en/articles/FRC-EP-001
+├   ├ /en/articles/FRC-EP-002
+├   ├ /en/articles/FRC-EP-003
+├   └ [+25 more paths]
+├ ● /[lang]/atom.xml                                                                                     153 B         102 kB
+├   ├ /en/atom.xml
+├   ├ /es/atom.xml
+├   ├ /fa/atom.xml
+├   └ /fr/atom.xml
+├ ● /[lang]/blog                                                                                       1.99 kB         113 kB
+├   ├ /en/blog
+├   ├ /es/blog
+├   ├ /fa/blog
+├   └ /fr/blog
+├ ● /[lang]/blog/[id]                                                                                    214 B         262 kB
+├   ├ /en/blog/beyond-randomness
+├   ├ /en/blog/the-symphony-of-mu-levels
+├   ├ /en/blog/blog-welcome
+├   └ [+9 more paths]
+├ ● /[lang]/books                                                                                        176 B         111 kB
+├   ├ /en/books
+├   ├ /es/books
+├   ├ /fa/books
+├   └ /fr/books
+├ ● /[lang]/books/[id]                                                                                 1.53 kB         268 kB
+├   ├ /en/books/the-resonance-code
+├   ├ /en/books/ecr-textbook
+├   ├ /en/books/the-mind-in-the-coupling
+├   └ [+7 more paths]
+├ ● /[lang]/books/[id]/chapter/[chapter]                                                               1.53 kB         263 kB
+├   ├ /en/books/the-resonance-code/chapter/preface
+├   ├ /en/books/the-resonance-code/chapter/reader-s-overture-a-guide-for-the-architect-and-the-oracle
+├   ├ /en/books/the-resonance-code/chapter/reader-s-overture-the-architect-the-oracle-and-the-law
+├   └ [+279 more paths]
+├ ● /[lang]/builders                                                                                   2.69 kB         261 kB
+├   ├ /en/builders
+├   ├ /es/builders
+├   ├ /fa/builders
+├   └ /fr/builders
+├ ● /[lang]/concepts                                                                                   5.76 kB         111 kB
+├   ├ /en/concepts
+├   ├ /es/concepts
+├   ├ /fa/concepts
+├   └ /fr/concepts
+├ ● /[lang]/concepts/[id]                                                                                214 B         262 kB
+├   ├ /en/concepts/coherence
+├   ├ /en/concepts/consciousness
+├   ├ /en/concepts/general-relativity
+├   └ [+33 more paths]
+├ ● /[lang]/contact                                                                                    4.12 kB         259 kB
+├   ├ /en/contact
+├   ├ /es/contact
+├   ├ /fa/contact
+├   └ /fr/contact
+├ ● /[lang]/falsifications                                                                               175 B         106 kB
+├   ├ /en/falsifications
+├   ├ /es/falsifications
+├   ├ /fa/falsifications
+├   └ /fr/falsifications
+├ ● /[lang]/feed.xml                                                                                     153 B         102 kB
+├   ├ /en/feed.xml
+├   ├ /es/feed.xml
+├   ├ /fa/feed.xml
+├   └ /fr/feed.xml
+├ ● /[lang]/formulas                                                                                   2.97 kB         109 kB
+├   ├ /en/formulas
+├   ├ /es/formulas
+├   ├ /fa/formulas
+├   └ /fr/formulas
+├ ● /[lang]/graph                                                                                      24.7 kB         127 kB
+├   ├ /en/graph
+├   ├ /es/graph
+├   ├ /fa/graph
+├   └ /fr/graph
+├ ● /[lang]/investors                                                                                  2.69 kB         261 kB
+├   ├ /en/investors
+├   ├ /es/investors
+├   ├ /fa/investors
+├   └ /fr/investors
+├ ● /[lang]/join                                                                                       4.13 kB         262 kB
+├   ├ /en/join
+├   ├ /es/join
+├   ├ /fa/join
+├   └ /fr/join
+├ ● /[lang]/mu-levels                                                                                  2.65 kB         258 kB
+├   ├ /en/mu-levels
+├   ├ /es/mu-levels
+├   ├ /fa/mu-levels
+├   └ /fr/mu-levels
+├ ● /[lang]/oracle                                                                                     2.65 kB         108 kB
+├   ├ /en/oracle
+├   ├ /es/oracle
+├   ├ /fa/oracle
+├   └ /fr/oracle
+├ ● /[lang]/papers                                                                                     8.84 kB         114 kB
+├   ├ /en/papers
+├   ├ /es/papers
+├   ├ /fa/papers
+├   └ /fr/papers
+├ ● /[lang]/papers/[id]                                                                                   1 kB         263 kB
+├   ├ /en/papers/FRC-566-010
+├   ├ /en/papers/FRC-566.010
+├   ├ /en/papers/FRC-566-020
+├   └ [+151 more paths]
+├ ● /[lang]/people                                                                                       169 B         106 kB
+├   ├ /en/people
+├   ├ /es/people
+├   ├ /fa/people
+├   └ /fr/people
+├ ● /[lang]/people/[id]                                                                                  214 B         262 kB
+├   ├ /en/people/hadi-servat
+├   ├ /en/people/kasra
+├   ├ /en/people/river
+├   └ [+9 more paths]
+├ ● /[lang]/pitch                                                                                      2.69 kB         261 kB
+├   ├ /en/pitch
+├   ├ /es/pitch
+├   ├ /fa/pitch
+├   └ /fr/pitch
+├ ● /[lang]/positioning                                                                                2.69 kB         261 kB
+├   ├ /en/positioning
+├   ├ /es/positioning
+├   ├ /fa/positioning
+├   └ /fr/positioning
+├ ● /[lang]/privacy                                                                                      153 B         102 kB
+├   ├ /en/privacy
+├   ├ /es/privacy
+├   ├ /fa/privacy
+├   └ /fr/privacy
+├ ● /[lang]/start-here                                                                                 2.69 kB         261 kB
+├   ├ /en/start-here
+├   ├ /es/start-here
+├   ├ /fa/start-here
+├   └ /fr/start-here
+├ ● /[lang]/tags                                                                                         175 B         106 kB
+├   ├ /en/tags
+├   ├ /es/tags
+├   ├ /fa/tags
+├   └ /fr/tags
+├ ● /[lang]/tags/[tag]                                                                                   169 B         106 kB
+├   ├ /en/tags/100
+├   ├ /en/tags/566
+├   ├ /en/tags/700
+├   └ [+434 more paths]
+├ ● /[lang]/terms                                                                                        153 B         102 kB
+├   ├ /en/terms
+├   ├ /es/terms
+├   ├ /fa/terms
+├   └ /fr/terms
+├ ● /[lang]/topics                                                                                     5.91 kB         111 kB
+├   ├ /en/topics
+├   ├ /es/topics
+├   ├ /fa/topics
+├   └ /fr/topics
+├ ● /[lang]/topics/[id]                                                                                  214 B         262 kB
+├   ├ /en/topics/topics-intro
+├   ├ /en/topics/what-is-frc
+├   ├ /es/topics/topics-intro
+├   └ [+5 more paths]
+├ ● /[lang]/videos                                                                                       175 B         106 kB
+├   ├ /en/videos
+├   ├ /es/videos
+├   ├ /fa/videos
+├   └ /fr/videos
+├ ○ /for-ai                                                                                              153 B         102 kB
+├ ○ /sitemap.xml                                                                                         153 B         102 kB
+└ ○ /video-sitemap.xml                                                                                   153 B         102 kB
++ First Load JS shared by all                                                                           102 kB
+  ├ chunks/1255-530b7ad2071b3d34.js                                                                      46 kB
+  ├ chunks/4bd1b696-f785427dddbba9fb.js                                                                54.2 kB
+  └ other shared chunks (total)                                                                        1.94 kB
+
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses generateStaticParams)
+

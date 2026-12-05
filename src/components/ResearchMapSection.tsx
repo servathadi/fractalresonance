@@ -43,7 +43,7 @@ const COPY: Record<string, CopyBlock> = {
     conjectureLabel: 'Conjectures & empirical gates',
     conjectureDesc: 'Unestablished physical extensions and explicit falsification, platform, and no-signaling gates (including closed negative gates such as dense Gate 4 in FRC 100.002.001).',
     canonicalHeading: 'Canonical reciprocity statement',
-    reciprocityHeading: 'Reciprocity Mathematics (FRC 830.000–830.005)',
+    reciprocityHeading: 'Reciprocity Mathematics (FRC 830.000–830.006)',
     reciprocityIntro: 'Terminology charter, affine one-form classification, typed operational morphisms, and exact one-parameter/qubit lift obstructions. FRC 830.005 v0.3 (Zenodo DOI 10.5281/zenodo.24572231; live on alphaXiv) excludes every affine/CPTP qubit channel on any nonempty open coherent subset of the Bloch ball (sharp on 1D circles); empty-interior, projective-instrument, and higher-dimensional gates remain open, and no Born or Majid-style self-duality is established.',
     zenodoConcept: 'Shared Zenodo Concept DOI',
     zenodoVersion: 'v0.1 Bundle DOI',
@@ -75,7 +75,7 @@ const COPY: Record<string, CopyBlock> = {
     conjectureLabel: 'Conjeturas y puertas empíricas',
     conjectureDesc: 'Extensiones físicas no establecidas y criterios explícitos de falsación o validación en plataformas (incluida la Puerta 4 densa cerrada negativamente en FRC 100.002.001).',
     canonicalHeading: 'Declaración canónica de reciprocidad',
-    reciprocityHeading: 'Matemática de la Reciprocidad (FRC 830.000–830.005)',
+    reciprocityHeading: 'Matemática de la Reciprocidad (FRC 830.000–830.006)',
     reciprocityIntro: 'Carta terminológica, clasificación afín, morfismos operacionales y obstrucciones exactas de elevación. FRC 830.005 v0.3 (en alphaXiv) excluye todo canal CPTP/afín de qubit en abiertos coherentes (óptimo en círculos 1D); siguen abiertas las puertas de interior vacío, instrumentos proyectivos y d ≥ 3, sin autodualidad de Born ni de Majid.',
     zenodoConcept: 'DOI conceptual compartido en Zenodo',
     zenodoVersion: 'DOI del conjunto v0.1',
@@ -107,7 +107,7 @@ const COPY: Record<string, CopyBlock> = {
     conjectureLabel: 'Conjectures et portes empiriques',
     conjectureDesc: 'Extensions physiques non établies et critères explicites de réfutation ou de validation (y compris la Porte 4 dense fermée négativement dans FRC 100.002.001).',
     canonicalHeading: 'Énoncé canonique de réciprocité',
-    reciprocityHeading: 'Mathématiques de la Réciprocité (FRC 830.000–830.005)',
+    reciprocityHeading: 'Mathématiques de la Réciprocité (FRC 830.000–830.006)',
     reciprocityIntro: 'Charte terminologique, classification affine, morphismes opérationnels et obstructions exactes de relèvement. FRC 830.005 v0.3 (sur alphaXiv) exclut tout canal CPTP/affine de qubit sur tout ouvert cohérent (optimal sur des cercles 1D) ; restent ouverts les sous-ensembles d’intérieur vide, instruments projectifs et d ≥ 3, sans auto-dualité de Born ni de Majid.',
     zenodoConcept: 'DOI conceptuel partagé Zenodo',
     zenodoVersion: 'DOI du lot v0.1',
@@ -139,7 +139,7 @@ const COPY: Record<string, CopyBlock> = {
     conjectureLabel: 'حدس‌ها و دروازه‌های تجربی',
     conjectureDesc: 'تعمیم‌های فیزیکی اثبات‌نشده و معیارهای صریح ابطال و آزمون بستر (از جمله دروازه ۴ متراکم بسته‌شده به‌صورت منفی در FRC 100.002.001).',
     canonicalHeading: 'بیان کانونیک تقابل',
-    reciprocityHeading: 'ریاضیات تقابل (FRC 830.000–830.005)',
+    reciprocityHeading: 'ریاضیات تقابل (FRC 830.000–830.006)',
     reciprocityIntro: 'منشور واژگانی، رده‌بندی آفین، ریخت‌های عملیاتی و انسدادهای دقیق بالابری. نسخه FRC 830.005 v0.3 (منتشرشده در alphaXiv) هر کانال CPTP یا نگاشت آفین کیوبیتی را بر هر زیرمجموعه باز همدوس رد می‌کند (دقیق روی دایره‌های یک‌بعدی)؛ دروازه‌های زیرمجموعه‌های با درونِ تهی، ابزارهای تصویری و d ≥ 3 همچنان بازند و خوددوگانی بورن یا مجید اثبات نشده است.',
     zenodoConcept: 'DOI مفهومی مشترک Zenodo',
     zenodoVersion: 'DOI بسته نسخه v0.1',
@@ -252,7 +252,7 @@ export function ResearchMapSection({
           </div>
         )}
 
-        {/* 2. Reciprocity Mathematics (FRC 830.000–830.005) */}
+        {/* 2. Reciprocity Mathematics (FRC 830.000–830.006) */}
         {data.reciprocityMathematics.papers.length > 0 && (
           <div className="pt-2 border-t border-frc-blue">
             <div className="flex flex-wrap items-baseline justify-between gap-3 pt-6 mb-2">
@@ -285,6 +285,12 @@ export function ResearchMapSection({
             <p className="text-sm text-frc-text-dim max-w-[68ch] leading-relaxed mb-6">
               {c.reciprocityIntro}
             </p>
+            {lang === 'en' && data.reciprocityMathematics.papers.some((paper) => paper.id === 'FRC-830-006') && (
+              <p className="text-sm text-frc-text-dim max-w-[68ch] leading-relaxed mb-6">
+                FRC 830.006 is a separate v0.1 working preprint under review, with no DOI or PDF assigned here.
+                The earlier series DOI and bundle links above do not include this new formal core.
+              </p>
+            )}
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-6">
               {data.reciprocityMathematics.papers.map((paper) => (
                 <article key={paper.id} className="border-t border-frc-blue/80 pt-4 flex flex-col justify-between min-w-0">

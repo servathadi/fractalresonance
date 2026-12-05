@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T18:18:07.352Z",
+  "generated": "2026-12-05T18:41:16.830Z",
   "documents": [
     {
       "id": "FRC-100-000",
@@ -627,6 +627,39 @@
       "retrievalPriority": 100
     },
     {
+      "id": "FRC-566-031",
+      "type": "papers",
+      "lang": "en",
+      "title": "Higher-Harmonic Phase Order, Beyond-R1 Diagnostics, and an Exact Three-Phase Comparator Erratum (FRC 841.004 §4.2)",
+      "abstract": "Balanced three-phase states cancel the first harmonic while retaining the third, but harmonic magnitudes alone cannot identify temporal order or global phase orientation. We independently reproduce the supplied notebook's exact comparator, exhaustive coloring, diffusion, pulse, and standard-map forecasting examples. Adding the second harmonic to a forecast baseline with past stretching has an interval spanning zero; a future-target leakage control is explicitly invalid for forecasting. We supply a domain erratum for the cosine-based fuzzy complement in FRC 841.004 and distinguish finite numerical checks from the separately reserved formal-proof coordinate FRC 830.006.",
+      "tags": [
+        "higher-harmonics",
+        "phase-order",
+        "comparator",
+        "forecasting",
+        "negative-results",
+        "target-leakage"
+      ],
+      "taxons": [
+        "higher-harmonics",
+        "phase-order",
+        "comparator",
+        "forecasting",
+        "negative-results",
+        "target-leakage",
+        "frc-566"
+      ],
+      "content": "FRC 566.031 — Higher-Harmonic Phase Order, Beyond-$R1$ Diagnostics, and an Exact Three-Phase Comparator Erratum () > Working preprint · v0.1 · under review. Source manuscript, verification artifacts, and review: servathadi/frc-program PR #54. Independent peer review is pending; no DOI or release deposit is claimed. This site mirrors the staged source; source-branch limitations and negative results below are retained. > Companion scope: References below to the “reserved” FRC 830.006 describe the...",
+      "url": "/en/papers/FRC-566-031",
+      "date": "Sat Dec 05 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
+      "version": "v0.1",
+      "muLevel": "mu4",
+      "doi": null,
+      "conceptDoi": null,
+      "epistemicStatus": "frontier",
+      "retrievalPriority": 80
+    },
+    {
       "id": "FRC-700-000",
       "type": "papers",
       "lang": "en",
@@ -1177,6 +1210,41 @@
       "retrievalPriority": 80
     },
     {
+      "id": "FRC-830-006",
+      "type": "papers",
+      "lang": "en",
+      "title": "Machine-Checked Formal Core of Fractal Resonance Coherence (Lean 4 Comparator Architecture)",
+      "abstract": "We formalize seven bounded results in pure Lean 4.36.0 using Init and Std, with no external packages: order-based non-conjugacy of the ledger involution and canonical Born rotation; fiber non-reconstruction; a determinant obstruction; no silent register promotion in a declared certificate calculus; finite Whole–Unit reindexing consistency; exact rational common-mode escape inequalities and the three-auditor threshold; and a three-level equality indicator with histogram blindness and lag separation. Human-readable target propositions are separated from their proofs. Every exported theorem has its logical dependencies audited. These results concern explicit algebraic and logical models, not continuous physical dynamics, empirical quantum mechanics, or consciousness.",
+      "tags": [
+        "lean4",
+        "formal-verification",
+        "comparator",
+        "non-conjugacy",
+        "no-silent-promotion",
+        "finite-models",
+        "common-mode-failure"
+      ],
+      "taxons": [
+        "lean4",
+        "formal-verification",
+        "comparator",
+        "non-conjugacy",
+        "no-silent-promotion",
+        "finite-models",
+        "common-mode-failure",
+        "frc-800"
+      ],
+      "content": "FRC 830.006 v0.1 — Machine-Checked Formal Core of Fractal Resonance Coherence (Lean 4 Comparator Architecture) > Working preprint · v0.1 · under review. Source manuscript, verification artifacts, and review: servathadi/frc-program PR #53. Independent peer review is pending; no DOI or release deposit is claimed. This site mirrors the staged source; source-branch limitations and negative results below are retained. > Epistemic Scope & Provenance > > - Document: FRC 830.006, , 2026-12-05, working...",
+      "url": "/en/papers/FRC-830-006",
+      "date": "Sat Dec 05 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
+      "version": "v0.1",
+      "muLevel": "mu4",
+      "doi": null,
+      "conceptDoi": null,
+      "epistemicStatus": "frontier",
+      "retrievalPriority": 80
+    },
+    {
       "id": "FRC-840-101",
       "type": "papers",
       "lang": "en",
@@ -1278,6 +1346,39 @@
       "muLevel": "mu4",
       "doi": "10.5281/zenodo.24867488",
       "conceptDoi": "10.5281/zenodo.24760114",
+      "epistemicStatus": "frontier",
+      "retrievalPriority": 80
+    },
+    {
+      "id": "FRC-841-101",
+      "type": "papers",
+      "lang": "en",
+      "title": "Live-System Multi-Agent Coordination: Empirical Audit of Contention Holds, Timeout Stalls, and Cross-Family Review Gates",
+      "abstract": "A retrospective audit of 225 sanitized production flights over 99.13 days and 48 merged repository PRs finds 42 shared-task/artifact admission holds with no launched run recorded, but 94/99 failures classified as watchdog/stalled reaps. Duration variability, bursty arrivals, and 154/225 unknown harness labels limit transfer from periodic pacing models and automated cross-family gate enforcement. Every negative result and classification discrepancy is retained.",
+      "tags": [
+        "multi-agent-coordination",
+        "production-traces",
+        "negative-results",
+        "liveness",
+        "review-gates",
+        "provenance"
+      ],
+      "taxons": [
+        "multi-agent-coordination",
+        "production-traces",
+        "negative-results",
+        "liveness",
+        "review-gates",
+        "provenance",
+        "frc-800"
+      ],
+      "content": "FRC 841.101 — Live-System Multi-Agent Coordination: Empirical Audit of Contention Holds, Timeout Stalls, and Cross-Family Review Gates > Working preprint · v0.1 · under review. Source manuscript, verification artifacts, and review: servathadi/frc-program PR #52. Independent peer review is pending; no DOI or release deposit is claimed. This site mirrors the staged source; source-branch limitations and negative results below are retained. > Status and provenance: v0.1, working-preprint,...",
+      "url": "/en/papers/FRC-841-101",
+      "date": "Sat Dec 05 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
+      "version": "v0.1",
+      "muLevel": "mu4",
+      "doi": null,
+      "conceptDoi": null,
       "epistemicStatus": "frontier",
       "retrievalPriority": 80
     },
@@ -3954,15 +4055,15 @@
     }
   ],
   "stats": {
-    "total": 131,
+    "total": 134,
     "byLang": {
-      "en": 77,
+      "en": 80,
       "es": 18,
       "fa": 18,
       "fr": 18
     },
     "byType": {
-      "papers": 66,
+      "papers": 69,
       "articles": 4,
       "concepts": 16,
       "topics": 8,

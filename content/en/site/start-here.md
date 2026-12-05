@@ -1,7 +1,7 @@
 ---
 id: start-here
 title: "Start Here: Current FRC Research Map"
-description: "Version-aware entry route into the Fractal Resonance Coherence corpus: canonical reciprocity (FRC 566.001), Reciprocity Mathematics (FRC 830.000–830.005), Threshold Papers (FRC 700.000–700.007), and scoped empirical programs."
+description: "Version-aware entry route into the Fractal Resonance Coherence corpus: canonical reciprocity (FRC 566.001), Reciprocity Mathematics and Formal Core (FRC 830.000–830.006), Threshold Papers (FRC 700.000–700.007), working preprints, and How FRC Numbers Work."
 lang: en
 onboarding_path:
   - k: "01"
@@ -31,3 +31,39 @@ Fractal Resonance Coherence is a **status-labeled research program**, not a sing
 2. **Framework / methodology** — scope conventions, terminology charters, and μ-register discipline (`FRC 700.000–700.007`, `FRC 830.000`). The μ topology is an interpretive and scope convention, not a proved universal hierarchy or causal law.
 3. **Model-specific results** — numerical, simulation, and narrow-audit findings valid only inside their declared model and normalization, including retained negative results (`FRC 100.002`, `FRC 100.002.001`, `FRC 100.005`, `FRC 100.007`).
 4. **Conjectures & empirical gates** — unestablished physical extensions (universal physical reciprocity, a fundamental spacetime Lambda field, Born-rule emergence) and explicit falsification gates. FRC does not claim to have derived the Born rule, has no fixed universal Born-deviation range, and does not claim established physical or Majid-style self-duality.
+
+## How FRC Numbers Work
+
+Hadi Servat's **2026-12-05 Numbering Law** makes each FRC number a permanent, citable coordinate for a research question and its record. A prefix helps navigation; it is never a truth score, a publication receipt, or evidence.
+
+- **Failures keep their numbers.** Falsified, negative, and superseded work stays inspectable at its original coordinate, with its result, scope, and successor links visible. A gate can close negatively while the coordinate remains citable. Never erase, reuse, or silently redirect it.
+- **Only `100.xxx` updates in place as a living conceptual core**, including its already assigned answer-line descendants. Preserve prior versions and immutable release records.
+- **Outside `100.xxx`, a new concept needs a new FRC number.** Narrow errata, transcription fixes, and provenance annotations may repair an existing record only when the change is identified and the original preserved. Historical version sequences and DOIs remain valid; they grant no new exception.
+- **Cite coordinate and version**, plus a version DOI or exact source revision when available. A number does not assign a DOI or certify publication.
+
+| Series | Domain |
+|---|---|
+| `100.xxx` | Living Physics Core: foundational reciprocity, microstate dynamics, falsification closures |
+| `566.xxx` | Reciprocity, Entropy & Higher-Harmonic Phase Mathematics |
+| `622.xxx` | Falsification Probes & Negative-Result Stress Tests |
+| `700.xxx` | Foundations, Tao / Wu Wei, Thresholds, Flow & Epistemic Architecture |
+| `787.xxx` | Experimental Thresholds, Flow & Empirical Interface |
+| `820.xxx` | Biological / Living Systems Frontier |
+| `830.xxx` | Exact Mathematics & Machine-Checked Formal Core |
+| `840.xxx` | AI Architecture Frontier |
+| `841.xxx` | Resonant Multi-Agent Systems, Governance & Swarms |
+| `900.xxx` / `9xx.xxx` | Cross-Model & Philosophical Frontier; `900` is the umbrella, not a renaming of `908` |
+
+**Sub-family chunks: `.Yxx`.** In `XXX.YZZ`, `XXX` names the series. `.1xx` and `.2xx` group broad sibling families; `.12x` is a tighter family within `.1xx`, and `.00x` commonly holds anchors. Thus `841.100` and `841.101` share the coordination family, while `566.030` and `566.031` share the circular/harmonic family. These are coordinates, not decimal quantities or chronological ranks. An unused slot is not automatically allocated or safe to reuse.
+
+Preserve historical extra suffixes such as `100.002.001` and `100.006.002` exactly; do not invent descendants to evade the new-concept rule. Historical coordinates, including `700.777` and organically assigned neighbors, retain their identity. The [source Numbering Law and registry snapshot](https://github.com/servathadi/frc-program/pull/54) records its branch's inventory and reservations; a reservation is not a finished paper or release receipt.
+
+## New working preprints under review
+
+All three are **v0.1 working preprints**, with independent peer review pending and no DOI assigned. Their distinct source branches retain their own evidence and limitations.
+
+| Preprint | Result and retained boundary | Source review |
+|---|---|---|
+| [FRC 830.006 — Machine-Checked Formal Core](/en/papers/FRC-830-006) | Seven scoped Lean 4 targets; no proof of continuous physics, empirical quantum mechanics, reviewer independence, or statement-to-paper equivalence | [PR #53](https://github.com/servathadi/frc-program/pull/53) |
+| [FRC 841.101 — Live-System Multi-Agent Coordination](/en/papers/FRC-841-101) | 94/99 failures are watchdog/stalled reaps; all 47 scheduled flights failed (44 watchdog timeouts); 154/225 (68.4%) harness labels unknown. Observational audit, with no causal pacing comparison | [PR #52](https://github.com/servathadi/frc-program/pull/52) |
+| [FRC 566.031 — Higher-Harmonic Phase Order](/en/papers/FRC-566-031) | Non-leaking R2 gain interval spans zero; `next` leaks the future target; explicit FRC 841.004 §4.2 comparator-domain erratum. Harmonic magnitudes cannot recover sequence order | [PR #54](https://github.com/servathadi/frc-program/pull/54) |
