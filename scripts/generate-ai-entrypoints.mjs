@@ -91,7 +91,7 @@ const PAPER_ROLES = {
   'FRC-826-829': 'Status-labeled mathematical foundations and open problems.',
   'FRC-840-101': 'Phase-attention boundary and Recall Smearing Theorem for fixed-state recurrent models.',
   'FRC-841-004': 'Frontier architecture proposal; does not establish a new computing paradigm, computational advantage, or validated physical implementation.',
-  'FRC-841-100': 'Working paper v0.1.1 (pending independent peer review): applied multi-agent coordination under discrete governance, with machine-verified Groupthink Obstruction and anti-phase splay theorems, preregistered simulation gains, and explicit negative boundaries; continuous phase coupling governs only cadence, backpressure, and telemetry, never identity, authority, or review verdicts.',
+  'FRC-841-100': 'Working paper v0.2 (live on Zenodo and alphaXiv; pending independent peer review): signed phase pacing beneath discrete governance, with established probability and splay models attributed, analytical results checked numerically rather than formal machine-checked proofs, and preregistered R6 coordinator-degradation results. Reliable leases remain preferred when available; signed pacing loses to backoff at every R6 level and assumes reliable peer broadcasts and an available ledger. Phase dynamics govern only cadence, backpressure, and telemetry, never identity, authority, or review decisions.',
 };
 
 const EPISTEMIC_DISTINCTIONS = {
