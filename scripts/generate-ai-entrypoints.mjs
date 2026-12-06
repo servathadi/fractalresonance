@@ -4,6 +4,7 @@
  *   - public/llms.txt
  *   - public/agent.md
  *   - public/agent.json
+ *   - public/FRC-100-100.md (verbatim standalone canonical manuscript)
  *
  * Canonical source of truth:
  *   - content/en/papers/*.md (English website manuscript frontmatter)
@@ -11,7 +12,7 @@
  *   - public/paper-pdfs/*.pdf (downloadable PDF presence)
  *
  * Usage:
- *   node scripts/generate-ai-entrypoints.mjs          # regenerate all three files
+ *   node scripts/generate-ai-entrypoints.mjs          # regenerate all four files
  *   node scripts/generate-ai-entrypoints.mjs --check  # fail if catalog or AI entrypoints drifted
  */
 
@@ -1123,6 +1124,11 @@ export function generateEntrypoints(root = DEFAULT_ROOT) {
       'public/llms.txt': buildLlmsTxt(corpus),
       'public/agent.md': buildAgentMd(corpus),
       'public/agent.json': buildAgentJson(corpus),
+      // Keep the self-contained briefing advertised by llms.txt in the same
+      // generation/drift contract. Next static export copies public/ into out/.
+      'public/FRC-100-100.md': fs.readFileSync(
+        path.join(root, 'content', 'en', 'papers', 'FRC-100-100.md'), 'utf-8',
+      ),
     },
   };
 }
@@ -1207,7 +1213,7 @@ function findFirstDiffLine(expected, actual) {
 }
 
 /**
- * Verify that public/catalog.json and all three AI entrypoints are synchronized
+ * Verify that public/catalog.json and all four AI entrypoints are synchronized
  * with the canonical source of truth.
  */
 export function checkAiEntrypoints(root = DEFAULT_ROOT) {
@@ -1259,7 +1265,7 @@ function main() {
       return;
     }
     console.log(
-      `✓ AI entrypoints verified (public/llms.txt, public/agent.md, public/agent.json match catalog.json & ${corpus.papers.length} published English papers; ${corpus.activePapers.length} active).`,
+      `✓ AI entrypoints verified (public/llms.txt, public/agent.md, public/agent.json, public/FRC-100-100.md match catalog.json & ${corpus.papers.length} published English papers; ${corpus.activePapers.length} active).`,
     );
     return;
   }

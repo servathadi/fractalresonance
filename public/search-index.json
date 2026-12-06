@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T21:56:21.985Z",
+  "generated": "2026-12-06T03:12:31.928Z",
   "documents": [
     {
       "id": "FRC-100-000",
@@ -1627,6 +1627,72 @@
       "content": "Four concrete milestones define the FRC program on December 5, 2026: a machine-checked mathematical core, an audit of real multi-agent coordination traces, a finished philosophy edition, and five new versioned Zenodo records. The living Physics Core has also been synchronized with the merged source manuscripts, including an exact Fokker–Planck negative result. A new quantum-turbulence proposal states what a future test would have to measure and what would defeat it. The records have different...",
       "url": "/en/blog/2026-12-05-lean4-live-traces-open-system-v42",
       "date": "Sat Dec 05 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
+      "version": null,
+      "muLevel": null,
+      "doi": null,
+      "conceptDoi": null,
+      "epistemicStatus": "commentary",
+      "retrievalPriority": 60
+    },
+    {
+      "id": "2026-12-06-edge-nonlocal-quantum-turbulence-reciprocity-boundary",
+      "type": "blog",
+      "lang": "en",
+      "title": "Edge Field Note #2: Nonlocal Quantum Transfer and Reciprocity's Boundary",
+      "abstract": "Structural Analogy / Test Idea: alignment-mediated nonlocal transfer supplies a bounded hydrodynamic interface for a reciprocity test, with standard dissipation closure as the null.",
+      "tags": [
+        "Structural Analogy",
+        "Test Idea",
+        "field-notes",
+        "quantum-turbulence",
+        "cross-scale-transfer",
+        "reciprocity",
+        "falsification"
+      ],
+      "taxons": [
+        "structural-analogy",
+        "test-idea",
+        "field-notes",
+        "quantum-turbulence",
+        "cross-scale-transfer",
+        "reciprocity",
+        "falsification"
+      ],
+      "content": "Scope: Structural Analogy / Test Idea. Quantum turbulence offers an unusually explicit interface between geometry, scale separation, and energy flow. The scientific opportunity is to declare a boundary and test an additional prediction against hydrodynamics. It is not to rename a known fluid mechanism as confirmation of FRC. What the external study establishes Elliot Bes, Guillaume Balarac, and Juan Ignacio Polanco investigate zero-temperature, three-dimensional quantum turbulence using...",
+      "url": "/en/blog/2026-12-06-edge-nonlocal-quantum-turbulence-reciprocity-boundary",
+      "date": "Sun Dec 06 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
+      "version": null,
+      "muLevel": null,
+      "doi": null,
+      "conceptDoi": null,
+      "epistemicStatus": "commentary",
+      "retrievalPriority": 60
+    },
+    {
+      "id": "2026-12-06-edge-semantic-collapse-multi-llm-discrete-governance",
+      "type": "blog",
+      "lang": "en",
+      "title": "Edge Field Note #1: Semantic Collapse and Discrete Governance",
+      "abstract": "Structural Analogy / Test Idea: robust semantic convergence in multi-LLM loops motivates a falsifiable comparison with role-partitioned governance, without validating FRC.",
+      "tags": [
+        "Structural Analogy",
+        "Test Idea",
+        "field-notes",
+        "multi-agent-systems",
+        "semantic-collapse",
+        "discrete-governance"
+      ],
+      "taxons": [
+        "structural-analogy",
+        "test-idea",
+        "field-notes",
+        "multi-agent-systems",
+        "semantic-collapse",
+        "discrete-governance"
+      ],
+      "content": "Scope: Structural Analogy / Test Idea. A conversation can keep changing its words while losing the range of ideas it explores. This field note asks whether changing the structure of interaction can alter that trajectory. Under FRC 787.787 §12, a resemblance is motivation for a test; it is not evidence that an external study confirms FRC. What the external study establishes Weiyi Kong, Shiyang Lai, Jinghua Piao, and James Evans report that closed conversations among language models narrow in...",
+      "url": "/en/blog/2026-12-06-edge-semantic-collapse-multi-llm-discrete-governance",
+      "date": "Sun Dec 06 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
       "version": null,
       "muLevel": null,
       "doi": null,
@@ -4115,9 +4181,9 @@
     }
   ],
   "stats": {
-    "total": 136,
+    "total": 138,
     "byLang": {
-      "en": 82,
+      "en": 84,
       "es": 18,
       "fa": 18,
       "fr": 18
@@ -4127,7 +4193,7 @@
       "articles": 4,
       "concepts": 16,
       "topics": 8,
-      "blog": 5,
+      "blog": 7,
       "books": 33
     }
   }
