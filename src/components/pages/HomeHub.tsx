@@ -1,3 +1,4 @@
+import { HomeProgramHighlights } from "@/components/HomeProgramHighlights";
 import Link from 'next/link';
 import { ResearchMapSection } from '@/components/ResearchMapSection';
 import { VisualAbstractShowcase } from '@/components/VisualAbstractShowcase';
@@ -58,7 +59,7 @@ const DICT: Record<string, HomeCopy> = {
     formulaNote: 'Canonical bookkeeping relation (FRC 566.001). Universal physical reciprocity remains an open conjecture.',
     startHereCta: 'Start here',
     pillarPapersTitle: 'Active papers',
-    pillarPapersIds: '566.001 · 830.000–005 · 700.000–007 · 787.787 · 826.829',
+    pillarPapersIds: '566.001 · 830.000–006 · 700.000–007 · 787.787 · 826.829',
     pillarPapersDesc: 'Canonical reciprocity, exact ledger mathematics, threshold framework, and scoped empirical protocols.',
     pillarPapersLink: 'Browse papers',
     pillarBooksTitle: '2026 books',
@@ -75,9 +76,9 @@ const DICT: Record<string, HomeCopy> = {
     observable: 'Chaos structure functional',
     criterion: 'Localization crossover target',
     currentWork: 'Current program',
-    work1: 'FRC 830.000–830.005: FRC 830.005 v0.3 (Zenodo DOI 10.5281/zenodo.24572231; live on alphaXiv, 42/42 verification checks) excludes all open-set affine/CPTP qubit lifts (sharp on 1D circles); empty-interior, projective-instrument, and d ≥ 3 gates remain open alongside human peer review.',
-    work2: 'FRC 700.000–700.007: independent review and inter-rater audit of the active threshold-framework protocol (superseding FRC 700.777).',
-    work3: 'FRC 100.002 / 100.002.001 & 787.787: dense classical Gate 4 closed negatively; quantum, cross-mechanism, and held-out platform gates remain open.',
+    work1: 'FRC 830.006: expand the Lean Comparator proofs toward FRC 566.001 ledger identities and FRC 841.100 phase bounds; add Lean CI and prepare a versioned release. Human mathematical peer review remains open.',
+    work2: 'FRC 841.100 v0.2 / 841.101: retain the R6 backoff losses and live-fleet N1–N3 negatives; next comes a prospectively preregistered liveness intervention and runtime/model-ID attestation.',
+    work3: 'FRC 566.031 / 787.101: preserve the R2 null gain, leakage control, and comparator erratum; the quantum-turbulence Test Idea needs independent calibration, timestamped preregistration, and external G0–G6 testing.',
     evidence: 'Claim boundaries',
     established: 'Exact & retained negatives',
     establishedText: 'Proved ledger identities, typed morphisms, scoped lift obstructions, and explicitly retained negative results (including dense Gate 4).',
@@ -98,7 +99,7 @@ const DICT: Record<string, HomeCopy> = {
     formulaNote: 'Relación canónica de registro (FRC 566.001). La reciprocidad física universal sigue siendo una conjetura abierta.',
     startHereCta: 'Empezar aquí',
     pillarPapersTitle: 'Artículos activos',
-    pillarPapersIds: '566.001 · 830.000–005 · 700.000–007 · 787.787 · 826.829',
+    pillarPapersIds: '566.001 · 830.000–006 · 700.000–007 · 787.787 · 826.829',
     pillarPapersDesc: 'Reciprocidad canónica, matemática exacta de registros, serie marco de umbrales y protocolos empíricos acotados.',
     pillarPapersLink: 'Ver artículos',
     pillarBooksTitle: 'Libros 2026',
@@ -138,7 +139,7 @@ const DICT: Record<string, HomeCopy> = {
     formulaNote: 'Relation comptable canonique (FRC 566.001). La réciprocité physique universelle reste une conjecture ouverte.',
     startHereCta: 'Commencer ici',
     pillarPapersTitle: 'Articles actifs',
-    pillarPapersIds: '566.001 · 830.000–005 · 700.000–007 · 787.787 · 826.829',
+    pillarPapersIds: '566.001 · 830.000–006 · 700.000–007 · 787.787 · 826.829',
     pillarPapersDesc: 'Réciprocité canonique, mathématiques exactes du registre, série-cadre des seuils et protocoles empiriques cadrés.',
     pillarPapersLink: 'Parcourir les articles',
     pillarBooksTitle: 'Livres 2026',
@@ -178,7 +179,7 @@ const DICT: Record<string, HomeCopy> = {
     formulaNote: 'رابطه حسابداری کانونیک (FRC 566.001). جهان‌شمولی فیزیکی تقابل همچنان یک حدس باز است.',
     startHereCta: 'شروع از اینجا',
     pillarPapersTitle: 'مقاله‌های فعال',
-    pillarPapersIds: '566.001 · 830.000–005 · 700.000–007 · 787.787 · 826.829',
+    pillarPapersIds: '566.001 · 830.000–006 · 700.000–007 · 787.787 · 826.829',
     pillarPapersDesc: 'تقابل کانونیک، ریاضیات دقیق دفتر، مجموعه چارچوب آستانه و پروتکل‌های تجربی محدود.',
     pillarPapersLink: 'مرور مقاله‌ها',
     pillarBooksTitle: 'کتاب‌های ۲۰۲۶',
@@ -265,6 +266,13 @@ export async function HomeHub({ lang, view }: { lang: string; view: PerspectiveV
             </p>
           </div>
 
+          <aside aria-label="Latest update" lang="en" className="border-y border-frc-blue py-4 mb-7 flex flex-wrap items-baseline gap-x-6 gap-y-2 text-sm">
+            <span className="text-frc-steel">Latest update · December 2026</span>
+            <Link href="/en/blog/2026-12-05-lean4-live-traces-open-system-v42" className="text-frc-gold hover:underline">December 2026 Program Update →</Link>
+            <Link href={`/${lang}/changelog`} className="text-frc-text hover:text-frc-gold">Changelog</Link>
+            <Link href={`/${lang}/roadmap`} className="text-frc-text hover:text-frc-gold">Roadmap</Link>
+          </aside>
+
           {/* Falsifiable mathematical anchor + primary CTA */}
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 border-y border-frc-blue py-5 mb-9">
             <Link href={resolveTarget('FRC-566-001')} className="group min-w-0">
@@ -287,65 +295,7 @@ export async function HomeHub({ lang, view }: { lang: string; view: PerspectiveV
             </div>
           </div>
 
-          {/* 3-pillar entry — clean hairline columns, zero card-cages */}
-          <div className="grid md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-frc-blue/70">
-            <div className="pb-6 md:pb-0 md:pe-7 flex flex-col justify-between">
-              <div>
-                <h2 className="text-base font-medium text-frc-text mb-1.5">
-                  <Link href={`${basePath}/papers`} className="hover:text-frc-gold transition-colors">
-                    {c.pillarPapersTitle}
-                  </Link>
-                </h2>
-                <p className="text-[0.8125rem] text-frc-gold mb-2 tabular-nums">
-                  <span className="font-mono inline-block" dir="ltr">{c.pillarPapersIds}</span>
-                </p>
-                <p className="text-sm text-frc-text-dim leading-relaxed">
-                  {c.pillarPapersDesc}
-                </p>
-              </div>
-              <Link href={`${basePath}/papers`} className="inline-block mt-4 text-sm text-frc-gold hover:underline">
-                {c.pillarPapersLink} →
-              </Link>
-            </div>
-
-            <div className="py-6 md:py-0 md:px-7 flex flex-col justify-between">
-              <div>
-                <h2 className="text-base font-medium text-frc-text mb-1.5">
-                  <Link href={`${basePath}/books`} className="hover:text-frc-gold transition-colors">
-                    {c.pillarBooksTitle}
-                  </Link>
-                </h2>
-                <p className="font-mono text-[0.8125rem] text-frc-steel mb-2">
-                  The Open System · The Mind in the Coupling
-                </p>
-                <p className="text-sm text-frc-text-dim leading-relaxed">
-                  {c.pillarBooksDesc}
-                </p>
-              </div>
-              <Link href={`${basePath}/books`} className="inline-block mt-4 text-sm text-frc-gold hover:underline">
-                {c.pillarBooksLink} →
-              </Link>
-            </div>
-
-            <div className="pt-6 md:pt-0 md:ps-7 flex flex-col justify-between">
-              <div>
-                <h2 className="text-base font-medium text-frc-text mb-1.5">
-                  <Link href={`${basePath}/falsifications`} className="hover:text-frc-gold transition-colors">
-                    {c.pillarLedgerTitle}
-                  </Link>
-                </h2>
-                <p className="font-mono text-[0.8125rem] text-frc-steel mb-2 tabular-nums">
-                  {ledger.summary.totalEntries} entries · v{ledger.version}
-                </p>
-                <p className="text-sm text-frc-text-dim leading-relaxed">
-                  {c.pillarLedgerDesc}
-                </p>
-              </div>
-              <Link href={`${basePath}/falsifications`} className="inline-block mt-4 text-sm text-frc-gold hover:underline">
-                {c.pillarLedgerLink} →
-              </Link>
-            </div>
-          </div>
+          <HomeProgramHighlights lang={lang} ledgerCount={ledger.summary.totalEntries} />
         </div>
       </section>
 

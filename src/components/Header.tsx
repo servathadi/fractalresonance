@@ -53,14 +53,16 @@ export function Header() {
       { path: '/papers', label: dict.nav.papers },
       { path: '/books', label: dict.nav.books },
       { path: '/falsifications', label: dict.nav.falsifications },
-      { path: '/articles', label: dict.nav.articles },
-      { path: '/blog', label: dict.nav.blog },
+      { path: '/changelog', label: dict.nav.changelog },
+      { path: '/roadmap', label: dict.nav.roadmap },
     ],
-    [dict.nav.articles, dict.nav.blog, dict.nav.books, dict.nav.falsifications, dict.nav.papers, dict.nav.startHere],
+    [dict.nav.changelog, dict.nav.roadmap, dict.nav.books, dict.nav.falsifications, dict.nav.papers, dict.nav.startHere],
   );
 
   const moreLinks: NavLinkItem[] = useMemo(
     () => [
+      { path: '/blog', label: dict.nav.blog },
+      { path: '/articles', label: dict.nav.articles },
       { path: '/formulas', label: dict.nav.formulas },
       { path: '/concepts', label: dict.nav.concepts },
       { path: '/mu-levels', label: dict.nav.muLevels },
@@ -72,7 +74,7 @@ export function Header() {
       { path: '/join', label: dict.nav.join },
       { href: 'https://notebooklm.google.com/notebook/c2da28c7-5c58-4904-9807-807584bd7f13', label: dict.nav.askAi },
     ],
-    [dict.nav.about, dict.nav.askAi, dict.nav.concepts, dict.nav.formulas, dict.nav.graph, dict.nav.join, dict.nav.muLevels, dict.nav.positioning, dict.nav.tags, dict.nav.topics],
+    [dict.nav.blog, dict.nav.articles, dict.nav.about, dict.nav.askAi, dict.nav.concepts, dict.nav.formulas, dict.nav.graph, dict.nav.join, dict.nav.muLevels, dict.nav.positioning, dict.nav.tags, dict.nav.topics],
   );
 
   const mobileGroups: Array<{ id: string; label: string; openByDefault: boolean; links: NavLinkItem[] }> = useMemo(
@@ -86,6 +88,8 @@ export function Header() {
           { path: '/papers', label: dict.nav.papers },
           { path: '/books', label: dict.nav.books },
           { path: '/falsifications', label: dict.nav.falsifications },
+          { path: '/changelog', label: dict.nav.changelog },
+          { path: '/roadmap', label: dict.nav.roadmap },
         ],
       },
       {
@@ -123,9 +127,11 @@ export function Header() {
     return p.endsWith('/') && p.length > 1 ? p.slice(0, -1) : p;
   }, [pathname]);
 
+  const navHref = (path: string) => ['/changelog', '/roadmap'].includes(path) ? `/${lang}${path}` : `${basePath}${path}`;
+
   const isActivePath = (path: string | null) => {
     if (!path) return false;
-    const target = `${basePath}${path}`.replace(/\/$/, '');
+    const target = navHref(path).replace(/\/$/, '');
     return normalizedPathname === target || normalizedPathname.startsWith(`${target}/`);
   };
 
@@ -261,12 +267,12 @@ export function Header() {
         </Link>
 
         {/* Single-line desktop navigation */}
-        <nav className="hidden lg:flex items-center gap-1" aria-label="Main navigation">
+        <nav className="hidden xl:flex flex-nowrap items-center gap-1" aria-label="Main navigation">
           {primaryDesktopLinks.map((item) => (
             <Link
               key={item.path}
-              href={`${basePath}${item.path}`}
-              className={`text-sm px-3 py-2 transition-colors whitespace-nowrap ${
+              href={navHref(item.path)}
+              className={`text-sm px-2 py-2 transition-colors whitespace-nowrap ${
                 isActivePath(item.path)
                   ? 'text-frc-gold font-medium'
                   : 'text-frc-text-dim hover:text-frc-text'
@@ -310,7 +316,7 @@ export function Header() {
                     'path' in link ? (
                       <Link
                         key={`more:${link.path}`}
-                        href={`${basePath}${link.path}`}
+                        href={navHref(link.path)}
                         onClick={() => setMoreOpen(false)}
                         className={`block px-4 py-2 text-sm transition-colors ${
                           isActivePath(link.path)
@@ -353,7 +359,7 @@ export function Header() {
           <button
             type="button"
             onClick={() => setIsMobileMenuOpen(true)}
-            className="lg:hidden text-frc-text-dim hover:text-frc-gold transition-colors w-10 h-10 inline-flex items-center justify-center -me-2"
+            className="xl:hidden text-frc-text-dim hover:text-frc-gold transition-colors w-10 h-10 inline-flex items-center justify-center -me-2"
             aria-label="Open menu"
             aria-expanded={isMobileMenuOpen}
             aria-controls="frc-mobile-menu"
@@ -369,7 +375,7 @@ export function Header() {
       {/* Mobile drawer rendered outside backdrop-filter header so position:fixed fills viewport */}
       {isMobileMenuRendered ? (
         <div
-          className={`fixed inset-0 z-[90] lg:hidden ${isRTL ? 'font-farsi' : ''}`}
+          className={`fixed inset-0 z-[90] xl:hidden ${isRTL ? 'font-farsi' : ''}`}
           dir={isRTL ? 'rtl' : 'ltr'}
         >
           <div
@@ -445,7 +451,7 @@ export function Header() {
                         'path' in link ? (
                           <Link
                             key={`${group.id}:${link.path}`}
-                            href={`${basePath}${link.path}`}
+                            href={navHref(link.path)}
                             onClick={() => setIsMobileMenuOpen(false)}
                             className={`block py-2 text-sm transition-colors ${
                               isActivePath(link.path) ? 'text-frc-gold font-medium' : 'text-frc-text-dim hover:text-frc-text'

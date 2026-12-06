@@ -359,6 +359,8 @@ Archived / superseded 2025 books (excluded from active canon, noindex):
 - Catalog: https://fractalresonance.com/catalog.json
 - Falsification ledger (JSON): https://fractalresonance.com/falsification-ledger.json
 - Falsification ledger (Web): https://fractalresonance.com/en/falsifications
+- Program changelog (Web / JSON): https://fractalresonance.com/en/changelog · https://fractalresonance.com/changelog.json
+- Research roadmap (Web / JSON): https://fractalresonance.com/en/roadmap · https://fractalresonance.com/roadmap.json
 - Search index: https://fractalresonance.com/search-index.json
 - Sitemap: https://fractalresonance.com/sitemap.xml
 - Video sitemap: https://fractalresonance.com/video-sitemap.xml

@@ -55,7 +55,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   });
 
   // Static pages with language alternates
-  const staticPages = ['about', 'articles', 'papers', 'books', 'blog', 'topics', 'people', 'formulas', 'positioning', 'mu-levels', 'graph', 'contact', 'join', 'privacy', 'terms', 'investors', 'pitch', 'builders', 'start-here', 'oracle', 'concepts', 'tags', 'falsifications'];
+  const staticPages = ['about', 'articles', 'papers', 'books', 'blog', 'topics', 'people', 'formulas', 'positioning', 'mu-levels', 'graph', 'contact', 'join', 'privacy', 'terms', 'investors', 'pitch', 'builders', 'start-here', 'oracle', 'concepts', 'tags', 'falsifications', 'changelog', 'roadmap'];
 
   for (const page of staticPages) {
     const alternates = getStaticPageAlternates(page);
@@ -68,6 +68,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
         alternates: { languages: alternates },
       });
     }
+  }
+
+  // Public structured program records are addressable alongside their web views.
+  for (const file of ['changelog.json', 'roadmap.json']) {
+    entries.push({ url: `${SITE_URL}/${file}`, lastModified: siteLastModified, changeFrequency: 'weekly', priority: 0.6 });
   }
 
   // Paper pages with language alternates

@@ -144,6 +144,8 @@ Prior series release (does not include later preprints without DOIs): concept DO
 - `/catalog.json`
 - `/falsification-ledger.json`
 - `/en/falsifications`
+- `/en/changelog` and `/changelog.json`
+- `/en/roadmap` and `/roadmap.json`
 - `/search-index.json`
 - `/sitemap.xml`
 - `/video-sitemap.xml`

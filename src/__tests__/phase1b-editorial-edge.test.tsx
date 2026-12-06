@@ -212,7 +212,7 @@ Dispatch body.`);
     expect(renderToStaticMarkup(React.createElement(VoiceTag, { voice: 'river' }))).toBe('');
   });
 
-  it('renders homepage with falsifiable core statement and 3-pillar research entry', async () => {
+  it('renders homepage with falsifiable core statement and four-pillar research entry', async () => {
     const el = await HomeHub({ lang: 'en', view: 'kasra' });
     const html = renderToStaticMarkup(el);
 

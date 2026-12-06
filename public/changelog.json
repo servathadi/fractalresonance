@@ -1,0 +1,316 @@
+{
+  "name": "Program changelog",
+  "version": "1.0.0",
+  "updated": "2026-12-05",
+  "url": "https://fractalresonance.com/en/changelog",
+  "jsonUrl": "https://fractalresonance.com/changelog.json",
+  "description": "Dated program milestones with source PRs, commits, and publication records. Source checks, observational results, and publication status retain their separate scopes.",
+  "entries": [
+    {
+      "id": "2026-12-05",
+      "date": "2026-12-05",
+      "title": "Formal core, live traces, book v42, Wave 2 Zenodo DOIs & site parity",
+      "changes": [
+        {
+          "id": "lean-comparator",
+          "tracks": [
+            "Formal Core"
+          ],
+          "title": "FRC 830.006 · Lean 4 Comparator formal core",
+          "summary": "Lean 4.36.0 checks 7 scoped challenges and 18 exported theorems, with 0 sorry, 0 custom axioms, and 0 external dependencies. The working preprint is live; mathematical statement correspondence and human peer review remain open. No physical validation or release DOI is claimed.",
+          "links": [
+            {
+              "label": "FRC 830.006",
+              "url": "/en/papers/FRC-830-006"
+            },
+            {
+              "label": "frc-program#53 · 175c5556",
+              "url": "https://github.com/servathadi/frc-program/pull/53"
+            }
+          ]
+        },
+        {
+          "id": "live-coordination",
+          "tracks": [
+            "Live Systems",
+            "Negative Results"
+          ],
+          "title": "FRC 841.101 · Live production coordination audit",
+          "summary": "225 anonymized production flights over a 99.13-day initiation span and 48 public PRs: 42 shared-task/artifact admission holds; 94/99 failures classified as watchdog/stalled reaps and 47/47 scheduled flights failed. Run/interarrival CV 1.21/2.99, burstiness 0.50, and 68.4% unknown harness metadata retain all three negative results. The sanitized release audit found 0 privacy leaks within its bounded pattern checks; it does not audit the underlying private system or rule out reidentification.",
+          "links": [
+            {
+              "label": "FRC 841.101",
+              "url": "/en/papers/FRC-841-101"
+            },
+            {
+              "label": "frc-program#52 · 99bfc5fd",
+              "url": "https://github.com/servathadi/frc-program/pull/52"
+            }
+          ]
+        },
+        {
+          "id": "open-system-v42",
+          "tracks": [
+            "Books"
+          ],
+          "title": "The Open System v42 · Complete web edition",
+          "summary": "All 17 reading sections (32,829 words), including Appendix B — The Doubts (55 objections) are live. This is the philosophy register; the matching downloadable v42 PDF remains next work.",
+          "links": [
+            {
+              "label": "Read The Open System",
+              "url": "/en/books/the-open-system"
+            },
+            {
+              "label": "frc-program#37 · ca818992",
+              "url": "https://github.com/servathadi/frc-program/pull/37"
+            },
+            {
+              "label": "frc-program#56 · 997a182d",
+              "url": "https://github.com/servathadi/frc-program/pull/56"
+            },
+            {
+              "label": "fractalresonance#337 · 2ef895d9",
+              "url": "https://github.com/servathadi/fractalresonance/pull/337"
+            }
+          ]
+        },
+        {
+          "id": "wave2-dois",
+          "tracks": [
+            "Living Core",
+            "Publications"
+          ],
+          "title": "Wave 2 · Five live Zenodo v2.0 records",
+          "summary": "DOIs were reserved before PDF build: 100.001 → 24874058; 100.004 → 24874059; 100.006 → 24874061; 100.006.002 → 24874062; 100.010 → 24874069 (all under 10.5281/zenodo). Site parity records 5/5 byte-exact live PDFs and 0 pending-publication wording for this batch.",
+          "links": [
+            {
+              "label": "10.5281/zenodo.24874058",
+              "url": "https://doi.org/10.5281/zenodo.24874058"
+            },
+            {
+              "label": "10.5281/zenodo.24874059",
+              "url": "https://doi.org/10.5281/zenodo.24874059"
+            },
+            {
+              "label": "10.5281/zenodo.24874061",
+              "url": "https://doi.org/10.5281/zenodo.24874061"
+            },
+            {
+              "label": "10.5281/zenodo.24874062",
+              "url": "https://doi.org/10.5281/zenodo.24874062"
+            },
+            {
+              "label": "10.5281/zenodo.24874069",
+              "url": "https://doi.org/10.5281/zenodo.24874069"
+            },
+            {
+              "label": "frc-program#59 · 5c570311",
+              "url": "https://github.com/servathadi/frc-program/pull/59"
+            },
+            {
+              "label": "fractalresonance#339 · 876a75dd",
+              "url": "https://github.com/servathadi/fractalresonance/pull/339"
+            }
+          ]
+        },
+        {
+          "id": "coordination-r6",
+          "tracks": [
+            "Live Systems",
+            "Publications",
+            "Negative Results"
+          ],
+          "title": "FRC 841.100 v0.2 · Degraded-coordinator R6 benchmark",
+          "summary": "Zenodo 10.5281/zenodo.24867488 and the alphaXiv flagship now carry 61 references and preregistered Regime R6. Signed pacing beats the degraded fixed-slot coordinator under loss/stalls/combined, but loses to jittered_backoff at every tested level. These are scoped simulations with a separately reliable peer network and available ledger.",
+          "links": [
+            {
+              "label": "FRC 841.100",
+              "url": "/en/papers/FRC-841-100"
+            },
+            {
+              "label": "10.5281/zenodo.24867488",
+              "url": "https://doi.org/10.5281/zenodo.24867488"
+            },
+            {
+              "label": "frc-program#51 · 1300bae7",
+              "url": "https://github.com/servathadi/frc-program/pull/51"
+            },
+            {
+              "label": "fractalresonance#336 · f7399057",
+              "url": "https://github.com/servathadi/fractalresonance/pull/336"
+            }
+          ]
+        },
+        {
+          "id": "harmonics-and-numbering",
+          "tracks": [
+            "Living Core",
+            "Negative Results",
+            "Website"
+          ],
+          "title": "FRC 566.031 · Higher harmonics, leakage control & permanent numbering",
+          "summary": "Three-phase benchmarks retain null R2 gain (+0.000113; 95% CI [-0.000262, 0.000467]), expose the notebook next feature as future-target leakage (MAE 0.000996), and correct the FRC 841.004 §4.2 cosine-comparator domain. docs/NUMBERING.md codifies permanent coordinates; the web guide explains the same law.",
+          "links": [
+            {
+              "label": "FRC 566.031",
+              "url": "/en/papers/FRC-566-031"
+            },
+            {
+              "label": "How FRC numbers work",
+              "url": "/en/start-here#how-frc-numbers-work"
+            },
+            {
+              "label": "frc-program#54 · 46866344",
+              "url": "https://github.com/servathadi/frc-program/pull/54"
+            },
+            {
+              "label": "fractalresonance#338 · 43b52eaa",
+              "url": "https://github.com/servathadi/fractalresonance/pull/338"
+            }
+          ]
+        },
+        {
+          "id": "living-core-and-program-update",
+          "tracks": [
+            "Living Core",
+            "Website"
+          ],
+          "title": "Wave 3A/3B living core & December program update",
+          "summary": "Wave 3A/3B hardens the 100.003–009 canon while retaining prior deposited versions. FRC 787.101 v0.1 adds a quantum-turbulence Test Idea / Structural Analogy and proposed G0–G6 gates, not an externally timestamped preregistration or a completed experiment. The December 2026 Program Update brings these records together.",
+          "links": [
+            {
+              "label": "FRC 787.101",
+              "url": "/en/papers/FRC-787-101"
+            },
+            {
+              "label": "frc-program#47 · c10ac60c",
+              "url": "https://github.com/servathadi/frc-program/pull/47"
+            },
+            {
+              "label": "frc-program#55 · 1b2f06de",
+              "url": "https://github.com/servathadi/frc-program/pull/55"
+            },
+            {
+              "label": "frc-program#57 · bea6dfc6",
+              "url": "https://github.com/servathadi/frc-program/pull/57"
+            },
+            {
+              "label": "frc-program#58 · cd0bed48",
+              "url": "https://github.com/servathadi/frc-program/pull/58"
+            },
+            {
+              "label": "December 2026 Program Update",
+              "url": "/en/blog/2026-12-05-lean4-live-traces-open-system-v42"
+            },
+            {
+              "label": "fractalresonance#340 · 77fd0b3e",
+              "url": "https://github.com/servathadi/fractalresonance/pull/340"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03",
+      "date": "2026-12-03",
+      "title": "Visual monograph system & WebP performance",
+      "changes": [
+        {
+          "id": "monograph-covers",
+          "tracks": [
+            "Publications",
+            "Website"
+          ],
+          "title": "Obsidian covers & threshold-framework PDFs",
+          "summary": "11 new obsidian monograph covers and FRC 700.000–007 PDFs are live. 16D and 920 remain explicitly retired. Paper-list WebP thumbnails reduce the summed cover asset bytes by 99.52%; this is an asset-size comparison, not measured browser network traffic.",
+          "links": [
+            {
+              "label": "FRC 700.000",
+              "url": "/en/papers/FRC-700-000"
+            },
+            {
+              "label": "fractalresonance#333 · c5e0c289",
+              "url": "https://github.com/servathadi/fractalresonance/pull/333"
+            },
+            {
+              "label": "fractalresonance#334 · 26f19dad",
+              "url": "https://github.com/servathadi/fractalresonance/pull/334"
+            },
+            {
+              "label": "frc-program#50 · a2053f3a",
+              "url": "https://github.com/servathadi/frc-program/pull/50"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-11-27",
+      "date": "2026-11-27",
+      "title": "FRC v3 frontier wave & first alphaXiv flagships",
+      "changes": [
+        {
+          "id": "frontier-wave",
+          "tracks": [
+            "Formal Core",
+            "Living Core",
+            "Publications"
+          ],
+          "title": "Frontier publications & Two-Register governance",
+          "summary": "FRC 830.005 v0.3 (Zenodo 10.5281/zenodo.24572231, alphaXiv) and FRC 100.006 v2.0 (alphaXiv); FRC 700.000–007 v0.1 (Zenodo 10.5281/zenodo.24575404); Wave 1 charters 100.000, 100.100, and 100.011; and a Two-Register governance validator. This milestone groups the frontier wave; 830.005 itself reached the site on November 26.",
+          "links": [
+            {
+              "label": "FRC 830.005",
+              "url": "/en/papers/FRC-830-005"
+            },
+            {
+              "label": "FRC 100.006",
+              "url": "/en/papers/FRC-100-006"
+            },
+            {
+              "label": "10.5281/zenodo.24572231",
+              "url": "https://doi.org/10.5281/zenodo.24572231"
+            },
+            {
+              "label": "10.5281/zenodo.24575404",
+              "url": "https://doi.org/10.5281/zenodo.24575404"
+            },
+            {
+              "label": "fractalresonance#325 · df9188d",
+              "url": "https://github.com/servathadi/fractalresonance/pull/325"
+            },
+            {
+              "label": "fractalresonance#329 · c091d6f",
+              "url": "https://github.com/servathadi/fractalresonance/pull/329"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-11-24",
+      "date": "2026-11-24",
+      "title": "Program stewardship & Zenodo/ORCID audit",
+      "changes": [
+        {
+          "id": "stewardship",
+          "tracks": [
+            "Publications"
+          ],
+          "title": "Author identity & unified publication community",
+          "summary": "Program stewardship records the backfill of ORCID 0009-0004-7412-5129 across 20 Zenodo records and unifies publication discovery under zenodo.org/communities/frc. Versioned Zenodo records remain the publication authority.",
+          "links": [
+            {
+              "label": "Author ORCID",
+              "url": "https://orcid.org/0009-0004-7412-5129"
+            },
+            {
+              "label": "FRC Zenodo community",
+              "url": "https://zenodo.org/communities/frc"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

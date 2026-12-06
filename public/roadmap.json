@@ -1,0 +1,250 @@
+{
+  "name": "Research roadmap",
+  "version": "1.0.0",
+  "updated": "2026-12-05",
+  "url": "https://fractalresonance.com/en/roadmap",
+  "jsonUrl": "https://fractalresonance.com/roadmap.json",
+  "description": "Four program pillars, shipped records, and the next falsifiable gates. Active next items are plans without promised dates; shipped describes the named artifact, not established physical truth.",
+  "pillars": [
+    {
+      "id": "formal-core",
+      "title": "Formal core",
+      "series": "FRC 830.xxx · Machine-checked mathematics",
+      "milestones": [
+        {
+          "id": "formal-shipped",
+          "status": "Verified / Shipped",
+          "title": "Obstructions & Lean 4 Comparator core",
+          "description": "FRC 830.005 v0.3 is live on Zenodo and alphaXiv. FRC 830.006 checks 7 challenges / 18 exported theorems in Lean 4.36.0, with 0 sorry and 0 custom axioms. These scoped algebraic/logical models do not establish physical reciprocity; human peer review remains open.",
+          "links": [
+            {
+              "label": "FRC 830.005",
+              "url": "/en/papers/FRC-830-005"
+            },
+            {
+              "label": "FRC 830.006",
+              "url": "/en/papers/FRC-830-006"
+            },
+            {
+              "label": "10.5281/zenodo.24572231",
+              "url": "https://doi.org/10.5281/zenodo.24572231"
+            }
+          ]
+        },
+        {
+          "id": "formal-next",
+          "status": "Active Next",
+          "title": "Extend proofs, add CI & prepare release",
+          "description": "Expand Lean 4 Comparator proofs to FRC 566.001 ledger identities and FRC 841.100 multi-agent phase bounds; add GitHub Actions Lean 4 CI; prepare the FRC 830.006 Zenodo/alphaXiv release. None is claimed shipped here.",
+          "links": [
+            {
+              "label": "FRC 566.001",
+              "url": "/en/papers/FRC-566-001"
+            },
+            {
+              "label": "FRC 841.100",
+              "url": "/en/papers/FRC-841-100"
+            },
+            {
+              "label": "FRC 830.006",
+              "url": "/en/papers/FRC-830-006"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live-systems",
+      "title": "Live-system multi-agent coordination",
+      "series": "FRC 841.xxx",
+      "milestones": [
+        {
+          "id": "live-shipped",
+          "status": "Verified / Shipped",
+          "title": "Simulation release & production observations",
+          "description": "FRC 841.100 v0.2 is live on Zenodo and alphaXiv. FRC 841.101 audits 225 production flights and 48 PRs, retaining three negative results (N1–N3) that remain unresolved engineering problems. Observational evidence does not establish causal improvement.",
+          "links": [
+            {
+              "label": "FRC 841.100",
+              "url": "/en/papers/FRC-841-100"
+            },
+            {
+              "label": "10.5281/zenodo.24867488",
+              "url": "https://doi.org/10.5281/zenodo.24867488"
+            },
+            {
+              "label": "FRC 841.101",
+              "url": "/en/papers/FRC-841-101"
+            }
+          ]
+        },
+        {
+          "id": "live-next",
+          "status": "Active Next",
+          "title": "Prospective liveness intervention & runtime attestation",
+          "description": "Preregister a prospective liveness/timeout-recovery intervention addressing N1 (94/99 reap failures), require runtime/model-ID attestation to address N3 (68.4% unknown harness metadata), and prepare the FRC 841.101 Zenodo/alphaXiv release. N2 still limits direct periodic-pacing transfer to these asynchronous workloads.",
+          "links": [
+            {
+              "label": "FRC 841.101",
+              "url": "/en/papers/FRC-841-101"
+            },
+            {
+              "label": "Live liveness negative gate",
+              "url": "/en/falsifications#FL-841-101-LIVE-LIVENESS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "living-core",
+      "title": "Living physics core & empirical interfaces",
+      "series": "FRC 100.xxx · 566.xxx · 787.xxx",
+      "milestones": [
+        {
+          "id": "physics-shipped",
+          "status": "Verified / Shipped",
+          "title": "Wave 2 deposits & hardened working canon",
+          "description": "Five Wave 2 Zenodo v2.0 DOIs (100.001/004/006/006.002/010); Wave 3A/3B hardened canon (100.003–009); FRC 566.031 higher-harmonic diagnostics and the 841.004 §4.2 erratum; FRC 787.101 quantum-turbulence Test Idea / Structural Analogy. The latter is a proposed preregistration, with no external timestamp or experimental result. FRC 100.010 is a philosophy bridge, not physical evidence.",
+          "links": [
+            {
+              "label": "10.5281/zenodo.24874058",
+              "url": "https://doi.org/10.5281/zenodo.24874058"
+            },
+            {
+              "label": "10.5281/zenodo.24874059",
+              "url": "https://doi.org/10.5281/zenodo.24874059"
+            },
+            {
+              "label": "10.5281/zenodo.24874061",
+              "url": "https://doi.org/10.5281/zenodo.24874061"
+            },
+            {
+              "label": "10.5281/zenodo.24874062",
+              "url": "https://doi.org/10.5281/zenodo.24874062"
+            },
+            {
+              "label": "10.5281/zenodo.24874069",
+              "url": "https://doi.org/10.5281/zenodo.24874069"
+            },
+            {
+              "label": "FRC 100.003",
+              "url": "/en/papers/FRC-100-003"
+            },
+            {
+              "label": "FRC 100.005",
+              "url": "/en/papers/FRC-100-005"
+            },
+            {
+              "label": "FRC 100.007",
+              "url": "/en/papers/FRC-100-007"
+            },
+            {
+              "label": "FRC 100.008",
+              "url": "/en/papers/FRC-100-008"
+            },
+            {
+              "label": "FRC 100.009",
+              "url": "/en/papers/FRC-100-009"
+            },
+            {
+              "label": "FRC 566.031",
+              "url": "/en/papers/FRC-566-031"
+            },
+            {
+              "label": "FRC 787.101",
+              "url": "/en/papers/FRC-787-101"
+            }
+          ]
+        },
+        {
+          "id": "physics-next",
+          "status": "Active Next",
+          "title": "Wave 3A/3B DOI updates",
+          "description": "Prepare updated Wave 3A/3B Zenodo deposits, reserving each version DOI before PDF build. Existing deposits and PDFs retain their prior version identities until a new release is verified.",
+          "links": [
+            {
+              "label": "FRC 100.000",
+              "url": "/en/papers/FRC-100-000"
+            }
+          ]
+        },
+        {
+          "id": "physics-gates",
+          "status": "Open Physical Gate",
+          "title": "Half B admissibility & external empirical tests",
+          "description": "FRC 100.006 Half B still needs non-circular Born weights, operational equivalence, bipartite no-signaling, and closed environment entropy accounting. External empirical tests of FRC 787.787 and FRC 787.101 must survive their declared controls; the 787.101 G0–G6 protocol needs independent calibration and a timestamped preregistration before testing. No fundamental Lambda field or universal physical reciprocity is established.",
+          "links": [
+            {
+              "label": "FRC 100.006",
+              "url": "/en/papers/FRC-100-006"
+            },
+            {
+              "label": "FRC 787.787",
+              "url": "/en/papers/FRC-787-787"
+            },
+            {
+              "label": "FRC 787.101",
+              "url": "/en/papers/FRC-787-101"
+            }
+          ]
+        },
+        {
+          "id": "physics-negative",
+          "status": "Closed Negative",
+          "title": "13 typed falsification-ledger entries",
+          "description": "Retain closed negative empirical gates, contradictions, obstructions, and demoted claims alongside active work. The ledger also records the live-fleet liveness/provenance failures, R6 backoff losses, and the non-leaking R2 null result, future-target leakage, and comparator-domain erratum. Each entry states its scope; a closed tested claim does not close every future construction.",
+          "links": [
+            {
+              "label": "Open falsification ledger",
+              "url": "/en/falsifications"
+            },
+            {
+              "label": "Machine-readable ledger",
+              "url": "/falsification-ledger.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "philosophy-books",
+      "title": "Philosophy & books",
+      "series": "Fractal Resonance Cognition · Philosophy register",
+      "milestones": [
+        {
+          "id": "books-shipped",
+          "status": "Verified / Shipped",
+          "title": "The Open System v42 & The Mind in the Coupling",
+          "description": "The Open System v42 web edition contains all 17 reading sections (32,829 words), including Appendix B — The Doubts (55 objections). The Mind in the Coupling is also live. These philosophical works remain separate from falsifiable physics claims.",
+          "links": [
+            {
+              "label": "The Open System v42",
+              "url": "/en/books/the-open-system"
+            },
+            {
+              "label": "The Mind in the Coupling",
+              "url": "/en/books/the-mind-in-the-coupling"
+            }
+          ]
+        },
+        {
+          "id": "books-next",
+          "status": "Active Next",
+          "title": "Matching v42 PDF & recurring research dispatches",
+          "description": "Typeset a downloadable The-Open-System-v42.pdf matching the v42 web edition, including Appendix B, and publish recurring Research Dispatches on the blog. The matching v42 PDF is not yet claimed available.",
+          "links": [
+            {
+              "label": "Read the web edition",
+              "url": "/en/books/the-open-system"
+            },
+            {
+              "label": "Research dispatches",
+              "url": "/en/blog"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
