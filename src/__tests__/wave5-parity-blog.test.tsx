@@ -85,9 +85,8 @@ describe('Wave 5 working revisions and program dispatch', () => {
     expect(post.frontmatter.status).toBe('published');
     expect(post.frontmatter.noindex).not.toBe(true);
     expect(isCurrentReadingContent('blog', post.frontmatter)).toBe(true);
-    const visible = getBlogPosts('en').filter((item) => isCurrentReadingContent('blog', item.frontmatter))
-      .sort((a, b) => (b.frontmatter.date || '').localeCompare(a.frontmatter.date || ''));
-    expect(visible[0].frontmatter.id).toBe(postId);
+    const visible = getBlogPosts('en').filter((item) => isCurrentReadingContent('blog', item.frontmatter));
+    expect(visible.some((item) => item.frontmatter.id === postId)).toBe(true);
     const metadata = await blogMetadata({ params: Promise.resolve({ lang: 'en', id: postId }) });
     expect(metadata.robots).not.toEqual(expect.objectContaining({ index: false }));
     const url = `https://fractalresonance.com/en/blog/${postId}`;

@@ -1,7 +1,7 @@
 {
   "$schema": "https://fractalresonance.com/catalog.schema.json",
   "version": "1.0.0",
-  "generated": "2026-12-05T21:56:22.366Z",
+  "generated": "2026-12-06T03:12:32.121Z",
   "site": {
     "url": "https://fractalresonance.com",
     "name": "Fractal Resonance Coherence",
@@ -10,18 +10,18 @@
   },
   "statistics": {
     "languages": 4,
-    "totalItems": 177,
+    "totalItems": 179,
     "byType": {
       "papers": 78,
       "articles": 28,
       "concepts": 36,
       "topics": 8,
-      "blog": 13,
+      "blog": 15,
       "books": 10,
       "people": 4
     },
     "byLanguage": {
-      "en": 75,
+      "en": 77,
       "es": 34,
       "fa": 34,
       "fr": 34
@@ -2503,6 +2503,68 @@
           ],
           "status": "published",
           "wordCount": 1090
+        },
+        {
+          "id": "2026-12-06-edge-nonlocal-quantum-turbulence-reciprocity-boundary",
+          "title": "Edge Field Note #2: Nonlocal Quantum Transfer and Reciprocity's Boundary",
+          "url": "https://fractalresonance.com/en/blog/2026-12-06-edge-nonlocal-quantum-turbulence-reciprocity-boundary",
+          "path": "/en/blog/2026-12-06-edge-nonlocal-quantum-turbulence-reciprocity-boundary",
+          "abstract": "Structural Analogy / Test Idea: alignment-mediated nonlocal transfer supplies a bounded hydrodynamic interface for a reciprocity test, with standard dissipation closure as the null.",
+          "date": "2026-12-06",
+          "author": "Hadi Servat",
+          "statusNote": "Structural Analogy / Test Idea under FRC 787.787 §12; closing methodological note: Open Question. No external confirmation, completed experiment, or revival of withdrawn fractal claims.",
+          "epistemicStatus": "commentary",
+          "retrievalPriority": 60,
+          "tags": [
+            "Structural Analogy",
+            "Test Idea",
+            "field-notes",
+            "quantum-turbulence",
+            "cross-scale-transfer",
+            "reciprocity",
+            "falsification"
+          ],
+          "taxons": [
+            "structural-analogy",
+            "test-idea",
+            "field-notes",
+            "quantum-turbulence",
+            "cross-scale-transfer",
+            "reciprocity",
+            "falsification"
+          ],
+          "status": "published",
+          "wordCount": 853
+        },
+        {
+          "id": "2026-12-06-edge-semantic-collapse-multi-llm-discrete-governance",
+          "title": "Edge Field Note #1: Semantic Collapse and Discrete Governance",
+          "url": "https://fractalresonance.com/en/blog/2026-12-06-edge-semantic-collapse-multi-llm-discrete-governance",
+          "path": "/en/blog/2026-12-06-edge-semantic-collapse-multi-llm-discrete-governance",
+          "abstract": "Structural Analogy / Test Idea: robust semantic convergence in multi-LLM loops motivates a falsifiable comparison with role-partitioned governance, without validating FRC.",
+          "date": "2026-12-06",
+          "author": "Hadi Servat",
+          "statusNote": "Structural Analogy / Test Idea under FRC 787.787 §12: literature commentary and a proposed experiment, not a successful FRC prediction or empirical validation.",
+          "epistemicStatus": "commentary",
+          "retrievalPriority": 60,
+          "tags": [
+            "Structural Analogy",
+            "Test Idea",
+            "field-notes",
+            "multi-agent-systems",
+            "semantic-collapse",
+            "discrete-governance"
+          ],
+          "taxons": [
+            "structural-analogy",
+            "test-idea",
+            "field-notes",
+            "multi-agent-systems",
+            "semantic-collapse",
+            "discrete-governance"
+          ],
+          "status": "published",
+          "wordCount": 836
         },
         {
           "id": "beyond-randomness",

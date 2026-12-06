@@ -15,6 +15,26 @@ function readPublic(fileName: string): string {
 }
 
 describe('AI-facing entrypoints generation and drift checks', () => {
+  it('ships every top-level public static file advertised in llms.txt with non-empty content', () => {
+    // These two XML endpoints are emitted by Next static-export routes, not public/.
+    const exportedRoutes = new Set(['/sitemap.xml', '/video-sitemap.xml']);
+    const paths = [...readPublic('llms.txt').matchAll(/https:\/\/fractalresonance\.com\/([\w.-]+\.[\w]+)(?=[\s)`]|$)/g)]
+      .map((match) => `/${match[1]}`)
+      .filter((file) => !exportedRoutes.has(file));
+    expect(paths).toContain('/FRC-100-100.md');
+    for (const file of new Set(paths)) {
+      const fullPath = path.join(root, 'public', file);
+      expect(fs.existsSync(fullPath), `${file} is advertised but missing`).toBe(true);
+      expect(fs.readFileSync(fullPath, 'utf8').trim().length, `${file} is empty`).toBeGreaterThan(0);
+    }
+  });
+
+  it('exports the complete standalone stance directly from its canonical manuscript', () => {
+    const canonical = fs.readFileSync(path.join(root, 'content/en/papers/FRC-100-100.md'), 'utf8');
+    expect(readPublic('FRC-100-100.md')).toBe(canonical);
+    expect(generateEntrypoints(root).files['public/FRC-100-100.md']).toBe(canonical);
+  });
+
   it('verifies public/llms.txt, public/agent.md, public/agent.json, and public/catalog.json are in sync', () => {
     const result = checkAiEntrypoints(root);
     expect(result.errors).toEqual([]);
@@ -152,7 +172,7 @@ describe('AI-facing entrypoints generation and drift checks', () => {
       fs.symlinkSync(path.join(root, 'content'), path.join(tmpRoot, 'content'));
       fs.mkdirSync(path.join(tmpRoot, 'public'), { recursive: true });
       fs.symlinkSync(path.join(root, 'public', 'paper-pdfs'), path.join(tmpRoot, 'public', 'paper-pdfs'));
-      for (const file of ['catalog.json', 'llms.txt', 'agent.md', 'agent.json']) {
+      for (const file of ['catalog.json', 'llms.txt', 'agent.md', 'agent.json', 'FRC-100-100.md']) {
         fs.copyFileSync(path.join(root, 'public', file), path.join(tmpRoot, 'public', file));
       }
 
@@ -164,6 +184,13 @@ describe('AI-facing entrypoints generation and drift checks', () => {
       const driftResult = checkAiEntrypoints(tmpRoot);
       expect(driftResult.ok).toBe(false);
       expect(driftResult.errors.some((e) => e.includes('public/llms.txt'))).toBe(true);
+
+      fs.copyFileSync(path.join(root, 'public', 'llms.txt'), llmsPath);
+      const stancePath = path.join(tmpRoot, 'public', 'FRC-100-100.md');
+      fs.writeFileSync(stancePath, 'stale briefing\n');
+      expect(checkAiEntrypoints(tmpRoot).errors.some((e) => e.includes('public/FRC-100-100.md is out of sync'))).toBe(true);
+      fs.unlinkSync(stancePath);
+      expect(checkAiEntrypoints(tmpRoot).errors.some((e) => e.includes('public/FRC-100-100.md is missing'))).toBe(true);
     } finally {
       fs.rmSync(tmpRoot, { recursive: true, force: true });
     }
