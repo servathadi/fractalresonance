@@ -484,6 +484,10 @@ function buildAgentJson(corpus) {
       catalog: '/catalog.json',
       falsification_ledger: '/falsification-ledger.json',
       falsifications_page: '/en/falsifications',
+      changelog_page: '/en/changelog',
+      changelog: '/changelog.json',
+      roadmap_page: '/en/roadmap',
+      roadmap: '/roadmap.json',
       search_index: '/search-index.json',
       sitemap: '/sitemap.xml',
       video_sitemap: '/video-sitemap.xml',
@@ -879,6 +883,8 @@ function buildLlmsTxt(corpus) {
   lines.push(`- Catalog: ${SITE_URL}/catalog.json`);
   lines.push(`- Falsification ledger (JSON): ${SITE_URL}/falsification-ledger.json`);
   lines.push(`- Falsification ledger (Web): ${SITE_URL}/en/falsifications`);
+  lines.push(`- Program changelog (Web / JSON): ${SITE_URL}/en/changelog · ${SITE_URL}/changelog.json`);
+  lines.push(`- Research roadmap (Web / JSON): ${SITE_URL}/en/roadmap · ${SITE_URL}/roadmap.json`);
   lines.push(`- Search index: ${SITE_URL}/search-index.json`);
   lines.push(`- Sitemap: ${SITE_URL}/sitemap.xml`);
   lines.push(`- Video sitemap: ${SITE_URL}/video-sitemap.xml`);
@@ -1097,6 +1103,8 @@ function buildAgentMd(corpus) {
   lines.push('- `/catalog.json`');
   lines.push('- `/falsification-ledger.json`');
   lines.push('- `/en/falsifications`');
+  lines.push('- `/en/changelog` and `/changelog.json`');
+  lines.push('- `/en/roadmap` and `/roadmap.json`');
   lines.push('- `/search-index.json`');
   lines.push('- `/sitemap.xml`');
   lines.push('- `/video-sitemap.xml`');

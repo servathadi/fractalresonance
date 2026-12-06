@@ -47,6 +47,8 @@ export function Footer() {
               <Link href={`${basePath}/papers`} className="text-frc-text-dim hover:text-frc-gold">{dict.nav.papers}</Link>
               <Link href={`${basePath}/books`} className="text-frc-text-dim hover:text-frc-gold">{dict.nav.books}</Link>
               <Link href={`${basePath}/falsifications`} className="text-frc-text-dim hover:text-frc-gold">{dict.nav.falsifications}</Link>
+              <Link href={`/${lang}/changelog`} className="text-frc-text-dim hover:text-frc-gold">{dict.nav.changelog}</Link>
+              <Link href={`/${lang}/roadmap`} className="text-frc-text-dim hover:text-frc-gold">{dict.nav.roadmap}</Link>
               <Link href={`${basePath}/articles`} className="text-frc-text-dim hover:text-frc-gold">{dict.nav.articles}</Link>
               <Link href={`${basePath}/blog`} className="text-frc-text-dim hover:text-frc-gold">{dict.nav.blog}</Link>
               <Link href={`${basePath}/formulas`} className="text-frc-text-dim hover:text-frc-gold">{dict.nav.formulas}</Link>

@@ -23,6 +23,8 @@ export const dictionaries = {
       positioning: 'Positioning',
       muLevels: 'μ-Levels',
       falsifications: 'Falsifications',
+      changelog: 'Changelog',
+      roadmap: 'Roadmap',
     },
     footer: {
       description: 'A living, status-labeled research program for entropy-coherence reciprocity, open systems, chaos, measurement, and computation.',
@@ -55,6 +57,8 @@ export const dictionaries = {
       positioning: 'Posicionamiento',
       muLevels: 'Niveles-μ',
       falsifications: 'Falsaciones',
+      changelog: 'Novedades',
+      roadmap: 'Hoja de ruta',
     },
     footer: {
       description: 'Un programa de investigación vivo sobre reciprocidad entropía-coherencia, sistemas abiertos, caos, medición y computación.',
@@ -87,6 +91,8 @@ export const dictionaries = {
       positioning: 'Positionnement',
       muLevels: 'Niveaux-μ',
       falsifications: 'Réfutations',
+      changelog: 'Journal',
+      roadmap: 'Feuille de route',
     },
     footer: {
       description: 'Un programme de recherche vivant sur la réciprocité entropie-cohérence, les systèmes ouverts, le chaos, la mesure et le calcul.',
@@ -119,6 +125,8 @@ export const dictionaries = {
       positioning: 'موقعیت‌یابی',
       muLevels: 'سطوح-μ',
       falsifications: 'ابطال‌ها',
+      changelog: 'تغییرات',
+      roadmap: 'نقشه راه',
     },
     footer: {
       description: 'یک برنامه پژوهشی زنده درباره تقابل آنتروپی-همدوسی، سامانه‌های باز، آشوب، اندازه‌گیری و محاسبه.',
