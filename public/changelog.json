@@ -149,7 +149,7 @@
             "Website"
           ],
           "title": "FRC 566.031 · Higher harmonics, leakage control & permanent numbering",
-          "summary": "Three-phase benchmarks retain null R2 gain (+0.000113; 95% CI [-0.000262, 0.000467]), expose the notebook next feature as future-target leakage (MAE 0.000996), and correct the FRC 841.004 §4.2 cosine-comparator domain. docs/NUMBERING.md codifies permanent coordinates; the web guide explains the same law.",
+          "summary": "Three-phase benchmarks retain null R2 gain (+0.000113; 95% CI [-0.000262, 0.000467]). The added deliberate future-target leakage control next (not a notebook-provided predictor) collapses MAE to 0.000996 versus the non-leaking K, R1, past (0.052053) and K, R1, past, R2 (0.051940) baselines; this is not forecast evidence. The FRC 841.004 §4.2 cosine-comparator domain is corrected. docs/NUMBERING.md codifies permanent coordinates; the web guide explains the same law.",
           "links": [
             {
               "label": "FRC 566.031",

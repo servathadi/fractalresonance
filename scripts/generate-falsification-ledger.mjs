@@ -98,8 +98,8 @@ const LEDGER_ENTRIES = [
     dateRecorded: '2026-12-05',
     disposition: 'NO_GAIN',
     domain: 'Higher-Harmonic Phase Mathematics / Forecast Controls',
-    claimTested: 'Whether adding R2 improves the non-leaking (K, R1, past) forecasting baseline, the original notebook next feature is an admissible forecast predictor, and the FRC 841.004 §4.2 cosine comparator complement remains in [0,1] on distinct three-phase symbols.',
-    evidenceSummary: 'The non-leaking (K, R1, past, R2) control gives gain +0.000113 with 95% CI [-0.000262, 0.000467], spanning zero. The notebook next feature contains the future target; its MAE 0.000996 is leakage, not forecast evidence. For distinct three-phase symbols the cosine complement is 1 - cos = 3/2, outside the claimed [0,1] domain, requiring the explicit FRC 841.004 §4.2 erratum.',
+    claimTested: 'Whether adding R2 improves the non-leaking (K, R1, past) forecasting baseline, how sharply the added deliberate future-target leakage control next (not a notebook-provided predictor) collapses MAE versus the non-leaking baselines, and whether the FRC 841.004 §4.2 cosine comparator complement remains in [0,1] on distinct three-phase symbols.',
+    evidenceSummary: 'The non-leaking (K, R1, past) baseline has MAE 0.052053; adding R2 gives MAE 0.051940 and gain +0.000113 with 95% CI [-0.000262, 0.000467], spanning zero. The added deliberate future-target leakage control next equals the future target itself (next = y); it is not a notebook-provided predictor. Its MAE 0.000996 demonstrates leakage-driven error collapse versus both non-leaking baselines, not forecast evidence. For distinct three-phase symbols the cosine complement is 1 - cos = 3/2, outside the claimed [0,1] domain, requiring the explicit FRC 841.004 §4.2 erratum.',
     metrics: {
       r2_gain: 0.000113,
       r2_gain_ci_low: -0.000262,
