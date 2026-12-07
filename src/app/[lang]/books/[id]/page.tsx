@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
+import downloads from '@/lib/book-downloads.json';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { SchemaScript } from '@/components/SchemaScript';
@@ -23,10 +24,7 @@ interface Props {
   params: Promise<{ lang: string; id: string }>;
 }
 
-const BOOK_PDFS: Record<string, string> = {
-  'the-open-system': '/books/the-open-system-v41.pdf',
-  'the-mind-in-the-coupling': '/books/the-mind-in-the-coupling-v3.13.pdf',
-};
+const BOOK_PDFS: Record<string, { pdfUrl: string; pdfVersion: string }> = downloads;
 
 export async function generateStaticParams() {
   const languages = getLanguages();
@@ -167,8 +165,8 @@ export default async function BookPage({ params }: Props) {
                   {book.frontmatter.date && <span>{book.frontmatter.date}</span>}
                   <span className="font-mono text-[0.8125rem] text-frc-steel">{readTime}</span>
                   {BOOK_PDFS[id] && (
-                    <a href={BOOK_PDFS[id]} target="_blank" rel="noopener noreferrer" className="text-frc-gold hover:underline">
-                      Download PDF{id === 'the-open-system' && ' (v41)'}
+                    <a href={BOOK_PDFS[id].pdfUrl} target="_blank" rel="noopener noreferrer" className="text-frc-gold hover:underline">
+                      Download PDF ({BOOK_PDFS[id].pdfVersion})
                     </a>
                   )}
                 </div>

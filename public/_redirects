@@ -3,6 +3,7 @@
 /papers/:id.pdf  /paper-pdfs/:id.pdf  301
 /papers/*  /en/papers/:splat  301
 /books  /en/books  301
+/books/:id.pdf  /book-pdfs/:id.pdf  301
 /books/*  /en/books/:splat  301
 /concepts  /en/concepts  301
 /concepts/*  /en/concepts/:splat  301

@@ -1,7 +1,7 @@
 {
   "name": "Research roadmap",
   "version": "1.0.0",
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "url": "https://fractalresonance.com/en/roadmap",
   "jsonUrl": "https://fractalresonance.com/roadmap.json",
   "description": "Four program pillars, shipped records, and the next falsifiable gates. Active next items are plans without promised dates; shipped describes the named artifact, not established physical truth.",
@@ -216,7 +216,7 @@
           "id": "books-shipped",
           "status": "Verified / Shipped",
           "title": "The Open System v42 & The Mind in the Coupling",
-          "description": "The Open System v42 web edition contains all 17 reading sections (32,829 words), including Appendix B — The Doubts (55 objections). The Mind in the Coupling is also live. These philosophical works remain separate from falsifiable physics claims.",
+          "description": "The Open System v42 web and downloadable PDF editions contain all 17 reading sections, including Appendix A — The Empirical Wager and Appendix B — The Doubts (55 objections). The site edition ships direct /book-pdfs/ downloads for both current books and preserves legacy /books/*.pdf bookmarks with PDF-specific redirects. These philosophical works remain separate from falsifiable physics claims; deployment and live HTTP verification follow the independent review gate.",
           "links": [
             {
               "label": "The Open System v42",
@@ -225,14 +225,22 @@
             {
               "label": "The Mind in the Coupling",
               "url": "/en/books/the-mind-in-the-coupling"
+            },
+            {
+              "label": "The Open System v42 PDF",
+              "url": "/book-pdfs/the-open-system-v42.pdf"
+            },
+            {
+              "label": "The Mind in the Coupling v3.13 PDF",
+              "url": "/book-pdfs/the-mind-in-the-coupling-v3.13.pdf"
             }
           ]
         },
         {
           "id": "books-next",
           "status": "Active Next",
-          "title": "Matching v42 PDF & recurring research dispatches",
-          "description": "Typeset a downloadable The-Open-System-v42.pdf matching the v42 web edition, including Appendix B, and publish recurring Research Dispatches on the blog. The matching v42 PDF is not yet claimed available.",
+          "title": "Recurring Research Dispatches & The Mind in the Coupling companion upgrades",
+          "description": "Publish recurring Research Dispatches on the blog and develop The Mind in the Coupling companion upgrades. The matching v42 PDF and book-download routing repair are shipped in this repository/site edition; these recurring dispatches and companion upgrades remain next work.",
           "links": [
             {
               "label": "Read the web edition",

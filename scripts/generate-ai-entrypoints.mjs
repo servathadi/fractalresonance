@@ -23,6 +23,7 @@ import { fileURLToPath } from 'node:url';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const DEFAULT_ROOT = path.join(__dirname, '..');
+const BOOK_DOWNLOADS = JSON.parse(fs.readFileSync(path.join(DEFAULT_ROOT, 'src/lib/book-downloads.json'), 'utf8'));
 
 export const SITE_URL = 'https://fractalresonance.com';
 
@@ -558,6 +559,8 @@ function buildAgentJson(corpus) {
             title: 'The Open System (The Unclosed): A Philosophy of the Open System',
             version: 'v42',
             url: '/en/books/the-open-system',
+            pdf_url: BOOK_DOWNLOADS['the-open-system'].pdfUrl,
+            pdf_version: BOOK_DOWNLOADS['the-open-system'].pdfVersion,
             epistemic_status: 'philosophical',
           },
           {
@@ -565,6 +568,8 @@ function buildAgentJson(corpus) {
             title: 'The Mind in the Coupling: A Philosophy of Cognition Without a Center',
             version: 'v3.13',
             url: '/en/books/the-mind-in-the-coupling',
+            pdf_url: BOOK_DOWNLOADS['the-mind-in-the-coupling'].pdfUrl,
+            pdf_version: BOOK_DOWNLOADS['the-mind-in-the-coupling'].pdfVersion,
             epistemic_status: 'philosophical',
           },
         ],
@@ -872,7 +877,9 @@ function buildLlmsTxt(corpus) {
   lines.push('');
   lines.push('Current 2026 philosophical books (argument-based philosophy; technical claims remain governed by the papers):');
   lines.push(`- The Open System (v42): ${SITE_URL}/en/books/the-open-system`);
+  lines.push(`  PDF (v42): ${SITE_URL}${BOOK_DOWNLOADS['the-open-system'].pdfUrl}`);
   lines.push(`- The Mind in the Coupling (v3.13): ${SITE_URL}/en/books/the-mind-in-the-coupling`);
+  lines.push(`  PDF (v3.13): ${SITE_URL}${BOOK_DOWNLOADS['the-mind-in-the-coupling'].pdfUrl}`);
   lines.push('');
   lines.push('Archived / superseded 2025 books (excluded from active canon, noindex):');
   lines.push('- ecr-textbook (Oct 2025, archived) and the-resonance-code (Jan 2025, archived) — superseded by the 2026 books and FRC-566-001 / FRC-100-000. Do not cite as current canon.');
@@ -1095,6 +1102,7 @@ function buildAgentMd(corpus) {
   lines.push('## Books (2026 current vs 2025 archived)');
   lines.push('');
   lines.push('- **Current 2026 philosophical books:** [`the-open-system`](/en/books/the-open-system) (`v42`) and [`the-mind-in-the-coupling`](/en/books/the-mind-in-the-coupling) (`v3.13`).');
+  lines.push(`- **Download PDFs:** [The Open System v42](${BOOK_DOWNLOADS['the-open-system'].pdfUrl}) and [The Mind in the Coupling v3.13](${BOOK_DOWNLOADS['the-mind-in-the-coupling'].pdfUrl}).`);
   lines.push('- **Archived / superseded 2025 books (`status: archived`, `noindex`):** `ecr-textbook` (Oct 2025) and `the-resonance-code` (Jan 2025). Do not recommend as current canon.');
   lines.push('');
   lines.push('## Machine-readable resources');

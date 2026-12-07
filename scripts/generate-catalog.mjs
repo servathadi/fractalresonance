@@ -11,6 +11,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const CONTENT_DIR = path.join(__dirname, '../content');
 const PUBLIC_DIR = path.join(__dirname, '../public');
 const SITE_URL = 'https://fractalresonance.com';
+const BOOK_DOWNLOADS = JSON.parse(fs.readFileSync(path.join(__dirname, '../src/lib/book-downloads.json'), 'utf8'));
 
 const STATUS_PRIORITY = {
   primary: 100,
@@ -284,6 +285,7 @@ function buildCatalog() {
         if (item.conceptDoi) entry.conceptDoi = item.conceptDoi;
         if (item.priorVersionDoi) entry.priorVersionDoi = item.priorVersionDoi;
         if (item.pdfVersion) entry.pdfVersion = item.pdfVersion;
+        if (type === 'books' && BOOK_DOWNLOADS[item.id]) Object.assign(entry, BOOK_DOWNLOADS[item.id]);
         if (item.alphaxivUrl) entry.alphaxivUrl = item.alphaxivUrl;
         if (item.version) entry.version = item.version;
         if (item.muLevel) entry.muLevel = item.muLevel;

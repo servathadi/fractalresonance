@@ -135,6 +135,7 @@ Prior series release (does not include later preprints without DOIs): concept DO
 ## Books (2026 current vs 2025 archived)
 
 - **Current 2026 philosophical books:** [`the-open-system`](/en/books/the-open-system) (`v42`) and [`the-mind-in-the-coupling`](/en/books/the-mind-in-the-coupling) (`v3.13`).
+- **Download PDFs:** [The Open System v42](/book-pdfs/the-open-system-v42.pdf) and [The Mind in the Coupling v3.13](/book-pdfs/the-mind-in-the-coupling-v3.13.pdf).
 - **Archived / superseded 2025 books (`status: archived`, `noindex`):** `ecr-textbook` (Oct 2025) and `the-resonance-code` (Jan 2025). Do not recommend as current canon.
 
 ## Machine-readable resources
