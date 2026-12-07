@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
+import downloads from '@/lib/book-downloads.json';
 import { resolveCoverThumbnail } from '@/lib/cover-thumbnails';
 import { getBooks, getContentEpistemicStatus, matchesPerspectiveView, type PerspectiveView } from '@/lib/content';
 
@@ -30,10 +31,7 @@ interface BookLabels {
   papersNote: string;
 }
 
-const BOOK_PDFS: Record<string, string> = {
-  'the-open-system': '/books/the-open-system-v41.pdf',
-  'the-mind-in-the-coupling': '/books/the-mind-in-the-coupling-v3.13.pdf',
-};
+const BOOK_PDFS: Record<string, { pdfUrl: string; pdfVersion: string }> = downloads;
 
 const DICT: Record<string, BookLabels> = {
   en: {
@@ -154,7 +152,8 @@ export function BooksIndex({
     const isPartialTranslation = fm.translationStatus === 'partial-ai';
     const englishVersion = ENGLISH_EDITIONS[fm.id];
     const href = forceEnglishHref ? `/en/books/${fm.id}` : `${basePath}/books/${fm.id}`;
-    const pdfHref = BOOK_PDFS[fm.id];
+    const pdf = BOOK_PDFS[fm.id];
+    const pdfHref = pdf?.pdfUrl;
 
     return (
       <article
@@ -239,7 +238,7 @@ export function BooksIndex({
                 rel="noopener noreferrer"
                 className="text-frc-text-dim hover:text-frc-gold transition-colors"
               >
-                {t.downloadPdf}{fm.id === 'the-open-system' && ' (v41)'}
+                {t.downloadPdf} ({pdf.pdfVersion})
               </a>
             )}
             {(isPartialTranslation || forceEnglishHref) && englishVersion && !forceEnglishHref && (

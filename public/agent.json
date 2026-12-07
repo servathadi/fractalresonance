@@ -200,6 +200,8 @@
           "title": "The Open System (The Unclosed): A Philosophy of the Open System",
           "version": "v42",
           "url": "/en/books/the-open-system",
+          "pdf_url": "/book-pdfs/the-open-system-v42.pdf",
+          "pdf_version": "v42",
           "epistemic_status": "philosophical"
         },
         {
@@ -207,6 +209,8 @@
           "title": "The Mind in the Coupling: A Philosophy of Cognition Without a Center",
           "version": "v3.13",
           "url": "/en/books/the-mind-in-the-coupling",
+          "pdf_url": "/book-pdfs/the-mind-in-the-coupling-v3.13.pdf",
+          "pdf_version": "v3.13",
           "epistemic_status": "philosophical"
         }
       ],

@@ -1,11 +1,41 @@
 {
   "name": "Program changelog",
   "version": "1.0.0",
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "url": "https://fractalresonance.com/en/changelog",
   "jsonUrl": "https://fractalresonance.com/changelog.json",
   "description": "Dated program milestones with source PRs, commits, and publication records. Source checks, observational results, and publication status retain their separate scopes.",
   "entries": [
+    {
+      "id": "2026-12-07",
+      "date": "2026-12-07",
+      "title": "The Open System v42 PDF & book-download routing repair",
+      "changes": [
+        {
+          "id": "book-pdfs-v42-routing-schema",
+          "tracks": [
+            "Books",
+            "Website"
+          ],
+          "title": "Complete v42 downloadable edition, stable PDF routes & catalog schema",
+          "summary": "This repository/site edition adds a reproducibly typeset The Open System v42 PDF with all 17 sections and Appendix B’s 55 objections, philosophy-register notice, and AI typesetting disclosure. Book downloads move to /book-pdfs/; a PDF-specific redirect preserves external /books/*.pdf bookmarks, including v41. The catalog schema is included and validated. This entry records source/artifact completion; deployment and live HTTP verification follow independent review.",
+          "links": [
+            {
+              "label": "The Open System v42 PDF",
+              "url": "/book-pdfs/the-open-system-v42.pdf"
+            },
+            {
+              "label": "The Mind in the Coupling v3.13 PDF",
+              "url": "/book-pdfs/the-mind-in-the-coupling-v3.13.pdf"
+            },
+            {
+              "label": "Catalog schema",
+              "url": "/catalog.schema.json"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-05",
       "date": "2026-12-05",

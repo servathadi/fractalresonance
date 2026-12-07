@@ -1,0 +1,2 @@
+# Keep PDF streams byte-exact; do not apply text diffs or line-ending conversion.
+*.pdf binary

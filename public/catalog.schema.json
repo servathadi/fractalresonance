@@ -1,0 +1,104 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://fractalresonance.com/catalog.schema.json",
+  "title": "Fractal Resonance content catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["$schema", "version", "generated", "site", "statistics", "content"],
+  "properties": {
+    "$schema": { "const": "https://fractalresonance.com/catalog.schema.json" },
+    "version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "generated": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$" },
+    "site": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["url", "name", "author", "license"],
+      "properties": {
+        "url": { "$ref": "#/definitions/httpsUrl" },
+        "name": { "$ref": "#/definitions/text" },
+        "author": { "$ref": "#/definitions/text" },
+        "license": { "$ref": "#/definitions/text" }
+      }
+    },
+    "statistics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["languages", "totalItems", "byType", "byLanguage"],
+      "properties": {
+        "languages": { "type": "integer", "minimum": 1 },
+        "totalItems": { "$ref": "#/definitions/count" },
+        "byType": { "type": "object", "additionalProperties": { "$ref": "#/definitions/count" } },
+        "byLanguage": { "type": "object", "additionalProperties": { "$ref": "#/definitions/count" } }
+      }
+    },
+    "content": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": { "pattern": "^[a-z]{2}(?:-[A-Za-z]+)?$" },
+      "additionalProperties": { "$ref": "#/definitions/languageContent" }
+    }
+  },
+  "definitions": {
+    "text": { "type": "string", "minLength": 1 },
+    "httpsUrl": { "type": "string", "pattern": "^https://[^\\s]+$" },
+    "count": { "type": "integer", "minimum": 0 },
+    "strings": { "type": "array", "items": { "$ref": "#/definitions/text" }, "uniqueItems": true },
+    "items": { "type": "array", "items": { "$ref": "#/definitions/item" } },
+    "languageContent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["papers", "articles", "concepts", "topics", "blog", "books", "people"],
+      "properties": {
+        "papers": { "$ref": "#/definitions/items" },
+        "articles": { "$ref": "#/definitions/items" },
+        "concepts": { "$ref": "#/definitions/items" },
+        "topics": { "$ref": "#/definitions/items" },
+        "blog": { "$ref": "#/definitions/items" },
+        "books": { "$ref": "#/definitions/items" },
+        "people": { "$ref": "#/definitions/items" }
+      }
+    },
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "url", "path", "taxons"],
+      "dependencies": { "pdfUrl": ["pdfVersion"] },
+      "properties": {
+        "id": { "$ref": "#/definitions/text" },
+        "title": { "$ref": "#/definitions/text" },
+        "url": { "$ref": "#/definitions/httpsUrl" },
+        "path": { "type": "string", "pattern": "^/[^\\s]*$" },
+        "abstract": { "$ref": "#/definitions/text" },
+        "description": { "$ref": "#/definitions/text" },
+        "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}(?:T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z)?$" },
+        "author": { "$ref": "#/definitions/text" },
+        "doi": { "$ref": "#/definitions/text" },
+        "conceptDoi": { "$ref": "#/definitions/text" },
+        "priorVersionDoi": { "$ref": "#/definitions/text" },
+        "pdfVersion": { "$ref": "#/definitions/text" },
+        "pdfUrl": { "type": "string", "pattern": "^/book-pdfs/[^/\\s]+\\.pdf$" },
+        "alphaxivUrl": { "$ref": "#/definitions/httpsUrl" },
+        "version": { "$ref": "#/definitions/text" },
+        "muLevel": { "$ref": "#/definitions/text" },
+        "supersedes": { "$ref": "#/definitions/text" },
+        "supersededBy": { "$ref": "#/definitions/text" },
+        "statusLabel": { "$ref": "#/definitions/text" },
+        "statusNote": { "$ref": "#/definitions/text" },
+        "publicationState": { "$ref": "#/definitions/text" },
+        "editionStatus": { "enum": ["current", "legacy"] },
+        "translationStatus": { "enum": ["original", "ai-translated", "lags-canonical-english"] },
+        "epistemicStatus": { "enum": ["primary", "frontier", "commentary", "conceptual", "philosophical", "archive"] },
+        "retrievalPriority": { "$ref": "#/definitions/count" },
+        "canonStatus": { "enum": ["archive", "framework", "frontier", "living-core"] },
+        "cover": { "$ref": "#/definitions/text" },
+        "tier": { "$ref": "#/definitions/text" },
+        "series": { "$ref": "#/definitions/text" },
+        "tags": { "type": "array", "items": { "$ref": "#/definitions/text" } },
+        "taxons": { "$ref": "#/definitions/strings" },
+        "status": { "enum": ["published", "archived"] },
+        "noindex": { "type": "boolean" },
+        "wordCount": { "type": "integer", "minimum": 1 }
+      }
+    }
+  }
+}

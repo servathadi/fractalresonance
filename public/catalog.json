@@ -1,7 +1,7 @@
 {
   "$schema": "https://fractalresonance.com/catalog.schema.json",
   "version": "1.0.0",
-  "generated": "2026-12-06T03:12:32.121Z",
+  "generated": "2026-12-07T15:21:01.536Z",
   "site": {
     "url": "https://fractalresonance.com",
     "name": "Fractal Resonance Coherence",
@@ -2669,6 +2669,8 @@
           "abstract": "Mind is not a substance but a phase a flow enters when it loops richly, holds its basins, and stays open far from rest; cognition lives in the coupling, not the unit, and minds nest inside minds. From the four conditions that turn a current into a cognizer to the fork between the anchored coupling that resolves the world and the adrift one that resolves only its own echo, this companion to The Open System relocates the mind out of the skull and into the between.",
           "date": "2026-07-08",
           "author": "Hadi Servat",
+          "pdfUrl": "/book-pdfs/the-mind-in-the-coupling-v3.13.pdf",
+          "pdfVersion": "v3.13",
           "version": "v3.13",
           "statusNote": "Current philosophical edition (v3.13). Current papers govern any technical conflict.",
           "editionStatus": "current",
@@ -2703,6 +2705,8 @@
           "abstract": "The finished v42 philosophical edition of The Open System: an argument for openness, process, and relational cognition, informed and constrained by established physics. Appendix A keeps the empirical wager separate; Appendix B gathers the objections, limits, and ways the argument could fail.",
           "date": "2026-07-08",
           "author": "Hadi Servat",
+          "pdfUrl": "/book-pdfs/the-open-system-v42.pdf",
+          "pdfVersion": "v42",
           "version": "v42",
           "statusNote": "Finished philosophical edition (v42), with Appendix A and Appendix B. Current papers govern any technical conflict.",
           "editionStatus": "current",
