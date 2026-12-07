@@ -32,10 +32,70 @@
           ]
         },
         {
+          "id": "formal-lean-ci",
+          "status": "Verified / Shipped",
+          "title": "Lean CI on main",
+          "description": "frc-program#60 merged on December 7, 2026 at 17:54:34 UTC as 7c37934467ba8c496f147e42af8401cf52b177f9, with the same tree as accepted head 74bd8752ce0117565e9ece51caab1cd157f3ba56. The merge's push-to-main formal CI passed the dependency-free Lean 4.36.0 core, isolated Mathlib companion, correspondence checks, and audit probes. The workflow covers formal-evidence paths; this is source/build evidence, not physical validation or a publication release.",
+          "links": [
+            {
+              "label": "Merged frc-program#60",
+              "url": "https://github.com/servathadi/frc-program/pull/60"
+            },
+            {
+              "label": "Passing main CI · 7c379344",
+              "url": "https://github.com/servathadi/frc-program/actions/runs/47884372095"
+            },
+            {
+              "label": "Pinned Lean workflow",
+              "url": "https://github.com/servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/.github/workflows/frc-formal.yml"
+            }
+          ]
+        },
+        {
+          "id": "formal-source-audit",
+          "status": "Verified / Shipped",
+          "title": "Pinned seven-target claim-to-source audit",
+          "description": "The T1–T7 inventory pins eight manuscript hashes and exact source excerpts to base 5c570311f2dbdff369e10f48962f03b3d871a6a9, with explicit domains and omissions. T2 does not check lift involutivity, global fixed-point freedom, or nonconjugacy; T4 leaves the model tier unprotected and uses a global certificate-list hypothesis rather than the source's path-local condition. The delivered audit records these correspondence limits; it does not close them or establish manuscript-wide formalization.",
+          "links": [
+            {
+              "label": "Pinned T1–T7 audit",
+              "url": "https://github.com/servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/docs/correspondence/FRC-830-006.md"
+            },
+            {
+              "label": "Pinned source manifest",
+              "url": "https://github.com/servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/docs/correspondence/FRC-830-006-sources.json"
+            },
+            {
+              "label": "Merged frc-program#60",
+              "url": "https://github.com/servathadi/frc-program/pull/60"
+            }
+          ]
+        },
+        {
+          "id": "formal-real-t6",
+          "status": "Verified / Shipped",
+          "title": "Real-domain Mathlib proof of the three-auditor threshold",
+          "description": "Under the declared common-mode model Q₃ = ρp + (1−ρ)p³, Mathlib proves for all real 0 < p < 1 and 0 ≤ ρ ≤ 1 that Q₃ > p² iff ρ > p/(1+p), and Q₃ = p² iff ρ = p/(1+p). At ρ = 0, Q₃ = p³ < p²; at ρ = 1, Q₃ = p > p². Supporting proofs also cover the interior threshold and the excluded p = 0,1 cases where Q₃ = p² for every weight. This closes the real-domain algebra gap for the T6 pilot only; probability-space construction, marginal/correlation claims, general phase bounds, and empirical validity remain separate obligations.",
+          "links": [
+            {
+              "label": "Pinned real-number target",
+              "url": "https://github.com/servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/mathlib-real/FRCReal/Model.lean"
+            },
+            {
+              "label": "Pinned Lean proof and endpoints",
+              "url": "https://github.com/servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/mathlib-real/FRCReal/Proof.lean"
+            },
+            {
+              "label": "Passing main CI · 7c379344",
+              "url": "https://github.com/servathadi/frc-program/actions/runs/47884372095"
+            }
+          ]
+        },
+        {
           "id": "formal-next",
           "status": "Active Next",
-          "title": "Extend proofs, add CI & prepare release",
-          "description": "Expand Lean 4 Comparator proofs to FRC 566.001 ledger identities and FRC 841.100 multi-agent phase bounds; add GitHub Actions Lean 4 CI; prepare the FRC 830.006 Zenodo/alphaXiv release. None is claimed shipped here.",
+          "title": "Extend ledger and general phase proofs & prepare release",
+          "description": "FRC 566.001 ledger identities, FRC 841.100 general multi-agent phase bounds, and the FRC 830.006 Zenodo/alphaXiv release remain future work. Lean CI, the pinned seven-target audit, and the real-domain three-auditor T6 pilot are delivered above; they do not complete this milestone, resolve the audit's T2/T4 correspondence limits, or establish physical validity.",
           "links": [
             {
               "label": "FRC 566.001",
