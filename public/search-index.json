@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T15:14:05.082Z",
+  "generated": "2026-12-08T20:59:03.019Z",
   "documents": [
     {
       "id": "FRC-100-000",
@@ -1264,13 +1264,13 @@
         "common-mode-failure",
         "frc-800"
       ],
-      "content": "> Site source-sync receipt · v0.2. servathadi/frc-program#61 (private source repo), merged 2026-12-07T19:53:19Z at 4439a025348dec4a57c09caa14cfbed4bcaaaac9; main FRC formal verification CI run 47905171528 passed; independent cross-family claude-opus-5-5 review ACCEPT at cdc0ed98. No Zenodo DOI or downloadable PDF is assigned. Human mathematical peer review and physical validation remain open; independent AI review is not human mathematical peer review. > > Lean 4.36.0 dependency-free root (Init...",
+      "content": "> Site source-sync receipt · v0.2. servathadi/frc-program#61 (private source repo), merged 2026-12-07T19:53:19Z at 4439a025348dec4a57c09caa14cfbed4bcaaaac9; main FRC formal verification CI run 47905171528 passed; independent cross-family claude-opus-5-5 review ACCEPT at cdc0ed98. The Wave 4 public replication export and Zenodo metadata for this version were merged afterwards as servathadi/frc-program#62 (private source repo). Human mathematical peer review and physical validation remain open;...",
       "url": "/en/papers/FRC-830-006",
-      "date": "Mon Dec 07 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
+      "date": "Tue Dec 08 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
       "version": "v0.2",
       "muLevel": "mu4",
-      "doi": null,
-      "conceptDoi": null,
+      "doi": "10.5281/zenodo.24985849",
+      "conceptDoi": "10.5281/zenodo.24985848",
       "epistemicStatus": "frontier",
       "retrievalPriority": 80
     },
@@ -1402,13 +1402,46 @@
         "provenance",
         "frc-800"
       ],
-      "content": "FRC 841.101 — Live-System Multi-Agent Coordination: Empirical Audit of Contention Holds, Timeout Stalls, and Cross-Family Review Gates > Working preprint · v0.1 · source merged. Source manuscript, verification artifacts, and review: servathadi/frc-program PR #52 (, private source repo), merged on at after independent cross-family Antigravity review. No DOI or release deposit is claimed; the scientific scope and negative results below are retained. > Status and provenance: v0.1,...",
+      "content": "FRC 841.101 — Live-System Multi-Agent Coordination: Empirical Audit of Contention Holds, Timeout Stalls, and Cross-Family Review Gates > Working preprint · v0.1 · source merged · Zenodo DOI live. Source manuscript, verification artifacts, and review: servathadi/frc-program PR #52 (, private source repo), merged on at after independent cross-family Antigravity review. The Wave 4 release (PR #62, private source repo) then deposited this unchanged v0.1 manuscript on Zenodo; the scientific scope...",
       "url": "/en/papers/FRC-841-101",
       "date": "Sat Dec 05 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
       "version": "v0.1",
       "muLevel": "mu4",
-      "doi": null,
-      "conceptDoi": null,
+      "doi": "10.5281/zenodo.24985853",
+      "conceptDoi": "10.5281/zenodo.24985852",
+      "epistemicStatus": "frontier",
+      "retrievalPriority": 80
+    },
+    {
+      "id": "FRC-841-102",
+      "type": "papers",
+      "lang": "en",
+      "title": "From Simulated Commons to Production Governance: Receipt-Verified Adjudication, Agent-Bound Identity, and Operational Failure Modes in a Live Multi-Agent Software Kernel",
+      "abstract": "A retrospective production companion to AI Agents Can Self-Govern distinguishes institutional design, documentary gate evidence, authenticated enforcement and operational outcomes. A read-only audit finds 150 merged changes in a strict 30-day interval; 10 have two documented positive gate-role classes, 46 one and 94 no attributable positive receipt under the declared extraction rule. Only 6 have two final-head positive roles; reviewer model attestations are absent. Two later operator incidents demonstrate a governance boundary.",
+      "tags": [
+        "multi-agent-systems",
+        "software-engineering",
+        "ai-governance",
+        "independent-adjudication",
+        "agent-identity",
+        "observational-audit"
+      ],
+      "taxons": [
+        "multi-agent-systems",
+        "software-engineering",
+        "ai-governance",
+        "independent-adjudication",
+        "agent-identity",
+        "observational-audit",
+        "frc-800"
+      ],
+      "content": "FRC 841.102 v0.1 From Simulated Commons to Production Governance Receipt-Verified Adjudication, Agent-Bound Identity, and Operational Failure Modes in a Live Multi-Agent Software Kernel Hadi Servat · ORCID: 0009-0004-7412-5129\\ 2026-12-08 · Working preprint · cs.MA / cs.SE / AI safety\\ Version DOI: 10.5281/zenodo.24985861 · Concept DOI: 10.5281/zenodo.24985860\\ License: CC BY-NC-ND 4.0. The Zenodo version record is live (2026-12-08); it is a working-preprint deposit and asserts no independent...",
+      "url": "/en/papers/FRC-841-102",
+      "date": "Tue Dec 08 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
+      "version": "v0.1",
+      "muLevel": "mu4",
+      "doi": "10.5281/zenodo.24985861",
+      "conceptDoi": "10.5281/zenodo.24985860",
       "epistemicStatus": "frontier",
       "retrievalPriority": 80
     },
@@ -4181,15 +4214,15 @@
     }
   ],
   "stats": {
-    "total": 138,
+    "total": 139,
     "byLang": {
-      "en": 84,
+      "en": 85,
       "es": 18,
       "fa": 18,
       "fr": 18
     },
     "byType": {
-      "papers": 70,
+      "papers": 71,
       "articles": 4,
       "concepts": 16,
       "topics": 8,

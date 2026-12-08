@@ -19,7 +19,7 @@ export function HomeProgramHighlights({ lang, ledgerCount }: { lang: string; led
             <Cover cover={formal?.frontmatter.cover} />
             <h2 className="text-base font-medium text-frc-text"><Link href="/en/papers/FRC-830-006" className="hover:text-frc-gold">Lean 4 formal core</Link></h2>
           </div>
-          <p className="text-sm text-frc-text-dim leading-relaxed">FRC 830.006 v0.2 · Lean 4.36.0 · 7 challenges · 24 root + 13 Mathlib real-domain theorems · 0 sorry, 0 custom axioms. Pinned T1–T7 correspondence, live N8 drift checks and independent cross-family AI review completed. No DOI/PDF yet; human mathematical peer review and physical validation remain open.</p>
+          <p className="text-sm text-frc-text-dim leading-relaxed">FRC 830.006 v0.2 · Lean 4.36.0 · 7 challenges · 24 root + 13 Mathlib real-domain theorems · 0 sorry, 0 custom axioms. Pinned T1–T7 correspondence, live N8 drift checks and independent cross-family AI review completed. Zenodo DOI 10.5281/zenodo.24985849 live; human mathematical peer review and physical validation remain open.</p>
           <Link href="/en/papers/FRC-830-006" className="inline-block mt-3 text-sm text-frc-gold hover:underline">Inspect the proofs →</Link>
         </section>
         <section className="border-t border-frc-blue pt-5">
@@ -27,7 +27,7 @@ export function HomeProgramHighlights({ lang, ledgerCount }: { lang: string; led
             <Cover cover={live?.frontmatter.cover} />
             <h2 className="text-base font-medium text-frc-text"><Link href="/en/papers/FRC-841-101" className="hover:text-frc-gold">Live-system multi-agent coordination</Link></h2>
           </div>
-          <p className="text-sm text-frc-text-dim leading-relaxed"><Link href="/en/papers/FRC-841-100" className="text-frc-gold hover:underline">FRC 841.100 v0.2</Link> & <Link href="/en/papers/FRC-841-101" className="text-frc-gold hover:underline">FRC 841.101</Link>: simulation baselines and 225 live flights. Three production negatives remain unresolved.</p>
+          <p className="text-sm text-frc-text-dim leading-relaxed"><Link href="/en/papers/FRC-841-100" className="text-frc-gold hover:underline">FRC 841.100 v0.2</Link> & <Link href="/en/papers/FRC-841-101" className="text-frc-gold hover:underline">FRC 841.101</Link>: simulation baselines and 225 live flights. Three production negatives remain unresolved. <Link href="/en/papers/FRC-841-102" className="text-frc-gold hover:underline">FRC 841.102</Link> audits 150 merged changes: documentary gate receipts, not authenticated independent execution.</p>
         </section>
         <section className="border-t border-frc-blue pt-5">
           <div className="flex gap-3 items-start mb-3">

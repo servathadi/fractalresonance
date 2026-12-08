@@ -1,11 +1,118 @@
 {
   "name": "Program changelog",
   "version": "1.0.0",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "url": "https://fractalresonance.com/en/changelog",
   "jsonUrl": "https://fractalresonance.com/changelog.json",
   "description": "Dated program milestones with source PRs, commits, and publication records. Source checks, observational results, and publication status retain their separate scopes.",
   "entries": [
+    {
+      "id": "2026-12-08",
+      "date": "2026-12-08",
+      "title": "Wave 4: Zenodo and alphaXiv records for FRC 830.006 v0.2, 841.101 v0.1 and 841.102 v0.1",
+      "changes": [
+        {
+          "id": "wave4-formal-zenodo",
+          "tracks": [
+            "Formal Core",
+            "Publications"
+          ],
+          "title": "FRC 830.006 v0.2 · Zenodo and alphaXiv live",
+          "summary": "Version DOI 10.5281/zenodo.24985849 (concept DOI 10.5281/zenodo.24985848) published 2026-12-08 under CC BY-NC-ND 4.0 and accepted in the FRC Zenodo community; the alphaXiv listing is live. The Lean 4 sources (24 root + 13 Mathlib real-domain theorem reports, 0 sorry, 0 custom axioms) are mirrored in the public replication repository. The results concern explicit algebraic and logical models, not continuous physical dynamics; human mathematical peer review remains open and a Zenodo record is not peer review. Source: servathadi/frc-program#62 (private source repo).",
+          "links": [
+            {
+              "label": "FRC 830.006 v0.2",
+              "url": "/en/papers/FRC-830-006"
+            },
+            {
+              "label": "10.5281/zenodo.24985849",
+              "url": "https://doi.org/10.5281/zenodo.24985849"
+            },
+            {
+              "label": "alphaXiv (FRC 830.006 v0.2)",
+              "url": "https://www.alphaxiv.org/abs/2612.frc-830-006-machine-checked-formal-core-lean4"
+            },
+            {
+              "label": "Public Lean 4 and telemetry replication repository",
+              "url": "https://github.com/servathadi/frc-formal-and-telemetry"
+            }
+          ]
+        },
+        {
+          "id": "wave4-live-zenodo",
+          "tracks": [
+            "Live Systems",
+            "Negative Results",
+            "Publications"
+          ],
+          "title": "FRC 841.101 v0.1 · Zenodo and alphaXiv live",
+          "summary": "Version DOI 10.5281/zenodo.24985853 (concept DOI 10.5281/zenodo.24985852) published 2026-12-08 and accepted in the FRC Zenodo community; alphaXiv listing live. The manuscript is unchanged: 225 sanitized flights and 48 PRs, 94/99 failures classified as watchdog/stalled reaps, 154/225 unknown harness labels, and negative results N1–N3 retained. The 225 anonymized flights are replicable from the public replication repository; the 48-PR extraction stays in the private source repo.",
+          "links": [
+            {
+              "label": "FRC 841.101 v0.1",
+              "url": "/en/papers/FRC-841-101"
+            },
+            {
+              "label": "10.5281/zenodo.24985853",
+              "url": "https://doi.org/10.5281/zenodo.24985853"
+            },
+            {
+              "label": "alphaXiv (FRC 841.101 v0.1)",
+              "url": "https://www.alphaxiv.org/abs/2612.frc-841-101-live-system-multi-agent-coordination-audit"
+            },
+            {
+              "label": "Public Lean 4 and telemetry replication repository",
+              "url": "https://github.com/servathadi/frc-formal-and-telemetry"
+            }
+          ]
+        },
+        {
+          "id": "wave4-governance-audit",
+          "tracks": [
+            "Live Systems",
+            "Publications"
+          ],
+          "title": "FRC 841.102 v0.1 · production-governance audit added",
+          "summary": "New working preprint, source-merged as servathadi/frc-program#63 (private source repo) and live on Zenodo (version DOI 10.5281/zenodo.24985861, concept DOI 10.5281/zenodo.24985860) and alphaXiv on 2026-12-08. A retrospective documentary audit companion to Google DeepMind arXiv:2612.07908v1 (AI Agents Can Self-Govern): 150 merged changes in the strict 30-day window, 10 with two documented positive gate-role classes, 46 with one and 94 unattributed (152 across 31 calendar days if December 6 is included); 6/42/102 at full candidate-head correspondence; 0/150 exact reviewer-model attestations. Documentary receipts are not authenticated independent execution; the two later December 8 operator incidents fall outside the audit window. Independent scientific, privacy and confidential-source correspondence review remains open.",
+          "links": [
+            {
+              "label": "FRC 841.102 v0.1",
+              "url": "/en/papers/FRC-841-102"
+            },
+            {
+              "label": "10.5281/zenodo.24985861",
+              "url": "https://doi.org/10.5281/zenodo.24985861"
+            },
+            {
+              "label": "alphaXiv (FRC 841.102 v0.1)",
+              "url": "https://www.alphaxiv.org/abs/2612.frc-841-102-simulated-commons-to-production-governance"
+            }
+          ]
+        },
+        {
+          "id": "wave4-mumega-companions",
+          "tracks": [
+            "Publications"
+          ],
+          "title": "Mumega 200.110 v1.1 and 200.007 v1.1 · cross-linked companion studies",
+          "summary": "Two operational studies from the separate Mumega series were published on Zenodo 2026-12-08 and are cross-linked from FRC 841.102, FRC 841.101 and FRC 830.006; they keep their Mumega coordinates and are not FRC papers. Mumega 200.110 v1.1 (10.5281/zenodo.24985855) is an archived SOS-era postmortem: SOS was retired 2026-11-24, and the reported 88 lanes, 6.094 hours and about 1.191B tokens are archived estimates, not measured incident totals. Mumega 200.007 v1.1 (10.5281/zenodo.24985857) is a preregistered experimental design motivated by an n=1 confounded observation; it reports no experimental outcome.",
+          "links": [
+            {
+              "label": "Mumega 200.110 v1.1",
+              "url": "https://doi.org/10.5281/zenodo.24985855"
+            },
+            {
+              "label": "Mumega 200.007 v1.1",
+              "url": "https://doi.org/10.5281/zenodo.24985857"
+            },
+            {
+              "label": "Mumega paper series",
+              "url": "https://mumega.com/papers/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-07",
       "date": "2026-12-07",
@@ -17,7 +124,7 @@
             "Formal Core"
           ],
           "title": "FRC 830.006 v0.2 · T2/T4 and live correspondence",
-          "summary": "servathadi/frc-program#61 (private source repo), merged 2026-12-07T19:53:19Z at 4439a025348dec4a57c09caa14cfbed4bcaaaac9; main FRC formal verification CI run 47905171528 passed; independent cross-family claude-opus-5-5 review ACCEPT at cdc0ed98. Lean 4.36.0 dependency-free root (Init + Std, 0 packages): 24 theorem/axiom reports; isolated Mathlib v4.36.0 real-domain companion (mathlib-real/FRCReal/): 13 theorem/axiom reports. Both have 0 sorry and 0 custom axioms; permitted standard logical dependencies are propext, Classical.choice and Quot.sound. The 41 audit/kernel/correspondence controls comprise 5 root, 15 companion/provenance and 21 focused kernel/N8 controls. T2 checks arbitrary-type witnessed collision, generic lift involutions, D1 global fixed-point freedom, D0/D1 nonconjugacy, and the actual real-quadrant instantiation (830.005 §4 / 700.001 §3). T4 protects model, formal and empirical support classes via path-local premise-to-endpoint certificate extraction, retaining global absence as a corollary. A positive limitation control demonstrates that the calculus tracks support classes rather than semantic content-ID/payload authenticity. N8 checks live Lean/manuscript/correspondence drift while preserving the 49-file v0.1/#60 historical snapshot. No Zenodo DOI or downloadable PDF is assigned. Human mathematical peer review and physical validation remain open; independent AI review is not human mathematical peer review.",
+          "summary": "servathadi/frc-program#61 (private source repo), merged 2026-12-07T19:53:19Z at 4439a025348dec4a57c09caa14cfbed4bcaaaac9; main FRC formal verification CI run 47905171528 passed; independent cross-family claude-opus-5-5 review ACCEPT at cdc0ed98. Lean 4.36.0 dependency-free root (Init + Std, 0 packages): 24 theorem/axiom reports; isolated Mathlib v4.36.0 real-domain companion (mathlib-real/FRCReal/): 13 theorem/axiom reports. Both have 0 sorry and 0 custom axioms; permitted standard logical dependencies are propext, Classical.choice and Quot.sound. The 41 audit/kernel/correspondence controls comprise 5 root, 15 companion/provenance and 21 focused kernel/N8 controls. T2 checks arbitrary-type witnessed collision, generic lift involutions, D1 global fixed-point freedom, D0/D1 nonconjugacy, and the actual real-quadrant instantiation (830.005 §4 / 700.001 §3). T4 protects model, formal and empirical support classes via path-local premise-to-endpoint certificate extraction, retaining global absence as a corollary. A positive limitation control demonstrates that the calculus tracks support classes rather than semantic content-ID/payload authenticity. N8 checks live Lean/manuscript/correspondence drift while preserving the 49-file v0.1/#60 historical snapshot. As of this 2026-12-07 record no Zenodo DOI had been assigned (superseded by the 2026-12-08 entry above). Human mathematical peer review and physical validation remain open; independent AI review is not human mathematical peer review.",
           "links": [
             {
               "label": "FRC 830.006 v0.2 manuscript and source-sync receipt",

@@ -66,8 +66,8 @@ const EMPIRICAL_SUMMARIES: Record<string, { statusCategory: ResearchStatusCatego
 const RECIPROCITY_MATH_BADGES: Record<string, { statusCategory: ResearchStatusCategory; statusBadge: string; summary: string }> = {
   'FRC-830-006': {
     statusCategory: 'exact-mathematics',
-    statusBadge: 'Working preprint v0.2 · Source merged',
-    summary: 'Seven scoped targets: 24 root + 13 Mathlib real-domain theorem reports; 41 controls. Pinned T1–T7 correspondence, live N8 checks and independent cross-family AI review completed (servathadi/frc-program#61, 4439a025, private source repo). No DOI/PDF; human mathematical peer review and physical validation remain open. T4 support classes do not bind semantic payload authenticity.',
+    statusBadge: 'Working preprint v0.2 · Zenodo DOI live',
+    summary: 'Seven scoped targets: 24 root + 13 Mathlib real-domain theorem reports; 41 controls. Pinned T1–T7 correspondence, live N8 checks and independent cross-family AI review completed (servathadi/frc-program#61, 4439a025, private source repo). Zenodo DOI 10.5281/zenodo.24985849; human mathematical peer review and physical validation remain open. T4 support classes do not bind semantic payload authenticity.',
   },
   'FRC-830-000': {
     statusCategory: 'framework-methodology',
@@ -199,7 +199,6 @@ export function buildResearchMap(lang: string, basePath: string): ResearchMapDat
       return toMapPaper(p, lang, langPaperMap, basePath, meta);
     });
 
-  const recConceptDois = [...new Set(recPapers.map((p) => p.conceptDoi).filter(Boolean))];
   const recVersionCounts = new Map<string, number>();
   for (const p of recPapers) {
     if (p.doi && p.doi !== p.conceptDoi) {
@@ -215,6 +214,9 @@ export function buildResearchMap(lang: string, basePath: string): ResearchMapDat
       : recVersionCounts.size === 1
         ? [...recVersionCounts.keys()][0]
         : null;
+  // The series concept DOI belongs to the bundle release; standalone later records keep their own.
+  const recBundlePapers = sharedVersionDoi ? recPapers.filter((p) => p.doi === sharedVersionDoi) : recPapers;
+  const recConceptDois = [...new Set(recBundlePapers.map((p) => p.conceptDoi).filter(Boolean))];
 
   const thresholdPapers = enPapers
     .filter((p) => /^FRC-700-00\d$/.test(p.frontmatter.id) && p.frontmatter.canonStatus === 'framework')

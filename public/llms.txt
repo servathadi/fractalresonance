@@ -2,8 +2,8 @@
 # https://fractalresonance.com
 # Author: Hadi Servat (ORCID: 0009-0004-7412-5129)
 # License: CC BY-NC-ND 4.0
-# Updated: 2026-12-07
-# Source: Derived deterministically from content/en/papers/ and public/catalog.json (40 active papers; 48 published English papers total)
+# Updated: 2026-12-08
+# Source: Derived deterministically from content/en/papers/ and public/catalog.json (41 active papers; 49 published English papers total)
 
 ## Standalone stance file
 
@@ -69,8 +69,8 @@ Current threshold-framework route (8 papers):
 Current Reciprocity Mathematics series (7 papers):
 - FRC-830-000 through FRC-830-006: terminology charter, formal mathematics, and sharp lift obstructions. FRC-830-005 v0.3 (Zenodo DOI 10.5281/zenodo.24572231, live on alphaXiv; 42/42 independent Python verification checks passing, formal human peer review pending) excludes every affine/CPTP qubit channel on any nonempty open coherent subset of the Bloch ball (1D-circle sharp); empty-interior, projective-instrument, and d>=3 gates remain open, and no physical, categorical, Born-style, or Majid-style self-duality is established.
 
-Frontier (9 papers):
-- FRC-100-002-001, FRC-787-787, FRC-826-829, FRC-840-101, FRC-841-004, FRC-841-100, FRC-566-031, FRC-787-101, FRC-841-101.
+Frontier (10 papers):
+- FRC-100-002-001, FRC-787-787, FRC-826-829, FRC-840-101, FRC-841-004, FRC-841-100, FRC-566-031, FRC-787-101, FRC-841-101, FRC-841-102.
 
 Revision pending (2 living identifiers, not current evidence):
 - FRC-566-010, FRC-566-020.
@@ -277,9 +277,18 @@ Role: A proposed quantum-turbulence test with independent channels, G0–G6 kill
 FRC-841-101: Live-System Multi-Agent Coordination: Empirical Audit of Contention Holds, Timeout Stalls, and Cross-Family Review Gates v0.1
 URL: https://fractalresonance.com/en/papers/FRC-841-101
 Version: v0.1
-Status: working preprint (v0.1, source merged) | canon: frontier | epistemic: retrospective-observational-audit | status label: negative-liveness-results; incomplete-provenance; observational-only; independent-cross-family-review-completed
-DOI: not currently declared.
-Role: Working preprint v0.1 merged on servathadi/frc-program/main (PR #52, 99bfc5fd) after independent cross-family Antigravity review. No DOI or release deposit; human peer review and physical validation are not claimed.
+Status: working preprint (v0.1, Zenodo DOI live) | canon: frontier | epistemic: retrospective-observational-audit | status label: negative-liveness-results; incomplete-provenance; observational-only; independent-cross-family-review-completed
+Concept DOI: 10.5281/zenodo.24985852
+Version DOI: 10.5281/zenodo.24985853
+Role: Working preprint v0.1 merged on servathadi/frc-program/main (PR #52, 99bfc5fd) after independent cross-family Antigravity review. Zenodo version DOI 10.5281/zenodo.24985853 (concept DOI 10.5281/zenodo.24985852; https://zenodo.org/records/24985853) is live and accepted in zenodo.org/communities/frc as of 2026-12-08; alphaXiv: https://www.alphaxiv.org/abs/2612.frc-841-101-live-system-multi-agent-coordination-audit; public telemetry replication repository: https://github.com/servathadi/frc-formal-and-telemetry. Human peer review and physical validation are not claimed.
+
+FRC-841-102: From Simulated Commons to Production Governance: Receipt-Verified Adjudication, Agent-Bound Identity, and Operational Failure Modes in a Live Multi-Agent Software Kernel v0.1
+URL: https://fractalresonance.com/en/papers/FRC-841-102
+Version: v0.1
+Status: working preprint (v0.1, Zenodo DOI live) | canon: frontier | epistemic: retrospective-documentary-audit | status label: retrospective-documentary-audit; observational-only; incomplete-provenance; independent-review-open
+Concept DOI: 10.5281/zenodo.24985860
+Version DOI: 10.5281/zenodo.24985861
+Role: 150 merged changes in a strict 30-day window: 10 with two documented positive gate roles, 46 with one, 94 unattributed; 0/150 exact reviewer-model attestations. Documentary receipts, not authenticated independent execution.
 
 ## Current threshold-framework route (FRC 700.000–700.007)
 
@@ -302,7 +311,7 @@ Shared release: concept DOI `10.5281/zenodo.24575403`; version DOI `10.5281/zeno
 
 Read FRC-830-000 for the terminology charter, then the declared mathematical results and sharp lift obstructions in FRC-830-001 through FRC-830-005. FRC-830-005 v0.3 has completed independent symbolic/numerical Python verification (42/42 checks) and is live on Zenodo (DOI 10.5281/zenodo.24572231) and alphaXiv (formal human peer review pending). No-promotion boundary: exact ledger-coordinate involutions, typed morphisms, dimension thresholds, one-parameter (ds/dy < 1, sharp at ds/dy = 1), and open-set no-affine/CPTP qubit obstructions (1D-circle sharp) do not establish physical, categorical, Born-style, or Majid-style self-duality; residual empty-interior, projective-instrument, and d>=3 gates remain open.
 
-FRC-830-006: working preprint (v0.2, source merged). Working preprint v0.2 merged on servathadi/frc-program/main (PR #61, 4439a025); servathadi/frc-program#61 (private source repo), merged 2026-12-07T19:53:19Z at 4439a025348dec4a57c09caa14cfbed4bcaaaac9; main FRC formal verification CI run 47905171528 passed; independent cross-family claude-opus-5-5 review ACCEPT at cdc0ed98. No Zenodo DOI or downloadable PDF is assigned. Human mathematical peer review and physical validation remain open; independent AI review is not human mathematical peer review. §11 preserves the verbatim pre-merge submission note from 4439a025; servathadi/frc-program#61 subsequently merged at 4439a025 after claude-opus-5-5 review ACCEPT at cdc0ed98.
+FRC-830-006: working preprint (v0.2, Zenodo DOI live). Working preprint v0.2 merged on servathadi/frc-program/main (PR #61, 4439a025); servathadi/frc-program#61 (private source repo), merged 2026-12-07T19:53:19Z at 4439a025348dec4a57c09caa14cfbed4bcaaaac9; main FRC formal verification CI run 47905171528 passed; independent cross-family claude-opus-5-5 review ACCEPT at cdc0ed98. Zenodo version DOI 10.5281/zenodo.24985849 (concept DOI 10.5281/zenodo.24985848; https://zenodo.org/records/24985849) is live and accepted in zenodo.org/communities/frc as of 2026-12-08; the PDF is distributed from that record and this site hosts no PDF copy. alphaXiv: https://www.alphaxiv.org/abs/2612.frc-830-006-machine-checked-formal-core-lean4. Public Lean 4 and telemetry replication repository: https://github.com/servathadi/frc-formal-and-telemetry. Human mathematical peer review and physical validation remain open; independent AI review is not human mathematical peer review. §11 preserves the verbatim pre-merge submission note from 4439a025; servathadi/frc-program#61 subsequently merged at 4439a025 after claude-opus-5-5 review ACCEPT at cdc0ed98.
 
 | Paper | Version | Epistemic status | Status label | Reading page |
 |---|---|---|---|---|
@@ -312,9 +321,9 @@ FRC-830-006: working preprint (v0.2, source merged). Working preprint v0.2 merge
 | FRC-830-003 — Exact Phase-Family Test of FRC Duality v0.1: A Lift Obstruction on the von Mises Manifold | v0.1 | exact-mathematical-candidate | exact-lift-obstruction-internal-review; independent-proof-review-pending; physical-duality-rejected-for-this-family | [Read](https://fractalresonance.com/en/papers/FRC-830-003) |
 | FRC-830-004 — Dimension Threshold for FRC Reciprocity v0.1: One-Parameter and Qubit Lift Obstructions | v0.1 | exact-mathematical-candidate | general-one-parameter-nonidentity-lift-obstruction; qubit-set-theoretic-lifts-nonunique; incoherent-unital-wigner-classes-obstructed; general-cptp-open; independent-proof-review-pending | [Read](https://fractalresonance.com/en/papers/FRC-830-004) |
 | FRC-830-005 — FRC and Quantum Born Reciprocity v0.3: A Present-Structure Obstruction to Majid-Style Self-Duality | v0.3 | formal-obstruction | present-structure-no-promotion; open-set-cptp-excluded; symbolic-numerical-audit-completed | [Read](https://fractalresonance.com/en/papers/FRC-830-005) · [DOI 10.5281/zenodo.24572231](https://doi.org/10.5281/zenodo.24572231) · [alphaXiv](https://www.alphaxiv.org/abs/2611.frc-830-005-quantum-born-reciprocity-obstruction) |
-| FRC-830-006 — Machine-Checked Formal Core of Fractal Resonance Coherence (Lean 4 Comparator Architecture) | v0.2 | machine-checked-formal-core | seven-scoped-formal-results; independent-cross-family-review-completed; no-physical-promotion | [Read](https://fractalresonance.com/en/papers/FRC-830-006) |
+| FRC-830-006 — Machine-Checked Formal Core of Fractal Resonance Coherence (Lean 4 Comparator Architecture) | v0.2 | machine-checked-formal-core | seven-scoped-formal-results; independent-cross-family-review-completed; no-physical-promotion | [Read](https://fractalresonance.com/en/papers/FRC-830-006) · [DOI 10.5281/zenodo.24985849](https://doi.org/10.5281/zenodo.24985849) |
 
-Prior series release (does not include later preprints without DOIs): concept DOI `10.5281/zenodo.21385391`; v0.1 series bundle DOI `10.5281/zenodo.21385392`; standalone version DOI(s): FRC-830-005 v0.3 `10.5281/zenodo.24572231`. Paper PDFs use `/paper-pdfs/<FRC-ID>.pdf`.
+Prior series release (does not include later preprints without DOIs): concept DOI `10.5281/zenodo.21385391`; v0.1 series bundle DOI `10.5281/zenodo.21385392`; standalone version DOI(s): FRC-830-005 v0.3 `10.5281/zenodo.24572231`, FRC-830-006 v0.2 `10.5281/zenodo.24985849`. Paper PDFs use `/paper-pdfs/<FRC-ID>.pdf`.
 
 ## Superseded historical / origin material
 

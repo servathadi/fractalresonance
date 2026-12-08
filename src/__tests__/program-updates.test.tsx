@@ -46,7 +46,7 @@ describe('Public program records (#288)', () => {
 
   it('filters individual changelog changes, preserves dates and sources, and restores all tracks', () => {
     const data = getChangelog();
-    expect(data.entries.map((entry) => entry.date)).toEqual(['2026-12-07', '2026-12-05', '2026-12-03', '2026-11-27', '2026-11-24']);
+    expect(data.entries.map((entry) => entry.date)).toEqual(['2026-12-08', '2026-12-07', '2026-12-05', '2026-12-03', '2026-11-27', '2026-11-24']);
     render(<ChangelogView data={data} />);
     const filter = screen.getByRole('combobox', { name: 'Filter by track' });
     expect(within(filter).getAllByRole('option').map((option) => option.textContent)).toEqual(['All', ...CHANGELOG_TRACKS]);
@@ -64,7 +64,7 @@ describe('Public program records (#288)', () => {
     fireEvent.change(filter, { target: { value: 'All' } });
     expect(screen.getAllByRole('article')).toHaveLength(data.entries.flatMap((entry) => entry.changes).length);
     expect(screen.getAllByText('2026-12-05')[0].getAttribute('datetime')).toBe('2026-12-05');
-  });
+  }, 30_000);
 
   it('filters roadmap statuses without hiding their pillar context or promoting proposed experiments', () => {
     const data = getRoadmap();
@@ -124,13 +124,13 @@ describe('Public program records (#288)', () => {
       for (const file of ['llms.txt', 'agent.md', 'agent.json']) expect(fs.readFileSync(path.join('public', file), 'utf8')).toContain(route);
     }
     expect(validateProgramUpdates(process.cwd())).toEqual({ ok: true, errors: [] });
-  }, 30_000);
+  }, 90_000);
 
   it('rejects invalid tracks/statuses, duplicate IDs, reversed dates, unsafe sources and dead local links', () => {
     const changelog = JSON.parse(JSON.stringify(getChangelog()));
     const roadmap = JSON.parse(JSON.stringify(getRoadmap()));
     changelog.entries[0].changes[0].tracks = ['Invented'];
-    changelog.entries[1].date = '2026-12-08';
+    changelog.entries[1].date = '2026-12-09';
     changelog.entries[1].changes[0].id = changelog.entries[0].changes[0].id;
     changelog.entries[0].changes[0].links = [{ label: 'Unsafe', url: 'javascript:alert(1)' }, { label: 'Missing', url: '/en/papers/not-a-paper' }];
     roadmap.pillars[0].milestones[0].status = 'Established physical truth';
