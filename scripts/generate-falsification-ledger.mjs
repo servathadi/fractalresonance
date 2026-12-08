@@ -64,7 +64,7 @@ const LEDGER_ENTRIES = [
     scopeBoundary: 'Retrospective descriptive audit of a supplied sanitized snapshot; extraction completeness, causal protection, and reviewer independence are not established. The bounded release privacy audit does not cover the underlying private system or eliminate reidentification risk. These observations reject the three tested operational assumptions, not every oscillator model. Prospective liveness interventions and runtime/model attestation remain open.',
     urls: ['/en/papers/FRC-841-101'],
     dois: [],
-    externalLinks: [{ label: 'Source PR #52 · 99bfc5fd', url: 'https://github.com/servathadi/frc-program/pull/52' }],
+    externalLinks: [{ label: 'Public manuscript · servathadi/frc-program#52 · 99bfc5fd (private source repo)', url: '/en/papers/FRC-841-101' }],
   },
   {
     id: 'FL-841-100-R6-BACKOFF',
@@ -88,7 +88,7 @@ const LEDGER_ENTRIES = [
     scopeBoundary: 'Toy fixed-slot coordinator-degradation benchmark with separately reliable peer broadcasts, instantaneous membership knowledge, and an available discrete ledger/resource gate. Conditional fallback gains under coordinator loss or stalls do not establish superiority over reactive retries, replicated coordination, or real asynchronous networks. No production performance or general network resilience claim follows.',
     urls: ['/en/papers/FRC-841-100'],
     dois: ['10.5281/zenodo.24867488'],
-    externalLinks: [{ label: 'Source PR #51 · 1300bae7', url: 'https://github.com/servathadi/frc-program/pull/51' }],
+    externalLinks: [{ label: 'Public manuscript · servathadi/frc-program#51 · 1300bae7 (private source repo)', url: '/en/papers/FRC-841-100' }],
   },
   {
     id: 'FL-566-031-LEAKAGE-AND-ERRATUM',
@@ -110,7 +110,7 @@ const LEDGER_ENTRIES = [
     scopeBoundary: 'The null-gain interval does not prove zero predictive effect in every model; it blocks promotion on this benchmark. The next-feature result is invalid for prospective forecasting. The exact three-phase domain counterexample corrects the stated cosine-comparator domain, not every equality comparator. Finite numerical checks are separate from FRC 830.006 Lean proofs; no DOI, human peer review, or physical validation is claimed for FRC 566.031.',
     urls: ['/en/papers/FRC-566-031', '/en/papers/FRC-841-004'],
     dois: [],
-    externalLinks: [{ label: 'Source PR #54 · 46866344', url: 'https://github.com/servathadi/frc-program/pull/54' }],
+    externalLinks: [{ label: 'Public manuscript · servathadi/frc-program#54 · 46866344 (private source repo)', url: '/en/papers/FRC-566-031' }],
   },
   {
     id: 'FL-100-002-001-GATE4',
@@ -236,8 +236,8 @@ const LEDGER_ENTRIES = [
         url: 'https://www.alphaxiv.org/abs/2611.frc-830-005-quantum-born-reciprocity-obstruction',
       },
       {
-        label: 'Academia.edu (FRC 830.005 v0.3)',
-        url: 'https://www.academia.edu/182072723/FRC_830_005_v0_3_FRC_and_Quantum_Born_Reciprocity_A_Present_Structure_Obstruction_to_Majid_Style_Self_Duality',
+        label: 'Public FRC 830.005 v0.3 (Academia.edu record 182072723 returns HTTP 403)',
+        url: '/en/papers/FRC-830-005',
       },
     ],
   },

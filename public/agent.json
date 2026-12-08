@@ -1,7 +1,7 @@
 {
   "name": "Fractal Resonance Coherence (FRC) Agent Quickstart",
   "version": "2.1.0",
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "generated_from": {
     "papers_source": "content/en/papers/*.md",
     "catalog": "/catalog.json",
@@ -544,8 +544,8 @@
     },
     {
       "id": "FRC-830-006",
-      "version": "v0.1",
-      "publication_state": "working preprint (v0.1, source merged)",
+      "version": "v0.2",
+      "publication_state": "working preprint (v0.2, source merged)",
       "canon_status": "frontier",
       "epistemic_status": "machine-checked-formal-core",
       "status_label": "seven-scoped-formal-results; independent-cross-family-review-completed; no-physical-promotion",
@@ -1154,9 +1154,9 @@
       "id": "FRC-830-006",
       "title": "Machine-Checked Formal Core of Fractal Resonance Coherence (Lean 4 Comparator Architecture)",
       "url": "/en/papers/FRC-830-006",
-      "version": "v0.1",
-      "date": "2026-12-05",
-      "publication_state": "working preprint (v0.1, source merged)",
+      "version": "v0.2",
+      "date": "2026-12-07",
+      "publication_state": "working preprint (v0.2, source merged)",
       "canon_status": "frontier",
       "epistemic_status": "machine-checked-formal-core",
       "status_label": "seven-scoped-formal-results; independent-cross-family-review-completed; no-physical-promotion",

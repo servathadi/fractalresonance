@@ -2,7 +2,7 @@
 
 This static vault contains the living **Fractal Resonance Coherence (FRC)** corpus.
 
-Updated: 2026-12-05. Generated deterministically from `content/en/papers/` and `/catalog.json` (40 active papers; 48 published English papers total). Reading order does not rank evidence or imply peer review.
+Updated: 2026-12-07. Generated deterministically from `content/en/papers/` and `/catalog.json` (40 active papers; 48 published English papers total). Reading order does not rank evidence or imply peer review.
 
 For a single self-contained model briefing with no required links, use `FRC-100-100` (v1.1) at `/FRC-100-100.md`. It summarizes the current stance but does not override primary evidence papers. This file remains the concise routing and grounding guide.
 
@@ -89,7 +89,7 @@ Shared release: concept DOI `10.5281/zenodo.24575403`; version DOI `10.5281/zeno
 
 Read `FRC-830-000` for the terminology charter, then the declared mathematical results and sharp lift obstructions in `FRC-830-001` through `FRC-830-005`. `FRC-830-005 v0.3` has completed independent symbolic/numerical Python verification (42/42 checks) and is live on Zenodo (DOI `10.5281/zenodo.24572231`) and alphaXiv (formal human peer review pending). **No-promotion rule:** exact ledger-coordinate involutions, typed morphisms, dimension thresholds, one-parameter (`ds/dy < 1`, sharp at `ds/dy = 1`), and open-set no-affine/CPTP qubit obstructions (1D-circle sharp) do not establish physical, categorical, Born-style, or Majid-style self-duality; residual empty-interior, projective-instrument, and `d >= 3` gates remain open.
 
-FRC-830-006: working preprint (v0.1, source merged). Working preprint v0.1 merged on servathadi/frc-program/main (PR #53, 175c5556) after independent cross-family Antigravity review. No DOI or release deposit; human peer review and physical validation are not claimed.
+FRC-830-006: working preprint (v0.2, source merged). Working preprint v0.2 merged on servathadi/frc-program/main (PR #61, 4439a025); servathadi/frc-program#61 (private source repo), merged 2026-12-07T19:53:19Z at 4439a025348dec4a57c09caa14cfbed4bcaaaac9; main FRC formal verification CI run 47905171528 passed; independent cross-family claude-opus-5-5 review ACCEPT at cdc0ed98. No Zenodo DOI or downloadable PDF is assigned. Human mathematical peer review and physical validation remain open; independent AI review is not human mathematical peer review.
 
 | Paper | Version | Epistemic status | Status label | Reading page |
 |---|---|---|---|---|
@@ -99,7 +99,7 @@ FRC-830-006: working preprint (v0.1, source merged). Working preprint v0.1 merge
 | FRC-830-003 — Exact Phase-Family Test of FRC Duality v0.1: A Lift Obstruction on the von Mises Manifold | v0.1 | exact-mathematical-candidate | exact-lift-obstruction-internal-review; independent-proof-review-pending; physical-duality-rejected-for-this-family | [Read](/en/papers/FRC-830-003) |
 | FRC-830-004 — Dimension Threshold for FRC Reciprocity v0.1: One-Parameter and Qubit Lift Obstructions | v0.1 | exact-mathematical-candidate | general-one-parameter-nonidentity-lift-obstruction; qubit-set-theoretic-lifts-nonunique; incoherent-unital-wigner-classes-obstructed; general-cptp-open; independent-proof-review-pending | [Read](/en/papers/FRC-830-004) |
 | FRC-830-005 — FRC and Quantum Born Reciprocity v0.3: A Present-Structure Obstruction to Majid-Style Self-Duality | v0.3 | formal-obstruction | present-structure-no-promotion; open-set-cptp-excluded; symbolic-numerical-audit-completed | [Read](/en/papers/FRC-830-005) · [DOI 10.5281/zenodo.24572231](https://doi.org/10.5281/zenodo.24572231) · [alphaXiv](https://www.alphaxiv.org/abs/2611.frc-830-005-quantum-born-reciprocity-obstruction) |
-| FRC-830-006 — Machine-Checked Formal Core of Fractal Resonance Coherence (Lean 4 Comparator Architecture) | v0.1 | machine-checked-formal-core | seven-scoped-formal-results; independent-cross-family-review-completed; no-physical-promotion | [Read](/en/papers/FRC-830-006) |
+| FRC-830-006 — Machine-Checked Formal Core of Fractal Resonance Coherence (Lean 4 Comparator Architecture) | v0.2 | machine-checked-formal-core | seven-scoped-formal-results; independent-cross-family-review-completed; no-physical-promotion | [Read](/en/papers/FRC-830-006) |
 
 Prior series release (does not include later preprints without DOIs): concept DOI `10.5281/zenodo.21385391`; v0.1 series bundle DOI `10.5281/zenodo.21385392`; standalone version DOI(s): FRC-830-005 v0.3 `10.5281/zenodo.24572231`. Paper PDFs use `/paper-pdfs/<FRC-ID>.pdf`.
 

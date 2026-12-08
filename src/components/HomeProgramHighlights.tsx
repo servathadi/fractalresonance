@@ -19,7 +19,7 @@ export function HomeProgramHighlights({ lang, ledgerCount }: { lang: string; led
             <Cover cover={formal?.frontmatter.cover} />
             <h2 className="text-base font-medium text-frc-text"><Link href="/en/papers/FRC-830-006" className="hover:text-frc-gold">Lean 4 formal core</Link></h2>
           </div>
-          <p className="text-sm text-frc-text-dim leading-relaxed">FRC 830.006 · Lean 4.36.0 · 7 challenges / 18 theorems · 0 sorry, 0 custom axioms. Exact models; physical validation remains open.</p>
+          <p className="text-sm text-frc-text-dim leading-relaxed">FRC 830.006 v0.2 · Lean 4.36.0 · 7 challenges · 24 core + 13 Mathlib real-domain theorems · 0 sorry, 0 custom axioms. Pinned T1–T7 correspondence, live N8 drift checks and independent cross-family AI review completed. No DOI/PDF yet; human mathematical peer review and physical validation remain open.</p>
           <Link href="/en/papers/FRC-830-006" className="inline-block mt-3 text-sm text-frc-gold hover:underline">Inspect the proofs →</Link>
         </section>
         <section className="border-t border-frc-blue pt-5">

@@ -1,7 +1,7 @@
 {
   "$schema": "https://fractalresonance.com/catalog.schema.json",
   "version": "1.0.0",
-  "generated": "2026-12-07T15:21:01.536Z",
+  "generated": "2026-12-08T15:14:05.291Z",
   "site": {
     "url": "https://fractalresonance.com",
     "name": "Fractal Resonance Coherence",
@@ -274,7 +274,7 @@
             "frc-100"
           ],
           "status": "published",
-          "wordCount": 3126
+          "wordCount": 3158
         },
         {
           "id": "FRC-100-004",
@@ -366,7 +366,7 @@
             "frc-100"
           ],
           "status": "published",
-          "wordCount": 1779
+          "wordCount": 1839
         },
         {
           "id": "FRC-100-006-002",
@@ -490,7 +490,7 @@
             "frc-100"
           ],
           "status": "published",
-          "wordCount": 2330
+          "wordCount": 2346
         },
         {
           "id": "FRC-100-008",
@@ -515,7 +515,7 @@
             "frc-100"
           ],
           "status": "published",
-          "wordCount": 2439
+          "wordCount": 2459
         },
         {
           "id": "FRC-100-009",
@@ -553,7 +553,7 @@
             "frc-100"
           ],
           "status": "published",
-          "wordCount": 2186
+          "wordCount": 2198
         },
         {
           "id": "FRC-100-010",
@@ -977,7 +977,7 @@
             "frc-566"
           ],
           "status": "published",
-          "wordCount": 2054
+          "wordCount": 2098
         },
         {
           "id": "FRC-700-000",
@@ -1379,7 +1379,7 @@
             "negative-results"
           ],
           "status": "published",
-          "wordCount": 3164
+          "wordCount": 3176
         },
         {
           "id": "FRC-787-787",
@@ -1748,14 +1748,14 @@
           "title": "Machine-Checked Formal Core of Fractal Resonance Coherence (Lean 4 Comparator Architecture)",
           "url": "https://fractalresonance.com/en/papers/FRC-830-006",
           "path": "/en/papers/FRC-830-006",
-          "abstract": "We formalize seven bounded results in pure Lean 4.36.0 using Init and Std, with no external packages: order-based non-conjugacy of the ledger involution and canonical Born rotation; fiber non-reconstruction; a determinant obstruction; no silent register promotion in a declared certificate calculus; finite Whole–Unit reindexing consistency; exact rational common-mode escape inequalities and the three-auditor threshold; and a three-level equality indicator with histogram blindness and lag separation. Human-readable target propositions are separated from their proofs. Every exported theorem has its logical dependencies audited. These results concern explicit algebraic and logical models, not continuous physical dynamics, empirical quantum mechanics, or consciousness.",
-          "date": "2026-12-05",
+          "abstract": "We formalize seven bounded results in a dependency-free Lean 4.36.0 root with an isolated pinned Mathlib companion: order-based non-conjugacy of the ledger involution and canonical Born rotation; general collision-based non-reconstruction and non-conjugacy of the actual real-quadrant lifts; a determinant obstruction; path-local certificates for newly reached formal, model, and empirical support; finite Whole–Unit reindexing consistency; exact rational common-mode escape inequalities and the preserved real three-auditor threshold pilot; and a three-level equality indicator with histogram blindness and lag separation. Human-readable target propositions are separated from their proofs. Every exported theorem has its logical dependencies audited. These results concern explicit algebraic and logical models, not continuous physical dynamics, empirical quantum mechanics, or consciousness.",
+          "date": "2026-12-07",
           "author": "Hadi Servat",
-          "version": "v0.1",
+          "version": "v0.2",
           "muLevel": "mu4",
           "statusLabel": "seven-scoped-formal-results; independent-cross-family-review-completed; no-physical-promotion",
-          "statusNote": "Working preprint v0.1 merged on servathadi/frc-program/main (PR #53, 175c5556) after independent cross-family Antigravity review. No DOI or release deposit; human peer review and physical validation are not claimed.",
-          "publicationState": "working preprint (v0.1, source merged)",
+          "statusNote": "Working preprint v0.2 merged on servathadi/frc-program/main (PR #61, 4439a025); servathadi/frc-program#61 (private source repo), merged 2026-12-07T19:53:19Z at 4439a025348dec4a57c09caa14cfbed4bcaaaac9; main FRC formal verification CI run 47905171528 passed; independent cross-family claude-opus-5-5 review ACCEPT at cdc0ed98. No Zenodo DOI or downloadable PDF is assigned. Human mathematical peer review and physical validation remain open; independent AI review is not human mathematical peer review.",
+          "publicationState": "working preprint (v0.2, source merged)",
           "epistemicStatus": "frontier",
           "retrievalPriority": 80,
           "canonStatus": "frontier",
@@ -1782,7 +1782,7 @@
             "frc-800"
           ],
           "status": "published",
-          "wordCount": 1796
+          "wordCount": 2474
         },
         {
           "id": "FRC-840-001",
@@ -2012,7 +2012,7 @@
             "frc-800"
           ],
           "status": "published",
-          "wordCount": 3220
+          "wordCount": 3252
         }
       ],
       "articles": [
@@ -2502,7 +2502,7 @@
             "negative-results"
           ],
           "status": "published",
-          "wordCount": 1090
+          "wordCount": 1106
         },
         {
           "id": "2026-12-06-edge-nonlocal-quantum-turbulence-reciprocity-boundary",
@@ -2534,7 +2534,7 @@
             "falsification"
           ],
           "status": "published",
-          "wordCount": 853
+          "wordCount": 857
         },
         {
           "id": "2026-12-06-edge-semantic-collapse-multi-llm-discrete-governance",

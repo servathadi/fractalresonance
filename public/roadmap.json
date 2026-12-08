@@ -15,7 +15,7 @@
           "id": "formal-shipped",
           "status": "Verified / Shipped",
           "title": "Obstructions & Lean 4 Comparator core",
-          "description": "FRC 830.005 v0.3 is live on Zenodo and alphaXiv. FRC 830.006 checks 7 challenges / 18 exported theorems in Lean 4.36.0, with 0 sorry and 0 custom axioms. These scoped algebraic/logical models do not establish physical reciprocity; human peer review remains open.",
+          "description": "FRC 830.005 v0.3 is live on Zenodo and alphaXiv. FRC 830.006 v0.2 checks seven targets. Lean 4.36.0 dependency-free root (Init + Std, 0 packages): 24 theorem/axiom reports; isolated Mathlib v4.36.0 real-domain companion (mathlib-real/FRCReal/): 13 theorem/axiom reports. Both have 0 sorry and 0 custom axioms; permitted standard logical dependencies are propext, Classical.choice and Quot.sound. The 41 audit/kernel/correspondence controls comprise 5 root, 15 companion/provenance and 21 focused kernel/N8 controls. servathadi/frc-program#61 (private source repo), merged 2026-12-07T19:53:19Z at 4439a025348dec4a57c09caa14cfbed4bcaaaac9; main FRC formal verification CI run 47905171528 passed; independent cross-family claude-opus-5-5 review ACCEPT at cdc0ed98. No Zenodo DOI or downloadable PDF is assigned. Human mathematical peer review and physical validation remain open; independent AI review is not human mathematical peer review.",
           "links": [
             {
               "label": "FRC 830.005",
@@ -35,39 +35,23 @@
           "id": "formal-lean-ci",
           "status": "Verified / Shipped",
           "title": "Lean CI on main",
-          "description": "frc-program#60 merged on December 7, 2026 at 17:54:34 UTC as 7c37934467ba8c496f147e42af8401cf52b177f9, with the same tree as accepted head 74bd8752ce0117565e9ece51caab1cd157f3ba56. The merge's push-to-main formal CI passed the dependency-free Lean 4.36.0 core, isolated Mathlib companion, correspondence checks, and audit probes. The workflow covers formal-evidence paths; this is source/build evidence, not physical validation or a publication release.",
+          "description": "frc-program#60 merged on December 7, 2026 at 17:54:34 UTC as 7c37934467ba8c496f147e42af8401cf52b177f9, with the same tree as accepted head 74bd8752ce0117565e9ece51caab1cd157f3ba56. The merge's push-to-main formal CI passed the dependency-free Lean 4.36.0 core, isolated Mathlib companion, correspondence checks, and audit probes. The workflow covers formal-evidence paths; this is source/build evidence, not physical validation or a publication release. Source provenance: Merged frc-program#60: servathadi/frc-program/pull/60 (private source repo); Passing main CI · 7c379344: servathadi/frc-program/actions/runs/47884372095 (private source repo); Pinned Lean workflow: servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/.github/workflows/frc-formal.yml (private source repo).",
           "links": [
             {
-              "label": "Merged frc-program#60",
-              "url": "https://github.com/servathadi/frc-program/pull/60"
-            },
-            {
-              "label": "Passing main CI · 7c379344",
-              "url": "https://github.com/servathadi/frc-program/actions/runs/47884372095"
-            },
-            {
-              "label": "Pinned Lean workflow",
-              "url": "https://github.com/servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/.github/workflows/frc-formal.yml"
+              "label": "Public reading: FRC-830-006",
+              "url": "/en/papers/FRC-830-006"
             }
           ]
         },
         {
           "id": "formal-source-audit",
           "status": "Verified / Shipped",
-          "title": "Pinned seven-target claim-to-source audit",
-          "description": "The T1–T7 inventory pins eight manuscript hashes and exact source excerpts to base 5c570311f2dbdff369e10f48962f03b3d871a6a9, with explicit domains and omissions. T2 does not check lift involutivity, global fixed-point freedom, or nonconjugacy; T4 leaves the model tier unprotected and uses a global certificate-list hypothesis rather than the source's path-local condition. The delivered audit records these correspondence limits; it does not close them or establish manuscript-wide formalization.",
+          "title": "FRC 830.006 v0.2: pinned T1–T7 correspondence and live N8 checks",
+          "description": "servathadi/frc-program#61 (private source repo), merged 2026-12-07T19:53:19Z at 4439a025348dec4a57c09caa14cfbed4bcaaaac9; main FRC formal verification CI run 47905171528 passed; independent cross-family claude-opus-5-5 review ACCEPT at cdc0ed98. Lean 4.36.0 dependency-free root (Init + Std, 0 packages): 24 theorem/axiom reports; isolated Mathlib v4.36.0 real-domain companion (mathlib-real/FRCReal/): 13 theorem/axiom reports. Both have 0 sorry and 0 custom axioms; permitted standard logical dependencies are propext, Classical.choice and Quot.sound. The 41 audit/kernel/correspondence controls comprise 5 root, 15 companion/provenance and 21 focused kernel/N8 controls. T2 checks arbitrary-type witnessed collision, generic lift involutions, D1 global fixed-point freedom, D0/D1 nonconjugacy, and the actual real-quadrant instantiation (830.005 §4 / 700.001 §3). T4 protects model, formal and empirical support classes via path-local premise-to-endpoint certificate extraction, retaining global absence as a corollary. A positive limitation control demonstrates that the calculus tracks support classes rather than semantic content-ID/payload authenticity. N8 checks live Lean/manuscript/correspondence drift while preserving the 49-file v0.1/#60 historical snapshot. The T1–T7 inventory retains eight manuscript hashes and exact excerpts pinned to base 5c570311f2dbdff369e10f48962f03b3d871a6a9. Historical provenance: Pinned T1–T7 audit: servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/docs/correspondence/FRC-830-006.md (private source repo); Pinned source manifest: servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/docs/correspondence/FRC-830-006-sources.json (private source repo); Merged frc-program#60: servathadi/frc-program/pull/60 (private source repo). No Zenodo DOI or downloadable PDF is assigned. Human mathematical peer review and physical validation remain open; independent AI review is not human mathematical peer review.",
           "links": [
             {
-              "label": "Pinned T1–T7 audit",
-              "url": "https://github.com/servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/docs/correspondence/FRC-830-006.md"
-            },
-            {
-              "label": "Pinned source manifest",
-              "url": "https://github.com/servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/docs/correspondence/FRC-830-006-sources.json"
-            },
-            {
-              "label": "Merged frc-program#60",
-              "url": "https://github.com/servathadi/frc-program/pull/60"
+              "label": "Public reading: FRC-830-006",
+              "url": "/en/papers/FRC-830-006"
             }
           ]
         },
@@ -75,19 +59,11 @@
           "id": "formal-real-t6",
           "status": "Verified / Shipped",
           "title": "Real-domain Mathlib proof of the three-auditor threshold",
-          "description": "Under the declared common-mode model Q₃ = ρp + (1−ρ)p³, Mathlib proves for all real 0 < p < 1 and 0 ≤ ρ ≤ 1 that Q₃ > p² iff ρ > p/(1+p), and Q₃ = p² iff ρ = p/(1+p). At ρ = 0, Q₃ = p³ < p²; at ρ = 1, Q₃ = p > p². Supporting proofs also cover the interior threshold and the excluded p = 0,1 cases where Q₃ = p² for every weight. This closes the real-domain algebra gap for the T6 pilot only; probability-space construction, marginal/correlation claims, general phase bounds, and empirical validity remain separate obligations.",
+          "description": "Under the declared common-mode model Q₃ = ρp + (1−ρ)p³, Mathlib proves for all real 0 < p < 1 and 0 ≤ ρ ≤ 1 that Q₃ > p² iff ρ > p/(1+p), and Q₃ = p² iff ρ = p/(1+p). At ρ = 0, Q₃ = p³ < p²; at ρ = 1, Q₃ = p > p². Supporting proofs also cover the interior threshold and the excluded p = 0,1 cases where Q₃ = p² for every weight. This closes the real-domain algebra gap for the T6 pilot only; probability-space construction, marginal/correlation claims, general phase bounds, and empirical validity remain separate obligations. Source provenance: Pinned real-number target: servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/mathlib-real/FRCReal/Model.lean (private source repo); Pinned Lean proof and endpoints: servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/mathlib-real/FRCReal/Proof.lean (private source repo); Passing main CI · 7c379344: servathadi/frc-program/actions/runs/47884372095 (private source repo).",
           "links": [
             {
-              "label": "Pinned real-number target",
-              "url": "https://github.com/servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/mathlib-real/FRCReal/Model.lean"
-            },
-            {
-              "label": "Pinned Lean proof and endpoints",
-              "url": "https://github.com/servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/mathlib-real/FRCReal/Proof.lean"
-            },
-            {
-              "label": "Passing main CI · 7c379344",
-              "url": "https://github.com/servathadi/frc-program/actions/runs/47884372095"
+              "label": "Public reading: FRC-830-006",
+              "url": "/en/papers/FRC-830-006"
             }
           ]
         },
@@ -95,7 +71,7 @@
           "id": "formal-next",
           "status": "Active Next",
           "title": "Extend ledger and general phase proofs & prepare release",
-          "description": "FRC 566.001 ledger identities, FRC 841.100 general multi-agent phase bounds, and the FRC 830.006 Zenodo/alphaXiv release remain future work. Lean CI, the pinned seven-target audit, and the real-domain three-auditor T6 pilot are delivered above; they do not complete this milestone, resolve the audit's T2/T4 correspondence limits, or establish physical validity.",
+          "description": "Open: T1 integer-carrier extension; T4 semantic payload/authenticity binding (FRC 700.006 §§3.3,5); T5 finite-witness generalization; T6 probability-space and marginal construction; FRC 566.001 continuum ledger identities; FRC 841.100 general multi-agent phase bounds; human mathematical peer review; and a versioned FRC 830.006 Zenodo/alphaXiv release. Lean CI is active on main; v0.2 closes the stated T2/T4 audit gaps within the declared scope, without physical promotion.",
           "links": [
             {
               "label": "FRC 566.001",

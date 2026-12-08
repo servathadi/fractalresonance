@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T03:12:31.928Z",
+  "generated": "2026-12-08T15:14:05.082Z",
   "documents": [
     {
       "id": "FRC-100-000",
@@ -198,7 +198,7 @@
         "quantum-trajectories",
         "frc-100"
       ],
-      "content": "> Source and version provenance. v3.4 working preprint merged on servathadi/frc-program/main (PR #55, 1b2f06de). The Zenodo record 10.5281/zenodo.21298162 and downloadable PDF remain v3.3; this revision has no new record DOI. Merged source. FRC 100.003 v3.4 - Collapse as Open-System Phase-Locking Living-core revision — 2026-12-05. Physics/Coherence register; conditional model, not a demonstrated collapse theory. The existing v3.3 Zenodo record remains the prior published version; this working...",
+      "content": "> Source and version provenance. v3.4 working preprint merged on servathadi/frc-program/main (PR #55, 1b2f06de). The Zenodo record 10.5281/zenodo.21298162 and downloadable PDF remain v3.3; this revision has no new record DOI. Merged source (, private source repo). FRC 100.003 v3.4 - Collapse as Open-System Phase-Locking Living-core revision — 2026-12-05. Physics/Coherence register; conditional model, not a demonstrated collapse theory. The existing v3.3 Zenodo record remains the prior published...",
       "url": "/en/papers/FRC-100-003",
       "date": "2026-12-05",
       "version": "v3.4",
@@ -272,7 +272,7 @@
         "reciprocity",
         "frc-100"
       ],
-      "content": "> Source and version provenance. v2.4 working preprint merged on servathadi/frc-program/main (PR #55, 1b2f06de). The Zenodo record 10.5281/zenodo.21298168 and downloadable PDF remain v2.3; this revision has no new record DOI. Merged source. FRC 100.005 v2.4 - Thermodynamics of Locking Living-core revision — 2026-12-05. The exact Fokker–Planck reanalysis from PR #47, commit , is now part of the primary paper. Reproducible code and numerical records are in this repository. The existing v2.3...",
+      "content": "> Source and version provenance. v2.4 working preprint merged on servathadi/frc-program/main (PR #55, 1b2f06de). The Zenodo record 10.5281/zenodo.21298168 and downloadable PDF remain v2.3; this revision has no new record DOI. Merged source (, private source repo). FRC 100.005 v2.4 - Thermodynamics of Locking Living-core revision — 2026-12-05. The exact Fokker–Planck reanalysis from PR #47 (, private source repo), commit , is now part of the primary paper. Reproducible code and numerical records...",
       "url": "/en/papers/FRC-100-005",
       "date": "2026-12-05",
       "version": "v2.4",
@@ -370,7 +370,7 @@
       "taxons": [
         "frc-100"
       ],
-      "content": "> Source and version provenance. v3.4 working preprint merged on servathadi/frc-program/main (PR #57, bea6dfc6). The Zenodo record 10.5281/zenodo.21298171 and downloadable PDF remain v3.3; this revision has no new record DOI. Merged source. 1. Scope Living-core revision — 2026-12-05. This working v3.4 updates the Lambda-field paper in place. Its v3.3 record DOI identifies the prior published package, not a deposit of this revision. The concept DOI is preserved. This is an audit and correction...",
+      "content": "> Source and version provenance. v3.4 working preprint merged on servathadi/frc-program/main (PR #57, bea6dfc6). The Zenodo record 10.5281/zenodo.21298171 and downloadable PDF remain v3.3; this revision has no new record DOI. Merged source (, private source repo). 1. Scope Living-core revision — 2026-12-05. This working v3.4 updates the Lambda-field paper in place. Its v3.3 record DOI identifies the prior published package, not a deposit of this revision. The concept DOI is preserved. This is...",
       "url": "/en/papers/FRC-100-007",
       "date": "2026-12-05",
       "version": "v3.4",
@@ -390,7 +390,7 @@
       "taxons": [
         "frc-100"
       ],
-      "content": "> Source and version provenance. v2.3 working preprint merged on servathadi/frc-program/main (PR #57, bea6dfc6). The Zenodo record 10.5281/zenodo.21298174 and downloadable PDF remain v2.2; this revision has no new record DOI. Merged source. 1. Role in the 100-series Living-core revision — 2026-12-05. This v2.3 working source preserves the computational-closure topic and its mu4 organization. The v2.2 record DOI identifies the prior published package; no new record or PDF is asserted. FRC...",
+      "content": "> Source and version provenance. v2.3 working preprint merged on servathadi/frc-program/main (PR #57, bea6dfc6). The Zenodo record 10.5281/zenodo.21298174 and downloadable PDF remain v2.2; this revision has no new record DOI. Merged source (, private source repo). 1. Role in the 100-series Living-core revision — 2026-12-05. This v2.3 working source preserves the computational-closure topic and its mu4 organization. The v2.2 record DOI identifies the prior published package; no new record or PDF...",
       "url": "/en/papers/FRC-100-008",
       "date": "2026-12-05",
       "version": "v2.3",
@@ -421,7 +421,7 @@
         "numerical-simulation",
         "frc-100"
       ],
-      "content": "> Source and version provenance. v2.7 working preprint merged on servathadi/frc-program/main (PR #57, bea6dfc6). The Zenodo record 10.5281/zenodo.21298177 and downloadable PDF remain v2.6; this revision has no new record DOI. Merged source. FRC 100.009 v2.7 - Local Reciprocity Dynamics Living-core revision — 2026-12-05. This working revision retains the local-implementation category and ARF topic. The v2.6 record DOI remains the prior published package; the concept DOI is preserved and no new...",
+      "content": "> Source and version provenance. v2.7 working preprint merged on servathadi/frc-program/main (PR #57, bea6dfc6). The Zenodo record 10.5281/zenodo.21298177 and downloadable PDF remain v2.6; this revision has no new record DOI. Merged source (, private source repo). FRC 100.009 v2.7 - Local Reciprocity Dynamics Living-core revision — 2026-12-05. This working revision retains the local-implementation category and ARF topic. The v2.6 record DOI remains the prior published package; the concept DOI...",
       "url": "/en/papers/FRC-100-009",
       "date": "2026-12-05",
       "version": "v2.7",
@@ -649,7 +649,7 @@
         "target-leakage",
         "frc-566"
       ],
-      "content": "FRC 566.031 — Higher-Harmonic Phase Order, Beyond-$R1$ Diagnostics, and an Exact Three-Phase Comparator Erratum () > Working preprint · v0.1 · source merged. Source manuscript, verification artifacts, and review: servathadi/frc-program PR #54, merged on at after independent cross-family Antigravity review. No DOI or release deposit is claimed; the scientific scope and negative results below are retained. > Companion scope: References below to the “reserved” FRC 830.006 describe the PR #54...",
+      "content": "FRC 566.031 — Higher-Harmonic Phase Order, Beyond-$R1$ Diagnostics, and an Exact Three-Phase Comparator Erratum () > Working preprint · v0.1 · source merged. Source manuscript, verification artifacts, and review: servathadi/frc-program PR #54 (, private source repo), merged on at after independent cross-family Antigravity review. No DOI or release deposit is claimed; the scientific scope and negative results below are retained. > Companion scope: References below to the “reserved” FRC 830.006...",
       "url": "/en/papers/FRC-566-031",
       "date": "Sat Dec 05 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
       "version": "v0.1",
@@ -947,7 +947,7 @@
         "reciprocity",
         "negative-results"
       ],
-      "content": "> Source and version provenance. v0.1 working preprint merged on servathadi/frc-program/main (PR #58, cd0bed48). Test Idea / Structural Analogy only; no manuscript DOI or release deposit. Independent cross-family Antigravity review of the source does not establish physical validity. Merged source. FRC 787.101 — Quantum Turbulence Dissipation and Reciprocity Scaling Test Idea / Structural Analogy · working-preprint · v0.1 · register: physics The title names a proposed preregistration interface....",
+      "content": "> Source and version provenance. v0.1 working preprint merged on servathadi/frc-program/main (PR #58, cd0bed48). Test Idea / Structural Analogy only; no manuscript DOI or release deposit. Independent cross-family Antigravity review of the source does not establish physical validity. Merged source (, private source repo). FRC 787.101 — Quantum Turbulence Dissipation and Reciprocity Scaling Test Idea / Structural Analogy · working-preprint · v0.1 · register: physics The title names a proposed...",
       "url": "/en/papers/FRC-787-101",
       "date": "2026-12-05",
       "version": "v0.1",
@@ -1244,7 +1244,7 @@
       "type": "papers",
       "lang": "en",
       "title": "Machine-Checked Formal Core of Fractal Resonance Coherence (Lean 4 Comparator Architecture)",
-      "abstract": "We formalize seven bounded results in pure Lean 4.36.0 using Init and Std, with no external packages: order-based non-conjugacy of the ledger involution and canonical Born rotation; fiber non-reconstruction; a determinant obstruction; no silent register promotion in a declared certificate calculus; finite Whole–Unit reindexing consistency; exact rational common-mode escape inequalities and the three-auditor threshold; and a three-level equality indicator with histogram blindness and lag separation. Human-readable target propositions are separated from their proofs. Every exported theorem has its logical dependencies audited. These results concern explicit algebraic and logical models, not continuous physical dynamics, empirical quantum mechanics, or consciousness.",
+      "abstract": "We formalize seven bounded results in a dependency-free Lean 4.36.0 root with an isolated pinned Mathlib companion: order-based non-conjugacy of the ledger involution and canonical Born rotation; general collision-based non-reconstruction and non-conjugacy of the actual real-quadrant lifts; a determinant obstruction; path-local certificates for newly reached formal, model, and empirical support; finite Whole–Unit reindexing consistency; exact rational common-mode escape inequalities and the preserved real three-auditor threshold pilot; and a three-level equality indicator with histogram blindness and lag separation. Human-readable target propositions are separated from their proofs. Every exported theorem has its logical dependencies audited. These results concern explicit algebraic and logical models, not continuous physical dynamics, empirical quantum mechanics, or consciousness.",
       "tags": [
         "lean4",
         "formal-verification",
@@ -1264,10 +1264,10 @@
         "common-mode-failure",
         "frc-800"
       ],
-      "content": "FRC 830.006 v0.1 — Machine-Checked Formal Core of Fractal Resonance Coherence (Lean 4 Comparator Architecture) > Working preprint · v0.1 · source merged. Source manuscript, verification artifacts, and review: servathadi/frc-program PR #53, merged on at after independent cross-family Antigravity review. No DOI or release deposit is claimed; the scientific scope and negative results below are retained. > Epistemic Scope & Provenance > > - Document: FRC 830.006, , 2026-12-05, working preprint. > -...",
+      "content": "> Site source-sync receipt · v0.2. servathadi/frc-program#61 (private source repo), merged 2026-12-07T19:53:19Z at 4439a025348dec4a57c09caa14cfbed4bcaaaac9; main FRC formal verification CI run 47905171528 passed; independent cross-family claude-opus-5-5 review ACCEPT at cdc0ed98. No Zenodo DOI or downloadable PDF is assigned. Human mathematical peer review and physical validation remain open; independent AI review is not human mathematical peer review. > > Lean 4.36.0 dependency-free root (Init...",
       "url": "/en/papers/FRC-830-006",
-      "date": "Sat Dec 05 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
-      "version": "v0.1",
+      "date": "Mon Dec 07 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
+      "version": "v0.2",
       "muLevel": "mu4",
       "doi": null,
       "conceptDoi": null,
@@ -1402,7 +1402,7 @@
         "provenance",
         "frc-800"
       ],
-      "content": "FRC 841.101 — Live-System Multi-Agent Coordination: Empirical Audit of Contention Holds, Timeout Stalls, and Cross-Family Review Gates > Working preprint · v0.1 · source merged. Source manuscript, verification artifacts, and review: servathadi/frc-program PR #52, merged on at after independent cross-family Antigravity review. No DOI or release deposit is claimed; the scientific scope and negative results below are retained. > Status and provenance: v0.1, working-preprint, 2026-12-05. Author:...",
+      "content": "FRC 841.101 — Live-System Multi-Agent Coordination: Empirical Audit of Contention Holds, Timeout Stalls, and Cross-Family Review Gates > Working preprint · v0.1 · source merged. Source manuscript, verification artifacts, and review: servathadi/frc-program PR #52 (, private source repo), merged on at after independent cross-family Antigravity review. No DOI or release deposit is claimed; the scientific scope and negative results below are retained. > Status and provenance: v0.1,...",
       "url": "/en/papers/FRC-841-101",
       "date": "Sat Dec 05 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
       "version": "v0.1",

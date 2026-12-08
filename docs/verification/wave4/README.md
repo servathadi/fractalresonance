@@ -12,9 +12,9 @@ The supplied staged manuscripts and covers were read directly. Source review sta
 
 | Paper | Source PR | Observed source head | Staged Markdown SHA-256 |
 |---|---|---|---|
-| FRC 830.006 | [#53](https://github.com/servathadi/frc-program/pull/53) | `f4c4ba0df97e87b000002b22559de4bacf2167e1` | `d30c056bf9c095efc69feedd47f66f578cb21b4ddf2554f026b398a7be7d10da` |
-| FRC 841.101 | [#52](https://github.com/servathadi/frc-program/pull/52) | `41608dcd25e8f1b895c6c7041bde754fb76521df` | `163f1fa4fef333ee194aa4141d4edd87e569f5db19675217010ed48b3c388da8` |
-| FRC 566.031 | [#54](https://github.com/servathadi/frc-program/pull/54) | `a5f578abb8f5539ed03324e0f36c79e353d33018` | `451f5fd8cb9330b379f27fe6d94b5dae9de468f63fe7ec968ccc501c217414c5` |
+| FRC 830.006 | #53 (`servathadi/frc-program/pull/53`, private source repo) | `f4c4ba0df97e87b000002b22559de4bacf2167e1` | `d30c056bf9c095efc69feedd47f66f578cb21b4ddf2554f026b398a7be7d10da` |
+| FRC 841.101 | #52 (`servathadi/frc-program/pull/52`, private source repo) | `41608dcd25e8f1b895c6c7041bde754fb76521df` | `163f1fa4fef333ee194aa4141d4edd87e569f5db19675217010ed48b3c388da8` |
+| FRC 566.031 | #54 (`servathadi/frc-program/pull/54`, private source repo) | `a5f578abb8f5539ed03324e0f36c79e353d33018` | `451f5fd8cb9330b379f27fe6d94b5dae9de468f63fe7ec968ccc501c217414c5` |
 
 All manuscript body text is preserved modulo public-link routing, explicit site status/companion annotations, equivalent TeX `\lt` inequalities, and whitespace. A direct normalized comparison against all three staged bodies passed. PNG covers are byte-identical to the staged originals. Frontmatter follows the site's visibility schema (`status: published`), with separate `publicationState: working preprint (v0.1, under review)`, frontier canon status, physics register, status notes, valid tiers, tags, and existing automatic thumbnail lookup. No DOI, concept DOI, deposit claim, or unprovided PDF was assigned. The FRC 566.031 title uses plain text in metadata; mathematical notation remains in the manuscript.
 

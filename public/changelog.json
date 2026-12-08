@@ -9,27 +9,33 @@
     {
       "id": "2026-12-07",
       "date": "2026-12-07",
-      "title": "Lean CI, source audit, real three-auditor proof & book-download repair",
+      "title": "FRC 830.006 v0.2, Lean CI, correspondence & book-download repair",
       "changes": [
+        {
+          "id": "formal-v02",
+          "tracks": [
+            "Formal Core"
+          ],
+          "title": "FRC 830.006 v0.2 · T2/T4 and live correspondence",
+          "summary": "servathadi/frc-program#61 (private source repo), merged 2026-12-07T19:53:19Z at 4439a025348dec4a57c09caa14cfbed4bcaaaac9; main FRC formal verification CI run 47905171528 passed; independent cross-family claude-opus-5-5 review ACCEPT at cdc0ed98. Lean 4.36.0 dependency-free root (Init + Std, 0 packages): 24 theorem/axiom reports; isolated Mathlib v4.36.0 real-domain companion (mathlib-real/FRCReal/): 13 theorem/axiom reports. Both have 0 sorry and 0 custom axioms; permitted standard logical dependencies are propext, Classical.choice and Quot.sound. The 41 audit/kernel/correspondence controls comprise 5 root, 15 companion/provenance and 21 focused kernel/N8 controls. T2 checks arbitrary-type witnessed collision, generic lift involutions, D1 global fixed-point freedom, D0/D1 nonconjugacy, and the actual real-quadrant instantiation (830.005 §4 / 700.001 §3). T4 protects model, formal and empirical support classes via path-local premise-to-endpoint certificate extraction, retaining global absence as a corollary. A positive limitation control demonstrates that the calculus tracks support classes rather than semantic content-ID/payload authenticity. N8 checks live Lean/manuscript/correspondence drift while preserving the 49-file v0.1/#60 historical snapshot. No Zenodo DOI or downloadable PDF is assigned. Human mathematical peer review and physical validation remain open; independent AI review is not human mathematical peer review.",
+          "links": [
+            {
+              "label": "FRC 830.006 v0.2 manuscript and source-sync receipt",
+              "url": "/en/papers/FRC-830-006"
+            }
+          ]
+        },
         {
           "id": "formal-lean-ci",
           "tracks": [
             "Formal Core"
           ],
           "title": "Lean CI on main",
-          "summary": "frc-program#60 merged on December 7, 2026 at 17:54:34 UTC as 7c37934467ba8c496f147e42af8401cf52b177f9, with the same tree as accepted head 74bd8752ce0117565e9ece51caab1cd157f3ba56. The merge's push-to-main formal CI passed the dependency-free Lean 4.36.0 core, isolated Mathlib companion, correspondence checks, and audit probes. The workflow covers formal-evidence paths; this is source/build evidence, not physical validation or a publication release.",
+          "summary": "frc-program#60 merged on December 7, 2026 at 17:54:34 UTC as 7c37934467ba8c496f147e42af8401cf52b177f9, with the same tree as accepted head 74bd8752ce0117565e9ece51caab1cd157f3ba56. The merge's push-to-main formal CI passed the dependency-free Lean 4.36.0 core, isolated Mathlib companion, correspondence checks, and audit probes. The workflow covers formal-evidence paths; this is source/build evidence, not physical validation or a publication release. Source provenance: Merged frc-program#60: servathadi/frc-program/pull/60 (private source repo); Passing main CI · 7c379344: servathadi/frc-program/actions/runs/47884372095 (private source repo); Pinned Lean workflow: servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/.github/workflows/frc-formal.yml (private source repo).",
           "links": [
             {
-              "label": "Merged frc-program#60",
-              "url": "https://github.com/servathadi/frc-program/pull/60"
-            },
-            {
-              "label": "Passing main CI · 7c379344",
-              "url": "https://github.com/servathadi/frc-program/actions/runs/47884372095"
-            },
-            {
-              "label": "Pinned Lean workflow",
-              "url": "https://github.com/servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/.github/workflows/frc-formal.yml"
+              "label": "Public reading: FRC-830-006",
+              "url": "/en/papers/FRC-830-006"
             }
           ]
         },
@@ -39,19 +45,11 @@
             "Formal Core"
           ],
           "title": "Pinned seven-target claim-to-source audit",
-          "summary": "The T1–T7 inventory pins eight manuscript hashes and exact source excerpts to base 5c570311f2dbdff369e10f48962f03b3d871a6a9, with explicit domains and omissions. T2 does not check lift involutivity, global fixed-point freedom, or nonconjugacy; T4 leaves the model tier unprotected and uses a global certificate-list hypothesis rather than the source's path-local condition. The delivered audit records these correspondence limits; it does not close them or establish manuscript-wide formalization.",
+          "summary": "The T1–T7 inventory pins eight manuscript hashes and exact source excerpts to base 5c570311f2dbdff369e10f48962f03b3d871a6a9, with explicit domains and omissions. T2 does not check lift involutivity, global fixed-point freedom, or nonconjugacy; T4 leaves the model tier unprotected and uses a global certificate-list hypothesis rather than the source's path-local condition. The delivered audit records these correspondence limits; it does not close them or establish manuscript-wide formalization. Source provenance: Pinned T1–T7 audit: servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/docs/correspondence/FRC-830-006.md (private source repo); Pinned source manifest: servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/docs/correspondence/FRC-830-006-sources.json (private source repo); Merged frc-program#60: servathadi/frc-program/pull/60 (private source repo).",
           "links": [
             {
-              "label": "Pinned T1–T7 audit",
-              "url": "https://github.com/servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/docs/correspondence/FRC-830-006.md"
-            },
-            {
-              "label": "Pinned source manifest",
-              "url": "https://github.com/servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/docs/correspondence/FRC-830-006-sources.json"
-            },
-            {
-              "label": "Merged frc-program#60",
-              "url": "https://github.com/servathadi/frc-program/pull/60"
+              "label": "Public reading: FRC-830-006",
+              "url": "/en/papers/FRC-830-006"
             }
           ]
         },
@@ -61,19 +59,11 @@
             "Formal Core"
           ],
           "title": "Real-domain Mathlib proof of the three-auditor threshold",
-          "summary": "Under the declared common-mode model Q₃ = ρp + (1−ρ)p³, Mathlib proves for all real 0 < p < 1 and 0 ≤ ρ ≤ 1 that Q₃ > p² iff ρ > p/(1+p), and Q₃ = p² iff ρ = p/(1+p). At ρ = 0, Q₃ = p³ < p²; at ρ = 1, Q₃ = p > p². Supporting proofs also cover the interior threshold and the excluded p = 0,1 cases where Q₃ = p² for every weight. This closes the real-domain algebra gap for the T6 pilot only; probability-space construction, marginal/correlation claims, general phase bounds, and empirical validity remain separate obligations.",
+          "summary": "Under the declared common-mode model Q₃ = ρp + (1−ρ)p³, Mathlib proves for all real 0 < p < 1 and 0 ≤ ρ ≤ 1 that Q₃ > p² iff ρ > p/(1+p), and Q₃ = p² iff ρ = p/(1+p). At ρ = 0, Q₃ = p³ < p²; at ρ = 1, Q₃ = p > p². Supporting proofs also cover the interior threshold and the excluded p = 0,1 cases where Q₃ = p² for every weight. This closes the real-domain algebra gap for the T6 pilot only; probability-space construction, marginal/correlation claims, general phase bounds, and empirical validity remain separate obligations. Source provenance: Pinned real-number target: servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/mathlib-real/FRCReal/Model.lean (private source repo); Pinned Lean proof and endpoints: servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/mathlib-real/FRCReal/Proof.lean (private source repo); Passing main CI · 7c379344: servathadi/frc-program/actions/runs/47884372095 (private source repo).",
           "links": [
             {
-              "label": "Pinned real-number target",
-              "url": "https://github.com/servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/mathlib-real/FRCReal/Model.lean"
-            },
-            {
-              "label": "Pinned Lean proof and endpoints",
-              "url": "https://github.com/servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/mathlib-real/FRCReal/Proof.lean"
-            },
-            {
-              "label": "Passing main CI · 7c379344",
-              "url": "https://github.com/servathadi/frc-program/actions/runs/47884372095"
+              "label": "Public reading: FRC-830-006",
+              "url": "/en/papers/FRC-830-006"
             }
           ]
         },
@@ -113,15 +103,11 @@
             "Formal Core"
           ],
           "title": "FRC 830.006 · Lean 4 Comparator formal core",
-          "summary": "Lean 4.36.0 checks 7 scoped challenges and 18 exported theorems, with 0 sorry, 0 custom axioms, and 0 external dependencies. The working preprint is live; mathematical statement correspondence and human peer review remain open. No physical validation or release DOI is claimed.",
+          "summary": "Lean 4.36.0 checks 7 scoped challenges and 18 exported theorems, with 0 sorry, 0 custom axioms, and 0 external dependencies. The working preprint is live; mathematical statement correspondence and human peer review remain open. No physical validation or release DOI is claimed. Source provenance: frc-program#53 · 175c5556: servathadi/frc-program/pull/53 (private source repo).",
           "links": [
             {
               "label": "FRC 830.006",
               "url": "/en/papers/FRC-830-006"
-            },
-            {
-              "label": "frc-program#53 · 175c5556",
-              "url": "https://github.com/servathadi/frc-program/pull/53"
             }
           ]
         },
@@ -132,15 +118,11 @@
             "Negative Results"
           ],
           "title": "FRC 841.101 · Live production coordination audit",
-          "summary": "225 anonymized production flights over a 99.13-day initiation span and 48 public PRs: 42 shared-task/artifact admission holds; 94/99 failures classified as watchdog/stalled reaps and 47/47 scheduled flights failed. Run/interarrival CV 1.21/2.99, burstiness 0.50, and 68.4% unknown harness metadata retain all three negative results. The sanitized release audit found 0 privacy leaks within its bounded pattern checks; it does not audit the underlying private system or rule out reidentification.",
+          "summary": "225 anonymized production flights over a 99.13-day initiation span and 48 public PRs: 42 shared-task/artifact admission holds; 94/99 failures classified as watchdog/stalled reaps and 47/47 scheduled flights failed. Run/interarrival CV 1.21/2.99, burstiness 0.50, and 68.4% unknown harness metadata retain all three negative results. The sanitized release audit found 0 privacy leaks within its bounded pattern checks; it does not audit the underlying private system or rule out reidentification. Source provenance: frc-program#52 · 99bfc5fd: servathadi/frc-program/pull/52 (private source repo).",
           "links": [
             {
               "label": "FRC 841.101",
               "url": "/en/papers/FRC-841-101"
-            },
-            {
-              "label": "frc-program#52 · 99bfc5fd",
-              "url": "https://github.com/servathadi/frc-program/pull/52"
             }
           ]
         },
@@ -150,19 +132,15 @@
             "Books"
           ],
           "title": "The Open System v42 · Complete web edition",
-          "summary": "All 17 reading sections (32,829 words), including Appendix B — The Doubts (55 objections) are live. This is the philosophy register; the matching downloadable v42 PDF remains next work.",
+          "summary": "All 17 reading sections (32,829 words), including Appendix B — The Doubts (55 objections) are live. This is the philosophy register; the matching downloadable v42 PDF remains next work. Source provenance: frc-program#37 · ca818992: servathadi/frc-program/pull/37 (private source repo); frc-program#56 · 997a182d: servathadi/frc-program/pull/56 (private source repo).",
           "links": [
             {
               "label": "Read The Open System",
               "url": "/en/books/the-open-system"
             },
             {
-              "label": "frc-program#37 · ca818992",
-              "url": "https://github.com/servathadi/frc-program/pull/37"
-            },
-            {
-              "label": "frc-program#56 · 997a182d",
-              "url": "https://github.com/servathadi/frc-program/pull/56"
+              "label": "Public reading: FRC-100-000",
+              "url": "/en/papers/FRC-100-000"
             },
             {
               "label": "fractalresonance#337 · 2ef895d9",
@@ -177,7 +155,7 @@
             "Publications"
           ],
           "title": "Wave 2 · Five live Zenodo v2.0 records",
-          "summary": "DOIs were reserved before PDF build: 100.001 → 24874058; 100.004 → 24874059; 100.006 → 24874061; 100.006.002 → 24874062; 100.010 → 24874069 (all under 10.5281/zenodo). Site parity records 5/5 byte-exact live PDFs and 0 pending-publication wording for this batch.",
+          "summary": "DOIs were reserved before PDF build: 100.001 → 24874058; 100.004 → 24874059; 100.006 → 24874061; 100.006.002 → 24874062; 100.010 → 24874069 (all under 10.5281/zenodo). Site parity records 5/5 byte-exact live PDFs and 0 pending-publication wording for this batch. Source provenance: frc-program#59 · 5c570311: servathadi/frc-program/pull/59 (private source repo).",
           "links": [
             {
               "label": "10.5281/zenodo.24874058",
@@ -200,8 +178,8 @@
               "url": "https://doi.org/10.5281/zenodo.24874069"
             },
             {
-              "label": "frc-program#59 · 5c570311",
-              "url": "https://github.com/servathadi/frc-program/pull/59"
+              "label": "Public reading: FRC-100-008",
+              "url": "/en/papers/FRC-100-008"
             },
             {
               "label": "fractalresonance#339 · 876a75dd",
@@ -217,7 +195,7 @@
             "Negative Results"
           ],
           "title": "FRC 841.100 v0.2 · Degraded-coordinator R6 benchmark",
-          "summary": "Zenodo 10.5281/zenodo.24867488 and the alphaXiv flagship now carry 61 references and preregistered Regime R6. Signed pacing beats the degraded fixed-slot coordinator under loss/stalls/combined, but loses to jittered_backoff at every tested level. These are scoped simulations with a separately reliable peer network and available ledger.",
+          "summary": "Zenodo 10.5281/zenodo.24867488 and the alphaXiv flagship now carry 61 references and preregistered Regime R6. Signed pacing beats the degraded fixed-slot coordinator under loss/stalls/combined, but loses to jittered_backoff at every tested level. These are scoped simulations with a separately reliable peer network and available ledger. Source provenance: frc-program#51 · 1300bae7: servathadi/frc-program/pull/51 (private source repo).",
           "links": [
             {
               "label": "FRC 841.100",
@@ -226,10 +204,6 @@
             {
               "label": "10.5281/zenodo.24867488",
               "url": "https://doi.org/10.5281/zenodo.24867488"
-            },
-            {
-              "label": "frc-program#51 · 1300bae7",
-              "url": "https://github.com/servathadi/frc-program/pull/51"
             },
             {
               "label": "fractalresonance#336 · f7399057",
@@ -245,7 +219,7 @@
             "Website"
           ],
           "title": "FRC 566.031 · Higher harmonics, leakage control & permanent numbering",
-          "summary": "Three-phase benchmarks retain null R2 gain (+0.000113; 95% CI [-0.000262, 0.000467]). The added deliberate future-target leakage control next (not a notebook-provided predictor) collapses MAE to 0.000996 versus the non-leaking K, R1, past (0.052053) and K, R1, past, R2 (0.051940) baselines; this is not forecast evidence. The FRC 841.004 §4.2 cosine-comparator domain is corrected. docs/NUMBERING.md codifies permanent coordinates; the web guide explains the same law.",
+          "summary": "Three-phase benchmarks retain null R2 gain (+0.000113; 95% CI [-0.000262, 0.000467]). The added deliberate future-target leakage control next (not a notebook-provided predictor) collapses MAE to 0.000996 versus the non-leaking K, R1, past (0.052053) and K, R1, past, R2 (0.051940) baselines; this is not forecast evidence. The FRC 841.004 §4.2 cosine-comparator domain is corrected. docs/NUMBERING.md codifies permanent coordinates; the web guide explains the same law. Source provenance: frc-program#54 · 46866344: servathadi/frc-program/pull/54 (private source repo).",
           "links": [
             {
               "label": "FRC 566.031",
@@ -254,10 +228,6 @@
             {
               "label": "How FRC numbers work",
               "url": "/en/start-here#how-frc-numbers-work"
-            },
-            {
-              "label": "frc-program#54 · 46866344",
-              "url": "https://github.com/servathadi/frc-program/pull/54"
             },
             {
               "label": "fractalresonance#338 · 43b52eaa",
@@ -272,27 +242,19 @@
             "Website"
           ],
           "title": "Wave 3A/3B living core & December program update",
-          "summary": "Wave 3A/3B hardens the 100.003–009 canon while retaining prior deposited versions. FRC 787.101 v0.1 adds a quantum-turbulence Test Idea / Structural Analogy and proposed G0–G6 gates, not an externally timestamped preregistration or a completed experiment. The December 2026 Program Update brings these records together.",
+          "summary": "Wave 3A/3B hardens the 100.003–009 canon while retaining prior deposited versions. FRC 787.101 v0.1 adds a quantum-turbulence Test Idea / Structural Analogy and proposed G0–G6 gates, not an externally timestamped preregistration or a completed experiment. The December 2026 Program Update brings these records together. Source provenance: frc-program#47 · c10ac60c: servathadi/frc-program/pull/47 (private source repo); frc-program#55 · 1b2f06de: servathadi/frc-program/pull/55 (private source repo); frc-program#57 · bea6dfc6: servathadi/frc-program/pull/57 (private source repo); frc-program#58 · cd0bed48: servathadi/frc-program/pull/58 (private source repo).",
           "links": [
             {
               "label": "FRC 787.101",
               "url": "/en/papers/FRC-787-101"
             },
             {
-              "label": "frc-program#47 · c10ac60c",
-              "url": "https://github.com/servathadi/frc-program/pull/47"
+              "label": "Public reading: FRC-100-005",
+              "url": "/en/papers/FRC-100-005"
             },
             {
-              "label": "frc-program#55 · 1b2f06de",
-              "url": "https://github.com/servathadi/frc-program/pull/55"
-            },
-            {
-              "label": "frc-program#57 · bea6dfc6",
-              "url": "https://github.com/servathadi/frc-program/pull/57"
-            },
-            {
-              "label": "frc-program#58 · cd0bed48",
-              "url": "https://github.com/servathadi/frc-program/pull/58"
+              "label": "Public reading: FRC-100-007",
+              "url": "/en/papers/FRC-100-007"
             },
             {
               "label": "December 2026 Program Update",
@@ -318,7 +280,7 @@
             "Website"
           ],
           "title": "Obsidian covers & threshold-framework PDFs",
-          "summary": "11 new obsidian monograph covers and FRC 700.000–007 PDFs are live. 16D and 920 remain explicitly retired. Paper-list WebP thumbnails reduce the summed cover asset bytes by 99.52%; this is an asset-size comparison, not measured browser network traffic.",
+          "summary": "11 new obsidian monograph covers and FRC 700.000–007 PDFs are live. 16D and 920 remain explicitly retired. Paper-list WebP thumbnails reduce the summed cover asset bytes by 99.52%; this is an asset-size comparison, not measured browser network traffic. Source provenance: frc-program#50 · a2053f3a: servathadi/frc-program/pull/50 (private source repo).",
           "links": [
             {
               "label": "FRC 700.000",
@@ -333,8 +295,8 @@
               "url": "https://github.com/servathadi/fractalresonance/pull/334"
             },
             {
-              "label": "frc-program#50 · a2053f3a",
-              "url": "https://github.com/servathadi/frc-program/pull/50"
+              "label": "Public reading: FRC-841-100",
+              "url": "/en/papers/FRC-841-100"
             }
           ]
         }
