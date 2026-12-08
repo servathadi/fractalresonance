@@ -73,3 +73,53 @@ contain current v0.2 copy. Timestamp-only es/fa/fr search-index diffs were resto
 after verifying their substantive payloads were unchanged.
 The GitHub Actions receipt is recorded on the PR at its frozen head;
 these site checks do not rerun Lean or establish deployment/live publication.
+
+## R2: independent-review corrections
+
+R1 by `claude-opus-5-5` reviewed site head
+`4c006e6ed93448b838494918ffff18276e347555` and returned `CHANGES_REQUIRED`
+for replacement-link correspondence and two clarity issues. This bounded R2
+delta is based on that head; the resulting frozen green head and Actions run
+are recorded on PR #345, since a commit cannot contain its own final SHA.
+
+The line-by-line audit covered all 42 changelog links across 15 changes and all
+38 roadmap links across 13 milestones. Three changelog links were removed;
+all private source identifiers remain verbatim in the existing summaries:
+
+| Changelog entry | Removed destination | Retained public subject destination |
+| --- | --- | --- |
+| Wave 2, source #59 | `FRC-100-008` (Wave 3B) | Five Wave 2 DOI records and public site PR #339 |
+| The Open System v42, sources #37/#56 | `FRC-100-000` (Start Here) | `/en/books/the-open-system` and public site PR #337 |
+| Monograph covers, source #50 | `FRC-841-100` | FRC 700.000 and public site PRs #333/#334 |
+
+The third removal avoids an off-subject reading link in the covers/threshold-PDF
+entry: private source #50 describes the FRC 841.100 poster-v2 redesign, but the
+entry title and summary concern obsidian covers and threshold PDFs. Its exact
+source provenance remains recorded; no poster/release claim was added.
+
+All remaining replacement links correspond to their entry subjects:
+the three formal CI/audit/real-T6 changelog links and the three equivalent
+roadmap links point to FRC 830.006; the living-core changelog links point to
+FRC 100.005 and FRC 100.007. The other public destinations retain their stated
+paper, DOI, book, guide, ledger or site-PR subjects. The final link counts are
+39 changelog and 38 roadmap; no roadmap data change was needed.
+
+A failing-first Vitest assertion reproduced the erroneous Open System paper
+link before correction. It now checks every changelog paper link against its
+milestone's subjects, pins the Wave 2 and book corrections, and runs the existing
+validator over all changelog/roadmap destinations without weakening it.
+Homepage copy now says **24 root + 13 Mathlib**, reflecting 7 core plus 17
+supporting root reports. The FRC 830.006 frontmatter status note explicitly
+distinguishes §11's verbatim pre-merge submission note from the subsequent
+source merge and AI review. The canonical scientific body and its pinned hash
+remain unchanged. Generated catalog/AI/search payloads are refreshed as needed;
+unrelated timestamp-only changes are excluded.
+
+R2 validation passed all six stages with the same counts and 141 existing
+content warnings; Vitest passed 219/219 tests in 33 files. The build completed
+1,117/1,117 static-generation targets. All four locale exports use the root
+terminology, all 1,105 HTML exports have zero private source link targets,
+all 12 public JSON files have zero private source URLs, and 59/59 unique feed
+destinations returned unauthenticated HTTP 200 again. The catalog and AI text
+entrypoints retain their changed status-note payloads; all five search-index
+files were restored after verifying that only generated timestamps differed.

@@ -7,11 +7,48 @@ import { HomeHub } from '@/components/pages/HomeHub';
 import { getLanguages, getPaper } from '@/lib/content';
 import ChangelogPage from '@/app/[lang]/changelog/page';
 import RoadmapPage from '@/app/[lang]/roadmap/page';
+import { getChangelog } from '@/lib/program-updates-data';
+import { validateProgramUpdates } from '../../scripts/validate-program-updates.mjs';
 
 const read = (name: string) => fs.readFileSync(`public/${name}`, 'utf8');
 const privateSource = 'https://github.com/servathadi/frc-program';
 
 describe('FRC 830.006 v0.2 source sync and public provenance', () => {
+  it('keeps changelog reading destinations within each milestone subject', () => {
+    const changes = getChangelog().entries.flatMap((entry) => entry.changes);
+    const subjectPapers: Record<string, string[]> = {
+      'formal-v02': ['FRC-830-006'],
+      'formal-lean-ci': ['FRC-830-006'],
+      'formal-source-audit': ['FRC-830-006'],
+      'formal-real-t6': ['FRC-830-006'],
+      'book-pdfs-v42-routing-schema': [],
+      'lean-comparator': ['FRC-830-006'],
+      'live-coordination': ['FRC-841-101'],
+      'open-system-v42': [],
+      'wave2-dois': ['FRC-100-001', 'FRC-100-004', 'FRC-100-006', 'FRC-100-006-002', 'FRC-100-010'],
+      'coordination-r6': ['FRC-841-100'],
+      'harmonics-and-numbering': ['FRC-566-031'],
+      'living-core-and-program-update': ['FRC-100-003', 'FRC-100-005', 'FRC-100-007', 'FRC-100-008', 'FRC-100-009', 'FRC-787-101'],
+      'monograph-covers': ['FRC-700-000'],
+      'frontier-wave': ['FRC-830-005', 'FRC-100-006'],
+      stewardship: [],
+    };
+    for (const change of changes) {
+      expect(subjectPapers, change.id).toHaveProperty(change.id);
+      for (const link of change.links) {
+        if (link.url.startsWith('/en/papers/')) expect(subjectPapers[change.id], `${change.id}: ${link.url}`).toContain(link.url.split('/').pop());
+        if (link.url.startsWith('/en/books/')) expect(change.id).toBe('open-system-v42');
+      }
+    }
+    const urls = (id: string) => changes.find((change) => change.id === id)!.links.map((link) => link.url);
+    expect(urls('wave2-dois')).not.toContain('/en/papers/FRC-100-008');
+    expect(urls('wave2-dois')).toContain('https://github.com/servathadi/fractalresonance/pull/339');
+    expect(urls('open-system-v42')).not.toContain('/en/papers/FRC-100-000');
+    expect(urls('open-system-v42')).toContain('/en/books/the-open-system');
+    // Validate every changelog and roadmap target, including PDFs, guides, and ledger anchors.
+    expect(validateProgramUpdates(process.cwd())).toEqual({ ok: true, errors: [] });
+  });
+
   it('preserves the canonical scientific body after the documented link and math adaptations', () => {
     // Derived from the exact merged source at 4439a025, not from site-generated metadata.
     const body = getPaper('en', 'FRC-830-006')!.body
@@ -36,6 +73,8 @@ describe('FRC 830.006 v0.2 source sync and public provenance', () => {
     expect(entry.version).toBe('v0.2');
     expect(entry.publicationState).toBe('working preprint (v0.2, source merged)');
     expect(entry.date).toBe('2026-12-07');
+    expect(entry.statusNote).toContain('§11 preserves the verbatim pre-merge submission note from 4439a025');
+    expect(entry.statusNote).toContain('servathadi/frc-program#61 subsequently merged at 4439a025 after claude-opus-5-5 review ACCEPT at cdc0ed98');
     for (const key of ['doi', 'conceptDoi', 'pdfUrl']) expect(entry[key]).toBeUndefined();
     for (const text of ['24 theorem/axiom reports', '13 theorem/axiom reports', '41 audit/kernel/correspondence controls', '5 root', '15 companion/provenance', '21 focused kernel/N8', 'claude-opus-5-5 review ACCEPT', '47905171528', 'Human mathematical peer review and physical validation remain open']) expect(paper.raw).toContain(text);
     for (const name of ['roadmap.json', 'changelog.json']) {
@@ -51,7 +90,7 @@ describe('FRC 830.006 v0.2 source sync and public provenance', () => {
     for (const lang of getLanguages()) {
       const home = renderToStaticMarkup(await HomeHub({ lang, view: 'kasra' }));
       expect(home).toContain('FRC 830.006 v0.2');
-      expect(home).toContain('24 core + 13 Mathlib real-domain theorems');
+      expect(home).toContain('24 root + 13 Mathlib real-domain theorems');
       expect(home).not.toMatch(/add Lean CI|7 challenges \/ 18 theorems|Statement-to-paper correspondence and independent review remain open|v0\.1 working preprint under review/);
       for (const page of [ChangelogPage, RoadmapPage]) {
         const html = renderToStaticMarkup(await page({ params: Promise.resolve({ lang }) }));

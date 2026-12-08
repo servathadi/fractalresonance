@@ -139,10 +139,6 @@
               "url": "/en/books/the-open-system"
             },
             {
-              "label": "Public reading: FRC-100-000",
-              "url": "/en/papers/FRC-100-000"
-            },
-            {
               "label": "fractalresonance#337 · 2ef895d9",
               "url": "https://github.com/servathadi/fractalresonance/pull/337"
             }
@@ -176,10 +172,6 @@
             {
               "label": "10.5281/zenodo.24874069",
               "url": "https://doi.org/10.5281/zenodo.24874069"
-            },
-            {
-              "label": "Public reading: FRC-100-008",
-              "url": "/en/papers/FRC-100-008"
             },
             {
               "label": "fractalresonance#339 · 876a75dd",
@@ -293,10 +285,6 @@
             {
               "label": "fractalresonance#334 · 26f19dad",
               "url": "https://github.com/servathadi/fractalresonance/pull/334"
-            },
-            {
-              "label": "Public reading: FRC-841-100",
-              "url": "/en/papers/FRC-841-100"
             }
           ]
         }
