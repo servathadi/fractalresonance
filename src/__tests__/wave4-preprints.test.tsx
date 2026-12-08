@@ -13,32 +13,53 @@ vi.mock('next/navigation', () => ({
   useSearchParams: () => new URLSearchParams(),
 }));
 
+// [id, source PR, version DOI, concept DOI, alphaXiv URL]; FRC 566.031 has no deposit.
 const papers = [
-  ['FRC-830-006', 61],
-  ['FRC-841-101', 52],
-  ['FRC-566-031', 54],
+  ['FRC-830-006', 61, '10.5281/zenodo.24985849', '10.5281/zenodo.24985848', 'https://www.alphaxiv.org/abs/2612.frc-830-006-machine-checked-formal-core-lean4'],
+  ['FRC-841-101', 52, '10.5281/zenodo.24985853', '10.5281/zenodo.24985852', 'https://www.alphaxiv.org/abs/2612.frc-841-101-live-system-multi-agent-coordination-audit'],
+  ['FRC-841-102', 63, '10.5281/zenodo.24985861', '10.5281/zenodo.24985860', 'https://www.alphaxiv.org/abs/2612.frc-841-102-simulated-commons-to-production-governance'],
+  ['FRC-566-031', 54, null, null, null],
 ] as const;
+const stateOf = (id: string, doi: string | null) => `working preprint (${id === 'FRC-830-006' ? 'v0.2' : 'v0.1'}, ${doi ? 'Zenodo DOI live' : 'source merged'})`;
 const readPublic = (name: string) => JSON.parse(fs.readFileSync(path.join(process.cwd(), 'public', name), 'utf8'));
 
 describe('Wave 4 working preprints and permanent coordinates', () => {
-  it.each(papers)('keeps %s visible as a source-merged preprint without a publication receipt', (id, pr) => {
+  it.each(papers)('keeps %s visible as a preprint whose DOI state matches its public record', (id, pr, doi, conceptDoi, alphaxiv) => {
     const paper = getPaper('en', id)!;
     const fm = paper.frontmatter;
     expect(isCurrentReadingContent('paper', fm)).toBe(true);
     expect(fm.status).toBe('published'); // CMS visibility, separate from publicationState.
     const version = id === 'FRC-830-006' ? 'v0.2' : 'v0.1';
     expect(fm.version).toBe(version);
-    expect(fm.publicationState).toBe(`working preprint (${version}, source merged)`);
+    expect(fm.publicationState).toBe(stateOf(id, doi));
     expect(fm.canonStatus).toBe('frontier');
     expect(fm.register).toBe('physics');
     expect(fm.statusNote).toContain(`servathadi/frc-program/main (PR #${pr},`);
-    expect(fm.statusNote).toContain(id === 'FRC-830-006' ? 'independent cross-family claude-opus-5-5 review ACCEPT' : 'independent cross-family Antigravity review');
-    expect(fm.doi).toBeUndefined();
-    expect(fm.conceptDoi).toBeUndefined();
-    expect(paper.raw).not.toMatch(/DOI pending|zenodoDepositStatus:/i);
+    expect(fm.statusNote).toContain({
+      'FRC-830-006': 'independent cross-family claude-opus-5-5 review ACCEPT',
+      'FRC-841-101': 'independent cross-family Antigravity review',
+      'FRC-841-102': 'Independent scientific, privacy and confidential-source correspondence review remains open',
+      'FRC-566-031': 'independent cross-family Antigravity review',
+    }[id]);
+    if (doi) {
+      expect(fm.doi).toBe(doi);
+      expect(fm.conceptDoi).toBe(conceptDoi);
+      expect(fm.statusNote).toContain(doi);
+      expect(fm.statusNote).toContain('zenodo.org/communities/frc');
+      expect(fm.statusNote).toContain(alphaxiv);
+      expect(paper.body).toContain(`https://doi.org/${doi}`);
+      expect(paper.body).toContain(alphaxiv);
+      expect(paper.body).toContain('https://doi.org/10.5281/zenodo.24985855');
+      expect(paper.body).toContain('https://doi.org/10.5281/zenodo.24985857');
+      expect(paper.body).toContain('https://mumega.com/papers/');
+    } else {
+      expect(fm.doi).toBeUndefined();
+      expect(fm.conceptDoi).toBeUndefined();
+    }
+    expect(paper.raw).not.toMatch(/DOI pending|zenodoDepositStatus:|reserved-unpublished|DOI reservation does not/i);
     expect(paper.body).toContain('private source repo');
     expect(paper.body).toContain(id === 'FRC-830-006' ? 'servathadi/frc-program#61' : `servathadi/frc-program/pull/${pr}`);
-    expect(generateCitationMetadata({ title: fm.title, author: fm.author!, date: fm.date, id, lang: 'en', url: fm.canonicalUrl }).citation_doi).toBeUndefined();
+    expect(generateCitationMetadata({ title: fm.title, author: fm.author!, date: fm.date, id, lang: 'en', url: fm.canonicalUrl, doi: fm.doi }).citation_doi).toBe(doi ?? undefined);
   });
 
   it.each(papers)('renders %s math and resolves every site link without repository-relative paths', (id) => {
@@ -80,20 +101,22 @@ describe('Wave 4 working preprints and permanent coordinates', () => {
     expect(formal).toContain('proposition faithfully translates a manuscript');
   });
 
-  it('carries all three frontier preprints into catalog, search, and AI routes with no DOI', () => {
+  it('carries all four frontier preprints into catalog, search, and AI routes with exactly the declared DOIs', () => {
     const catalog = readPublic('catalog.json');
     const search = readPublic('search-index-en.json');
     const agent = readPublic('agent.json');
     const routes = [...agent.frontier_route, ...agent.reciprocity_mathematics_route];
-    for (const [id] of papers) {
+    for (const [id, , doi, conceptDoi] of papers) {
       const entry = catalog.content.en.papers.find((item: { id: string }) => item.id === id);
       expect(entry.epistemicStatus).toBe('frontier');
-      expect(entry.doi).toBeUndefined();
-      expect(entry.publicationState).toContain('source merged');
+      expect(entry.doi).toBe(doi ?? undefined);
+      expect(entry.conceptDoi).toBe(conceptDoi ?? undefined);
+      expect(entry.pdfUrl).toBeUndefined(); // The PDFs are distributed from Zenodo, not hosted here.
+      expect(entry.publicationState).toBe(stateOf(id, doi));
       expect(search.documents.find((item: { id: string }) => item.id === id).epistemicStatus).toBe('frontier');
       const ai = routes.find((item: { id: string }) => item.id === id);
-      expect(ai.publication_state).toContain('source merged');
-      expect(ai.doi).toBeUndefined();
+      expect(ai.publication_state).toBe(stateOf(id, doi));
+      expect(ai.doi).toBe(doi ?? undefined);
       expect(ai.pdf_url).toBeUndefined();
     }
   });
@@ -113,9 +136,9 @@ describe('Wave 4 working preprints and permanent coordinates', () => {
   it('renders working-preprint status, tiny WebPs, and the numbering-guide link on the English paper list', () => {
     const { container } = render(<PapersIndex lang="en" basePath="/en" view="kasra" />);
     expect(container.querySelector('a[href="/en/start-here#how-frc-numbers-work"]')).not.toBeNull();
-    for (const [id] of papers) {
+    for (const [id, , doi] of papers) {
       const card = container.querySelector(`a[href="/en/papers/${id}"]`)!;
-      expect(card.textContent).toContain(`working preprint (${id === 'FRC-830-006' ? 'v0.2' : 'v0.1'}, source merged)`);
+      expect(card.textContent).toContain(stateOf(id, doi));
       const image = card.querySelector('img')!;
       const src = `/media/en/papers/${id}/cover-thumb.webp`;
       expect(image).toHaveAttribute('src', src);

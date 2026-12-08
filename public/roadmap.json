@@ -1,7 +1,7 @@
 {
   "name": "Research roadmap",
   "version": "1.0.0",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "url": "https://fractalresonance.com/en/roadmap",
   "jsonUrl": "https://fractalresonance.com/roadmap.json",
   "description": "Four program pillars, shipped records, and the next falsifiable gates. Active next items are plans without promised dates; shipped describes the named artifact, not established physical truth.",
@@ -15,7 +15,7 @@
           "id": "formal-shipped",
           "status": "Verified / Shipped",
           "title": "Obstructions & Lean 4 Comparator core",
-          "description": "FRC 830.005 v0.3 is live on Zenodo and alphaXiv. FRC 830.006 v0.2 checks seven targets. Lean 4.36.0 dependency-free root (Init + Std, 0 packages): 24 theorem/axiom reports; isolated Mathlib v4.36.0 real-domain companion (mathlib-real/FRCReal/): 13 theorem/axiom reports. Both have 0 sorry and 0 custom axioms; permitted standard logical dependencies are propext, Classical.choice and Quot.sound. The 41 audit/kernel/correspondence controls comprise 5 root, 15 companion/provenance and 21 focused kernel/N8 controls. servathadi/frc-program#61 (private source repo), merged 2026-12-07T19:53:19Z at 4439a025348dec4a57c09caa14cfbed4bcaaaac9; main FRC formal verification CI run 47905171528 passed; independent cross-family claude-opus-5-5 review ACCEPT at cdc0ed98. No Zenodo DOI or downloadable PDF is assigned. Human mathematical peer review and physical validation remain open; independent AI review is not human mathematical peer review.",
+          "description": "FRC 830.005 v0.3 is live on Zenodo and alphaXiv. FRC 830.006 v0.2 checks seven targets. Lean 4.36.0 dependency-free root (Init + Std, 0 packages): 24 theorem/axiom reports; isolated Mathlib v4.36.0 real-domain companion (mathlib-real/FRCReal/): 13 theorem/axiom reports. Both have 0 sorry and 0 custom axioms; permitted standard logical dependencies are propext, Classical.choice and Quot.sound. The 41 audit/kernel/correspondence controls comprise 5 root, 15 companion/provenance and 21 focused kernel/N8 controls. servathadi/frc-program#61 (private source repo), merged 2026-12-07T19:53:19Z at 4439a025348dec4a57c09caa14cfbed4bcaaaac9; main FRC formal verification CI run 47905171528 passed; independent cross-family claude-opus-5-5 review ACCEPT at cdc0ed98. FRC 830.006 v0.2 is live on Zenodo (version DOI 10.5281/zenodo.24985849, accepted in the FRC community 2026-12-08) and alphaXiv; the Lean 4 sources are mirrored in the public replication repository servathadi/frc-formal-and-telemetry. Human mathematical peer review and physical validation remain open; independent AI review is not human mathematical peer review.",
           "links": [
             {
               "label": "FRC 830.005",
@@ -28,6 +28,18 @@
             {
               "label": "10.5281/zenodo.24572231",
               "url": "https://doi.org/10.5281/zenodo.24572231"
+            },
+            {
+              "label": "10.5281/zenodo.24985849",
+              "url": "https://doi.org/10.5281/zenodo.24985849"
+            },
+            {
+              "label": "alphaXiv (FRC 830.006 v0.2)",
+              "url": "https://www.alphaxiv.org/abs/2612.frc-830-006-machine-checked-formal-core-lean4"
+            },
+            {
+              "label": "Public Lean 4 and telemetry replication repository",
+              "url": "https://github.com/servathadi/frc-formal-and-telemetry"
             }
           ]
         },
@@ -70,8 +82,8 @@
         {
           "id": "formal-next",
           "status": "Active Next",
-          "title": "Extend ledger and general phase proofs & prepare release",
-          "description": "Open: T1 integer-carrier extension; T4 semantic payload/authenticity binding (FRC 700.006 §§3.3,5); T5 finite-witness generalization; T6 probability-space and marginal construction; FRC 566.001 continuum ledger identities; FRC 841.100 general multi-agent phase bounds; human mathematical peer review; and a versioned FRC 830.006 Zenodo/alphaXiv release. Lean CI is active on main; v0.2 closes the stated T2/T4 audit gaps within the declared scope, without physical promotion.",
+          "title": "Extend ledger and general phase proofs",
+          "description": "Open: T1 integer-carrier extension; T4 semantic payload/authenticity binding (FRC 700.006 §§3.3,5); T5 finite-witness generalization; T6 probability-space and marginal construction; FRC 566.001 continuum ledger identities; FRC 841.100 general multi-agent phase bounds; and human mathematical peer review of the statement-to-paper correspondence. Lean CI is active on main; v0.2 closes the stated T2/T4 audit gaps within the declared scope, without physical promotion.",
           "links": [
             {
               "label": "FRC 566.001",
@@ -97,8 +109,8 @@
         {
           "id": "live-shipped",
           "status": "Verified / Shipped",
-          "title": "Simulation release & production observations",
-          "description": "FRC 841.100 v0.2 is live on Zenodo and alphaXiv. FRC 841.101 audits 225 production flights and 48 PRs, retaining three negative results (N1–N3) that remain unresolved engineering problems. Observational evidence does not establish causal improvement.",
+          "title": "Simulation release, production observations & governance audit",
+          "description": "FRC 841.100 v0.2 is live on Zenodo and alphaXiv. FRC 841.101 v0.1 audits 225 production flights and 48 PRs, retaining three negative results (N1–N3) that remain unresolved engineering problems; it is live on Zenodo (10.5281/zenodo.24985853) and alphaXiv as of 2026-12-08. FRC 841.102 v0.1 (Zenodo 10.5281/zenodo.24985861, alphaXiv, 2026-12-08) is a retrospective documentary audit companion to Google DeepMind arXiv:2612.07908v1: 150 merged changes in a strict 30-day window, of which 10 have two documented positive gate-role classes, 46 one and 94 no attributable positive receipt; 0/150 carry exact reviewer-model attestations, and the roles are documentary rather than authenticated independent execution. The separate Mumega series holds two cross-linked companion operational studies, not FRC papers: Mumega 200.110 v1.1 (archived SOS-era estimates; SOS retired 2026-11-24) and Mumega 200.007 v1.1 (a preregistered experimental design, n=1 confounded observation, no outcome). Observational evidence does not establish causal improvement.",
           "links": [
             {
               "label": "FRC 841.100",
@@ -111,6 +123,38 @@
             {
               "label": "FRC 841.101",
               "url": "/en/papers/FRC-841-101"
+            },
+            {
+              "label": "10.5281/zenodo.24985853",
+              "url": "https://doi.org/10.5281/zenodo.24985853"
+            },
+            {
+              "label": "alphaXiv (FRC 841.101 v0.1)",
+              "url": "https://www.alphaxiv.org/abs/2612.frc-841-101-live-system-multi-agent-coordination-audit"
+            },
+            {
+              "label": "FRC 841.102",
+              "url": "/en/papers/FRC-841-102"
+            },
+            {
+              "label": "10.5281/zenodo.24985861",
+              "url": "https://doi.org/10.5281/zenodo.24985861"
+            },
+            {
+              "label": "alphaXiv (FRC 841.102 v0.1)",
+              "url": "https://www.alphaxiv.org/abs/2612.frc-841-102-simulated-commons-to-production-governance"
+            },
+            {
+              "label": "Mumega 200.110 v1.1 (companion, 10.5281/zenodo.24985855)",
+              "url": "https://doi.org/10.5281/zenodo.24985855"
+            },
+            {
+              "label": "Mumega 200.007 v1.1 (companion, 10.5281/zenodo.24985857)",
+              "url": "https://doi.org/10.5281/zenodo.24985857"
+            },
+            {
+              "label": "Mumega paper series",
+              "url": "https://mumega.com/papers/"
             }
           ]
         },
@@ -118,7 +162,7 @@
           "id": "live-next",
           "status": "Active Next",
           "title": "Prospective liveness intervention & runtime attestation",
-          "description": "Preregister a prospective liveness/timeout-recovery intervention addressing N1 (94/99 reap failures), require runtime/model-ID attestation to address N3 (68.4% unknown harness metadata), and prepare the FRC 841.101 Zenodo/alphaXiv release. N2 still limits direct periodic-pacing transfer to these asynchronous workloads.",
+          "description": "Preregister a prospective liveness/timeout-recovery intervention addressing N1 (94/99 reap failures), require runtime/model-ID attestation to address N3 (68.4% unknown harness metadata); for FRC 841.102 obtain independent scientific, privacy and confidential-source correspondence review, authenticated per-candidate gate-event records, and exact reviewer runtime-model attestations (0/150 today). N2 still limits direct periodic-pacing transfer to these asynchronous workloads.",
           "links": [
             {
               "label": "FRC 841.101",
@@ -127,6 +171,10 @@
             {
               "label": "Live liveness negative gate",
               "url": "/en/falsifications#FL-841-101-LIVE-LIVENESS"
+            },
+            {
+              "label": "FRC 841.102",
+              "url": "/en/papers/FRC-841-102"
             }
           ]
         }

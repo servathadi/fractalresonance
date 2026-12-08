@@ -57,11 +57,21 @@
       "urls": [
         "/en/papers/FRC-841-101"
       ],
-      "dois": [],
+      "dois": [
+        "10.5281/zenodo.24985853"
+      ],
       "externalLinks": [
         {
           "label": "Public manuscript · servathadi/frc-program#52 · 99bfc5fd (private source repo)",
           "url": "/en/papers/FRC-841-101"
+        },
+        {
+          "label": "Zenodo v0.1 (DOI 10.5281/zenodo.24985853)",
+          "url": "https://zenodo.org/records/24985853"
+        },
+        {
+          "label": "alphaXiv (FRC 841.101 v0.1)",
+          "url": "https://www.alphaxiv.org/abs/2612.frc-841-101-live-system-multi-agent-coordination-audit"
         }
       ]
     },

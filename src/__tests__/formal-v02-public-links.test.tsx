@@ -24,6 +24,10 @@ describe('FRC 830.006 v0.2 source sync and public provenance', () => {
       'book-pdfs-v42-routing-schema': [],
       'lean-comparator': ['FRC-830-006'],
       'live-coordination': ['FRC-841-101'],
+      'wave4-formal-zenodo': ['FRC-830-006'],
+      'wave4-live-zenodo': ['FRC-841-101'],
+      'wave4-governance-audit': ['FRC-841-102'],
+      'wave4-mumega-companions': [],
       'open-system-v42': [],
       'wave2-dois': ['FRC-100-001', 'FRC-100-004', 'FRC-100-006', 'FRC-100-006-002', 'FRC-100-010'],
       'coordination-r6': ['FRC-841-100'],
@@ -50,10 +54,11 @@ describe('FRC 830.006 v0.2 source sync and public provenance', () => {
   });
 
   it('preserves the canonical scientific body after the documented link and math adaptations', () => {
-    // Derived from the exact merged source at 4439a025, not from site-generated metadata.
+    // Regression pin of the site body after removing the site receipt. The body follows the merged
+    // source main (a696d4f) with only the carrier adaptations in docs/verification/wave4-zenodo-site-sync.md.
     const body = getPaper('en', 'FRC-830-006')!.body
-      .replace(/> \*\*Site source-sync receipt[^\n]*\n>\n> [^\n]*\n\n/, '').trim();
-    expect(createHash('sha256').update(body).digest('hex')).toBe('7c18c2d6266a21f16b26451835e9bb972c3ff1d1c622e4148fb83a3d70a180da');
+      .replace(/> \*\*Site source-sync receipt[\s\S]*?\n\n(?=# FRC 830\.006)/, '').trim();
+    expect(createHash('sha256').update(body).digest('hex')).toBe('a76f20101086ce3115451432764af3c0a88ce0949ed3ff284993b94c19dda2ed');
   });
 
   it.each(['roadmap.json', 'changelog.json', 'falsification-ledger.json', 'catalog.json'])('keeps %s free of private repository URL targets', (name) => {
@@ -71,18 +76,20 @@ describe('FRC 830.006 v0.2 source sync and public provenance', () => {
     const catalog = JSON.parse(read('catalog.json'));
     const entry = catalog.content.en.papers.find((p: { id: string }) => p.id === paper.frontmatter.id);
     expect(entry.version).toBe('v0.2');
-    expect(entry.publicationState).toBe('working preprint (v0.2, source merged)');
-    expect(entry.date).toBe('2026-12-07');
+    expect(entry.publicationState).toBe('working preprint (v0.2, Zenodo DOI live)');
+    expect(entry.date).toBe('2026-12-08');
     expect(entry.statusNote).toContain('§11 preserves the verbatim pre-merge submission note from 4439a025');
     expect(entry.statusNote).toContain('servathadi/frc-program#61 subsequently merged at 4439a025 after claude-opus-5-5 review ACCEPT at cdc0ed98');
-    for (const key of ['doi', 'conceptDoi', 'pdfUrl']) expect(entry[key]).toBeUndefined();
+    expect(entry.doi).toBe('10.5281/zenodo.24985849');
+    expect(entry.conceptDoi).toBe('10.5281/zenodo.24985848');
+    expect(entry.pdfUrl).toBeUndefined(); // The PDF is distributed from Zenodo, not hosted here.
     for (const text of ['24 theorem/axiom reports', '13 theorem/axiom reports', '41 audit/kernel/correspondence controls', '5 root', '15 companion/provenance', '21 focused kernel/N8', 'claude-opus-5-5 review ACCEPT', '47905171528', 'Human mathematical peer review and physical validation remain open']) expect(paper.raw).toContain(text);
     for (const name of ['roadmap.json', 'changelog.json']) {
       const text = read(name);
       for (const value of ['servathadi/frc-program#61', '4439a025348dec4a57c09caa14cfbed4bcaaaac9', '47905171528', '47884372095', '7c379344', '(private source repo)']) expect(text).toContain(value);
     }
     const formalNext = JSON.parse(read('roadmap.json')).pillars[0].milestones.find((m: { id: string }) => m.id === 'formal-next').description;
-    for (const value of ['T1', 'T4', 'T5', 'T6', '700.006 §§3.3,5', '566.001', '841.100', 'human mathematical peer review', 'Zenodo/alphaXiv']) expect(formalNext).toContain(value);
+    for (const value of ['T1', 'T4', 'T5', 'T6', '700.006 §§3.3,5', '566.001', '841.100', 'human mathematical peer review']) expect(formalNext).toContain(value);
     for (const name of ['llms.txt', 'agent.json', 'agent.md']) expect(read(name)).not.toContain(privateSource);
   });
 

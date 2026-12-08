@@ -409,7 +409,6 @@ function formatJsonPaperEntry(paper, { includeRole = false, includeStatusNote = 
 }
 
 function getSharedDois(papers) {
-  const conceptDois = [...new Set(papers.map((p) => p.conceptDoi).filter(Boolean))];
   const versionCounts = new Map();
   for (const p of papers) {
     if (p.doi && p.doi !== p.conceptDoi) {
@@ -425,6 +424,10 @@ function getSharedDois(papers) {
       : versionCounts.size === 1
         ? [...versionCounts.keys()][0]
         : null;
+  // A series concept DOI is shared by the papers in the bundle release only; standalone
+  // records (for example later preprints with their own concept DOIs) do not redefine it.
+  const bundlePapers = versionDoi ? papers.filter((p) => p.doi === versionDoi) : papers;
+  const conceptDois = [...new Set(bundlePapers.map((p) => p.conceptDoi).filter(Boolean))];
   const allShareVersionDoi =
     Boolean(versionDoi) && papers.length > 0 && papers.every((p) => p.doi === versionDoi);
   const individualVersionDois = papers

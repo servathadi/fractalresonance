@@ -63,8 +63,12 @@ const LEDGER_ENTRIES = [
     },
     scopeBoundary: 'Retrospective descriptive audit of a supplied sanitized snapshot; extraction completeness, causal protection, and reviewer independence are not established. The bounded release privacy audit does not cover the underlying private system or eliminate reidentification risk. These observations reject the three tested operational assumptions, not every oscillator model. Prospective liveness interventions and runtime/model attestation remain open.',
     urls: ['/en/papers/FRC-841-101'],
-    dois: [],
-    externalLinks: [{ label: 'Public manuscript · servathadi/frc-program#52 · 99bfc5fd (private source repo)', url: '/en/papers/FRC-841-101' }],
+    dois: ['10.5281/zenodo.24985853'],
+    externalLinks: [
+      { label: 'Public manuscript · servathadi/frc-program#52 · 99bfc5fd (private source repo)', url: '/en/papers/FRC-841-101' },
+      { label: 'Zenodo v0.1 (DOI 10.5281/zenodo.24985853)', url: 'https://zenodo.org/records/24985853' },
+      { label: 'alphaXiv (FRC 841.101 v0.1)', url: 'https://www.alphaxiv.org/abs/2612.frc-841-101-live-system-multi-agent-coordination-audit' },
+    ],
   },
   {
     id: 'FL-841-100-R6-BACKOFF',

@@ -1,15 +1,15 @@
 {
   "name": "Fractal Resonance Coherence (FRC) Agent Quickstart",
   "version": "2.1.0",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "generated_from": {
     "papers_source": "content/en/papers/*.md",
     "catalog": "/catalog.json",
     "generator": "scripts/generate-ai-entrypoints.mjs"
   },
   "catalog_summary": {
-    "published_english_papers": 48,
-    "active_papers": 40,
+    "published_english_papers": 49,
+    "active_papers": 41,
     "revision_pending": 2,
     "superseded_origin": 3,
     "archive": 3
@@ -120,7 +120,8 @@
       "FRC-841-100",
       "FRC-566-031",
       "FRC-787-101",
-      "FRC-841-101"
+      "FRC-841-101",
+      "FRC-841-102"
     ],
     "threshold_framework": {
       "route": "FRC-700-000 through FRC-700-007",
@@ -545,7 +546,7 @@
     {
       "id": "FRC-830-006",
       "version": "v0.2",
-      "publication_state": "working preprint (v0.2, source merged)",
+      "publication_state": "working preprint (v0.2, Zenodo DOI live)",
       "canon_status": "frontier",
       "epistemic_status": "machine-checked-formal-core",
       "status_label": "seven-scoped-formal-results; independent-cross-family-review-completed; no-physical-promotion",
@@ -579,11 +580,20 @@
     {
       "id": "FRC-841-101",
       "version": "v0.1",
-      "publication_state": "working preprint (v0.1, source merged)",
+      "publication_state": "working preprint (v0.1, Zenodo DOI live)",
       "canon_status": "frontier",
       "epistemic_status": "retrospective-observational-audit",
       "status_label": "negative-liveness-results; incomplete-provenance; observational-only; independent-cross-family-review-completed",
       "url": "/en/papers/FRC-841-101"
+    },
+    {
+      "id": "FRC-841-102",
+      "version": "v0.1",
+      "publication_state": "working preprint (v0.1, Zenodo DOI live)",
+      "canon_status": "frontier",
+      "epistemic_status": "retrospective-documentary-audit",
+      "status_label": "retrospective-documentary-audit; observational-only; incomplete-provenance; independent-review-open",
+      "url": "/en/papers/FRC-841-102"
     }
   ],
   "primary_route": [
@@ -942,12 +952,27 @@
       "url": "/en/papers/FRC-841-101",
       "version": "v0.1",
       "date": "2026-12-05",
-      "publication_state": "working preprint (v0.1, source merged)",
+      "publication_state": "working preprint (v0.1, Zenodo DOI live)",
       "canon_status": "frontier",
       "epistemic_status": "retrospective-observational-audit",
       "status_label": "negative-liveness-results; incomplete-provenance; observational-only; independent-cross-family-review-completed",
-      "doi_status": "not declared in current website source",
-      "role": "Working preprint v0.1 merged on servathadi/frc-program/main (PR #52, 99bfc5fd) after independent cross-family Antigravity review. No DOI or release deposit; human peer review and physical validation are not claimed."
+      "concept_doi": "10.5281/zenodo.24985852",
+      "doi": "10.5281/zenodo.24985853",
+      "role": "Working preprint v0.1 merged on servathadi/frc-program/main (PR #52, 99bfc5fd) after independent cross-family Antigravity review. Zenodo version DOI 10.5281/zenodo.24985853 (concept DOI 10.5281/zenodo.24985852; https://zenodo.org/records/24985853) is live and accepted in zenodo.org/communities/frc as of 2026-12-08; alphaXiv: https://www.alphaxiv.org/abs/2612.frc-841-101-live-system-multi-agent-coordination-audit; public telemetry replication repository: https://github.com/servathadi/frc-formal-and-telemetry. Human peer review and physical validation are not claimed."
+    },
+    {
+      "id": "FRC-841-102",
+      "title": "From Simulated Commons to Production Governance: Receipt-Verified Adjudication, Agent-Bound Identity, and Operational Failure Modes in a Live Multi-Agent Software Kernel",
+      "url": "/en/papers/FRC-841-102",
+      "version": "v0.1",
+      "date": "2026-12-08",
+      "publication_state": "working preprint (v0.1, Zenodo DOI live)",
+      "canon_status": "frontier",
+      "epistemic_status": "retrospective-documentary-audit",
+      "status_label": "retrospective-documentary-audit; observational-only; incomplete-provenance; independent-review-open",
+      "concept_doi": "10.5281/zenodo.24985860",
+      "doi": "10.5281/zenodo.24985861",
+      "role": "150 merged changes in a strict 30-day window: 10 with two documented positive gate roles, 46 with one, 94 unattributed; 0/150 exact reviewer-model attestations. Documentary receipts, not authenticated independent execution."
     }
   ],
   "threshold_route": [
@@ -1155,12 +1180,13 @@
       "title": "Machine-Checked Formal Core of Fractal Resonance Coherence (Lean 4 Comparator Architecture)",
       "url": "/en/papers/FRC-830-006",
       "version": "v0.2",
-      "date": "2026-12-07",
-      "publication_state": "working preprint (v0.2, source merged)",
+      "date": "2026-12-08",
+      "publication_state": "working preprint (v0.2, Zenodo DOI live)",
       "canon_status": "frontier",
       "epistemic_status": "machine-checked-formal-core",
       "status_label": "seven-scoped-formal-results; independent-cross-family-review-completed; no-physical-promotion",
-      "doi_status": "not declared in current website source"
+      "concept_doi": "10.5281/zenodo.24985848",
+      "doi": "10.5281/zenodo.24985849"
     }
   ],
   "revision_pending_records": [

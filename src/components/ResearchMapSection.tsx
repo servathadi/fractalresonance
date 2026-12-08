@@ -287,7 +287,7 @@ export function ResearchMapSection({
             </p>
             {lang === 'en' && data.reciprocityMathematics.papers.some((paper) => paper.id === 'FRC-830-006') && (
               <p className="text-sm text-frc-text-dim max-w-[68ch] leading-relaxed mb-6">
-                FRC 830.006 is a separate v0.2 source-merged working preprint with independent cross-family AI review completed; human mathematical peer review remains open. No DOI or PDF is assigned here.
+                FRC 830.006 is a separate v0.2 working preprint (Zenodo DOI 10.5281/zenodo.24985849, live 2026-12-08) with independent cross-family AI review completed; human mathematical peer review remains open.
                 The earlier series DOI and bundle links above do not include this new formal core.
               </p>
             )}
