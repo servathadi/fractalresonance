@@ -137,7 +137,7 @@ describe('AI-facing entrypoints generation and drift checks', () => {
       ['FRC-830-003', 'v0.1'],
       ['FRC-830-004', 'v0.1'],
       ['FRC-830-005', 'v0.3'],
-      ['FRC-830-006', 'v0.1'],
+      ['FRC-830-006', 'v0.2'],
     ]);
     expect(agentJson.canon.reciprocity_mathematics.no_promotion).toBe(true);
     const p830005 = agentJson.reciprocity_mathematics_route.find((p: { id: string }) => p.id === 'FRC-830-005');

@@ -66,8 +66,8 @@ const EMPIRICAL_SUMMARIES: Record<string, { statusCategory: ResearchStatusCatego
 const RECIPROCITY_MATH_BADGES: Record<string, { statusCategory: ResearchStatusCategory; statusBadge: string; summary: string }> = {
   'FRC-830-006': {
     statusCategory: 'exact-mathematics',
-    statusBadge: 'Working preprint v0.1 · Under review',
-    summary: 'Seven scoped Lean 4 comparator targets. Statement-to-paper correspondence and independent review remain open; no continuous physics, empirical quantum mechanics, or scientific certificate validity is proved. Source artifacts and review: servathadi/frc-program PR #53.',
+    statusBadge: 'Working preprint v0.2 · Source merged',
+    summary: 'Seven scoped targets: 24 root + 13 Mathlib real-domain theorem reports; 41 controls. Pinned T1–T7 correspondence, live N8 checks and independent cross-family AI review completed (servathadi/frc-program#61, 4439a025, private source repo). No DOI/PDF; human mathematical peer review and physical validation remain open. T4 support classes do not bind semantic payload authenticity.',
   },
   'FRC-830-000': {
     statusCategory: 'framework-methodology',

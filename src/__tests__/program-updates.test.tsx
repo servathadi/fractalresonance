@@ -99,7 +99,7 @@ describe('Public program records (#288)', () => {
       const entry = entries.get(id)!;
       expect(entry.sourceIds.length).toBe(entry.sourceVersions.length);
       expect(entry.scopeBoundary.length).toBeGreaterThan(80);
-      expect(entry.externalLinks?.some((link) => link.url.startsWith('https://github.com/servathadi/frc-program/pull/'))).toBe(true);
+      expect(entry.externalLinks?.some((link) => link.url.startsWith('/en/papers/') && link.label.includes('(private source repo)'))).toBe(true);
     }
     const html = renderToStaticMarkup(await FalsificationsPage({ params: Promise.resolve({ lang: 'en' }) }));
     for (const id of entries.keys()) expect(html).toContain(`id="${id}"`);

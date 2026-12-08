@@ -60,8 +60,8 @@
       "dois": [],
       "externalLinks": [
         {
-          "label": "Source PR #52 · 99bfc5fd",
-          "url": "https://github.com/servathadi/frc-program/pull/52"
+          "label": "Public manuscript · servathadi/frc-program#52 · 99bfc5fd (private source repo)",
+          "url": "/en/papers/FRC-841-101"
         }
       ]
     },
@@ -97,8 +97,8 @@
       ],
       "externalLinks": [
         {
-          "label": "Source PR #51 · 1300bae7",
-          "url": "https://github.com/servathadi/frc-program/pull/51"
+          "label": "Public manuscript · servathadi/frc-program#51 · 1300bae7 (private source repo)",
+          "url": "/en/papers/FRC-841-100"
         }
       ]
     },
@@ -131,8 +131,8 @@
       "dois": [],
       "externalLinks": [
         {
-          "label": "Source PR #54 · 46866344",
-          "url": "https://github.com/servathadi/frc-program/pull/54"
+          "label": "Public manuscript · servathadi/frc-program#54 · 46866344 (private source repo)",
+          "url": "/en/papers/FRC-566-031"
         }
       ]
     },
@@ -313,8 +313,8 @@
           "url": "https://www.alphaxiv.org/abs/2611.frc-830-005-quantum-born-reciprocity-obstruction"
         },
         {
-          "label": "Academia.edu (FRC 830.005 v0.3)",
-          "url": "https://www.academia.edu/182072723/FRC_830_005_v0_3_FRC_and_Quantum_Born_Reciprocity_A_Present_Structure_Obstruction_to_Majid_Style_Self_Duality"
+          "label": "Public FRC 830.005 v0.3 (Academia.edu record 182072723 returns HTTP 403)",
+          "url": "/en/papers/FRC-830-005"
         }
       ]
     },

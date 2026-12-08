@@ -14,7 +14,7 @@ vi.mock('next/navigation', () => ({
 }));
 
 const papers = [
-  ['FRC-830-006', 53],
+  ['FRC-830-006', 61],
   ['FRC-841-101', 52],
   ['FRC-566-031', 54],
 ] as const;
@@ -26,16 +26,18 @@ describe('Wave 4 working preprints and permanent coordinates', () => {
     const fm = paper.frontmatter;
     expect(isCurrentReadingContent('paper', fm)).toBe(true);
     expect(fm.status).toBe('published'); // CMS visibility, separate from publicationState.
-    expect(fm.version).toBe('v0.1');
-    expect(fm.publicationState).toBe('working preprint (v0.1, source merged)');
+    const version = id === 'FRC-830-006' ? 'v0.2' : 'v0.1';
+    expect(fm.version).toBe(version);
+    expect(fm.publicationState).toBe(`working preprint (${version}, source merged)`);
     expect(fm.canonStatus).toBe('frontier');
     expect(fm.register).toBe('physics');
     expect(fm.statusNote).toContain(`servathadi/frc-program/main (PR #${pr},`);
-    expect(fm.statusNote).toContain('independent cross-family Antigravity review');
+    expect(fm.statusNote).toContain(id === 'FRC-830-006' ? 'independent cross-family claude-opus-5-5 review ACCEPT' : 'independent cross-family Antigravity review');
     expect(fm.doi).toBeUndefined();
     expect(fm.conceptDoi).toBeUndefined();
     expect(paper.raw).not.toMatch(/DOI pending|zenodoDepositStatus:/i);
-    expect(paper.body).toContain(`https://github.com/servathadi/frc-program/pull/${pr}`);
+    expect(paper.body).toContain('private source repo');
+    expect(paper.body).toContain(id === 'FRC-830-006' ? 'servathadi/frc-program#61' : `servathadi/frc-program/pull/${pr}`);
     expect(generateCitationMetadata({ title: fm.title, author: fm.author!, date: fm.date, id, lang: 'en', url: fm.canonicalUrl }).citation_doi).toBeUndefined();
   });
 
@@ -71,7 +73,7 @@ describe('Wave 4 working preprints and permanent coordinates', () => {
     const harmonics = getPaper('en', 'FRC-566-031')!.body;
     for (const text of ['[-0.000262, 0.000467]', '`next = y`', 'future-target leakage control', 'FRC 841.004 §4.2', 'not generally a fuzzy degree', 'no Lean']) expect(harmonics).toContain(text);
     const formal = getPaper('en', 'FRC-830-006')!.body;
-    for (const text of ['What Is NOT Machine-Checked', 'Continuous physical PDEs', 'not continuous physical dynamics', 'validity,\nauthenticity, signatures']) {
+    for (const text of ['What Is NOT Machine-Checked', 'Continuous physical PDEs', 'not continuous physical dynamics', 'Those payloads and authenticity remain separate audit obligations']) {
       // Frontmatter also carries the explicit physical-scope boundary.
       expect(getPaper('en', 'FRC-830-006')!.raw).toContain(text);
     }
@@ -113,7 +115,7 @@ describe('Wave 4 working preprints and permanent coordinates', () => {
     expect(container.querySelector('a[href="/en/start-here#how-frc-numbers-work"]')).not.toBeNull();
     for (const [id] of papers) {
       const card = container.querySelector(`a[href="/en/papers/${id}"]`)!;
-      expect(card.textContent).toContain('working preprint (v0.1, source merged)');
+      expect(card.textContent).toContain(`working preprint (${id === 'FRC-830-006' ? 'v0.2' : 'v0.1'}, source merged)`);
       const image = card.querySelector('img')!;
       const src = `/media/en/papers/${id}/cover-thumb.webp`;
       expect(image).toHaveAttribute('src', src);
