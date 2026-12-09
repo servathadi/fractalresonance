@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
@@ -6,6 +7,7 @@ import {
   findForbiddenAiEntrypointStrings,
   generateEntrypoints,
   loadCanonicalPapers,
+  loadOperatorForbiddenTerms,
 } from '../../scripts/generate-ai-entrypoints.mjs';
 
 const root = process.cwd();
@@ -126,15 +128,36 @@ describe('/llms-full.txt full AI corpus digest', () => {
     }
   });
 
-  it('flags each forbidden pattern class so the generator guard cannot silently pass', () => {
+  it('flags each generic forbidden pattern class so the generator guard cannot silently pass', () => {
     for (const sample of [
       'see https://github.com/servathadi/frc-program/pull/61',
       'Version DOI pending',
-      'reviewed by Kasra',
       'token sk-abcdefghijklmnop1234',
-      'contact someone@digid.ca',
+      'host 192.168.1.20 answered',
+      'served from api.internal',
+      'contact someone@example.org',
     ]) {
-      expect(findForbiddenAiEntrypointStrings(sample), sample).not.toEqual([]);
+      expect(findForbiddenAiEntrypointStrings(sample, { extraTerms: [] }), sample).not.toEqual([]);
+    }
+    // Public contact address, DOIs and version numbers stay allowed.
+    expect(
+      findForbiddenAiEntrypointStrings('publish@fractalresonance.com · 10.5281/zenodo.24985849 · Lean 4.36.0', { extraTerms: [] }),
+    ).toEqual([]);
+  });
+
+  it('applies an operator-supplied denylist file without echoing its terms', () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'frc-denylist-'));
+    try {
+      const file = path.join(dir, 'terms.txt');
+      fs.writeFileSync(file, '# local only\nsynthetic-denylist-term\n\n');
+      const terms = loadOperatorForbiddenTerms({ FRC_FORBIDDEN_TERMS_FILE: file });
+      expect(terms).toEqual(['synthetic-denylist-term']);
+      const hits = findForbiddenAiEntrypointStrings('mentions Synthetic-Denylist-Term here', { extraTerms: terms });
+      expect(hits).toEqual(['operator denylist term #1']);
+      expect(findForbiddenAiEntrypointStrings(full, { extraTerms: terms })).toEqual([]);
+      expect(loadOperatorForbiddenTerms({})).toEqual([]);
+    } finally {
+      fs.rmSync(dir, { recursive: true, force: true });
     }
   });
 });

@@ -162,24 +162,46 @@ export const TWO_SERIES_BRIDGE = {
 };
 
 /**
- * Strings that must never appear in any AI entrypoint: private repository URLs,
- * DOI placeholders, credential-shaped tokens, internal agent identifiers, and
- * non-public customer/project names.
+ * Generic structural guards for every generated AI entrypoint: private source
+ * repository URLs, DOI placeholders, credential-shaped tokens, private network
+ * addresses, internal host names, and e-mail addresses outside the public
+ * site domain. No private names are stored in this public repository; an
+ * operator may supply a local denylist via FRC_FORBIDDEN_TERMS_FILE (one literal
+ * term per line, case-insensitive; blank lines and lines starting with # ignored).
  */
 export const FORBIDDEN_AI_ENTRYPOINT_PATTERNS = [
   { label: 'private source repository URL', pattern: /github\.com\/servathadi\/frc-program/i },
   { label: 'DOI pending placeholder', pattern: /DOI pending/i },
   { label: 'PLACEHOLDER token', pattern: /PLACEHOLDER/i },
-  { label: 'credential-shaped token', pattern: /\b(?:sk|pk|ghp|gho|xox[abp])[-_][A-Za-z0-9]{12,}/ },
-  { label: 'internal agent identifier', pattern: /\b(?:Kasra|Athena|Loom|River|mumcp|KayHermes|agent-hermes|hadi-codex|codex-mac-mumcp|mumega-bus|Orca)\b/ },
-  { label: 'private email address', pattern: /@(?:digid\.ca|digitalmarketingexperts\.ca|mumega\.com)\b/i },
-  { label: 'non-public customer or project name', pattern: /\b(?:DentalNearYou|GrantAndFunding|Digid|Realm of Patterns)\b/i },
+  { label: 'credential-shaped token', pattern: /\b(?:sk|pk|rk|ghp|gho|ghs|github_pat|xox[abprs])[-_][A-Za-z0-9_]{12,}|\bAKIA[0-9A-Z]{16}\b|-----BEGIN [A-Z ]*PRIVATE KEY-----/ },
+  { label: 'private network address', pattern: /\b(?:10\.\d{1,3}\.\d{1,3}\.\d{1,3}|192\.168\.\d{1,3}\.\d{1,3}|172\.(?:1[6-9]|2\d|3[01])\.\d{1,3}\.\d{1,3}|127\.\d{1,3}\.\d{1,3}\.\d{1,3})\b/ },
+  { label: 'internal host name', pattern: /\blocalhost(?::\d+)?\b|\b[a-z0-9-]+\.(?:internal|local|lan|corp)\b/i },
+  { label: 'non-public e-mail address', pattern: /\b[A-Za-z0-9._%+-]+@(?!fractalresonance\.com\b)[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}\b/ },
 ];
 
-export function findForbiddenAiEntrypointStrings(text) {
-  return FORBIDDEN_AI_ENTRYPOINT_PATTERNS
+/** Optional operator-supplied literal denylist (never committed to this repository). */
+export function loadOperatorForbiddenTerms(env = process.env) {
+  const file = env.FRC_FORBIDDEN_TERMS_FILE;
+  if (!file) return [];
+  if (!fs.existsSync(file)) {
+    throw new Error('FRC_FORBIDDEN_TERMS_FILE is set but the file does not exist.');
+  }
+  return fs.readFileSync(file, 'utf-8')
+    .split(/\r?\n/)
+    .map((line) => line.trim())
+    .filter((line) => line && !line.startsWith('#'));
+}
+
+export function findForbiddenAiEntrypointStrings(text, { extraTerms = loadOperatorForbiddenTerms() } = {}) {
+  const hits = FORBIDDEN_AI_ENTRYPOINT_PATTERNS
     .filter(({ pattern }) => pattern.test(text))
     .map(({ label, pattern }) => `${label} (${pattern})`);
+  const lower = text.toLowerCase();
+  // Report operator terms by index only, so a private term is never echoed into logs.
+  extraTerms.forEach((term, index) => {
+    if (lower.includes(term.toLowerCase())) hits.push(`operator denylist term #${index + 1}`);
+  });
+  return hits;
 }
 
 function finalizeScalar(parts) {
