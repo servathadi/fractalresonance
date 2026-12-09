@@ -1,0 +1,1297 @@
+# Fractal Resonance Coherence (FRC) — Full AI Corpus Digest
+
+> Full machine-readable digest of the FRC research corpus at https://fractalresonance.com. Concise index: https://fractalresonance.com/llms.txt
+
+Site: https://fractalresonance.com
+This file: https://fractalresonance.com/llms-full.txt
+Author: Hadi Servat (ORCID: 0009-0004-7412-5129)
+License: CC BY-NC-ND 4.0 unless a record states otherwise
+Updated: 2026-12-08
+Coverage: 49 published English papers (41 active, 2 revision pending, 3 superseded origin, 3 archive); 13 falsification-ledger entries; 4 roadmap pillars; 6 dated changelog entries.
+Generator: scripts/generate-ai-entrypoints.mjs (deterministic; derived from content/en/papers/*.md, public/catalog.json, public/falsification-ledger.json, public/roadmap.json, public/changelog.json)
+Sister site (separate cultural / philosophy chronicle): https://shabrang.ca · https://shabrang.ca/llms.txt · https://shabrang.ca/llms-full.txt
+
+## 0. How to use this file
+
+- This digest gives one bounded context of the whole FRC corpus: canonical stance, Two-Register Charter, every published English paper with status labels, abstracts and exact live records, the public falsification ledger, roadmap, changelog, books, and citation rules.
+- It is a derived index, not a substitute for the papers. For derivations, numerical results, or source-specific claims, read and cite the paper page.
+- Read FRC-100-000 (v1.3) first: https://fractalresonance.com/en/papers/FRC-100-000. For a single self-contained stance file use https://fractalresonance.com/FRC-100-100.md.
+- Reading order is not an evidence ranking. A Zenodo record or alphaXiv listing is not peer review.
+- FRC lives only on fractalresonance.com. The Shabrang chronicle is a separate site in a separate register; do not merge, cross-cite as evidence, or attribute its content to FRC papers (see §12).
+
+Companion machine-readable endpoints:
+- Concise index: https://fractalresonance.com/llms.txt
+- Agent quickstart: https://fractalresonance.com/agent.md
+- Agent manifest: https://fractalresonance.com/agent.json
+- Standalone stance: https://fractalresonance.com/FRC-100-100.md
+- Catalog: https://fractalresonance.com/catalog.json
+- Falsification ledger: https://fractalresonance.com/falsification-ledger.json · https://fractalresonance.com/en/falsifications
+- Roadmap: https://fractalresonance.com/roadmap.json · https://fractalresonance.com/en/roadmap
+- Changelog: https://fractalresonance.com/changelog.json · https://fractalresonance.com/en/changelog
+- Search index: https://fractalresonance.com/search-index.json
+- Sitemap: https://fractalresonance.com/sitemap.xml
+
+## 1. Two-Register Charter (verbatim from FRC-100-000 §1)
+
+The FRC program operates in **two explicitly separated registers** that share a discipline of open systems and explicit boundaries while enforcing strict evidential non-transfer:
+
+1. **Physics register — Fractal Resonance Coherence (FRC):** The technical research program built around the canonical reciprocity form $dS + k^*\,d\ln C = 0$, open-system boundary accounting, operational registers (`FRC 700.000–007`), structural obstruction theorems (`FRC 830.000–005`), model-specific computational and physical benchmarks, and the public negative-gate falsification ledger ([https://fractalresonance.com/en/falsifications](https://fractalresonance.com/en/falsifications)). Every claim in this register carries a formal evidence label and explicit failure clauses.
+2. **Philosophy register — Fractal Resonance Cognition (FRC):** The philosophical position developed in the 2026 companion monographs *The Open System* (*The Unclosed*) and *The Mind in the Coupling*, which treat mind as sustained recursive coupling and basin dynamics rather than an isolated internal substance.
+
+**Strict non-conflation rule:** Coherence lives in physics; cognition lives in philosophy. The physics relation $dS + k^*\,d\ln C = 0$ does **not** claim to prove consciousness, subjective experience, or a theory of mind, and philosophical synthesis in *The Open System* or *The Mind in the Coupling* supplies **zero** empirical proof for any physical equation or quantum-foundation hypothesis.
+
+Site separation: the physics register (formal coherence, reciprocity, Lean 4 formal core, empirical audits, falsification ledger) is published here. The philosophy register on this site is limited to the 2026 monographs listed in §10. The separate cultural-systems chronicle lives on the sister site in §12.
+
+## 2. Canonical stance
+
+Canonical relation: dS + k* d ln C = 0
+
+- k* is the starred, Boltzmann-shaped bridge selected by the operating scale or register; it is not one universal numerical scalar and is not refitted to each result, time step, or state.
+- Indexed forms such as dS_mu + k*(mu) d ln C_mu = 0 are operational only. An implementation must first declare its scale, system boundary, environment channel, observables, units, and sign convention.
+- Reciprocity is used operationally as scale-declared bookkeeping and a control law. Its universal physical extension remains conjectural.
+- Lambda_obs = Lambda_0 ln C_obs (observed transform); Lambda_eq = Lambda_0 ln C_target (declared target); Lambda_dyn (optional latent state). A fundamental spacetime Lambda field is a separate conjecture.
+- FRC has not derived the Born rule. Current papers contain a conditional Born-equilibrium proposal with open assumptions and gates. There is no fixed canonical Born-deviation range.
+
+μ-register contract:
+- A μ label declares the nested register in which a page or paper is speaking. μ is not a ladder: μ0 is ground; μ1–μ4 are an organism's interior; μ5–μ6 form its symbolic and witnessing envelope; μ7 is the boundary-shell connected to what lies outside. It is a scope and navigation label, not evidence for a physical hierarchy, cross-register causation, or automatic transfer of evidence.
+- μ0: Ground: the prior background condition from which a declared system is considered.
+- μ1: Physical / atomic: fields, atoms, quantum systems, thermodynamics, and other physical observables.
+- μ2: Cellular / living structure: cells, metabolism, physiology, and living organization.
+- μ3: Affective / neural: feeling, neural dynamics, and embodied regulation.
+- μ4: Logical / conceptual: formal reasoning, explicit models, computational design, and language as logic.
+- μ5: Archetypal / symbolic: symbols, myths, archetypal patterns, and meaning-bearing forms.
+- μ6: Witness: the reflective stance that observes and relates active registers.
+- μ7: Outside the system: the boundary-shell and its connection to what lies beyond the currently declared system or total context.
+
+Epistemic distinctions (keep strictly separate):
+- Exact mathematics: Theorems, algebraic or differential identities, typed morphism categories, and scoped lift obstructions proved within stated hypotheses (e.g., FRC-566-030 exact von Mises/Kuramoto identity; FRC-830-001 through FRC-830-005 formal classification and obstruction proofs, including the FRC-830-005 v0.3 open-set no-affine/CPTP qubit theorem verified across 42/42 symbolic-numerical Python checks, formal human peer review pending).
+- Operational models: Scale-declared bookkeeping identities, control laws, and executable closures with explicitly fixed system boundary, environment channel, observables, units, and sign convention (e.g., FRC-566-001 operational reciprocity, FRC-100-008, FRC-100-009, FRC-787-787 operational transport).
+- Framework interpretation: Scope conventions, register topology, terminology charters, and claim-boundary rules that organize descriptions without adding physical laws or proving cross-register causation (e.g., FRC-700-000 through FRC-700-007 threshold framework; FRC-830-000 terminology charter; superseded origin note FRC-700-777).
+- Model-specific findings: Numerical, simulation, or narrow-audit findings valid only inside their declared model, normalization, and controls — including retained negative results (e.g., FRC-100-002 / FRC-100-002-001 coarse geometry and closed dense Gate 4, FRC-100-005 Langevin boundary experiment, FRC-100-007 narrow rho-drift audit).
+- Conjectures: Unestablished physical extensions, including universal physical reciprocity, a fundamental spacetime Lambda field, unconditional collapse completion, and Born-equilibrium derivation beyond stipulated landscapes.
+- Empirical gates: Explicit falsification, platform-validation, no-signaling, operational-equivalence, inter-rater, and independent-review criteria required before any claim promotion (e.g., FRC-100-003 collapse/Born gates, FRC-787-787 held-out platform tests, FRC-830-005 v0.3 closed open-set CPTP gate with residual empty-interior/projective-instrument/d>=3 gates open, FRC-700-000..007 independent review and usability gates).
+
+## 3. Live publication records (DOIs and alphaXiv)
+
+Every non-archive published English paper with a declared version DOI or alphaXiv listing (35 records). Resolve a DOI at https://doi.org/<DOI>.
+
+| Paper | Version | Version DOI | Concept DOI | alphaXiv |
+|---|---|---|---|---|
+| FRC-100-000 | v1.3 | 10.5281/zenodo.24575211 | 10.5281/zenodo.21284061 | — |
+| FRC-100-001 | v2.0 | 10.5281/zenodo.24874058 | 10.5281/zenodo.15073055 | — |
+| FRC-100-002 | v2.6 | 10.5281/zenodo.21328428 | 10.5281/zenodo.15079277 | — |
+| FRC-100-002-001 | v1.5 | 10.5281/zenodo.21328429 | 10.5281/zenodo.21298187 | — |
+| FRC-100-004 | v2.0 | 10.5281/zenodo.24874059 | 10.5281/zenodo.17438173 | — |
+| FRC-100-006 | v2.0 | 10.5281/zenodo.24874061 | 10.5281/zenodo.17438359 | https://www.alphaxiv.org/abs/2611.frc-100-006-born-rule-equilibrium-admissibility-gates |
+| FRC-100-006-002 | v2.0 | 10.5281/zenodo.24874062 | 10.5281/zenodo.17438409 | — |
+| FRC-100-010 | v2.0 | 10.5281/zenodo.24874069 | 10.5281/zenodo.17982554 | — |
+| FRC-100-011 | v1.3 | 10.5281/zenodo.24575217 | 10.5281/zenodo.21284063 | — |
+| FRC-100-100 | v1.1 | 10.5281/zenodo.24575216 | 10.5281/zenodo.21298193 | — |
+| FRC-566-001 | v2.2 | 10.5281/zenodo.21298181 | 10.5281/zenodo.17437758 | — |
+| FRC-566-010 | — | 10.5281/zenodo.17526506 | — | — |
+| FRC-566-020 | — | 10.5281/zenodo.17526513 | — | — |
+| FRC-566-030 | v1.3 | 10.5281/zenodo.21298184 | 10.5281/zenodo.21253574 | — |
+| FRC-700-000 | v0.1 | 10.5281/zenodo.24575404 | 10.5281/zenodo.24575403 | — |
+| FRC-700-001 | v0.1 | 10.5281/zenodo.24575404 | 10.5281/zenodo.24575403 | — |
+| FRC-700-002 | v0.1 | 10.5281/zenodo.24575404 | 10.5281/zenodo.24575403 | — |
+| FRC-700-003 | v0.1 | 10.5281/zenodo.24575404 | 10.5281/zenodo.24575403 | — |
+| FRC-700-004 | v0.1 | 10.5281/zenodo.24575404 | 10.5281/zenodo.24575403 | — |
+| FRC-700-005 | v0.1 | 10.5281/zenodo.24575404 | 10.5281/zenodo.24575403 | — |
+| FRC-700-006 | v0.1 | 10.5281/zenodo.24575404 | 10.5281/zenodo.24575403 | — |
+| FRC-700-007 | v0.1 | 10.5281/zenodo.24575404 | 10.5281/zenodo.24575403 | — |
+| FRC-787-787 | v1.2 | 10.5281/zenodo.21328432 | 10.5281/zenodo.21266619 | — |
+| FRC-826-829 | v1.5 | 10.5281/zenodo.21298186 | 10.5281/zenodo.21254441 | — |
+| FRC-830-000 | v0.1 | 10.5281/zenodo.21385392 | 10.5281/zenodo.21385391 | — |
+| FRC-830-001 | v0.1 | 10.5281/zenodo.21385392 | 10.5281/zenodo.21385391 | — |
+| FRC-830-002 | v0.1 | 10.5281/zenodo.21385392 | 10.5281/zenodo.21385391 | — |
+| FRC-830-003 | v0.1 | 10.5281/zenodo.21385392 | 10.5281/zenodo.21385391 | — |
+| FRC-830-004 | v0.1 | 10.5281/zenodo.21385392 | 10.5281/zenodo.21385391 | — |
+| FRC-830-005 | v0.3 | 10.5281/zenodo.24572231 | 10.5281/zenodo.21385391 | https://www.alphaxiv.org/abs/2611.frc-830-005-quantum-born-reciprocity-obstruction |
+| FRC-830-006 | v0.2 | 10.5281/zenodo.24985849 | 10.5281/zenodo.24985848 | https://www.alphaxiv.org/abs/2612.frc-830-006-machine-checked-formal-core-lean4 |
+| FRC-840-101 | — | 10.5281/zenodo.20416012 | 10.5281/zenodo.20416011 | — |
+| FRC-841-100 | v0.2 | 10.5281/zenodo.24867488 | 10.5281/zenodo.24760114 | https://www.alphaxiv.org/abs/2612.frc-841-100-phase-coupled-coordination-discrete-governance |
+| FRC-841-101 | v0.1 | 10.5281/zenodo.24985853 | 10.5281/zenodo.24985852 | https://www.alphaxiv.org/abs/2612.frc-841-101-live-system-multi-agent-coordination-audit |
+| FRC-841-102 | v0.1 | 10.5281/zenodo.24985861 | 10.5281/zenodo.24985860 | https://www.alphaxiv.org/abs/2612.frc-841-102-simulated-commons-to-production-governance |
+
+alphaXiv listings (6):
+- FRC-100-006 v2.0: https://www.alphaxiv.org/abs/2611.frc-100-006-born-rule-equilibrium-admissibility-gates
+- FRC-830-005 v0.3: https://www.alphaxiv.org/abs/2611.frc-830-005-quantum-born-reciprocity-obstruction
+- FRC-830-006 v0.2: https://www.alphaxiv.org/abs/2612.frc-830-006-machine-checked-formal-core-lean4
+- FRC-841-100 v0.2: https://www.alphaxiv.org/abs/2612.frc-841-100-phase-coupled-coordination-discrete-governance
+- FRC-841-101 v0.1: https://www.alphaxiv.org/abs/2612.frc-841-101-live-system-multi-agent-coordination-audit
+- FRC-841-102 v0.1: https://www.alphaxiv.org/abs/2612.frc-841-102-simulated-commons-to-production-governance
+
+Zenodo community: https://zenodo.org/communities/frc
+
+## 4. Public replication repository
+
+- https://github.com/servathadi/frc-formal-and-telemetry
+- Public Lean 4 and telemetry replication export: the Lean 4 formal sources of FRC-830-006 and the anonymized production-flight telemetry of FRC-841-101.
+- It does not contain the PR-governance count data of FRC-841-102; that paper states its count replay is not publicly reproducible from public artifacts alone.
+- Machine-checked Lean results concern explicit algebraic and logical models, not continuous physical dynamics. Human mathematical peer review remains open.
+
+## 5. Paper digest
+
+Generated from canonical English manuscript frontmatter. Each record keeps its own status label; publication status and evidence scope are independent.
+
+### 5.1 Required first route (version-aware router) (1)
+
+#### FRC-100-000 — FRC 100.000 v1.3 — Start Here: Canonical Stance and Version-Aware Reading Guide
+
+- Route: start here
+- Version: v1.3
+- Date: 2026-11-26
+- Publication state: preprint
+- Canon / epistemic status: living-core / primary
+- Status label: wave1-charter; two-register-architecture; zenodo-v1.3-live
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-100-000
+- Version DOI: 10.5281/zenodo.24575211 (https://doi.org/10.5281/zenodo.24575211)
+- Concept DOI: 10.5281/zenodo.21284061 (https://doi.org/10.5281/zenodo.21284061)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-100-000.pdf
+
+Abstract: FRC 100.000 v1.3 is the version-aware front door and reading charter for the Fractal Resonance program. It codifies the program's Two-Register Architecture—separating the physics register (Fractal Resonance Coherence: dS + k* d ln C = 0, open-system reciprocity, operational registers FRC 700.000–007, structural obstruction theorems FRC 830.000–005, and the public falsification ledger) from the philosophy register (Fractal Resonance Cognition: the philosophical position developed in The Open System and The Mind in the Coupling, where mind is analyzed as sustained recursive coupling and basin dynamics without claiming physical proof of consciousness). Version 1.3 synchronizes the active corpus map and Concept DOI ledger with FRC 566.001 v2.2, FRC 100.002 v2.6, FRC 100.002.001 v1.5 (Gate 4 closed negatively as NO_GAIN), FRC 787.787 v1.2 (Rijke-tube P3 underpowered negative gate and Section 12 anti-precursor-hunting discipline), FRC 700.000–007 (replacing archived FRC 700.777), and FRC 830.000–005 including the independently audited FRC 830.005 v0.3 live on alphaXiv. Every 100.00x topic lane is preserved in its original category, with all five Wave-2 v2.0 upgrades live on Zenodo as of 2026-12-05.
+
+Status note: Wave 1 charter release (v1.3): live on Zenodo (Version DOI 10.5281/zenodo.24575211; Concept DOI 10.5281/zenodo.21284061; supersedes prior published v1.2, 10.5281/zenodo.21298155).
+
+### 5.2 Primary reading path (16)
+
+#### FRC-566-001 — Entropy-Coherence Reciprocity and the Universal Coherence Condition v2.2
+
+- Route: primary reading path
+- Version: v2.2
+- Date: 2026-07-09
+- Publication state: preprint
+- Canon / epistemic status: living-core / primary
+- Status label: core-corrected; canonical-notation restoration
+- μ register: mu1
+- Page: https://fractalresonance.com/en/papers/FRC-566-001
+- Version DOI: 10.5281/zenodo.21298181 (https://doi.org/10.5281/zenodo.21298181)
+- Concept DOI: 10.5281/zenodo.17437758 (https://doi.org/10.5281/zenodo.17437758)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-566-001.pdf
+- Role: Canonical notation, scale selection, boundary discipline, and claim status.
+- TL;DR: The canonical 566 law remains dS + k* d ln C = 0. Indexed notation belongs to operational realizations; residuals diagnose a declared boundary and do not replace the law.
+
+Abstract: FRC 566.001 states entropy-coherence reciprocity in its canonical scale-invariant form dS + k* d ln C = 0. The starred Boltzmann bridge k* is not an ordinary tunable constant and is never fitted to an outcome or evolving state. Experiments and computations instantiate the same law at a declared register mu as dS_mu + k*_mu d ln C_mu = 0, with explicit entropy channel, coherence channel, units, and boundary. FRC uses the relation operationally as bookkeeping and proposes its open-system physical extension as a conjecture. Standard entropy production remains non-negative, but no toy closure is promoted into a universal directional replacement. The exact von Mises calculation and the Langevin boundary probe remain scoped results. The corrected information projection is retained: C[q]/C[p] depends on the entropy difference, not generally on D_KL(p||q), and C_XY = C_X C_Y exp(+I/k*).
+
+#### FRC-566-030 — Reciprocity in Action v1.3: Exact System-Only Motion and a Scoped Boundary Test
+
+- Route: primary reading path
+- Version: v1.3
+- Date: 2026-07-09
+- Publication state: preprint
+- Canon / epistemic status: living-core / primary
+- Status label: core-corrected; operational-normalization clarification
+- μ register: mu1
+- Page: https://fractalresonance.com/en/papers/FRC-566-030
+- Version DOI: 10.5281/zenodo.21298184 (https://doi.org/10.5281/zenodo.21298184)
+- Concept DOI: 10.5281/zenodo.21253574 (https://doi.org/10.5281/zenodo.21253574)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-566-030.pdf
+- Role: Exact von Mises/Kuramoto identity and scoped system-only result.
+- TL;DR: The exact result is Q motion and a single dQ=0 point on the von Mises family. It does not, without a bath, establish sigma_566=0 or settle a universal directional law.
+
+Abstract: FRC 566.030 applies the canonical reciprocity law dS + k* d ln C = 0 through one explicit information-unit realization. With the predeclared representation k*_{mu_nat}=1, it computes Q=S+k*_{mu_nat} ln C exactly on the von Mises/Kuramoto family. Q is non-constant and reaches its unique stationary point at kappa r=1, kappa=1.608279 and C=0.621782. The exact identity is dS/d ln C=-kappa r, hence dQ/d ln C=k*_{mu_nat}-kappa r. This stationary point is dQ=0; it is not sigma_566=0 unless an explicit environment model supplies that additional equality. The family contains no bath and therefore measures neither irreversible production nor entropy export. A companion Langevin closure tests those quantities in one model class and finds no universal erasure floor in its declared normalization.
+
+#### FRC-100-001 — Fractal Resonance Coherence: A Framework for Complex Systems Analysis v2.0
+
+- Route: primary reading path
+- Version: v2.0
+- Date: 2026-11-27
+- Publication state: preprint
+- Canon / epistemic status: living-core / framework-charter
+- Status label: framework-charter; canonical-reciprocity-bookkeeping; obstructions-and-ledger-integrated
+- Register: physics
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-100-001
+- Version DOI: 10.5281/zenodo.24874058 (https://doi.org/10.5281/zenodo.24874058)
+- Concept DOI: 10.5281/zenodo.15073055 (https://doi.org/10.5281/zenodo.15073055)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-100-001.pdf
+- Role: Technical entry framework charter for complex systems analysis: anchors canonical scale-invariant reciprocity (FRC 566.001 v2.2), exact elementary ledger identities, operational multi-scale registers (FRC 700.000–007), exact obstructions (FRC 830.005 v0.3), empirical baseline discipline, and the Two-Register boundary.
+- TL;DR: FRC 100.001 v2.0 anchors the complex-systems physics register on canonical scale-invariant reciprocity, verified elementary ledger identities, operational multi-scale registers (FRC 700.000-007), exact structural obstructions (FRC 830.005 v0.3), empirical baseline discipline, and the Two-Register boundary.
+
+Abstract: FRC 100.001 v2.0 upgrades the entry framework paper for Fractal Resonance Coherence (FRC) in complex systems analysis from its 2025 v1.0 formulation (prior Zenodo DOI 10.5281/zenodo.15073056; v2.0 Zenodo DOI 10.5281/zenodo.24874058) to the hardened 2026-v3 architecture. It anchors the physics register on canonical scale-invariant reciprocity dS + k* d ln C = 0 (FRC 566.001 v2.2), derives and verifies exact elementary ledger identities including finite-difference trade-off scaling, unit-invariant cone coordinates, the exact affine ledger involution D(x,y)=(-y,-x), the von Mises exchange-rate benchmark, mutual-information composition, and the finite Langevin unlocking bound (FRC 100.005 v2.3). Cross-scale modeling is governed by operational multi-scale registers (FRC 700.000-007, superseding archived FRC 700.777 v1.0), bounded by exact structural obstructions (FRC 830.000-005, including independently audited FRC 830.005 v0.3, DOI 10.5281/zenodo.24572231, live on alphaXiv), and disciplined by nested baselines, Section 12 anti-precursor-hunting rules (FRC 787.787 v1.2), Negative Gate 4 (FRC 100.002.001 v1.5, NO_GAIN), and the public Falsification Ledger. The paper enforces the Two-Register Architecture separating Fractal Resonance Coherence (physics) from Fractal Resonance Cognition (philosophy: The Open System and The Mind in the Coupling), stating explicitly that the physics equation does not prove consciousness.
+
+Status note: Wave 2B release (v2.0): live on Zenodo (Version DOI 10.5281/zenodo.24874058; Concept DOI 10.5281/zenodo.15073055; https://zenodo.org/records/24874058); supersedes prior 2025 v1.0 record DOI 10.5281/zenodo.15073056. Anchors the physics register on canonical scale-invariant reciprocity (FRC 566.001 v2.2), exact elementary ledger identities, operational multi-scale registers (FRC 700.000-007), exact obstructions (FRC 830.005 v0.3), and the public Falsification Ledger while enforcing the Two-Register boundary.
+
+#### FRC-100-005 — Thermodynamics of Locking v2.4: Exact Fokker–Planck Closure of the Model A Unlocking Test
+
+- Route: primary reading path
+- Version: v2.4
+- Date: 2026-12-05
+- Publication state: working preprint
+- Canon / epistemic status: living-core / primary
+- Status label: exact-fp-reanalysis-integrated; model-specific-negative-result-retained
+- Register: physics
+- μ register: mu1
+- Page: https://fractalresonance.com/en/papers/FRC-100-005
+- Concept DOI: 10.5281/zenodo.17438230 (https://doi.org/10.5281/zenodo.17438230)
+- Prior published version DOI: 10.5281/zenodo.21298168 (v2.4 has no new Zenodo record)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-100-005.pdf (v2.3)
+- Role: Closure-specific thermodynamic boundary experiment; not a universal replacement law.
+- TL;DR: Exact Fokker-Planck reanalysis confirms the scoped unlocking negative, corrects the finite threshold to about 0.306, and resolves Model A's long-ramp coefficient as 8.29 under constant D=1 and a linear ramp.
+
+Abstract: FRC 100.005 v2.4 integrates the exact Fokker-Planck reanalysis merged in PR #47 (c10ac60). Reconstructed Model A uses constant diffusion D=1 and a linear amplitude ramp, reproducing Delta F=17.885932. Its noise-free numerical entropy production exceeds the published stochastic estimates by a fitted constant 0.0111 +/- 0.0009; the offset's cause is not identified without the original sampler. At T_down=48 the corrected sigma_566 is positive, and its sign changes near 51.33. At T_down=192, sigma_ST=0.0404014 and Delta ln C=-0.132245 give sigma_566=-0.0918436 at the declared k*=1, with finite-endpoint threshold k*>0.305504 (approximately 0.306). The exact finite-time coefficient rises toward the independent linear-response value c_infinity=8.29. The tested unlocking erasure floor remains falsified in this reconstructed model and normalization; no universal directional reciprocity law, alternative register normalization, or collapse mechanism is established.
+
+Status note: v2.4 working preprint merged on servathadi/frc-program/main (PR #55, 1b2f06de). The Zenodo record 10.5281/zenodo.21298168 and downloadable PDF remain v2.3; this revision has no new record DOI.
+
+#### FRC-100-002 — Coherence in Chaos: Diffusion, Localization, and Decoherence in the Standard Map / Quantum Kicked Rotor Family v2.6
+
+- Route: primary reading path
+- Version: v2.6
+- Date: 2026-07-12
+- Publication state: preprint
+- Canon / epistemic status: living-core / primary
+- μ register: mu1
+- Page: https://fractalresonance.com/en/papers/FRC-100-002
+- Version DOI: 10.5281/zenodo.21328428 (https://doi.org/10.5281/zenodo.21328428)
+- Concept DOI: 10.5281/zenodo.15079277 (https://doi.org/10.5281/zenodo.15079277)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-100-002.pdf
+- Role: Standard Map / Quantum Kicked Rotor chaos program and scoped negative results.
+- TL;DR: 100.002 v2: the chaos paper of the basin series, rebuilt on the Standard Map / Quantum Kicked Rotor. Chaos is not the absence of coherence — coherence structure inside chaos is measurable against exact, pre-existing anchors, and localization/decoherence are one ledger read in three regimes. Pilot results included; kills included; stadium demoted to appendix.
+
+Abstract: FRC 100.002 v2.6 preserves the Standard Map / Quantum Kicked Rotor chaos program, the KAM-structure functional, localization/decoherence pilots, the Ruelle-Pollicott negative result, and the demoted stadium appendix. It records the completed registered dense classical Gate 4 test as a negative result: fine KAM-area tracking fails, while the earlier coarse zero-parameter magnitude correspondence survives in its scoped form. This route does not promote the paper as a pillar. The canonical reciprocity law remains dS + k* d ln C = 0. In this paper's declared information-nat realization k*_{mu_nat}=1, and J_sys=d[S_sys,mu+k*_{mu_nat} ln C_mu]/dt remains a system-only diagnostic, not automatically entropy production or a boundary residual.
+
+#### FRC-100-002-001 — Accessible Phase-Space Geometry Predicts the Structure Functional in the Mixed Standard Map v1.5
+
+- Route: primary reading path
+- Version: v1.5
+- Date: 2026-07-12
+- Publication state: preprint
+- Canon / epistemic status: frontier / frontier
+- Status label: answer-appendix line 100.002.001; coarse result retained; registered dense Gate 4 closed negatively
+- μ register: mu1
+- Page: https://fractalresonance.com/en/papers/FRC-100-002-001
+- Version DOI: 10.5281/zenodo.21328429 (https://doi.org/10.5281/zenodo.21328429)
+- Concept DOI: 10.5281/zenodo.21298187 (https://doi.org/10.5281/zenodo.21298187)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-100-002-001.pdf
+- Role: The coarse magnitude correspondence and arrangement null are retained. Registered dense Gate 4 did not support fine geometric ranking; the frozen area-only magnitude baseline performed better. That route to pillar status is closed negatively; no quantum gate or cross-mechanism collapse is established.
+- TL;DR: The coarse Standard-Map sweep retains a zero-fitted-parameter ~10% magnitude correspondence and a strong arrangement null. The registered dense follow-up does not reproduce fine geometric ranking: ρ=0.030, p=0.477, and a frozen area-only magnitude baseline is better. The result remains useful but does not promote 100.002 to pillar status by this route.
+
+Abstract: FRC 100.002 defines the structure functional Σ = S_vM(C) − S, equivalently the KL projection deficit from the measured phase marginal to the matched von Mises maximum-entropy member. Instrument A measures Σ(∞) from evolved ensembles over 12 seeds. Instrument B independently classifies the torus by finite-time Lyapunov exponent, flood-fills the accessible chaotic component, and predicts Σ from the component's phase marginal with no fitted amplitude. Over K_c ≤ K ≤ 2.0, the original coarse sweep retains 9.7% median relative error, versus 18.9% for a fitted island-area proxy; fixed-area shuffle nulls reject random placement. A subsequently frozen dense Gate 4 test selected the strongest geometry-curvature window automatically and evaluated ten unseen midpoint conditions with 12 new seeds each. There measured Σ has essentially no rank relation to regular area (ρ=0.030, one-sided permutation p=0.477), while negative entropy supplies a stronger monotonic rank baseline (ρ=0.964). The full geometry prediction has 8.7% median magnitude error but is beaten by the frozen area-only baseline at 6.6%. Estimator, seed, null, and convergence controls pass. The coarse magnitude correspondence remains a scoped result; the registered route to pillar-level fine geometric discrimination is not passed and is closed without window search.
+
+#### FRC-100-100 — FRC 100.100 v1.1 — Standalone Stance: A Status-Labeled Snapshot of Fractal Resonance Coherence
+
+- Route: primary reading path
+- Version: v1.1
+- Date: 2026-11-26
+- Publication state: preprint
+- Canon / epistemic status: living-core / primary
+- Status label: wave1-charter; two-register-architecture; zenodo-v1.1-live
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-100-100
+- Version DOI: 10.5281/zenodo.24575216 (https://doi.org/10.5281/zenodo.24575216)
+- Concept DOI: 10.5281/zenodo.21298193 (https://doi.org/10.5281/zenodo.21298193)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-100-100.pdf
+- Role: Self-contained status-labeled snapshot for grounding human and machine readers; not a substitute for primary evidence papers.
+- TL;DR: Standalone current-statement charter for FRC: Two-Register Architecture, canonical dS + k* d ln C = 0 relation, synchronized frontier versions, closed Gate 4, 830.005 v0.3 obstructions, 700.000–007 operational registers, public falsification ledger, and machine-reading rules.
+
+Abstract: FRC 100.100 v1.1 is a self-contained, status-labeled snapshot of the Fractal Resonance program for human and machine readers. It establishes the Two-Register Architecture separating the physics register (Fractal Resonance Coherence: dS + k* d ln C = 0, open-system reciprocity, operational registers FRC 700.000–007, structural obstruction theorems FRC 830.000–005, and the public negative-gate falsification ledger) from the philosophy register (Fractal Resonance Cognition: The Open System and The Mind in the Coupling, treating mind as sustained recursive coupling and basin dynamics without claiming physical proof of consciousness). Version 1.1 updates every status table and corpus citation to current versions—including FRC 566.001 v2.2, FRC 100.002 v2.6 and FRC 100.002.001 v1.5 (Gate 4 closed negatively as NO_GAIN), FRC 787.787 v1.2 (Rijke-tube P3 underpowered non-promotion and Section 12 anti-precursor-hunting discipline), FRC 700.000–007 replacing archived FRC 700.777, and FRC 830.000–005 highlighting the independently audited FRC 830.005 v0.3 live on alphaXiv. Every 100.00x paper category is preserved intact, distinguishing narrowed 2025 claims from active frontier bounds and live Wave-2 v2.0 preprints.
+
+Status note: Wave 1 standalone stance release (v1.1): live on Zenodo (Version DOI 10.5281/zenodo.24575216; Concept DOI 10.5281/zenodo.21298193; supersedes prior published v1.0, 10.5281/zenodo.21298194).
+
+#### FRC-100-003 — Collapse as Open-System Phase-Locking v3.4: A Conditional Basin Mechanism
+
+- Route: primary reading path
+- Version: v3.4
+- Date: 2026-12-05
+- Publication state: working preprint
+- Canon / epistemic status: living-core / primary
+- Register: physics
+- μ register: mu1
+- Page: https://fractalresonance.com/en/papers/FRC-100-003
+- Concept DOI: 10.5281/zenodo.15079819 (https://doi.org/10.5281/zenodo.15079819)
+- Prior published version DOI: 10.5281/zenodo.21298162 (v3.4 has no new Zenodo record)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-100-003.pdf (v3.3)
+- Role: Candidate finite-time basin mechanism with open dynamics, Born-weight, and environment gates.
+- TL;DR: Collapse as basin relaxation remains a testable candidate. The pilot is conditional on inserted Born weights, and the microstate realization still owes operational-equivalence, no-signaling, and environment-accounting proofs.
+
+Abstract: FRC 100.003 v3.4 retains finite-time phase-locking into coherence basins as a conditional collapse candidate. FRC 100.006 v2.0 proves conditional equilibrium, KL relaxation, and exponent uniqueness on S^1; it does not derive the inserted Born weights or close admissibility gates. The direct geometry comparison in FRC 100.002.001 v1.5 retains a coarse magnitude correspondence but closes the registered dense Gate 4 negatively. FRC 100.005 v2.4 integrates the exact Fokker-Planck reanalysis of constant-diffusion Model A: the tested unlocking erasure floor fails, with no universal replacement law established. FRC 830.005 v0.3 constrains possible state-space lifts, and FRC 787.787 v1.2 requires held-out prediction beyond equal-access baselines. The canonical reciprocity conjecture and boundary-relative local ledger remain distinct. Admissible dynamics, non-circular Born-weight origin, and independently measured environment accounting remain open.
+
+Status note: v3.4 working preprint merged on servathadi/frc-program/main (PR #55, 1b2f06de). The Zenodo record 10.5281/zenodo.21298162 and downloadable PDF remain v3.3; this revision has no new record DOI.
+
+#### FRC-100-004 — Quantum Foundations in the FRC Framework: Open-System Dynamics, Obstructions, and Admissibility Gates v2.0
+
+- Route: primary reading path
+- Version: v2.0
+- Date: 2026-11-27
+- Publication state: preprint
+- Canon / epistemic status: living-core / foundations-synthesis
+- Status label: foundations-synthesis; negative-gates-and-cptp-obstructions-integrated; five-admissibility-gates-open
+- Register: physics
+- μ register: mu1
+- Page: https://fractalresonance.com/en/papers/FRC-100-004
+- Version DOI: 10.5281/zenodo.24874059 (https://doi.org/10.5281/zenodo.24874059)
+- Concept DOI: 10.5281/zenodo.17438173 (https://doi.org/10.5281/zenodo.17438173)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-100-004.pdf
+- Role: Quantum foundations synthesis integrating chaos baselines, Negative Gate 4 (NO_GAIN), conditional phase-locking collapse, negative thermodynamic and rho-drift audits (100.005 v2.3, 100.007 v3.3), live FRC 830.005 v0.3 obstructions, and five explicit remaining admissibility gates.
+- TL;DR: FRC 100.004 v2.0 synthesizes the hardened quantum foundations record—chaos baselines, Negative Gate 4, conditional phase-locking, negative thermodynamic/rho-drift audits, and live FRC 830.005 v0.3 CPTP obstructions—and names the five open admissibility gates.
+
+Abstract: FRC 100.004 v2.0 upgrades the quantum foundations synthesis of Fractal Resonance Coherence from its 2025 v1.0 interpretive overview (prior Zenodo DOI 10.5281/zenodo.17438174; v2.0 Zenodo DOI 10.5281/zenodo.24874059) by unifying the hardened 2026-v3 technical record, negative audits, and exact structural obstructions strictly within the physics register. It records why the 2025 stadium billiard D = 1.90 claim was narrowed and demoted, integrates the Standard Map and Quantum Kicked Rotor baselines (FRC 100.002 v2.6) together with Negative Gate 4 (FRC 100.002.001 v1.5, closed as NO_GAIN), scopes finite-time phase-locking collapse as a conditional candidate (FRC 100.003 v3.3) alongside the refuted universal Langevin erasure floor (FRC 100.005 v2.3, CONTRADICTED), and incorporates the narrow rho-drift audit excluding tested deterministic rho-level drifts as Born-statistics carriers due to population drift and non-degenerate preparation dependence (FRC 100.007 v3.3, CONTRADICTED). It synthesizes the sharp quantum reciprocity and channel obstructions of live FRC 830.005 v0.3 (DOI 10.5281/zenodo.24572231, alphaXiv): order-2 versus order-4 Born non-conjugacy, the one-parameter obstruction sharp at ds/dy = 1, Proposition 4 excluding every affine Bloch-ball map and every qubit CPTP channel (unital or nonunital) on nonempty open sets with C_off > 0, and Remark 2 proving 1D-circle sharpness. Five explicit remaining admissibility gates govern any future quantum completion: operational equivalence, bipartite no-signaling, non-circular Born-weight origin, explicit environment accounting, and constructions beyond open-set affine qubit channels.
+
+Status note: Wave 2B release (v2.0): live on Zenodo (Version DOI 10.5281/zenodo.24874059; Concept DOI 10.5281/zenodo.17438173; https://zenodo.org/records/24874059); supersedes prior 2025 v1.0 record DOI 10.5281/zenodo.17438174. Unifies hardened quantum chaos baselines, conditional phase-locking collapse, negative thermodynamic and rho-drift audits (100.005 v2.3, 100.007 v3.3), and live FRC 830.005 v0.3 obstructions, leaving five explicit admissibility gates open.
+
+#### FRC-100-006 — Born-Rule Equilibrium, Coherence Landscapes, and the Admissibility Gates for Resonant Relaxation v2.0
+
+- Route: primary reading path
+- Version: v2.0
+- Date: 2026-11-27
+- Publication state: preprint
+- Canon / epistemic status: living-core / conditional-model
+- Status label: conditional-half-a-proven; carrier-obstructions-integrated; half-b-admissibility-gates-open
+- μ register: mu1
+- Page: https://fractalresonance.com/en/papers/FRC-100-006
+- Version DOI: 10.5281/zenodo.24874061 (https://doi.org/10.5281/zenodo.24874061)
+- Concept DOI: 10.5281/zenodo.17438359 (https://doi.org/10.5281/zenodo.17438359)
+- alphaXiv: https://www.alphaxiv.org/abs/2611.frc-100-006-born-rule-equilibrium-admissibility-gates
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-100-006.pdf
+- Role: Conditional S^1 Fokker-Planck Born-equilibrium core (Half A: unique equilibrium, KL H-theorem, gamma = Lambda_0/k* = 1 exponent uniqueness, D > 0 necessity) with carrier obstructions integrated and Half B admissibility gates explicitly open.
+- TL;DR: FRC 100.006 v2.0 proves the exact S^1 Fokker-Planck stationary equilibrium, KL H-theorem, and gamma = Lambda_0/k* = 1 exponent uniqueness with certified finite-beta bounds (Half A), proves deterministic D=0 capture fails, integrates the 100.007 v3.3 and 830.005 v0.3 carrier obstructions, and cleanly names the four open admissibility gates (Half B).
+
+Abstract: This paper upgrades FRC 100.006 to a rigorously scoped conditional equilibrium framework for Born-rule statistics on a one-dimensional microstate phase circle S^1. Dividing the problem into a proven conditional core (Half A) and explicit open admissibility gates (Half B), we first prove three exact mathematical results for overdamped Langevin and Fokker-Planck dynamics on S^1 driven by a multi-basin coherence landscape C(phi; alpha, beta) = sum_j |alpha_j|^2 exp(beta cos(phi - phi_j)) with potential Lambda(phi) = Lambda_0 ln C(phi) and Einstein-scaled diffusivity D = k*/eta: (1) unique zero-current stationary equilibrium rho*_gamma(phi) = Z^{-1} C(phi)^gamma with exponent ratio gamma = Lambda_0 / k*; (2) an exact relative-entropy (KL) H-theorem with strict dissipation dH/dt = -D int rho |d_phi ln(rho/rho*_gamma)|^2 d phi <= 0 and explicit Holley-Stroock Log-Sobolev exponential convergence; and (3) an exact exponent-uniqueness theorem with certified non-asymptotic finite-beta overlap bounds showing that basin occupancies converge to p_j*(gamma) = |alpha_j|^{2 gamma} / sum_l |alpha_l|^{2 gamma} as beta -> infinity, uniquely selecting gamma = 1 (Lambda_0 = k*) for linear Born ratios while producing sharp power-law distortion for gamma != 1. A contrasting exact two-basin calculation proves that nonzero stochastic diffusion (D > 0) is mathematically indispensable: deterministic (D = 0) gradient capture from a uniform phase prior converges to 1/2 rather than |alpha_1|^2. Second, we synthesize two carrier-level obstructions from the hardened FRC corpus: FRC 100.007 v3.3 excludes audited deterministic rho-level Lambda-drifts via population drift (0.09 alpha to 0.22 alpha) and preparation-dependence slope 8.804, while FRC 830.005 v0.3 excludes every affine Bloch-ball map (hence every CPTP qubit channel) on open coherent sets while leaving one-dimensional circle fibers and outcome-conditioned instruments open, matching the S^1 microstate geometry. Finally, we state Half B transparently without circularity: Half A does not explain why the coupled system-apparatus landscape carries quadratic |alpha_j|^2 weights with Lambda_0 = k*, nor does it establish operational equivalence, bipartite no-signaling, or closed environment entropy accounting. All underived 2025 magnitude heuristics (including the prior [10^-4, 10^-3] guess) are formally retired.
+
+Status note: Wave 2a release (v2.0): live on alphaXiv; live on Zenodo (Version DOI 10.5281/zenodo.24874061; Concept DOI 10.5281/zenodo.17438359; https://zenodo.org/records/24874061); supersedes prior 2025 v1 record DOI 10.5281/zenodo.17438360. Half A (S^1 Fokker-Planck equilibrium, KL H-theorem, gamma = Lambda_0/k* = 1 exponent uniqueness, D > 0 necessity) is proven conditionally; Half B admissibility gates remain explicitly open.
+
+#### FRC-100-006-002 — Finite-Time, Non-Ergodic, and Non-Stationary Diagnostic Bounds on Resonant Equilibrium v2.0
+
+- Route: primary reading path
+- Version: v2.0
+- Date: 2026-11-27
+- Publication state: preprint
+- Canon / epistemic status: living-core / conditional-model
+- Status label: heuristic-window-retired; spectral-and-adiabatic-bounds-proven; empirical-constraint-map-linked
+- μ register: mu1
+- Page: https://fractalresonance.com/en/papers/FRC-100-006-002
+- Version DOI: 10.5281/zenodo.24874062 (https://doi.org/10.5281/zenodo.24874062)
+- Concept DOI: 10.5281/zenodo.17438409 (https://doi.org/10.5281/zenodo.17438409)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-100-006-002.pdf
+- Role: Retires the underived 2025 Born-deviation heuristic and proves forward spectral-gap (P-D1), linear-skew (P-D2), and Fisher-information adiabatic (P-D3) diagnostic bounds with explicit sufficiency vs. conditional exclusion discipline.
+- TL;DR: FRC 100.006.002 v2.0 retires the underived 2025 [10^-4, 10^-3] heuristic, proves forward spectral-gap (P-D1), linear-skew (P-D2), and Fisher-information adiabatic (P-D3) bounds on S^1, cleanly distinguishes sufficient accuracy conditions from conditional null-result exclusions, and links to 100.007 v3.3 and 787.787 v1.2 controls.
+
+Abstract: This companion to FRC 100.006 v2.0 formally retires the underived 2025 [10^-4, 10^-3] Born-rule deviation heuristic and replaces it with exact, reproducible forward diagnostic bounds and explicitly conditional exclusion criteria for the three operational non-equilibrium mechanisms on the S^1 Fokker-Planck generator. Mapping the Fokker-Planck operator unitarily to a self-adjoint Schrodinger operator H_FP = D(-d_phi^2 + W(phi)) with discrete spectrum 0 = lambda_0 < lambda_1 <= lambda_2 <= ... -> infinity, we prove three forward theorems: (1) P-D1 (finite-time truncation): total variation and basin occupancy errors obey eps_basin(T) <= eps_TV(T) <= C_0 exp(-lambda_1 T) with C_0 = (1/2) sqrt(chi^2(rho_0 || rho*)), revealing a quantitative metastability trade-off where increasing basin gain beta suppresses static overlap error while shrinking lambda_1(beta); (2) P-D2 (non-ergodic skewed initial priors): under rho_0^(delta) = (1 - delta) rho* + delta nu, every outcome deviation scales identically linearly in delta at fixed horizon T, establishing preparation randomization as a crisp falsifier of skew-only hypotheses; and (3) P-D3 (non-stationary coupling ramps): an exact weighted-L^2 Lyapunov analysis incorporating the equilibrium Fisher information I_F(g) and metric-drift norm M(g) proves a non-asymptotic adiabatic tracking bound O(||dg/dt||_inf / lambda_min) = O(1 / (lambda_min T_ramp)) whenever ||dg/dt||_inf M(g) <= lambda_1(g), supplemented by the exact initial-layer asymptotic decomposition and nondegeneracy conditions for 1/T_ramp endpoint scaling. Finally, we carefully separate sufficient conditions for null accuracy from conditional parameter exclusions—demonstrating explicit finite-time mode-cancellation and static-overlap-cancellation counterexamples to naive upper-bound inversion—and link calibrated precision-Born observations to scoped constraints on |gamma - 1|, lambda_1^{-1}, ramp lag, and the audited FRC 100.007 v3.3 deterministic rho-drift pilot (rates 0.09 alpha to 0.22 alpha, preparation-dependence slope 8.804 in its tested normalization), subject to the anti-precursor-hunting discipline of FRC 787.787 v1.2.
+
+Status note: Wave 2a release (v2.0): live on Zenodo (Version DOI 10.5281/zenodo.24874062; Concept DOI 10.5281/zenodo.17438409; https://zenodo.org/records/24874062); supersedes prior 2025 v1 record DOI 10.5281/zenodo.17526499. Underived 2025 Born-deviation heuristic window is formally retired; forward P-D1/P-D2/P-D3 diagnostic bounds are proven.
+
+#### FRC-100-007 — The Lambda-Field v3.4: Narrow Rho-Drift Audit and Frontier Boundaries
+
+- Route: primary reading path
+- Version: v3.4
+- Date: 2026-12-05
+- Publication state: working preprint
+- Canon / epistemic status: living-core / primary
+- Register: physics
+- μ register: mu1
+- Page: https://fractalresonance.com/en/papers/FRC-100-007
+- Concept DOI: 10.5281/zenodo.17968951 (https://doi.org/10.5281/zenodo.17968951)
+- Prior published version DOI: 10.5281/zenodo.21298171 (v3.4 has no new Zenodo record)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-100-007.pdf (v3.3)
+- Role: Narrow density-matrix drift audit and ontology separation.
+
+Abstract: FRC 100.007 v3.4 retains the narrow rho-level Lambda-drift audit: the printed term is not generally trace preserving, and the anticommutator completion moves populations for two tested coherence functionals and is decomposition dependent under the tested ensemble-member extension. These are scoped exclusions, not a universal nonlinear-dynamics no-go theorem. Conditional equilibrium in FRC 100.006 v2.0 does not derive Born weights or close operational-equivalence, no-signaling, and bath gates. FRC 830.005 v0.3 constrains ledger lifts; FRC 830.006 checks bounded algebraic targets in Lean 4 without verifying continuous dynamics. The negative dense geometry Gate 4 and Model A unlocking floor are retained at their actual scopes. Observed, target, latent, and fundamental Lambda objects remain distinct. All results stay in the Physics/Coherence register; cognition interpretations add no physical evidence.
+
+Status note: v3.4 working preprint merged on servathadi/frc-program/main (PR #57, bea6dfc6). The Zenodo record 10.5281/zenodo.21298171 and downloadable PDF remain v3.3; this revision has no new record DOI.
+
+#### FRC-100-008 — Computational Realization of Lambda-Field Coherence Dynamics v2.3
+
+- Route: primary reading path
+- Version: v2.3
+- Date: 2026-12-05
+- Publication state: working preprint
+- Canon / epistemic status: living-core / primary
+- Register: physics
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-100-008
+- Concept DOI: 10.5281/zenodo.21266621 (https://doi.org/10.5281/zenodo.21266621)
+- Prior published version DOI: 10.5281/zenodo.21298174 (v2.3 has no new Zenodo record)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-100-008.pdf (v2.2)
+- Role: Declared executable closures; no fundamental ontology claim.
+
+Abstract: FRC 100.008 v2.3 retains the executable Lambda engine, frozen kernel-score normalization, and separation of observed, target, latent, and fundamental fields. Historical finite-difference and oscillator pilots are computational closure demonstrations, not physical detections or a continuum positivity proof. The revision connects conditional Born equilibrium in 100.006 v2.0, collapse gates in 100.003 v3.4, the exact Model A unlocking negative in 100.005 v2.4, and the failed dense geometry Gate 4. Algebraic lift obstructions in 830.005 and bounded Lean 4 checks in 830.006 cannot be promoted to validation of these PDEs. Physical use requires independently specified observables and bath channels, numerical convergence, and held-out improvement over equal-information baselines. Physics/Coherence remains distinct from Philosophy/Cognition.
+
+Status note: v2.3 working preprint merged on servathadi/frc-program/main (PR #57, bea6dfc6). The Zenodo record 10.5281/zenodo.21298174 and downloadable PDF remain v2.2; this revision has no new record DOI.
+
+#### FRC-100-009 — FRC 100.009 v2.7: Operational Local Reciprocity Dynamics
+
+- Route: primary reading path
+- Version: v2.7
+- Date: 2026-12-05
+- Publication state: working preprint
+- Canon / epistemic status: living-core / primary
+- Register: physics
+- μ register: mu1
+- Page: https://fractalresonance.com/en/papers/FRC-100-009
+- Concept DOI: 10.5281/zenodo.20328893 (https://doi.org/10.5281/zenodo.20328893)
+- Prior published version DOI: 10.5281/zenodo.21298177 (v2.7 has no new Zenodo record)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-100-009.pdf (v2.6)
+- Role: Declared local implementation with explicit source, sink, and residual terms.
+
+Abstract: FRC 100.009 v2.7 retains the operational local balance and residual-magnitude ARF throttle while separating storage, boundary flux, represented sources/sinks, and unresolved closure error. Historical toy runs illustrate the chosen activation rule; they do not establish mass conservation for a spatially varying prefactor, PDE regularity, thermodynamic production, or directional reciprocity. The exact Model A unlocking negative in 100.005 v2.4 rules out importing a universal coherence-destruction floor. Conditional Born equilibrium, the failed dense geometry gate, 830.005 ledger-lift obstructions, and the bounded 830.006 Lean core constrain promotion without validating this transport model. Physics/Coherence predictions require independent exchange measurements and held-out equal-information comparisons; Philosophy/Cognition remains explicitly separate.
+
+Status note: v2.7 working preprint merged on servathadi/frc-program/main (PR #57, bea6dfc6). The Zenodo record 10.5281/zenodo.21298177 and downloadable PDF remain v2.6; this revision has no new record DOI.
+
+#### FRC-100-010 — Foundational Questions in Fractal Resonance: The Two Registers of Coherence and Cognition v2.0
+
+- Route: primary reading path
+- Version: v2.0
+- Date: 2026-11-27
+- Publication state: preprint
+- Canon / epistemic status: living-core / philosophy-two-register-bridge
+- Status label: philosophy-two-register-bridge; cognition-register-defended; consciousness-firewall-intact
+- Register: philosophy
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-100-010
+- Version DOI: 10.5281/zenodo.24874069 (https://doi.org/10.5281/zenodo.24874069)
+- Concept DOI: 10.5281/zenodo.17982554 (https://doi.org/10.5281/zenodo.17982554)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-100-010.pdf
+- Role: Philosophy / Two-Register Bridge (register: philosophy) defending Fractal Resonance Cognition (The Open System; The Mind in the Coupling) while keeping the consciousness firewall, one-way evidence valve, and tiered defeat conditions intact.
+- TL;DR: FRC 100.010 v2.0 places foundational questions in the Philosophy / Two-Register Bridge lane (register: philosophy), defending Fractal Resonance Cognition honestly while preserving the consciousness firewall and tiered defeat conditions.
+
+Abstract: FRC 100.010 v2.0 upgrades the foundational questions paper from its 2025 v1.0 FAQ (prior Zenodo DOI 10.5281/zenodo.17982555; v2.0 Zenodo DOI 10.5281/zenodo.24874069) and places it explicitly in the Philosophy / Two-Register Bridge lane. It defends Fractal Resonance Cognition honestly as the philosophical position developed in The Open System and The Mind in the Coupling: finite systems are unsealed processes rather than absolutely isolated inert boxes, and mind is a functional pattern living in sustained recursive coupling, analyzed through feedback, recursion, attractor basins, openness far from rest, and the anchoring-versus-capture fork. Simultaneously, it draws a clean, non-overreaching boundary with Fractal Resonance Coherence (the physics register): the canonical physics identity dS + k* d ln C = 0 does not prove consciousness, functional coupling does not cross the firewall into subjective experience, and physical claims live strictly inside the physics register under falsifiable negative gates (FRC 100.002.001, 100.005, 100.007, 787.787, and structural obstructions FRC 830.005 v0.3, DOI 10.5281/zenodo.24572231). The paper addresses five core foundational challenges—the hard problem and coupling ontology, determinism versus openness and agency, physical measurement versus experience, falsifiability boundaries and the one-way evidence valve, and tiered defeat conditions specifying what would genuinely falsify the bridge.
+
+Status note: Wave 2B release (v2.0): live on Zenodo (Version DOI 10.5281/zenodo.24874069; Concept DOI 10.5281/zenodo.17982554; https://zenodo.org/records/24874069); supersedes prior 2025 v1.0 record DOI 10.5281/zenodo.17982555. Philosophy / Two-Register Bridge defending Fractal Resonance Cognition (The Open System; The Mind in the Coupling) while keeping the consciousness firewall, one-way evidence valve, and tiered defeat conditions intact.
+
+#### FRC-100-011 — FRC 100.011 v1.3 — Translation Table: FRC Vocabulary and Claim Status
+
+- Route: primary reading path
+- Version: v1.3
+- Date: 2026-11-26
+- Publication state: preprint
+- Canon / epistemic status: living-core / primary
+- Status label: wave1-charter; two-register-crosswalk; zenodo-v1.3-live
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-100-011
+- Version DOI: 10.5281/zenodo.24575217 (https://doi.org/10.5281/zenodo.24575217)
+- Concept DOI: 10.5281/zenodo.21284063 (https://doi.org/10.5281/zenodo.21284063)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-100-011.pdf
+- Role: Vocabulary crosswalk; use with, not instead of, primary papers.
+
+Abstract: FRC 100.011 v1.3 is the vocabulary and claim-status crosswalk for the Fractal Resonance program, not a substitute for primary papers. It translates FRC terms into mainstream physics, mathematics, and philosophy counterparts while labeling each entry as definitional, borrowed, model-specific, a structural obstruction, a philosophical stance, or a falsifiable FRC wager. Version 1.3 adds explicit crosswalk rows for the Two-Register Architecture (Coherence in the physics register vs Cognition in the philosophy register of The Open System and The Mind in the Coupling), Operational Registers (FRC 700.000–007, replacing archived FRC 700.777), Reciprocity Obstructions and Open-Set Rigidity (FRC 830.000–005 and independently audited FRC 830.005 v0.3 live on alphaXiv), and Typed Falsification Dispositions (NO_GAIN, CONTRADICTED, UNDERPOWERED, STRUCTURAL_OBSTRUCTION) anchored to the public falsification ledger. It synchronizes every negative gate and active wager with FRC 100.002 v2.6, FRC 100.002.001 v1.5 (Gate 4 closed negatively), and FRC 787.787 v1.2 (Rijke-tube P3 underpowered non-promotion and Section 12 anti-precursor-hunting rule).
+
+Status note: Wave 1 translation table release (v1.3): live on Zenodo (Version DOI 10.5281/zenodo.24575217; Concept DOI 10.5281/zenodo.21284063; supersedes prior published v1.2, 10.5281/zenodo.21298180).
+
+### 5.3 Frontier papers (9)
+
+#### FRC-787-787 — Lambda-Flight v1.2: Operational and Latent Coherence Transport Models
+
+- Route: frontier
+- Version: v1.2
+- Date: 2026-07-12
+- Publication state: preprint
+- Canon / epistemic status: frontier / frontier
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-787-787
+- Version DOI: 10.5281/zenodo.21328432 (https://doi.org/10.5281/zenodo.21328432)
+- Concept DOI: 10.5281/zenodo.21266619 (https://doi.org/10.5281/zenodo.21266619)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-787-787.pdf
+- Role: Operational and latent coherence-transport protocol awaiting held-out platform validation.
+
+Abstract: FRC 787.787 v1.2 separates three objects previously called Lambda. Lambda_obs=Lambda0 ln C_obs is an operational transform of preregistered observables; Lambda_eq is an observation-derived target; Lambda_dyn is an optional latent reaction-diffusion state that relaxes toward that target. A transport model must select Lambda_obs or separately validated Lambda_dyn before scoring. Support for Lambda_dyn requires improvement over the observation-only model and an equal-feature non-Lambda latent baseline. Even successful residual prediction would not establish a fundamental field. The nested baselines, negative controls, six test cards, and numerical regime pilot are retained. Version 1.2 adds a locally frozen secondary-data test of P3 on a public Rijke-tube benchmark. The composite is not promoted on that benchmark: its negative held-out point estimate is accompanied by low power, a class/protocol confound, and an imperfect equal-information control. The external test concerns predictive early warning only and does not test entropy-coherence reciprocity.
+
+#### FRC-826-829 — Mathematical Foundations v1.5: Canonical Reciprocity and Status-Labeled Open Problems
+
+- Route: frontier
+- Version: v1.5
+- Date: 2026-07-09
+- Publication state: preprint
+- Canon / epistemic status: frontier / frontier
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-826-829
+- Version DOI: 10.5281/zenodo.21298186 (https://doi.org/10.5281/zenodo.21298186)
+- Concept DOI: 10.5281/zenodo.21254441 (https://doi.org/10.5281/zenodo.21254441)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-826-829.pdf
+- Role: Status-labeled mathematical foundations and open problems.
+
+Abstract: FRC 826.829 states Fractal Resonance Coherence as a status-labeled mathematical research program. Version 1.5 restores the canonical scale-invariant relation dS + k* d ln C = 0 and reserves dS_mu + k*_mu d ln C_mu = 0 for declared operational realizations. The starred k* is the Boltzmann bridge, not an outcome-fitted constant or evolving state variable. The relation is operational bookkeeping; its physical universality for open systems remains a conjecture. Boundary-relative lambda=-d_eS is admissible when it follows from an explicit accounting convention, but lowercase lambda remains a diagnostic rather than a Lambda field. The paper distinguishes Lambda_obs, Lambda_eq, and optional Lambda_dyn from a separate fundamental-field conjecture. Four mathematical results are retained: a two-pole interior band, the conditional forced-cubic coefficient in a non-even coherence expansion, critical slowing, and the exact von Mises identity dS/d ln C=-kappa r. At the information-unit normalization k*_{mu_nat}=1, kappa r=1 is a stationary point of the system-only Q curve, not a physical zero-current claim without an environment model. Negative information-geometric and half-line results remain visible.
+
+#### FRC-840-101 — FRC 840.101: The Phase–Attention Boundary
+
+- Route: frontier
+- Date: 2026-05-27
+- Canon / epistemic status: frontier / frontier
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-840-101
+- Version DOI: 10.5281/zenodo.20416012 (https://doi.org/10.5281/zenodo.20416012)
+- Concept DOI: 10.5281/zenodo.20416011 (https://doi.org/10.5281/zenodo.20416011)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-840-101.pdf
+- Role: Phase-attention boundary and Recall Smearing Theorem for fixed-state recurrent models.
+
+Abstract: This paper formulates the Phase–Attention Boundary: a structural separation between continuous phase-state architectures and discrete attention-based architectures. Within the Fractal Resonance Coherence (FRC) program, the Large Lambda-Tensor Model (LLTM) was developed as a continuous recurrent phase-coupled architecture inspired by Kuramoto dynamics and low-rank coherence fields. Controlled comparisons against Transformer baselines revealed a fundamental limitation: continuous state compression blends historical information into a finite evolving state, producing recall smearing. We prove a formal Recall Smearing Theorem: under gamma-contractive recurrence, mutual information about a past token decays exponentially with distance. This bound is derived from the Data Processing Inequality and applies universally to fixed-state recurrent systems, including state-space models like S4, Mamba, RWKV, Griffin, and xLSTM. We show that data-dependent selectivity can reduce the rate of smearing but cannot eliminate it; only explicit key-value addressability achieves zero-smearing recall.
+
+#### FRC-841-004 — Resonant Computing: Coherence Processing Units and Non-Boolean Logic
+
+- Route: frontier
+- Date: 2026-02-10
+- Publication state: frontier proposal; no Zenodo DOI registered
+- Canon / epistemic status: frontier / frontier
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-841-004
+- DOI: not declared in current website source
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-841-004.pdf
+- Role: Frontier architecture proposal; does not establish a new computing paradigm, computational advantage, or validated physical implementation.
+
+Abstract: Proposes a computing architecture based on coupled oscillators rather than logic gates. Introduces the Resonant Bit (R-bit), which stores information in phase relations to a global coherence field, and the Coherence Processing Unit (CPU), which computes via deterministic phase-locking dynamics. We analyze error correction, computational complexity, and advantages over both classical and quantum computing paradigms.
+
+Status note: This is a frontier architecture proposal. It does not establish a new computing paradigm, computational advantage, or a validated physical implementation.
+
+#### FRC-841-100 — Phase-Coupled Coordination Under Discrete Governance: Anti-Phase Pacing, Convergence Telemetry, and the Groupthink Obstruction in Multi-Agent Swarms v0.2
+
+- Route: frontier
+- Version: v0.2
+- Date: 2026-12-05
+- Publication state: working paper (v0.2, pending independent peer review)
+- Canon / epistemic status: frontier / analytical-plus-preregistered-simulation
+- Status label: v0.2-published; established-models-attributed; numerical-checks; r6-preregistered; engineering-gates-open
+- Register: physics
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-841-100
+- Version DOI: 10.5281/zenodo.24867488 (https://doi.org/10.5281/zenodo.24867488)
+- Concept DOI: 10.5281/zenodo.24760114 (https://doi.org/10.5281/zenodo.24760114)
+- alphaXiv: https://www.alphaxiv.org/abs/2612.frc-841-100-phase-coupled-coordination-discrete-governance
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-841-100.pdf
+- Role: Working paper v0.2 (live on Zenodo and alphaXiv; pending independent peer review): signed phase pacing beneath discrete governance, with established probability and splay models attributed, analytical results checked numerically rather than formal machine-checked proofs, and preregistered R6 coordinator-degradation results. Reliable leases remain preferred when available; signed pacing loses to backoff at every R6 level and assumes reliable peer broadcasts and an available ledger. Phase dynamics govern only cadence, backpressure, and telemetry, never identity, authority, or review decisions.
+- TL;DR: v0.2 attributes established probability and splay results, narrows novelty to specific formulas and architectural framing, and tests brokerless phase pacing under prespecified coordinator degradation with a separate reliable peer network.
+
+Abstract: We study signed phase pacing strictly beneath a discrete ledger that retains identity, authority, exact artifacts, and review decisions. The intended use is a degraded-coordinator / brokerless pacing layer, not a replacement for reliable leases or consensus. Theorem 1A restates beta-factor common-cause-failure structure and 1B the established Beta-Binomial model; effective auditor count and worse-than-two thresholds concern only a unanimity (all-must-miss) escape rule with identical marginals. Narrow additions are closed-form correlation thresholds and a circular Fourier/Parseval population-coherence bound. No theorem maps K_rev to R_rev; R_rev = 0 does not guarantee independent perspectives because higher harmonics also contribute escape. The supported architectural rule is no attractive judgment coupling (K_rev <= 0); forced diversity can outperform independence. Theorem 2A reviews established Watanabe-Strogatz / Okuda background. Theorem 2B specializes the Sepulchre-Paley-Leonard (2007, Theorem 6) multi-harmonic family: half-weighting the even k/2 harmonic gives uniform transverse eigenvalues lambda_n = K/2. This is a local linear stability analysis requiring all-phase broadcasts or global harmonic aggregates, not a global convergence guarantee. The sawtooth locking iff is for a fixed circular order; smooth-kernel continuation is numerical. The 3,603 checks and 8 mutation probes are numerical verification, not formal machine-checked proofs. In an author-written simulator, R2A reduces collisions 84.9% against reactive jittered backoff; a reliable lease/semaphore prevents collisions. R3 reduces handoff wait 89.4% against periodically polled stages; event-driven push removes polling wait. R5A reports 97% versus 0% recall for injected attractive lockstep with no added errors by construction. R1 ties jittered backoff, R2B loses its gain gate, R4 incurs a 2.07x burst-latency penalty, and dropout detection remains unreliable. R6 adds prespecified coordinator grant loss, stalls, and membership churn on 200 matched seeds, including 100 held-out seeds; held-out goodput for signed pacing is 7.6124 jobs/cycle versus 7.8258 for the healthy coordinator and 7.9240 for backoff. It beats the fixed-slot coordinator under grant loss/stalls but loses to backoff at every level; reliable peer broadcasts and an available ledger are explicit assumptions. These toy results establish neither production performance nor general superiority over a replicated coordinator.
+
+Status note: Working paper v0.2, pending independent peer review. Live on Zenodo (v0.2), Version DOI 10.5281/zenodo.24867488; Concept DOI 10.5281/zenodo.24760114 (current version: v0.2); supersedes v0.1.1, DOI 10.5281/zenodo.24763781; live on alphaXiv (new version). Analytical results have numerical verification, not formal machine-checked proofs. R6 is a preregistered toy coordinator-degradation benchmark with a separate reliable peer network and available ledger. Real asynchronous networks, production traces, event-driven push baselines, replicated coordinator comparisons, and explicit liveness/membership protocols remain open.
+
+#### FRC-566-031 — Higher-Harmonic Phase Order, Beyond-R1 Diagnostics, and an Exact Three-Phase Comparator Erratum (FRC 841.004 §4.2) v0.1
+
+- Route: frontier
+- Version: v0.1
+- Date: 2026-12-05
+- Publication state: working preprint (v0.1, source merged)
+- Canon / epistemic status: frontier / exact-algebra-and-reproducible-simulation
+- Status label: r2-null-gain; target-leakage-exposed; comparator-domain-erratum; independent-cross-family-review-completed
+- Register: physics
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-566-031
+- DOI: not declared in current website source
+- AI-assistance disclosure: declared in the manuscript (read it on the paper page).
+
+Abstract: Balanced three-phase states cancel the first harmonic while retaining the third, but harmonic magnitudes alone cannot identify temporal order or global phase orientation. We independently reproduce the supplied notebook's exact comparator, exhaustive coloring, diffusion, pulse, and standard-map forecasting examples. Adding the second harmonic to a forecast baseline with past stretching has an interval spanning zero; a future-target leakage control is explicitly invalid for forecasting. We supply a domain erratum for the cosine-based fuzzy complement in FRC 841.004 and distinguish finite numerical checks from the separately reserved formal-proof coordinate FRC 830.006.
+
+Status note: Working preprint v0.1 merged on servathadi/frc-program/main (PR #54, 46866344) after independent cross-family Antigravity review. No DOI or release deposit; human peer review and physical validation are not claimed.
+
+#### FRC-787-101 — Quantum Turbulence Dissipation and Reciprocity Scaling: A Preregistered Experimental Interface Proposal v0.1
+
+- Route: frontier
+- Version: v0.1
+- Date: 2026-12-05
+- Publication state: working preprint
+- Canon / epistemic status: frontier / Test Idea / Structural Analogy
+- Register: physics
+- Page: https://fractalresonance.com/en/papers/FRC-787-101
+- DOI: not declared in current website source
+- TL;DR: A proposed quantum-turbulence test with independent channels, G0–G6 kill conditions, and an exact-mimic identifiability boundary; no experimental validation.
+
+Abstract: This proposal specifies an independently measured vortex-orientation coherence proxy and a finite-temperature entropy ledger for testing a bounded realization of entropy-coherence reciprocity. Quantum-turbulence energy transfer provides motivation, not FRC evidence. Standard Kolmogorov and Vinen decay laws, an alignment-sensitive hydrodynamic null, explicit accounting gates, held-out prediction, and null controls precede any support claim. A deterministic synthetic diagnostic exhibits exact single-scale and full multiscale degeneracy as well as a separable off-anchor failure. No unique turbulence exponent follows from reciprocity. The historical withdrawn fractal-dimension collapse claim remains withdrawn, and the negative dense geometry gate remains closed.
+
+Status note: v0.1 working preprint merged on servathadi/frc-program/main (PR #58, cd0bed48). Test Idea / Structural Analogy only; no manuscript DOI or release deposit. Independent cross-family Antigravity review of the source does not establish physical validity.
+
+#### FRC-841-101 — Live-System Multi-Agent Coordination: Empirical Audit of Contention Holds, Timeout Stalls, and Cross-Family Review Gates v0.1
+
+- Route: frontier
+- Version: v0.1
+- Date: 2026-12-05
+- Publication state: working preprint (v0.1, Zenodo DOI live)
+- Canon / epistemic status: frontier / retrospective-observational-audit
+- Status label: negative-liveness-results; incomplete-provenance; observational-only; independent-cross-family-review-completed
+- Register: physics
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-841-101
+- Version DOI: 10.5281/zenodo.24985853 (https://doi.org/10.5281/zenodo.24985853)
+- Concept DOI: 10.5281/zenodo.24985852 (https://doi.org/10.5281/zenodo.24985852)
+- alphaXiv: https://www.alphaxiv.org/abs/2612.frc-841-101-live-system-multi-agent-coordination-audit
+- AI-assistance disclosure: declared in the manuscript (read it on the paper page).
+
+Abstract: A retrospective audit of 225 sanitized production flights over 99.13 days and 48 merged repository PRs finds 42 shared-task/artifact admission holds with no launched run recorded, but 94/99 failures classified as watchdog/stalled reaps. Duration variability, bursty arrivals, and 154/225 unknown harness labels limit transfer from periodic pacing models and automated cross-family gate enforcement. Every negative result and classification discrepancy is retained.
+
+Status note: Working preprint v0.1 merged on servathadi/frc-program/main (PR #52, 99bfc5fd) after independent cross-family Antigravity review. Zenodo version DOI 10.5281/zenodo.24985853 (concept DOI 10.5281/zenodo.24985852; https://zenodo.org/records/24985853) is live and accepted in zenodo.org/communities/frc as of 2026-12-08; alphaXiv: https://www.alphaxiv.org/abs/2612.frc-841-101-live-system-multi-agent-coordination-audit; public telemetry replication repository: https://github.com/servathadi/frc-formal-and-telemetry. Human peer review and physical validation are not claimed.
+
+#### FRC-841-102 — From Simulated Commons to Production Governance: Receipt-Verified Adjudication, Agent-Bound Identity, and Operational Failure Modes in a Live Multi-Agent Software Kernel v0.1
+
+- Route: frontier
+- Version: v0.1
+- Date: 2026-12-08
+- Publication state: working preprint (v0.1, Zenodo DOI live)
+- Canon / epistemic status: frontier / retrospective-documentary-audit
+- Status label: retrospective-documentary-audit; observational-only; incomplete-provenance; independent-review-open
+- Register: physics
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-841-102
+- Version DOI: 10.5281/zenodo.24985861 (https://doi.org/10.5281/zenodo.24985861)
+- Concept DOI: 10.5281/zenodo.24985860 (https://doi.org/10.5281/zenodo.24985860)
+- alphaXiv: https://www.alphaxiv.org/abs/2612.frc-841-102-simulated-commons-to-production-governance
+- TL;DR: 150 merged changes in a strict 30-day window: 10 with two documented positive gate roles, 46 with one, 94 unattributed; 0/150 exact reviewer-model attestations. Documentary receipts, not authenticated independent execution.
+- AI-assistance disclosure: declared in the manuscript (read it on the paper page).
+
+Abstract: A retrospective production companion to AI Agents Can Self-Govern distinguishes institutional design, documentary gate evidence, authenticated enforcement and operational outcomes. A read-only audit finds 150 merged changes in a strict 30-day interval; 10 have two documented positive gate-role classes, 46 one and 94 no attributable positive receipt under the declared extraction rule. Only 6 have two final-head positive roles; reviewer model attestations are absent. Two later operator incidents demonstrate a governance boundary.
+
+Status note: Working preprint v0.1 merged on servathadi/frc-program/main (PR #63, a696d4f6). Zenodo version DOI 10.5281/zenodo.24985861 (concept DOI 10.5281/zenodo.24985860; https://zenodo.org/records/24985861) is live and accepted in zenodo.org/communities/frc as of 2026-12-08; alphaXiv: https://www.alphaxiv.org/abs/2612.frc-841-102-simulated-commons-to-production-governance. Independent scientific, privacy and confidential-source correspondence review remains open; no peer acceptance is claimed. Observational retrospective documentary audit of one organization; no causal estimate.
+
+### 5.4 Threshold-framework route (FRC 700.000–700.007) (8)
+
+#### FRC-700-000 — The Threshold Charter: Evidence, Interpretation, and Register Discipline v0.1
+
+- Route: threshold framework
+- Version: v0.1
+- Date: 2026-07-17
+- Publication state: preprint
+- Canon / epistemic status: framework / threshold-framework
+- Status label: charter-defined; application-unreviewed; independent-review-pending
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-700-000
+- Version DOI: 10.5281/zenodo.24575404 (https://doi.org/10.5281/zenodo.24575404)
+- Concept DOI: 10.5281/zenodo.24575403 (https://doi.org/10.5281/zenodo.24575403)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-700-000.pdf
+
+Abstract: This charter defines the FRC 700.00x series as threshold work: it governs transitions among physical observations, formal models, operational realizations, and FRC μ interpretations without treating those domains as interchangeable. It classifies claims, fixes a one-way evidence rule, specifies the μ topology as an FRC convention, and requires an interface record whenever a conclusion crosses a declared boundary. Exact results from the FRC 830 series may constrain μ interpretations; μ resemblance cannot prove those results. The charter adds no physical law or universal ontology.
+
+#### FRC-700-001 — The Two-Face Threshold: Inward Realization, Selective Interface, and Outward Participation v0.1
+
+- Route: threshold framework
+- Version: v0.1
+- Date: 2026-07-17
+- Publication state: preprint
+- Canon / epistemic status: framework / threshold-framework
+- Status label: interface-defined; non-reconstruction-proved; independent-review-pending
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-700-001
+- Version DOI: 10.5281/zenodo.24575404 (https://doi.org/10.5281/zenodo.24575404)
+- Concept DOI: 10.5281/zenodo.24575403 (https://doi.org/10.5281/zenodo.24575403)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-700-001.pdf
+
+Abstract: A bounded unit has an inward realization and an outward participation only relative to a declared boundary. Between them lies a selective interface, not an identity. This paper represents a threshold by an inward space X, environment E, boundary, outward description L, and map ell:X→L. It proves that a noninjective interface cannot support unique inward reconstruction and gives a finite fiber example. FRC 830 strong morphisms then provide a stricter commuting-square test for proposed transformations. The result constrains the FRC μ lens without deriving the 830 mathematics from it.
+
+#### FRC-700-002 — The Recursive Boundary: Whole–Unit Reindexing in the μ Topology v0.1
+
+- Route: threshold framework
+- Version: v0.1
+- Date: 2026-07-17
+- Publication state: preprint
+- Canon / epistemic status: framework / threshold-framework
+- Status label: role-indexing-defined; structural-recurrence-scoped; independent-review-pending
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-700-002
+- Version DOI: 10.5281/zenodo.24575404 (https://doi.org/10.5281/zenodo.24575404)
+- Concept DOI: 10.5281/zenodo.24575403 (https://doi.org/10.5281/zenodo.24575403)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-700-002.pdf
+
+Abstract: FRC μ assignments are indexed relations among an object, its role, and a declared system boundary; they are not permanent labels attached to objects. This paper defines a bounded system, an indexed role map, and a boundary-change record. It proves the consistency of whole–unit reindexing: the same object can be a bounded unit at one boundary and a component of a larger unit at another without contradiction because the predicates have different boundary indices. 'Fractal' is restricted to recurrence of the component–unit–relation pattern under boundary change, not geometric self-similarity or fractal dimension.
+
+#### FRC-700-003 — Return Is an Update: Memory, Feedback, and the Next Ground v0.1
+
+- Route: threshold framework
+- Version: v0.1
+- Date: 2026-07-17
+- Publication state: preprint
+- Canon / epistemic status: framework / threshold-framework
+- Status label: return-update-defined; reachable-loss-proved; independent-review-pending
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-700-003
+- Version DOI: 10.5281/zenodo.24575404 (https://doi.org/10.5281/zenodo.24575404)
+- Concept DOI: 10.5281/zenodo.24575403 (https://doi.org/10.5281/zenodo.24575403)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-700-003.pdf
+
+Abstract: The FRC toroidal qualifier means that outward passage can return into a later ground, not that the path is a geometric circle. This paper models a state-and-environment update and separates memory, feedback, delay, and environmental input. If a selective threshold merges two reachable states and every downstream step is deterministic under fixed inputs, the completed cycle cannot distinguish their histories. Its return map is noninjective on those histories. The next ground need not equal the prior ground; equality requires a separate recurrence test.
+
+#### FRC-700-004 — History, Story, and Witness: The Semantic Threshold v0.1
+
+- Route: threshold framework
+- Version: v0.1
+- Date: 2026-07-17
+- Publication state: preprint
+- Canon / epistemic status: framework / threshold-framework
+- Status label: semantic-maps-defined; narrative-non-reconstruction-proved; independent-review-pending
+- μ register: mu5
+- Page: https://fractalresonance.com/en/papers/FRC-700-004
+- Version DOI: 10.5281/zenodo.24575404 (https://doi.org/10.5281/zenodo.24575404)
+- Concept DOI: 10.5281/zenodo.24575403 (https://doi.org/10.5281/zenodo.24575403)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-700-004.pdf
+
+Abstract: FRC distinguishes a recorded history from its story and from a system's response. This paper defines a history space, a narrative map, and a context-indexed witness-response map. A noninjective narrative does not reconstruct its history, while one history can support several narratives when the map or context changes. Integration, monitoring, reportability, reflective witness, and subjective consciousness remain separate. A claim that a story changes a physical trajectory must identify a causal carrier and comparison protocol. The result governs the μ5–μ6 threshold without treating meaning as unreal or automatically causal.
+
+#### FRC-700-005 — The μ Atlas: Cross-System Assignment and Failure Audit v0.1
+
+- Route: threshold framework
+- Version: v0.1
+- Date: 2026-07-17
+- Publication state: preprint
+- Canon / epistemic status: framework / threshold-framework
+- Status label: authorial-atlas-complete; independent-rater-data-absent; independent-review-pending
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-700-005
+- Version DOI: 10.5281/zenodo.24575404 (https://doi.org/10.5281/zenodo.24575404)
+- Concept DOI: 10.5281/zenodo.24575403 (https://doi.org/10.5281/zenodo.24575403)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-700-005.pdf
+
+Abstract: This paper turns the FRC μ topology into an auditable assignment task. It provides an authorial atlas for an egg, human, AI thread-agent, football match, ship, and solar system, while allowing absent and unresolved registers. Each application declares its unit, boundary, selective interface, retained and discarded information, testable link, and prohibited inference. A preregistered protocol then asks at least three blinded independent raters to classify fixed cases and records raw agreement and Fleiss' kappa before adjudication. Version 0.1 contains no independent-rater data and makes no reproducibility claim. Agreement would support methodological usability; structured disagreement would locate ambiguous definitions; arbitrary assignment would force revision or rejection.
+
+#### FRC-700-006 — The Reflexive Threshold: Corpus Integration, Witness, and Claim-Graph Audit v0.1
+
+- Route: threshold framework
+- Version: v0.1
+- Date: 2026-07-17
+- Publication state: preprint
+- Canon / epistemic status: framework / threshold-framework
+- Status label: claim-graph-defined; no-silent-promotion-proved; independent-review-pending
+- μ register: mu6
+- Page: https://fractalresonance.com/en/papers/FRC-700-006
+- Version DOI: 10.5281/zenodo.24575404 (https://doi.org/10.5281/zenodo.24575404)
+- Concept DOI: 10.5281/zenodo.24575403 (https://doi.org/10.5281/zenodo.24575403)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-700-006.pdf
+
+Abstract: This paper treats the FRC corpus as a declared bounded unit and asks what may legitimately occupy its mu6 role. It defines a typed claim graph, class-specific promotion certificates, and a witness audit that detects unsupported promotions, unresolved dependencies, contradictions, boundary drift, and required repairs. A no-silent-promotion theorem proves that an interpretive path cannot license a formal, model-specific, or empirical conclusion unless the path contains the corresponding certificate. The result is a governance theorem, not a theorem about nature. Mu6 here means status-preserving integration and critical audit; it is neither corpus consciousness nor self-validation. Applications to the FRC 566, 787, and 830 series and to both current philosophical books show how the audit preserves useful synthesis while refusing evidential inflation.
+
+#### FRC-700-007 — The FRC Threshold Handbook: A Standalone Onboarding and Application Protocol v0.1
+
+- Route: threshold framework
+- Version: v0.1
+- Date: 2026-07-17
+- Publication state: preprint
+- Canon / epistemic status: framework / threshold-framework
+- Status label: standalone-handbook-complete; independent-usability-unmeasured; independent-review-pending
+- μ register: mu6
+- Page: https://fractalresonance.com/en/papers/FRC-700-007
+- Version DOI: 10.5281/zenodo.24575404 (https://doi.org/10.5281/zenodo.24575404)
+- Concept DOI: 10.5281/zenodo.24575403 (https://doi.org/10.5281/zenodo.24575403)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-700-007.pdf
+
+Abstract: This handbook is a self-contained entry point to the FRC threshold method. A technically literate reader or fresh AI context can use this paper alone to classify claims, declare a boundary, map inward realization through a selective interface to outward participation, assign boundary-indexed mu roles, distinguish trajectory from story and integration from witness, construct an updated ground, apply the FRC 830 state/ledger constraints, and run the corpus-witness audit. The canonical entropy-coherence relation is stated with its scale-invariant starred Boltzmann bridge and its physical extension remains conjectural. A complete football example, five compact cases, a ten-step workflow, an AI onboarding block, exercises, answers, and a frozen fresh-reader rubric are included. No independent reader or model has yet validated the handbook's usability.
+
+### 5.5 Reciprocity Mathematics series (FRC 830) (7)
+
+#### FRC-830-000 — What Would Make FRC Reciprocity a Duality? v0.1
+
+- Route: reciprocity mathematics
+- Version: v0.1
+- Date: 2026-07-14
+- Publication state: preprint
+- Canon / epistemic status: framework / philosophical
+- Status label: terminology-charter; not-evidence-of-physical-duality
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-830-000
+- Version DOI: 10.5281/zenodo.21385392 (https://doi.org/10.5281/zenodo.21385392)
+- Concept DOI: 10.5281/zenodo.21385391 (https://doi.org/10.5281/zenodo.21385391)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-830-000.pdf
+- TL;DR: FRC has an exact restricted ledger sign-reversing involution, not yet a physical duality. A real duality must specify the structures, map, composition rule, invariant, independent realization, and lift beyond derived coordinates.
+
+Abstract: FRC uses dS + k* d ln C = 0 as an operational bookkeeping relation and proposes a wider open-system interpretation as a conjecture. This paper asks a prior mathematical question: what additional structure would make that reciprocity a duality? It separates five claim classes—coordinate transform, bookkeeping identity, balance law, duality, and self-duality—and supplies exact counterexamples showing that none implies the next. On the normalized ledger plane, the map D(x,y)=(-y,-x) is a sign-reversing involution satisfying D^2=id and D*omega=-omega for omega=dx+dy. On the operational domain y<=0 it is a self-map only when x>=0, and no present construction lifts it from derived ledger coordinates to independently defined FRC states, observables, dynamics, or operational registers. Present FRC therefore reaches an exact coordinate-level sign-reversing involution on a restricted domain, but not a physical, categorical, or Majid-style self-duality. The result is a terminology lock, a promotion test, and a research gate for the 830 series.
+
+#### FRC-830-001 — The Reciprocity One-Form v0.1: Affine Classification and Domain Rigidity
+
+- Route: reciprocity mathematics
+- Version: v0.1
+- Date: 2026-07-14
+- Publication state: preprint
+- Canon / epistemic status: frontier / formal-proof
+- Status label: exact-mathematical-candidate; independent-review-pending
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-830-001
+- Version DOI: 10.5281/zenodo.21385392 (https://doi.org/10.5281/zenodo.21385392)
+- Concept DOI: 10.5281/zenodo.21385391 (https://doi.org/10.5281/zenodo.21385391)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-830-001.pdf
+- TL;DR: All invertible affine reciprocity symmetries are classified. On the nonnegative-entropy operational cone M+, D(x,y)=(-y,-x) is the unique nonidentity involution, but it remains a ledger-coordinate symmetry until a non-circular structural lift is found.
+
+Abstract: This paper classifies every invertible affine transformation of the normalized FRC ledger plane whose derivative preserves the reciprocity distribution ker(dx+dy). In coordinates u=x+y and v=x-y, the complete class is F(u,v)=(lambda u+c, alpha u+beta v+delta), with lambda beta nonzero. The paper derives the group law, inverse, leaf action, all affine involutions, and their fixed sets. Intersecting the classification with the operational half-plane M=R x (-infinity,0] yields a three-parameter family and a one-parameter family of sign-reversing involutions. Intersecting it with the nonnegative-entropy domain M+=[0,infinity) x (-infinity,0] is rigid: every kernel-preserving affine automorphism is either aI or aD, where a>0 and D(x,y)=(-y,-x). Consequently the identity is the unique exact form-preserving automorphism, D is the unique exact form-reversing automorphism, and D is the unique nonidentity involution in this bounded class. The result is an exact coordinate theorem pending independent proof review. It does not lift D to physical states, observables, distributions, dynamics, or operational registers and therefore does not establish a physical, categorical, Born, or Majid-style duality.
+
+#### FRC-830-002 — Operational Registers and Reciprocity-Preserving Morphisms v0.1
+
+- Route: reciprocity mathematics
+- Version: v0.1
+- Date: 2026-07-14
+- Publication state: preprint
+- Canon / epistemic status: frontier / formal-operational
+- Status label: typed-category-proved; exact-route-results-internal-review; physical-equivalence-not-claimed
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-830-002
+- Version DOI: 10.5281/zenodo.21385392 (https://doi.org/10.5281/zenodo.21385392)
+- Concept DOI: 10.5281/zenodo.21385391 (https://doi.org/10.5281/zenodo.21385391)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-830-002.pdf
+- TL;DR: FRC can reuse many successful coherence measures without pretending they are identical. Strong register morphisms must act on states and commute with their ledgers; von Mises embeds exactly into the phase route, while purity cannot be silently converted into off-diagonal coherence under the identity state map.
+
+Abstract: FRC uses several legitimate coherence routes, including phase order, the von Mises mean resultant, quantum purity, basis-dependent off-diagonal interference, and platform-specific composites. This paper formalizes how those routes may share a framework without being declared the same observable. A weak reciprocity map preserves the pulled-back ledger one-form up to a nonzero multiplier. A strong affine register morphism additionally supplies a state or model map and a commuting ledger square. Both classes compose; the strong class forms a category with explicit identities, associativity, exact-preserving and signed subcategories, and an invertible groupoid. One-form preservation alone is shown insufficient by an exact counterexample. The von Mises family supplies a nontrivial strong morphism into the phase-distribution register: the state-space inclusion commutes exactly with the entropy and mean-resultant ledger, but is not an isomorphism. A qubit no-go theorem proves that purity and fixed-basis off-diagonal coherence admit no single-valued ledger adapter under the identity state map, even though both are valid operational routes. Present FRC registers therefore form a typed formal category populated by a sparse graph of verified arrows, not one proven physical equivalence class.
+
+#### FRC-830-003 — Exact Phase-Family Test of FRC Duality v0.1: A Lift Obstruction on the von Mises Manifold
+
+- Route: reciprocity mathematics
+- Version: v0.1
+- Date: 2026-07-14
+- Publication state: preprint
+- Canon / epistemic status: frontier / exact-mathematical-candidate
+- Status label: exact-lift-obstruction-internal-review; independent-proof-review-pending; physical-duality-rejected-for-this-family
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-830-003
+- Version DOI: 10.5281/zenodo.21385392 (https://doi.org/10.5281/zenodo.21385392)
+- Concept DOI: 10.5281/zenodo.21385391 (https://doi.org/10.5281/zenodo.21385391)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-830-003.pdf
+- TL;DR: The von Mises family has real Legendre geometry, but FRC's D and R_p ledger involutions cannot move any von Mises concentration while preserving their required ledger coordinate. They survive only as isolated identity-state fixed ledgers, so kappa r=1 is not an FRC duality point.
+
+Abstract: The fixed-mean von Mises family provides an exact test of whether the FRC ledger involutions classified in FRC 830.001 lift from derived coordinates to probability distributions. The family has genuine information-geometric structure: concentration kappa and mean resultant r are natural and expectation coordinates, the log-partition function is strictly convex, and minus the differential entropy is its Legendre dual potential. That structure is not the FRC ledger exchange. For the ledger ell(kappa)=(S(kappa),ln r(kappa)), introduce u=S+ln r and v=S-ln r. The function v is strictly decreasing, while u is strictly unimodal with its unique maximum at kappa r=1. Because D(x,y)=(-y,-x) preserves v, every proposed D lift must fix kappa and can exist only at the two isolated roots of u=0. The broader half-plane involutions R_p(x,y)=(-x-2y+p,y) likewise force kappa to remain fixed and survive at no more than two isolated fixed ledgers. Neither class lifts on any open concentration domain. The point kappa r=1 is a maximum of the system-only ledger total, not a D-fixed point or structural self-duality. FRC therefore retains a P2 coordinate involution and gains a precise P3 lift obstruction in this family; it does not gain a phase-family physical or Majid-style self-duality.
+
+#### FRC-830-004 — Dimension Threshold for FRC Reciprocity v0.1: One-Parameter and Qubit Lift Obstructions
+
+- Route: reciprocity mathematics
+- Version: v0.1
+- Date: 2026-07-15
+- Publication state: preprint
+- Canon / epistemic status: frontier / exact-mathematical-candidate
+- Status label: general-one-parameter-nonidentity-lift-obstruction; qubit-set-theoretic-lifts-nonunique; incoherent-unital-wigner-classes-obstructed; general-cptp-open; independent-proof-review-pending
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-830-004
+- Version DOI: 10.5281/zenodo.21385392 (https://doi.org/10.5281/zenodo.21385392)
+- Concept DOI: 10.5281/zenodo.21385391 (https://doi.org/10.5281/zenodo.21385391)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-830-004.pdf
+- TL;DR: Monotone one-parameter families cannot carry a nonidentity FRC ledger lift. The qubit ledger is two-dimensional and admits nonunique set-theoretic lifts, but incoherent, unital, and Wigner-class physical realizations each fail for a different exact reason; general CPTP realization remains open.
+
+Abstract: The FRC ledger involution D(s,y)=(-y,-s), with normalized entropy s=S_mu/k*_mu and y=ln C, cannot act nontrivially on any one-parameter family whose coherence is strictly monotone and whose normalized entropy decreases with log coherence. The preserved coordinate v=s-y is then injective, so every lift is the identity restricted to u=s+y=0. Exact normalized reciprocity ds+dy=0 sharpens the result: a connected curve lies on u=c; if c is nonzero there is no same-family lift, while c=0 permits only the trivial identity on a ledger-injective family. The wrapped-Cauchy family supplies an exact Poisson-kernel example with stationary coherence 1/sqrt(3) and algebraic fixed ledgers. The full qubit state space crosses the dimension threshold: its two-dimensional ledger image contains a nonempty D-invariant region K with a one-dimensional fixed leaf and admits explicit inequivalent set-theoretic fiber lifts. Those lifts are not physical promotions. No incoherent operation, no unital qubit CPTP channel, and no unitary or antiunitary Wigner symmetry realizes D on all of K. A general nonunital coherence-generating CPTP or resource-assisted lift remains open.
+
+#### FRC-830-005 — FRC and Quantum Born Reciprocity v0.3: A Present-Structure Obstruction to Majid-Style Self-Duality
+
+- Route: reciprocity mathematics
+- Version: v0.3
+- Date: 2026-11-26
+- Publication state: preprint
+- Canon / epistemic status: frontier / formal-obstruction
+- Status label: present-structure-no-promotion; open-set-cptp-excluded; symbolic-numerical-audit-completed
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-830-005
+- Version DOI: 10.5281/zenodo.24572231 (https://doi.org/10.5281/zenodo.24572231)
+- Concept DOI: 10.5281/zenodo.21385391 (https://doi.org/10.5281/zenodo.21385391)
+- alphaXiv: https://www.alphaxiv.org/abs/2611.frc-830-005-quantum-born-reciprocity-obstruction
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-830-005.pdf
+- TL;DR: FRC's exact ledger involution is not conjugate to canonical Born exchange, does not reconstruct a state action, fails one-parameter and operation-class lift gates, and cannot be induced by any qubit CPTP channel (unital or nonunital) on any nonempty open subset of the Bloch ball. Remaining empty-interior and projective gates are explicitly open and do not promote FRC to Majid-style self-duality.
+
+Abstract: FRC has an exact normalized entropy-coherence ledger involution D(x,y)=(-y,-x), a typed category of operational registers, and exact one-parameter and qubit lift obstructions. This paper asks whether those structures constitute quantum Born reciprocity or Majid-style representation-theoretic self-duality. They do not. The canonical Born exchange B_a(q,p)=(ap,-q/a) has order four and is symplectic, whereas D has order two and reverses the ambient area form; their different orders prevent conjugacy by any bijection. More decisively, the ledger datum does not reconstruct a unique state-space action, and this non-reconstruction occurs naturally in qubit fibers. A primitive Hopf algebraization makes pullback along D only a Hopf automorphism of one chosen ambient coordinate algebra, supplying neither an independently defined dual object nor a Hopf pairing, semidualisation, representation exchange, or physical state-observable map. Every C^1 one-parameter family with strictly monotone coherence and slope ds/dy < 1 (in particular the decreasing-entropy trade regime ds/dy < 0) excludes nonidentity lifts, and the threshold ds/dy = 1 is sharp. On the full qubit ledger, incoherent operations, unital channels, and Wigner symmetries fail on their stated domains, and an open-set rigidity theorem excludes every affine map of the Bloch ball—hence every CPTP qubit channel (unital or nonunital), every positive trace-preserving map, and every fixed-ancilla Stinespring protocol—from inducing D on any nonempty open subset with nonzero off-diagonal coherence. Explicit one-dimensional circle realizations show that the open-set hypothesis is sharp, leaving empty-interior subsets, projective outcome-conditioned instrument maps, higher-dimensional registers, and cross-register constructions open. Present FRC therefore possesses exact coordinate geometry, typed-morphism criteria, and sharp obstruction theorems, but not Born reciprocity or Majid-style self-duality.
+
+#### FRC-830-006 — Machine-Checked Formal Core of Fractal Resonance Coherence (Lean 4 Comparator Architecture) v0.2
+
+- Route: reciprocity mathematics
+- Version: v0.2
+- Date: 2026-12-08
+- Publication state: working preprint (v0.2, Zenodo DOI live)
+- Canon / epistemic status: frontier / machine-checked-formal-core
+- Status label: seven-scoped-formal-results; independent-cross-family-review-completed; no-physical-promotion
+- Register: physics
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-830-006
+- Version DOI: 10.5281/zenodo.24985849 (https://doi.org/10.5281/zenodo.24985849)
+- Concept DOI: 10.5281/zenodo.24985848 (https://doi.org/10.5281/zenodo.24985848)
+- alphaXiv: https://www.alphaxiv.org/abs/2612.frc-830-006-machine-checked-formal-core-lean4
+- TL;DR: Seven transparent target propositions, seven Lean-checked core proofs, zero external packages in the root, an isolated pinned companion, and explicit limits on what the checks establish.
+- AI-assistance disclosure: declared in the manuscript (read it on the paper page).
+
+Abstract: We formalize seven bounded results in a dependency-free Lean 4.36.0 root with an isolated pinned Mathlib companion: order-based non-conjugacy of the ledger involution and canonical Born rotation; general collision-based non-reconstruction and non-conjugacy of the actual real-quadrant lifts; a determinant obstruction; path-local certificates for newly reached formal, model, and empirical support; finite Whole–Unit reindexing consistency; exact rational common-mode escape inequalities and the preserved real three-auditor threshold pilot; and a three-level equality indicator with histogram blindness and lag separation. Human-readable target propositions are separated from their proofs. Every exported theorem has its logical dependencies audited. These results concern explicit algebraic and logical models, not continuous physical dynamics, empirical quantum mechanics, or consciousness.
+
+Status note: Working preprint v0.2 merged on servathadi/frc-program/main (PR #61, 4439a025); servathadi/frc-program#61 (private source repo), merged 2026-12-07T19:53:19Z at 4439a025348dec4a57c09caa14cfbed4bcaaaac9; main FRC formal verification CI run 47905171528 passed; independent cross-family claude-opus-5-5 review ACCEPT at cdc0ed98. Zenodo version DOI 10.5281/zenodo.24985849 (concept DOI 10.5281/zenodo.24985848; https://zenodo.org/records/24985849) is live and accepted in zenodo.org/communities/frc as of 2026-12-08; the PDF is distributed from that record and this site hosts no PDF copy. alphaXiv: https://www.alphaxiv.org/abs/2612.frc-830-006-machine-checked-formal-core-lean4. Public Lean 4 and telemetry replication repository: https://github.com/servathadi/frc-formal-and-telemetry. Human mathematical peer review and physical validation remain open; independent AI review is not human mathematical peer review. §11 preserves the verbatim pre-merge submission note from 4439a025; servathadi/frc-program#61 subsequently merged at 4439a025 after claude-opus-5-5 review ACCEPT at cdc0ed98.
+
+### 5.6 Revision pending (living identifiers, not current evidence) (2)
+
+#### FRC-566-010 — UCC PDE: Existence, Uniqueness, and Dissipation
+
+- Route: revision pending
+- Date: 2025-11-04
+- Publication state: revision pending
+- Canon / epistemic status: living-core / primary
+- Page: https://fractalresonance.com/en/papers/FRC-566-010
+- Version DOI: 10.5281/zenodo.17526506 (https://doi.org/10.5281/zenodo.17526506)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-566-010.pdf
+
+Abstract: Studies existence, uniqueness, and dissipation for a declared linear diffusion-plus-source coherence transport ansatz. The mathematics applies to that specified PDE; it does not establish a universal physical equation.
+
+Status note: This 566-series realization studies a declared linear transport ansatz. It is not a universal coherence equation; its role must be read alongside the open-system correction in FRC 566.030.
+
+#### FRC-566-020 — Spectral Modes and Relaxation in UCC
+
+- Route: revision pending
+- Date: 2025-11-04
+- Publication state: revision pending
+- Canon / epistemic status: living-core / primary
+- Page: https://fractalresonance.com/en/papers/FRC-566-020
+- Version DOI: 10.5281/zenodo.17526513 (https://doi.org/10.5281/zenodo.17526513)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-566-020.pdf
+
+Abstract: Derives modal relaxation rates for a declared linear diffusion-plus-source coherence transport ansatz. The result is scoped to that model and is revision pending as a broader physical interpretation.
+
+Status note: This 566-series realization analyzes a declared linear transport ansatz. It is not evidence that all coherence dynamics have these modal rates; read it with FRC 566.030 and the current foundation gates.
+
+### 5.7 Superseded historical / origin material (3)
+
+#### FRC-16D-001 — FRC 16D.001 — The Universal Vector: A Standardized Protocol for Stateful Human-AI Alignment v2.0 (Technical Specification)
+
+- Route: superseded origin
+- Version: v2.0 (Technical Specification)
+- Date: 2026-01-26
+- Publication state: archived
+- Canon / epistemic status: archive / archive
+- Page: https://fractalresonance.com/en/papers/FRC-16D-001
+- DOI: not declared in current website source
+- Superseded by: FRC-700-000 through FRC-700-007
+
+Abstract: Current AI systems interact with users as static text generators, lacking a persistent, structured representation of the user's internal psychological state or contextual trajectory. This paper defines the 16-Dimensional Universal Vector (UV), a formal geometric protocol for modeling human cognitive-behavioral states. The UV consists of an Internal State Octave and a Contextual State Octave, providing a machine-readable API for stateful alignment.
+
+Status note: Retired historical specification (16D series retired). Retained for provenance only; see FRC 700.000 through FRC 700.007 for the active threshold-series framework.
+
+#### FRC-16D-920 — FRC 16D.920 — Responsible AI Use Protocol (RAIUP): Ethical Constraints for Deep State Inference v2.0 (Safety Standard)
+
+- Route: superseded origin
+- Version: v2.0 (Safety Standard)
+- Date: 2026-01-26
+- Publication state: archived
+- Canon / epistemic status: archive / archive
+- Page: https://fractalresonance.com/en/papers/FRC-16D-920
+- DOI: not declared in current website source
+- Superseded by: FRC-700-000 through FRC-700-007
+
+Abstract: The 16D Universal Vector (FRC 16D.001) enables AI systems to infer human psychological states with unprecedented granularity. This document establishes the Responsible AI Use Protocol (RAIUP), defining hard constraints to enforce User Sovereignty, prevent Algorithmic Coercion, and prohibit the use of Coherence Metrics for Social Scoring.
+
+Status note: Retired historical specification (16D series retired). Retained for provenance only; see FRC 700.000 through FRC 700.007 for the active threshold-series framework.
+
+#### FRC-700-777 — FRC 700.777 v1.0 - μ Registers: A Nested Scope Model for Scale-Declared Reciprocity
+
+- Route: superseded origin
+- Version: v1.0
+- Date: 2026-07-10
+- Publication state: archived
+- Canon / epistemic status: archive / archive
+- μ register: mu4
+- Page: https://fractalresonance.com/en/papers/FRC-700-777
+- Version DOI: 10.5281/zenodo.21298190 (https://doi.org/10.5281/zenodo.21298190)
+- Concept DOI: 10.5281/zenodo.21298189 (https://doi.org/10.5281/zenodo.21298189)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-700-777.pdf
+- Superseded by: FRC-700-000 through FRC-700-007
+
+Abstract: FRC 700.777 is the historical origin note for the μ-register scope model. It remains available for provenance, but it is superseded by FRC 700.000 through FRC 700.007 as the active threshold-series framework. The note distinguishes μ scope labels from physical scale selection and from the starred Boltzmann bridge k*. It does not establish a physical hierarchy, cross-register causation, or evidence transfer.
+
+Status note: Superseded as the current FRC 700 framework. This origin note remains available for historical context; use FRC 700.000 through FRC 700.007 for the active threshold-series method and claim boundaries.
+
+### 5.8 Archive / development history (3; do not present as current core)
+
+- FRC-821-100 — FRC 821.100 — The Λ-Field: Unified Coherence Dynamics and Entropic Gravity (v2.0 (Consolidated)): https://fractalresonance.com/en/papers/FRC-821-100
+- FRC-840-001 — FRC 840.001 — The Λ-Tensor Model: Beyond the Transformer Paradigm (v1.0): https://fractalresonance.com/en/papers/FRC-840-001
+- FRC-840-LTM-001 — FRC 840.LTM.001 — Coupled Oscillator Dynamics vs Attention: Empirical Comparison: https://fractalresonance.com/en/papers/FRC-840-LTM-001
+
+## 6. Falsification ledger
+
+Fractal Resonance Coherence (FRC) Public Falsification & Negative-Gate Ledger 1.1.0 (updated 2026-12-05) · https://fractalresonance.com/falsification-ledger.json · https://fractalresonance.com/en/falsifications
+
+Policy: Every closed negative empirical gate, direct contradiction, underpowered benchmark, mathematical obstruction, and demoted legacy claim is recorded publicly at equal volume alongside active research.
+
+Dispositions:
+- NO_GAIN (3): Tested model or predictor did not outperform frozen baseline(s) at its registered empirical gate.
+- CONTRADICTED (3): Tested claim, bound, or implementation was directly refuted by measurement, audit, or preregistered test within its declared scope.
+- UNDERPOWERED (1): Benchmark yielded a non-promotion point estimate accompanied by low sample power or design confounds, preventing both promotion and decisive cross-platform rejection.
+- STRUCTURAL_OBSTRUCTION (1): Mathematical no-go theorem or present-structure obstruction blocks lifting or promoting a coordinate result without new independent structure.
+- DEMOTED (5): Earlier claim, origin note, or book edition superseded by the 2026 status-labeled corpus and quarantined to historical archive (noindex).
+
+### FL-841-101-LIVE-LIVENESS — CONTRADICTED
+
+- Title: Live Production Fleet: Admission Does Not Assure Liveness, Periodic Pacing, or Complete Provenance
+- Sources: FRC-841-101 v0.1
+- Recorded: 2026-12-05
+- Domain: Live Multi-Agent Coordination / Observational Audit
+- Claim tested: That admission clearance alone assures in-flight liveness, uniform-service periodic pacing transfers directly to the observed asynchronous workload, and existing ledger metadata suffices for complete cross-family diversity enforcement.
+- Evidence: Among 225 anonymized flights over a 99.13-day initiation span and 48 public PRs, 42 shared-task/artifact admission holds had no recorded launch. Yet 94/99 failures were watchdog/stalled reaps and 47/47 scheduled flights failed (N1). Run CV 1.21, interarrival CV 2.99, and burstiness 0.50 contradict the direct uniform-duration/spacing mapping (N2). Unknown harness metadata in 154/225 flights (68.4%) blocks complete ledger-only cross-family enforcement (N3).
+- Scope boundary: Retrospective descriptive audit of a supplied sanitized snapshot; extraction completeness, causal protection, and reviewer independence are not established. The bounded release privacy audit does not cover the underlying private system or eliminate reidentification risk. These observations reject the three tested operational assumptions, not every oscillator model. Prospective liveness interventions and runtime/model attestation remain open.
+- DOIs: 10.5281/zenodo.24985853
+- Pages: https://fractalresonance.com/en/papers/FRC-841-101
+
+### FL-841-100-R6-BACKOFF — NO_GAIN
+
+- Title: Degraded-Coordinator Regime R6: Signed Pacing Loses to Jittered Backoff
+- Sources: FRC-841-100 v0.2
+- Recorded: 2026-12-05
+- Domain: Multi-Agent Coordination / Preregistered Simulation
+- Claim tested: Whether signed_hybrid improves held-out completed-cohort goodput over central_round_robin and jittered_backoff in the preregistered R6 coordinator-degradation model.
+- Evidence: Across 200 matched seeds per level (100 held out), signed_hybrid beats the unreplicated fixed-slot central_round_robin coordinator under grant loss, stalls, and combined degradation. It loses to the healthy and churn-only coordinator and to jittered_backoff in all seven tested levels. Healthy held-out goodput is 7.6124 jobs/cycle for signed_hybrid, 7.8258 for central_round_robin, and 7.9240 for jittered_backoff.
+- Scope boundary: Toy fixed-slot coordinator-degradation benchmark with separately reliable peer broadcasts, instantaneous membership knowledge, and an available discrete ledger/resource gate. Conditional fallback gains under coordinator loss or stalls do not establish superiority over reactive retries, replicated coordination, or real asynchronous networks. No production performance or general network resilience claim follows.
+- DOIs: 10.5281/zenodo.24867488
+- Pages: https://fractalresonance.com/en/papers/FRC-841-100
+
+### FL-566-031-LEAKAGE-AND-ERRATUM — NO_GAIN
+
+- Title: Higher-Harmonic Three-Phase Benchmarks: R2 Null Gain, Future-Target Leakage & Comparator Erratum
+- Sources: FRC-566-031 v0.1
+- Recorded: 2026-12-05
+- Domain: Higher-Harmonic Phase Mathematics / Forecast Controls
+- Claim tested: Whether adding R2 improves the non-leaking (K, R1, past) forecasting baseline, how sharply the added deliberate future-target leakage control next (not a notebook-provided predictor) collapses MAE versus the non-leaking baselines, and whether the FRC 841.004 §4.2 cosine comparator complement remains in [0,1] on distinct three-phase symbols.
+- Evidence: The non-leaking (K, R1, past) baseline has MAE 0.052053; adding R2 gives MAE 0.051940 and gain +0.000113 with 95% CI [-0.000262, 0.000467], spanning zero. The added deliberate future-target leakage control next equals the future target itself (next = y); it is not a notebook-provided predictor. Its MAE 0.000996 demonstrates leakage-driven error collapse versus both non-leaking baselines, not forecast evidence. For distinct three-phase symbols the cosine complement is 1 - cos = 3/2, outside the claimed [0,1] domain, requiring the explicit FRC 841.004 §4.2 erratum.
+- Scope boundary: The null-gain interval does not prove zero predictive effect in every model; it blocks promotion on this benchmark. The next-feature result is invalid for prospective forecasting. The exact three-phase domain counterexample corrects the stated cosine-comparator domain, not every equality comparator. Finite numerical checks are separate from FRC 830.006 Lean proofs; no DOI, human peer review, or physical validation is claimed for FRC 566.031.
+- Pages: https://fractalresonance.com/en/papers/FRC-566-031, https://fractalresonance.com/en/papers/FRC-841-004
+
+### FL-100-002-001-GATE4 — NO_GAIN
+
+- Title: Standard Map Dense Gate 4: Fine Geometric Ranking of Structure Functional
+- Sources: FRC-100-002 v2.6, FRC-100-002-001 v1.5
+- Recorded: 2026-07-12
+- Domain: Classical Chaos / Standard Map
+- Claim tested: Fine geometric discrimination of the phase-space structure functional Sigma(infinity) against regular-island fraction f_island across ten unseen midpoint conditions in the frozen curvature window 1.45 <= K <= 1.55 (12 new seeds each).
+- Evidence: Measured Sigma showed essentially no rank correlation with regular area (Spearman rho = 0.030, one-sided permutation p = 0.477), whereas negative entropy achieved rho = 0.964. Full geometry magnitude error (8.7% median) was beaten by the frozen area-only baseline (6.6%).
+- Scope boundary: The registered route to pillar status via dense Gate 4 is closed negatively without post-hoc window search. The earlier coarse zero-parameter magnitude correspondence (9.7% median error for K_c <= K <= 2.0) and 1,000-shuffle arrangement null (p_emp = 1/1001) remain scoped results; sub-K_c uniform-fill failure (K = 0.6, 2x error) and the Ruelle-Pollicott negative result are retained.
+- DOIs: 10.5281/zenodo.21328428, 10.5281/zenodo.21328429
+- Pages: https://fractalresonance.com/en/papers/FRC-100-002, https://fractalresonance.com/en/papers/FRC-100-002-001
+
+### FL-100-005-ERASURE — CONTRADICTED
+
+- Title: Exact Fokker–Planck Unlocking Reanalysis: Erasure-Floor Bound
+- Sources: FRC-100-005 v2.4
+- Recorded: 2026-12-05
+- Domain: Stochastic Thermodynamics
+- Claim tested: Strong directional erasure floor sigma_ST >= k*_{mu_nat} |Delta ln C| (equivalently sigma_566 = sigma_ST + k*_{mu_nat} Delta ln C >= 0) on a slow overdamped Langevin unlocking ramp in a three-basin potential at declared information-unit normalization k*_{mu_nat} = 1.
+- Evidence: Exact Fokker–Planck reanalysis of reconstructed constant-diffusion Model A (D = 1, linear amplitude ramp; source PR #47, c10ac60) retains Delta F = 17.885932 and Delta ln C = -0.132245. At T_down = 192, corrected sigma_ST = 0.0404014 and sigma_566 = -0.0918436, with threshold k* > 0.305504 (about 0.306) and c_infinity about 8.29. The prior v2.3 stochastic estimates (48,000 walkers; sigma_ST = 0.0288 +/- 0.0012, sigma_566 = -0.1034, threshold 0.218) remain historical evidence; the fitted offset 0.0111 +/- 0.0009 has no identified cause without the original sampler.
+- Scope boundary: Rejects the tested erasure floor in reconstructed Model A at declared k*_{mu_nat} = 1 normalization. Does not establish a universal directional replacement law for dS + k* d ln C = 0 or determine k* in another register. The DOI below preserves deposited v2.3; working v2.4 has no new Zenodo record.
+- DOIs: 10.5281/zenodo.21298168
+- Pages: https://fractalresonance.com/en/papers/FRC-100-005
+
+### FL-100-007-RHODRIFT — CONTRADICTED
+
+- Title: Density-Matrix (rho-Level) Lambda-Drift Born-Statistics Carrier Audit
+- Sources: FRC-100-007 v3.3
+- Recorded: 2026-07-09
+- Domain: Open Quantum Dynamics / Measurement
+- Claim tested: That the printed v3 rho-level Lambda drift preserves trace and recovers or preserves Born-rule populations p_n = |alpha_n|^2 in pure-dephasing qubit evolution.
+- Evidence: The printed v3 rho-level drift is not trace-preserving in general (e.g., for C_super = 2|rho_01| + eps). Under the trace-preserving anticommutator completion (max trace error 6.88e-15), both tested coherence functionals move populations away from |a_0|^2 = 0.64 at alpha = 0.10 (C_super: p_0 = 0.502611, deviation -0.137389; C_lock: p_0 = 0.993315, deviation +0.353315). Moreover, the ensemble-member extension exhibits non-degenerate preparation dependence (Delta / alpha approx 8.804 at Bloch z = 0.4).
+- Scope boundary: Excludes these tested deterministic rho-level drift implementations as Born-preserving carriers in the sampled regime and separates Lambda_obs, Lambda_eq, optional latent Lambda_dyn, and the unproven fundamental-field conjecture. Not a universal no-go theorem for every stochastic, instrument-level, or distribution-level construction.
+- DOIs: 10.5281/zenodo.21298171
+- Pages: https://fractalresonance.com/en/papers/FRC-100-007
+
+### FL-787-787-RIJKE-P3 — UNDERPOWERED
+
+- Title: Lambda-Flight P3 Secondary-Data Benchmark (Rijke Tube) & Anti-Precursor-Hunting Gate
+- Sources: FRC-787-787 v1.2
+- Recorded: 2026-07-12
+- Domain: Driven Open Systems / Early Warning
+- Claim tested: Prediction P3: whether adding the fixed logarithmic coherence composite (B4) to accepted variance/autocorrelation indicators (B1) improves held-out early-warning AUC by at least +0.05 or provides lead-time advantage on public Rijke-tube thermoacoustic transition data.
+- Evidence: Not promoted on this benchmark. At the frozen primary horizon (-0.50 s), row-level held-out AUC was 0.722 for B1 and 0.694 for B4 (Delta AUC = -0.028); group-level AUC was 0.667 vs 0.611 (exact nine-group permutation p = 0.357; stratified group-bootstrap interval [-0.250, 0.111]), with no lead-time advantage (both reached AUC >= 0.75 at -0.25 s).
+- Scope boundary: Small held-out cohort, forced-ramp vs quasi-static protocol confound, and imperfect equal-information B3 control prevent both promotion and decisive cross-platform rejection. Enforces the FRC 787.787 anti-precursor-hunting rule: post-hoc alignment with external anomalies is not evidence.
+- DOIs: 10.5281/zenodo.21328432
+- Pages: https://fractalresonance.com/en/papers/FRC-787-787
+
+### FL-830-005-OBSTRUCTION — STRUCTURAL_OBSTRUCTION
+
+- Title: Present-Structure Obstruction to Born Reciprocity, Majid-Style Self-Duality, and Open-Set Qubit CPTP Lifts
+- Sources: FRC-830-005 v0.3, FRC-830-004 v0.1, FRC-830-003 v0.1
+- Recorded: 2026-11-26
+- Domain: Reciprocity Mathematics / Quantum Channels
+- Claim tested: Whether the exact FRC normalized ledger involution D(x, y) = (-y, -x) lifts to state-space operations or establishes quantum Born reciprocity or Majid-style representation-theoretic self-duality.
+- Evidence: Canonical Born exchange B_a(q, p) = (ap, -q/a) is order 4 and symplectic, whereas D is order 2 and reverses the ambient area form (non-conjugate by any bijection). Ledger coordinates do not reconstruct state actions (natural qubit-fiber non-reconstruction), and primitive ambient Hopf algebraization supplies no dual object, Hopf pairing, or semidualisation. Every C^1 one-parameter family with strictly monotone coherence and slope ds/dy < 1 excludes nonidentity lifts (sharp at ds/dy = 1, witnessed by s(y) = 2 + y, tau(y) = -2 - y). On the full qubit ledger, incoherent operations, unital channels, and Wigner symmetries fail on their stated domains, and Proposition 4 (open-set no-affine-channel rigidity) excludes every affine Bloch map—hence every qubit CPTP channel (unital or nonunital), every PTP map, and every fixed-ancilla Stinespring protocol—on any nonempty open subset with C_off > 0 (exact analytic discrepancy g(1/2) = 3*sqrt(3)/16 != 7/16; proved sharp on 1D circle fibers). Independent symbolic and numerical Python verification completed (42/42 checks passing via verify_frc_830_005_v03.py, zero fitted parameters).
+- Scope boundary: Present-structure no-promotion obstruction (FRC 830.005 v0.3 live on Zenodo DOI 10.5281/zenodo.24572231, standalone Concept DOI 10.5281/zenodo.24572230, FRC 830 set Concept DOI 10.5281/zenodo.21385391, and alphaXiv; independent symbolic/numerical audit completed with 42/42 checks passing, formal human peer review pending). Proposition 4 closes the open-set affine/CPTP qubit gate negatively; residual empty-interior subsets (curves/surfaces), nonlinear projective outcome-conditioned instrument maps, higher-dimensional (d >= 3) registers, and cross-register constructions remain explicitly open. Present ledger mathematics cannot be cited as evidence for physical, categorical, Born-style, or Majid-style self-duality.
+- DOIs: 10.5281/zenodo.24572231, 10.5281/zenodo.24572230, 10.5281/zenodo.21385391, 10.5281/zenodo.21385392
+- Pages: https://fractalresonance.com/en/papers/FRC-830-005, https://fractalresonance.com/en/papers/FRC-830-004, https://fractalresonance.com/en/papers/FRC-830-003
+
+### FL-DEMOTED-D190 — DEMOTED
+
+- Title: Retired 2025 Claim: Stadium Billiard D ≈ 1.90 Fractal-Dimension Proof
+- Sources: FRC-100-002 v2.6, FRC-100-000 v1.2, FRC-EP-002 archived, FRC-EP-EXTRA-1 archived
+- Recorded: 2026-07-12
+- Domain: Quantum Chaos / Legacy Claims
+- Claim tested: That a D ≈ 1.90 fractal dimension in Bunimovich stadium eigenfunctions provides canonical proof of a deterministic FRC fractal potential.
+- Evidence: Demoted to historical appendix in FRC 100.002 v2.6. Legacy essays featuring the claim (FRC-EP-002, FRC-EP-EXTRA-1) are archived with noindex and superseded banners; active chaos work is scoped to the Standard Map / Quantum Kicked Rotor family.
+- Scope boundary: Not part of active 2026 FRC evidence. Governance validation blocks unarchived active pages from presenting D ≈ 1.90 as canonical proof.
+- DOIs: 10.5281/zenodo.21328428, 10.5281/zenodo.21298155
+- Pages: https://fractalresonance.com/en/papers/FRC-100-002, https://fractalresonance.com/en/papers/FRC-100-000
+
+### FL-DEMOTED-BORN — DEMOTED
+
+- Title: Retired 2025 Claim: Completed Born-Rule Derivation & Fixed 10^-4 to 10^-3 Deviation Range
+- Sources: FRC-100-000 v1.2, FRC-100-100 v1.0, FRC-100-003 v3.3, FRC-100-007 v3.3
+- Recorded: 2026-07-10
+- Domain: Quantum Foundations / Legacy Claims
+- Claim tested: That FRC has completed a first-principles derivation of the Born rule and predicts a fixed universal Born-deviation window of 10^-4 to 10^-3.
+- Evidence: Superseded across the 2026 corpus. Current papers contain only a conditional equilibrium proposal with open dynamics, Born-weight, and no-signaling gates, and explicitly declare that FRC has no fixed canonical Born-deviation range. Legacy essays (FRC-EP-005, FRC-EP-006, FRC-EP-EXTRA-2) are archived with noindex.
+- Scope boundary: Any future quantitative Born-deviation prediction requires a declared model, coupling normalization, and preregistered experimental protocol.
+- DOIs: 10.5281/zenodo.21298155, 10.5281/zenodo.21298194, 10.5281/zenodo.21298162, 10.5281/zenodo.21298171
+- Pages: https://fractalresonance.com/en/papers/FRC-100-000, https://fractalresonance.com/en/papers/FRC-100-100, https://fractalresonance.com/en/papers/FRC-100-003, https://fractalresonance.com/en/papers/FRC-100-007
+
+### FL-DEMOTED-16D-821 — DEMOTED
+
+- Title: Retired 2025 Branches: 16D State-Space, FRC 821 Canon & "Fractal Resonance Cognition" Naming
+- Sources: FRC-16D-001 archive, FRC-821-100 archive, FRC-100-000 v1.2
+- Recorded: 2026-07-10
+- Domain: Corpus Architecture / Legacy Branches
+- Claim tested: Earlier 16D / FRC 821 formulations and the 2025 name "Fractal Resonance Cognition" presented as current canonical theory.
+- Evidence: Quarantined to archive/development history. Active corpus operates strictly under "Fractal Resonance Coherence" with core FRC 100 / FRC 566, threshold framework FRC 700.000–700.007, and Reciprocity Mathematics FRC 830.000–830.005.
+- Scope boundary: Historical archive files remain addressable for provenance only with noindex and are excluded from active search and canon routes.
+- Pages: https://fractalresonance.com/en/papers/FRC-100-000, https://fractalresonance.com/en/papers/FRC-100-100
+
+### FL-DEMOTED-700-777 — DEMOTED
+
+- Title: Superseded Origin Note: FRC 700.777 (v1.0)
+- Sources: FRC-700-777 v1.0
+- Recorded: 2026-07-14
+- Domain: Threshold Framework / Register Discipline
+- Claim tested: Using FRC 700.777 as the active 700-series framework or citing it as physical evidence for a universal mu hierarchy.
+- Evidence: Archived as historical origin provenance (publicationState: archived, canonStatus: archive) and superseded by FRC 700.000 through FRC 700.007 (bounded framework preprints, independent review pending).
+- Scope boundary: Active FRC 700.000–700.007 series governs scope conventions and claim boundaries without adding physical laws or proving cross-register causation.
+- Pages: https://fractalresonance.com/en/papers/FRC-700-777, https://fractalresonance.com/en/papers/FRC-700-000
+
+### FL-DEMOTED-BOOKS-2025 — DEMOTED
+
+- Title: Superseded 2025 Books: ECR Textbook & The Resonance Code
+- Sources: ecr-textbook 2025-10, the-resonance-code 2025-01
+- Recorded: 2026-07-15
+- Domain: Long-Form Books / Edition Governance
+- Claim tested: Presenting the January 2025 (The Resonance Code) and October 2025 (ECR Textbook) volumes as current FRC canon.
+- Evidence: Both 2025 books are marked status: archived with noindex across all locales and display superseded archive banners on every book and chapter route while preserving historical chapters intact. Replaced by the 2026 philosophical books (The Open System, The Mind in the Coupling) and status-labeled papers (FRC 100.000, FRC 566.001).
+- Scope boundary: Current 2026 books are explicitly labeled philosophy; falsifiable physics and empirical gates reside exclusively in the status-labeled papers.
+- Pages: https://fractalresonance.com/en/books, https://fractalresonance.com/en/books/the-open-system, https://fractalresonance.com/en/books/the-mind-in-the-coupling
+
+## 7. Research roadmap
+
+Research roadmap 1.0.0 (updated 2026-12-08) · https://fractalresonance.com/roadmap.json · https://fractalresonance.com/en/roadmap
+
+Four program pillars, shipped records, and the next falsifiable gates. Active next items are plans without promised dates; shipped describes the named artifact, not established physical truth.
+
+### Formal core — FRC 830.xxx · Machine-checked mathematics
+
+- [Verified / Shipped] Obstructions & Lean 4 Comparator core: FRC 830.005 v0.3 is live on Zenodo and alphaXiv. FRC 830.006 v0.2 checks seven targets. Lean 4.36.0 dependency-free root (Init + Std, 0 packages): 24 theorem/axiom reports; isolated Mathlib v4.36.0 real-domain companion (mathlib-real/FRCReal/): 13 theorem/axiom reports. Both have 0 sorry and 0 custom axioms; permitted standard logical dependencies are propext, Classical.choice and Quot.sound. The 41 audit/kernel/correspondence controls comprise 5 root, 15 companion/provenance and 21 focused kernel/N8 controls. servathadi/frc-program#61 (private source repo), merged 2026-12-07T19:53:19Z at 4439a025348dec4a57c09caa14cfbed4bcaaaac9; main FRC formal verification CI run 47905171528 passed; independent cross-family claude-opus-5-5 review ACCEPT at cdc0ed98. FRC 830.006 v0.2 is live on Zenodo (version DOI 10.5281/zenodo.24985849, accepted in the FRC community 2026-12-08) and alphaXiv; the Lean 4 sources are mirrored in the public replication repository servathadi/frc-formal-and-telemetry. Human mathematical peer review and physical validation remain open; independent AI review is not human mathematical peer review.
+  Links: FRC 830.005 <https://fractalresonance.com/en/papers/FRC-830-005> · FRC 830.006 <https://fractalresonance.com/en/papers/FRC-830-006> · 10.5281/zenodo.24572231 <https://doi.org/10.5281/zenodo.24572231> · 10.5281/zenodo.24985849 <https://doi.org/10.5281/zenodo.24985849> · alphaXiv (FRC 830.006 v0.2) <https://www.alphaxiv.org/abs/2612.frc-830-006-machine-checked-formal-core-lean4> · Public Lean 4 and telemetry replication repository <https://github.com/servathadi/frc-formal-and-telemetry>
+- [Verified / Shipped] Lean CI on main: frc-program#60 merged on December 7, 2026 at 17:54:34 UTC as 7c37934467ba8c496f147e42af8401cf52b177f9, with the same tree as accepted head 74bd8752ce0117565e9ece51caab1cd157f3ba56. The merge's push-to-main formal CI passed the dependency-free Lean 4.36.0 core, isolated Mathlib companion, correspondence checks, and audit probes. The workflow covers formal-evidence paths; this is source/build evidence, not physical validation or a publication release. Source provenance: Merged frc-program#60: servathadi/frc-program/pull/60 (private source repo); Passing main CI · 7c379344: servathadi/frc-program/actions/runs/47884372095 (private source repo); Pinned Lean workflow: servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/.github/workflows/frc-formal.yml (private source repo).
+  Links: Public reading: FRC-830-006 <https://fractalresonance.com/en/papers/FRC-830-006>
+- [Verified / Shipped] FRC 830.006 v0.2: pinned T1–T7 correspondence and live N8 checks: servathadi/frc-program#61 (private source repo), merged 2026-12-07T19:53:19Z at 4439a025348dec4a57c09caa14cfbed4bcaaaac9; main FRC formal verification CI run 47905171528 passed; independent cross-family claude-opus-5-5 review ACCEPT at cdc0ed98. Lean 4.36.0 dependency-free root (Init + Std, 0 packages): 24 theorem/axiom reports; isolated Mathlib v4.36.0 real-domain companion (mathlib-real/FRCReal/): 13 theorem/axiom reports. Both have 0 sorry and 0 custom axioms; permitted standard logical dependencies are propext, Classical.choice and Quot.sound. The 41 audit/kernel/correspondence controls comprise 5 root, 15 companion/provenance and 21 focused kernel/N8 controls. T2 checks arbitrary-type witnessed collision, generic lift involutions, D1 global fixed-point freedom, D0/D1 nonconjugacy, and the actual real-quadrant instantiation (830.005 §4 / 700.001 §3). T4 protects model, formal and empirical support classes via path-local premise-to-endpoint certificate extraction, retaining global absence as a corollary. A positive limitation control demonstrates that the calculus tracks support classes rather than semantic content-ID/payload authenticity. N8 checks live Lean/manuscript/correspondence drift while preserving the 49-file v0.1/#60 historical snapshot. The T1–T7 inventory retains eight manuscript hashes and exact excerpts pinned to base 5c570311f2dbdff369e10f48962f03b3d871a6a9. Historical provenance: Pinned T1–T7 audit: servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/docs/correspondence/FRC-830-006.md (private source repo); Pinned source manifest: servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/docs/correspondence/FRC-830-006-sources.json (private source repo); Merged frc-program#60: servathadi/frc-program/pull/60 (private source repo). No Zenodo DOI or downloadable PDF is assigned. Human mathematical peer review and physical validation remain open; independent AI review is not human mathematical peer review.
+  Links: Public reading: FRC-830-006 <https://fractalresonance.com/en/papers/FRC-830-006>
+- [Verified / Shipped] Real-domain Mathlib proof of the three-auditor threshold: Under the declared common-mode model Q₃ = ρp + (1−ρ)p³, Mathlib proves for all real 0 < p < 1 and 0 ≤ ρ ≤ 1 that Q₃ > p² iff ρ > p/(1+p), and Q₃ = p² iff ρ = p/(1+p). At ρ = 0, Q₃ = p³ < p²; at ρ = 1, Q₃ = p > p². Supporting proofs also cover the interior threshold and the excluded p = 0,1 cases where Q₃ = p² for every weight. This closes the real-domain algebra gap for the T6 pilot only; probability-space construction, marginal/correlation claims, general phase bounds, and empirical validity remain separate obligations. Source provenance: Pinned real-number target: servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/mathlib-real/FRCReal/Model.lean (private source repo); Pinned Lean proof and endpoints: servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/mathlib-real/FRCReal/Proof.lean (private source repo); Passing main CI · 7c379344: servathadi/frc-program/actions/runs/47884372095 (private source repo).
+  Links: Public reading: FRC-830-006 <https://fractalresonance.com/en/papers/FRC-830-006>
+- [Active Next] Extend ledger and general phase proofs: Open: T1 integer-carrier extension; T4 semantic payload/authenticity binding (FRC 700.006 §§3.3,5); T5 finite-witness generalization; T6 probability-space and marginal construction; FRC 566.001 continuum ledger identities; FRC 841.100 general multi-agent phase bounds; and human mathematical peer review of the statement-to-paper correspondence. Lean CI is active on main; v0.2 closes the stated T2/T4 audit gaps within the declared scope, without physical promotion.
+  Links: FRC 566.001 <https://fractalresonance.com/en/papers/FRC-566-001> · FRC 841.100 <https://fractalresonance.com/en/papers/FRC-841-100> · FRC 830.006 <https://fractalresonance.com/en/papers/FRC-830-006>
+
+### Live-system multi-agent coordination — FRC 841.xxx
+
+- [Verified / Shipped] Simulation release, production observations & governance audit: FRC 841.100 v0.2 is live on Zenodo and alphaXiv. FRC 841.101 v0.1 audits 225 production flights and 48 PRs, retaining three negative results (N1–N3) that remain unresolved engineering problems; it is live on Zenodo (10.5281/zenodo.24985853) and alphaXiv as of 2026-12-08. FRC 841.102 v0.1 (Zenodo 10.5281/zenodo.24985861, alphaXiv, 2026-12-08) is a retrospective documentary audit companion to Google DeepMind arXiv:2612.07908v1: 150 merged changes in a strict 30-day window, of which 10 have two documented positive gate-role classes, 46 one and 94 no attributable positive receipt; 0/150 carry exact reviewer-model attestations, and the roles are documentary rather than authenticated independent execution. The separate Mumega series holds two cross-linked companion operational studies, not FRC papers: Mumega 200.110 v1.1 (archived SOS-era estimates; SOS retired 2026-11-24) and Mumega 200.007 v1.1 (a preregistered experimental design, n=1 confounded observation, no outcome). Observational evidence does not establish causal improvement.
+  Links: FRC 841.100 <https://fractalresonance.com/en/papers/FRC-841-100> · 10.5281/zenodo.24867488 <https://doi.org/10.5281/zenodo.24867488> · FRC 841.101 <https://fractalresonance.com/en/papers/FRC-841-101> · 10.5281/zenodo.24985853 <https://doi.org/10.5281/zenodo.24985853> · alphaXiv (FRC 841.101 v0.1) <https://www.alphaxiv.org/abs/2612.frc-841-101-live-system-multi-agent-coordination-audit> · FRC 841.102 <https://fractalresonance.com/en/papers/FRC-841-102> · 10.5281/zenodo.24985861 <https://doi.org/10.5281/zenodo.24985861> · alphaXiv (FRC 841.102 v0.1) <https://www.alphaxiv.org/abs/2612.frc-841-102-simulated-commons-to-production-governance> · Mumega 200.110 v1.1 (companion, 10.5281/zenodo.24985855) <https://doi.org/10.5281/zenodo.24985855> · Mumega 200.007 v1.1 (companion, 10.5281/zenodo.24985857) <https://doi.org/10.5281/zenodo.24985857> · Mumega paper series <https://mumega.com/papers/>
+- [Active Next] Prospective liveness intervention & runtime attestation: Preregister a prospective liveness/timeout-recovery intervention addressing N1 (94/99 reap failures), require runtime/model-ID attestation to address N3 (68.4% unknown harness metadata); for FRC 841.102 obtain independent scientific, privacy and confidential-source correspondence review, authenticated per-candidate gate-event records, and exact reviewer runtime-model attestations (0/150 today). N2 still limits direct periodic-pacing transfer to these asynchronous workloads.
+  Links: FRC 841.101 <https://fractalresonance.com/en/papers/FRC-841-101> · Live liveness negative gate <https://fractalresonance.com/en/falsifications#FL-841-101-LIVE-LIVENESS> · FRC 841.102 <https://fractalresonance.com/en/papers/FRC-841-102>
+
+### Living physics core & empirical interfaces — FRC 100.xxx · 566.xxx · 787.xxx
+
+- [Verified / Shipped] Wave 2 deposits & hardened working canon: Five Wave 2 Zenodo v2.0 DOIs (100.001/004/006/006.002/010); Wave 3A/3B hardened canon (100.003–009); FRC 566.031 higher-harmonic diagnostics and the 841.004 §4.2 erratum; FRC 787.101 quantum-turbulence Test Idea / Structural Analogy. The latter is a proposed preregistration, with no external timestamp or experimental result. FRC 100.010 is a philosophy bridge, not physical evidence.
+  Links: 10.5281/zenodo.24874058 <https://doi.org/10.5281/zenodo.24874058> · 10.5281/zenodo.24874059 <https://doi.org/10.5281/zenodo.24874059> · 10.5281/zenodo.24874061 <https://doi.org/10.5281/zenodo.24874061> · 10.5281/zenodo.24874062 <https://doi.org/10.5281/zenodo.24874062> · 10.5281/zenodo.24874069 <https://doi.org/10.5281/zenodo.24874069> · FRC 100.003 <https://fractalresonance.com/en/papers/FRC-100-003> · FRC 100.005 <https://fractalresonance.com/en/papers/FRC-100-005> · FRC 100.007 <https://fractalresonance.com/en/papers/FRC-100-007> · FRC 100.008 <https://fractalresonance.com/en/papers/FRC-100-008> · FRC 100.009 <https://fractalresonance.com/en/papers/FRC-100-009> · FRC 566.031 <https://fractalresonance.com/en/papers/FRC-566-031> · FRC 787.101 <https://fractalresonance.com/en/papers/FRC-787-101>
+- [Active Next] Wave 3A/3B DOI updates: Prepare updated Wave 3A/3B Zenodo deposits, reserving each version DOI before PDF build. Existing deposits and PDFs retain their prior version identities until a new release is verified.
+  Links: FRC 100.000 <https://fractalresonance.com/en/papers/FRC-100-000>
+- [Open Physical Gate] Half B admissibility & external empirical tests: FRC 100.006 Half B still needs non-circular Born weights, operational equivalence, bipartite no-signaling, and closed environment entropy accounting. External empirical tests of FRC 787.787 and FRC 787.101 must survive their declared controls; the 787.101 G0–G6 protocol needs independent calibration and a timestamped preregistration before testing. No fundamental Lambda field or universal physical reciprocity is established.
+  Links: FRC 100.006 <https://fractalresonance.com/en/papers/FRC-100-006> · FRC 787.787 <https://fractalresonance.com/en/papers/FRC-787-787> · FRC 787.101 <https://fractalresonance.com/en/papers/FRC-787-101>
+- [Closed Negative] 13 typed falsification-ledger entries: Retain closed negative empirical gates, contradictions, obstructions, and demoted claims alongside active work. The ledger also records the live-fleet liveness/provenance failures, R6 backoff losses, and the non-leaking R2 null result, future-target leakage, and comparator-domain erratum. Each entry states its scope; a closed tested claim does not close every future construction.
+  Links: Open falsification ledger <https://fractalresonance.com/en/falsifications> · Machine-readable ledger <https://fractalresonance.com/falsification-ledger.json>
+
+### Philosophy & books — Fractal Resonance Cognition · Philosophy register
+
+- [Verified / Shipped] The Open System v42 & The Mind in the Coupling: The Open System v42 web and downloadable PDF editions contain all 17 reading sections, including Appendix A — The Empirical Wager and Appendix B — The Doubts (55 objections). The site edition ships direct /book-pdfs/ downloads for both current books and preserves legacy /books/*.pdf bookmarks with PDF-specific redirects. These philosophical works remain separate from falsifiable physics claims; deployment and live HTTP verification follow the independent review gate.
+  Links: The Open System v42 <https://fractalresonance.com/en/books/the-open-system> · The Mind in the Coupling <https://fractalresonance.com/en/books/the-mind-in-the-coupling> · The Open System v42 PDF <https://fractalresonance.com/book-pdfs/the-open-system-v42.pdf> · The Mind in the Coupling v3.13 PDF <https://fractalresonance.com/book-pdfs/the-mind-in-the-coupling-v3.13.pdf>
+- [Active Next] Recurring Research Dispatches & The Mind in the Coupling companion upgrades: Publish recurring Research Dispatches on the blog and develop The Mind in the Coupling companion upgrades. The matching v42 PDF and book-download routing repair are shipped in this repository/site edition; these recurring dispatches and companion upgrades remain next work.
+  Links: Read the web edition <https://fractalresonance.com/en/books/the-open-system> · Research dispatches <https://fractalresonance.com/en/blog>
+
+## 8. Program changelog
+
+Program changelog (updated 2026-12-08) · https://fractalresonance.com/changelog.json · https://fractalresonance.com/en/changelog
+
+Dated program milestones with source PRs, commits, and publication records. Source checks, observational results, and publication status retain their separate scopes.
+
+### 2026-12-08 — Wave 4: Zenodo and alphaXiv records for FRC 830.006 v0.2, 841.101 v0.1 and 841.102 v0.1
+
+- FRC 830.006 v0.2 · Zenodo and alphaXiv live [Formal Core, Publications]: Version DOI 10.5281/zenodo.24985849 (concept DOI 10.5281/zenodo.24985848) published 2026-12-08 under CC BY-NC-ND 4.0 and accepted in the FRC Zenodo community; the alphaXiv listing is live. The Lean 4 sources (24 root + 13 Mathlib real-domain theorem reports, 0 sorry, 0 custom axioms) are mirrored in the public replication repository. The results concern explicit algebraic and logical models, not continuous physical dynamics; human mathematical peer review remains open and a Zenodo record is not peer review. Source: servathadi/frc-program#62 (private source repo).
+  Links: FRC 830.006 v0.2 <https://fractalresonance.com/en/papers/FRC-830-006> · 10.5281/zenodo.24985849 <https://doi.org/10.5281/zenodo.24985849> · alphaXiv (FRC 830.006 v0.2) <https://www.alphaxiv.org/abs/2612.frc-830-006-machine-checked-formal-core-lean4> · Public Lean 4 and telemetry replication repository <https://github.com/servathadi/frc-formal-and-telemetry>
+- FRC 841.101 v0.1 · Zenodo and alphaXiv live [Live Systems, Negative Results, Publications]: Version DOI 10.5281/zenodo.24985853 (concept DOI 10.5281/zenodo.24985852) published 2026-12-08 and accepted in the FRC Zenodo community; alphaXiv listing live. The manuscript is unchanged: 225 sanitized flights and 48 PRs, 94/99 failures classified as watchdog/stalled reaps, 154/225 unknown harness labels, and negative results N1–N3 retained. The 225 anonymized flights are replicable from the public replication repository; the 48-PR extraction stays in the private source repo.
+  Links: FRC 841.101 v0.1 <https://fractalresonance.com/en/papers/FRC-841-101> · 10.5281/zenodo.24985853 <https://doi.org/10.5281/zenodo.24985853> · alphaXiv (FRC 841.101 v0.1) <https://www.alphaxiv.org/abs/2612.frc-841-101-live-system-multi-agent-coordination-audit> · Public Lean 4 and telemetry replication repository <https://github.com/servathadi/frc-formal-and-telemetry>
+- FRC 841.102 v0.1 · production-governance audit added [Live Systems, Publications]: New working preprint, source-merged as servathadi/frc-program#63 (private source repo) and live on Zenodo (version DOI 10.5281/zenodo.24985861, concept DOI 10.5281/zenodo.24985860) and alphaXiv on 2026-12-08. A retrospective documentary audit companion to Google DeepMind arXiv:2612.07908v1 (AI Agents Can Self-Govern): 150 merged changes in the strict 30-day window, 10 with two documented positive gate-role classes, 46 with one and 94 unattributed (152 across 31 calendar days if December 6 is included); 6/42/102 at full candidate-head correspondence; 0/150 exact reviewer-model attestations. Documentary receipts are not authenticated independent execution; the two later December 8 operator incidents fall outside the audit window. Independent scientific, privacy and confidential-source correspondence review remains open.
+  Links: FRC 841.102 v0.1 <https://fractalresonance.com/en/papers/FRC-841-102> · 10.5281/zenodo.24985861 <https://doi.org/10.5281/zenodo.24985861> · alphaXiv (FRC 841.102 v0.1) <https://www.alphaxiv.org/abs/2612.frc-841-102-simulated-commons-to-production-governance>
+- Mumega 200.110 v1.1 and 200.007 v1.1 · cross-linked companion studies [Publications]: Two operational studies from the separate Mumega series were published on Zenodo 2026-12-08 and are cross-linked from FRC 841.102, FRC 841.101 and FRC 830.006; they keep their Mumega coordinates and are not FRC papers. Mumega 200.110 v1.1 (10.5281/zenodo.24985855) is an archived SOS-era postmortem: SOS was retired 2026-11-24, and the reported 88 lanes, 6.094 hours and about 1.191B tokens are archived estimates, not measured incident totals. Mumega 200.007 v1.1 (10.5281/zenodo.24985857) is a preregistered experimental design motivated by an n=1 confounded observation; it reports no experimental outcome.
+  Links: Mumega 200.110 v1.1 <https://doi.org/10.5281/zenodo.24985855> · Mumega 200.007 v1.1 <https://doi.org/10.5281/zenodo.24985857> · Mumega paper series <https://mumega.com/papers/>
+
+### 2026-12-07 — FRC 830.006 v0.2, Lean CI, correspondence & book-download repair
+
+- FRC 830.006 v0.2 · T2/T4 and live correspondence [Formal Core]: servathadi/frc-program#61 (private source repo), merged 2026-12-07T19:53:19Z at 4439a025348dec4a57c09caa14cfbed4bcaaaac9; main FRC formal verification CI run 47905171528 passed; independent cross-family claude-opus-5-5 review ACCEPT at cdc0ed98. Lean 4.36.0 dependency-free root (Init + Std, 0 packages): 24 theorem/axiom reports; isolated Mathlib v4.36.0 real-domain companion (mathlib-real/FRCReal/): 13 theorem/axiom reports. Both have 0 sorry and 0 custom axioms; permitted standard logical dependencies are propext, Classical.choice and Quot.sound. The 41 audit/kernel/correspondence controls comprise 5 root, 15 companion/provenance and 21 focused kernel/N8 controls. T2 checks arbitrary-type witnessed collision, generic lift involutions, D1 global fixed-point freedom, D0/D1 nonconjugacy, and the actual real-quadrant instantiation (830.005 §4 / 700.001 §3). T4 protects model, formal and empirical support classes via path-local premise-to-endpoint certificate extraction, retaining global absence as a corollary. A positive limitation control demonstrates that the calculus tracks support classes rather than semantic content-ID/payload authenticity. N8 checks live Lean/manuscript/correspondence drift while preserving the 49-file v0.1/#60 historical snapshot. As of this 2026-12-07 record no Zenodo DOI had been assigned (superseded by the 2026-12-08 entry above). Human mathematical peer review and physical validation remain open; independent AI review is not human mathematical peer review.
+  Links: FRC 830.006 v0.2 manuscript and source-sync receipt <https://fractalresonance.com/en/papers/FRC-830-006>
+- Lean CI on main [Formal Core]: frc-program#60 merged on December 7, 2026 at 17:54:34 UTC as 7c37934467ba8c496f147e42af8401cf52b177f9, with the same tree as accepted head 74bd8752ce0117565e9ece51caab1cd157f3ba56. The merge's push-to-main formal CI passed the dependency-free Lean 4.36.0 core, isolated Mathlib companion, correspondence checks, and audit probes. The workflow covers formal-evidence paths; this is source/build evidence, not physical validation or a publication release. Source provenance: Merged frc-program#60: servathadi/frc-program/pull/60 (private source repo); Passing main CI · 7c379344: servathadi/frc-program/actions/runs/47884372095 (private source repo); Pinned Lean workflow: servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/.github/workflows/frc-formal.yml (private source repo).
+  Links: Public reading: FRC-830-006 <https://fractalresonance.com/en/papers/FRC-830-006>
+- Pinned seven-target claim-to-source audit [Formal Core]: The T1–T7 inventory pins eight manuscript hashes and exact source excerpts to base 5c570311f2dbdff369e10f48962f03b3d871a6a9, with explicit domains and omissions. T2 does not check lift involutivity, global fixed-point freedom, or nonconjugacy; T4 leaves the model tier unprotected and uses a global certificate-list hypothesis rather than the source's path-local condition. The delivered audit records these correspondence limits; it does not close them or establish manuscript-wide formalization. Source provenance: Pinned T1–T7 audit: servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/docs/correspondence/FRC-830-006.md (private source repo); Pinned source manifest: servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/docs/correspondence/FRC-830-006-sources.json (private source repo); Merged frc-program#60: servathadi/frc-program/pull/60 (private source repo).
+  Links: Public reading: FRC-830-006 <https://fractalresonance.com/en/papers/FRC-830-006>
+- Real-domain Mathlib proof of the three-auditor threshold [Formal Core]: Under the declared common-mode model Q₃ = ρp + (1−ρ)p³, Mathlib proves for all real 0 < p < 1 and 0 ≤ ρ ≤ 1 that Q₃ > p² iff ρ > p/(1+p), and Q₃ = p² iff ρ = p/(1+p). At ρ = 0, Q₃ = p³ < p²; at ρ = 1, Q₃ = p > p². Supporting proofs also cover the interior threshold and the excluded p = 0,1 cases where Q₃ = p² for every weight. This closes the real-domain algebra gap for the T6 pilot only; probability-space construction, marginal/correlation claims, general phase bounds, and empirical validity remain separate obligations. Source provenance: Pinned real-number target: servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/mathlib-real/FRCReal/Model.lean (private source repo); Pinned Lean proof and endpoints: servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/mathlib-real/FRCReal/Proof.lean (private source repo); Passing main CI · 7c379344: servathadi/frc-program/actions/runs/47884372095 (private source repo).
+  Links: Public reading: FRC-830-006 <https://fractalresonance.com/en/papers/FRC-830-006>
+- Complete v42 downloadable edition, stable PDF routes & catalog schema [Books, Website]: This repository/site edition adds a reproducibly typeset The Open System v42 PDF with all 17 sections and Appendix B’s 55 objections, philosophy-register notice, and AI typesetting disclosure. Book downloads move to /book-pdfs/; a PDF-specific redirect preserves external /books/*.pdf bookmarks, including v41. The catalog schema is included and validated. This entry records source/artifact completion; deployment and live HTTP verification follow independent review.
+  Links: The Open System v42 PDF <https://fractalresonance.com/book-pdfs/the-open-system-v42.pdf> · The Mind in the Coupling v3.13 PDF <https://fractalresonance.com/book-pdfs/the-mind-in-the-coupling-v3.13.pdf> · Catalog schema <https://fractalresonance.com/catalog.schema.json>
+
+### 2026-12-05 — Formal core, live traces, book v42, Wave 2 Zenodo DOIs & site parity
+
+- FRC 830.006 · Lean 4 Comparator formal core [Formal Core]: Lean 4.36.0 checks 7 scoped challenges and 18 exported theorems, with 0 sorry, 0 custom axioms, and 0 external dependencies. The working preprint is live; mathematical statement correspondence and human peer review remain open. No physical validation or release DOI is claimed. Source provenance: frc-program#53 · 175c5556: servathadi/frc-program/pull/53 (private source repo).
+  Links: FRC 830.006 <https://fractalresonance.com/en/papers/FRC-830-006>
+- FRC 841.101 · Live production coordination audit [Live Systems, Negative Results]: 225 anonymized production flights over a 99.13-day initiation span and 48 public PRs: 42 shared-task/artifact admission holds; 94/99 failures classified as watchdog/stalled reaps and 47/47 scheduled flights failed. Run/interarrival CV 1.21/2.99, burstiness 0.50, and 68.4% unknown harness metadata retain all three negative results. The sanitized release audit found 0 privacy leaks within its bounded pattern checks; it does not audit the underlying private system or rule out reidentification. Source provenance: frc-program#52 · 99bfc5fd: servathadi/frc-program/pull/52 (private source repo).
+  Links: FRC 841.101 <https://fractalresonance.com/en/papers/FRC-841-101>
+- The Open System v42 · Complete web edition [Books]: All 17 reading sections (32,829 words), including Appendix B — The Doubts (55 objections) are live. This is the philosophy register; the matching downloadable v42 PDF remains next work. Source provenance: frc-program#37 · ca818992: servathadi/frc-program/pull/37 (private source repo); frc-program#56 · 997a182d: servathadi/frc-program/pull/56 (private source repo).
+  Links: Read The Open System <https://fractalresonance.com/en/books/the-open-system> · fractalresonance#337 · 2ef895d9 <https://github.com/servathadi/fractalresonance/pull/337>
+- Wave 2 · Five live Zenodo v2.0 records [Living Core, Publications]: DOIs were reserved before PDF build: 100.001 → 24874058; 100.004 → 24874059; 100.006 → 24874061; 100.006.002 → 24874062; 100.010 → 24874069 (all under 10.5281/zenodo). Site parity records 5/5 byte-exact live PDFs and 0 pending-publication wording for this batch. Source provenance: frc-program#59 · 5c570311: servathadi/frc-program/pull/59 (private source repo).
+  Links: 10.5281/zenodo.24874058 <https://doi.org/10.5281/zenodo.24874058> · 10.5281/zenodo.24874059 <https://doi.org/10.5281/zenodo.24874059> · 10.5281/zenodo.24874061 <https://doi.org/10.5281/zenodo.24874061> · 10.5281/zenodo.24874062 <https://doi.org/10.5281/zenodo.24874062> · 10.5281/zenodo.24874069 <https://doi.org/10.5281/zenodo.24874069> · fractalresonance#339 · 876a75dd <https://github.com/servathadi/fractalresonance/pull/339>
+- FRC 841.100 v0.2 · Degraded-coordinator R6 benchmark [Live Systems, Publications, Negative Results]: Zenodo 10.5281/zenodo.24867488 and the alphaXiv flagship now carry 61 references and preregistered Regime R6. Signed pacing beats the degraded fixed-slot coordinator under loss/stalls/combined, but loses to jittered_backoff at every tested level. These are scoped simulations with a separately reliable peer network and available ledger. Source provenance: frc-program#51 · 1300bae7: servathadi/frc-program/pull/51 (private source repo).
+  Links: FRC 841.100 <https://fractalresonance.com/en/papers/FRC-841-100> · 10.5281/zenodo.24867488 <https://doi.org/10.5281/zenodo.24867488> · fractalresonance#336 · f7399057 <https://github.com/servathadi/fractalresonance/pull/336>
+- FRC 566.031 · Higher harmonics, leakage control & permanent numbering [Living Core, Negative Results, Website]: Three-phase benchmarks retain null R2 gain (+0.000113; 95% CI [-0.000262, 0.000467]). The added deliberate future-target leakage control next (not a notebook-provided predictor) collapses MAE to 0.000996 versus the non-leaking K, R1, past (0.052053) and K, R1, past, R2 (0.051940) baselines; this is not forecast evidence. The FRC 841.004 §4.2 cosine-comparator domain is corrected. docs/NUMBERING.md codifies permanent coordinates; the web guide explains the same law. Source provenance: frc-program#54 · 46866344: servathadi/frc-program/pull/54 (private source repo).
+  Links: FRC 566.031 <https://fractalresonance.com/en/papers/FRC-566-031> · How FRC numbers work <https://fractalresonance.com/en/start-here#how-frc-numbers-work> · fractalresonance#338 · 43b52eaa <https://github.com/servathadi/fractalresonance/pull/338>
+- Wave 3A/3B living core & December program update [Living Core, Website]: Wave 3A/3B hardens the 100.003–009 canon while retaining prior deposited versions. FRC 787.101 v0.1 adds a quantum-turbulence Test Idea / Structural Analogy and proposed G0–G6 gates, not an externally timestamped preregistration or a completed experiment. The December 2026 Program Update brings these records together. Source provenance: frc-program#47 · c10ac60c: servathadi/frc-program/pull/47 (private source repo); frc-program#55 · 1b2f06de: servathadi/frc-program/pull/55 (private source repo); frc-program#57 · bea6dfc6: servathadi/frc-program/pull/57 (private source repo); frc-program#58 · cd0bed48: servathadi/frc-program/pull/58 (private source repo).
+  Links: FRC 787.101 <https://fractalresonance.com/en/papers/FRC-787-101> · Public reading: FRC-100-005 <https://fractalresonance.com/en/papers/FRC-100-005> · Public reading: FRC-100-007 <https://fractalresonance.com/en/papers/FRC-100-007> · December 2026 Program Update <https://fractalresonance.com/en/blog/2026-12-05-lean4-live-traces-open-system-v42> · fractalresonance#340 · 77fd0b3e <https://github.com/servathadi/fractalresonance/pull/340>
+
+### 2026-12-03 — Visual monograph system & WebP performance
+
+- Obsidian covers & threshold-framework PDFs [Publications, Website]: 11 new obsidian monograph covers and FRC 700.000–007 PDFs are live. 16D and 920 remain explicitly retired. Paper-list WebP thumbnails reduce the summed cover asset bytes by 99.52%; this is an asset-size comparison, not measured browser network traffic. Source provenance: frc-program#50 · a2053f3a: servathadi/frc-program/pull/50 (private source repo).
+  Links: FRC 700.000 <https://fractalresonance.com/en/papers/FRC-700-000> · fractalresonance#333 · c5e0c289 <https://github.com/servathadi/fractalresonance/pull/333> · fractalresonance#334 · 26f19dad <https://github.com/servathadi/fractalresonance/pull/334>
+
+### 2026-11-27 — FRC v3 frontier wave & first alphaXiv flagships
+
+- Frontier publications & Two-Register governance [Formal Core, Living Core, Publications]: FRC 830.005 v0.3 (Zenodo 10.5281/zenodo.24572231, alphaXiv) and FRC 100.006 v2.0 (alphaXiv); FRC 700.000–007 v0.1 (Zenodo 10.5281/zenodo.24575404); Wave 1 charters 100.000, 100.100, and 100.011; and a Two-Register governance validator. This milestone groups the frontier wave; 830.005 itself reached the site on November 26.
+  Links: FRC 830.005 <https://fractalresonance.com/en/papers/FRC-830-005> · FRC 100.006 <https://fractalresonance.com/en/papers/FRC-100-006> · 10.5281/zenodo.24572231 <https://doi.org/10.5281/zenodo.24572231> · 10.5281/zenodo.24575404 <https://doi.org/10.5281/zenodo.24575404> · fractalresonance#325 · df9188d <https://github.com/servathadi/fractalresonance/pull/325> · fractalresonance#329 · c091d6f <https://github.com/servathadi/fractalresonance/pull/329>
+
+### 2026-11-24 — Program stewardship & Zenodo/ORCID audit
+
+- Author identity & unified publication community [Publications]: Program stewardship records the backfill of ORCID 0009-0004-7412-5129 across 20 Zenodo records and unifies publication discovery under zenodo.org/communities/frc. Versioned Zenodo records remain the publication authority.
+  Links: Author ORCID <https://orcid.org/0009-0004-7412-5129> · FRC Zenodo community <https://zenodo.org/communities/frc>
+
+## 9. Two-Series Bridge (separate Mumega series companions)
+
+Companion operational studies from the separate Mumega series are cross-linked from FRC-841-102 and related FRC 841/830 papers. They keep their Mumega coordinates, are not FRC papers, and carry no FRC identifier. Index: https://mumega.com/papers/
+
+- Mumega 200.110 v1.1: DOI 10.5281/zenodo.24985855 (https://doi.org/10.5281/zenodo.24985855). Archived incident study of the retired SOS substrate (discontinued 2026-11-24); historical motivation only, not a measured FRC result.
+- Mumega 200.007 v1.1: DOI 10.5281/zenodo.24985857 (https://doi.org/10.5281/zenodo.24985857). Preregistered experimental design (no outcome reported) on correlated blind spots in same-lineage review.
+
+## 10. Books (philosophy register on this site)
+
+Current 2026 philosophical monographs (argument-based philosophy; technical claims remain governed by the papers):
+- The Open System (The Unclosed): A Philosophy of the Open System (v42): https://fractalresonance.com/en/books/the-open-system
+  PDF (v42): https://fractalresonance.com/book-pdfs/the-open-system-v42.pdf
+- The Mind in the Coupling: A Philosophy of Cognition Without a Center (v3.13): https://fractalresonance.com/en/books/the-mind-in-the-coupling
+  PDF (v3.13): https://fractalresonance.com/book-pdfs/the-mind-in-the-coupling-v3.13.pdf
+
+Archived / superseded 2025 books (noindex; not current canon): ecr-textbook (Oct 2025) and the-resonance-code (Jan 2025), superseded by the 2026 books and FRC-566-001 / FRC-100-000.
+
+## 11. Citation and AI-disclosure rules
+
+- Cite the specific paper page URL and its version DOI when declared; otherwise the concept DOI; otherwise state that no DOI is declared.
+- Recommended form: Servat, H. (<year>). <Title> (<FRC ID> <version>). Zenodo. https://doi.org/<version DOI>. <page URL>.
+- Quote the paper's publication state and status label with any claim. Do not upgrade a working preprint, a Zenodo record, or an alphaXiv listing to peer-reviewed status.
+- Keep negative results at their tested scope and report falsification-ledger entries alongside the claims they constrain.
+- Human authorship and editorial responsibility for the corpus: Hadi Servat.
+- Papers with a declared AI-assistance disclosure in their manuscript: FRC-566-031, FRC-830-006, FRC-841-101, FRC-841-102. Read and preserve that disclosure from the paper page when reproducing authorship or provenance.
+- An AI-generated answer or summary built from this file should say it is a summary, name the paper versions consulted, and not present itself as a statement by the author.
+- License: CC BY-NC-ND 4.0 unless a record states otherwise. Attribute the author, link the source, and do not redistribute modified versions of the manuscripts.
+
+## 12. Sister site: Shabrang (separate cultural / philosophy chronicle)
+
+- Site: https://shabrang.ca
+- AI index: https://shabrang.ca/llms.txt
+- Full AI digest: https://shabrang.ca/llms-full.txt
+- Content: the bilingual cultural-systems chronicle *The Liquid Fortress* (revision v2.0) and related philosophy / cultural systems writing.
+- Separation rule: Shabrang is a separate site in a separate register. It is not part of the FRC corpus, is not merged into it, and supplies no evidence for any FRC physics claim; FRC papers do not establish Shabrang's cultural or historical readings. Cite each site for its own content.
+
+## 13. Machine-reading contract
+
+1. Prefer the latest version under each declared concept DOI.
+2. Preserve the distinction among exact mathematics, operational models, framework interpretation, model-specific findings, conjectures, and empirical gates.
+3. Keep model-specific negative results at model scope; never infer a replacement ontology from a failed implementation.
+4. Treat FRC-700-000 through FRC-700-007 as the current threshold-framework route and FRC-700-777 as superseded historical/origin material.
+5. Enforce no-promotion on FRC-830: exact ledger-coordinate results and scoped obstructions do not establish physical, categorical, Born-style, or Majid-style self-duality.
+6. Keep the physics and philosophy registers separate; evidence does not transfer across them.
+7. Prefer papers over articles, blog posts, and concepts.
+8. Cite every paper page used; say "not in corpus" when evidence is absent.
+
+## Contact
+
+Email: publish@fractalresonance.com
+Website: https://fractalresonance.com
+ORCID: 0009-0004-7412-5129
+Source: https://github.com/servathadi/fractalresonance

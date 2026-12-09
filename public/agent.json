@@ -1,7 +1,24 @@
 {
   "name": "Fractal Resonance Coherence (FRC) Agent Quickstart",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "updated": "2026-12-08",
+  "full_corpus_digest": {
+    "url": "https://fractalresonance.com/llms-full.txt",
+    "path": "/llms-full.txt",
+    "format": "text/plain; Markdown-structured",
+    "contents": "Two-Register Charter, every published English paper with status labels, abstracts, live DOIs and alphaXiv listings, falsification ledger, roadmap, changelog, public replication repository, and citation and AI-disclosure rules."
+  },
+  "sister_site": {
+    "label": "Sister Site (Separate Cultural/Philosophy Chronicle)",
+    "name": "Shabrang",
+    "url": "https://shabrang.ca",
+    "llms": "https://shabrang.ca/llms.txt",
+    "llms_full": "https://shabrang.ca/llms-full.txt",
+    "register": "philosophy / cultural systems",
+    "chronicle": "The Liquid Fortress",
+    "relation": "Separate site in a separate register; not part of the FRC corpus and supplies no evidence for FRC physics claims."
+  },
+  "public_replication_repository": "https://github.com/servathadi/frc-formal-and-telemetry",
   "generated_from": {
     "papers_source": "content/en/papers/*.md",
     "catalog": "/catalog.json",
@@ -25,6 +42,7 @@
       "role": "Self-contained current stance capsule for machine reading; summarizes but does not override primary evidence papers."
     },
     "llms": "/llms.txt",
+    "llms_full": "/llms-full.txt",
     "catalog": "/catalog.json",
     "falsification_ledger": "/falsification-ledger.json",
     "falsifications_page": "/en/falsifications",

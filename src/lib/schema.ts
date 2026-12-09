@@ -421,6 +421,12 @@ export function schemaDataset() {
       },
       {
         '@type': 'DataDownload',
+        encodingFormat: 'text/plain',
+        contentUrl: `${SITE_URL}/llms-full.txt`,
+        name: 'FRC Full AI Corpus Digest',
+      },
+      {
+        '@type': 'DataDownload',
         encodingFormat: 'application/json',
         contentUrl: `${SITE_URL}/agent.json`,
         name: 'FRC Agent Manifest',

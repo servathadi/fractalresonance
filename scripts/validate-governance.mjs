@@ -9,7 +9,7 @@
  *   3. FRC 830.000–830.005 are published preprints with status labels and no-promotion language.
  *   4. Revision-pending living identifiers declare publicationState: revision pending.
  *   5. Retired mind-content records and archived/revision-pending papers are excluded from active search/discovery across all languages.
- *   6. public/catalog.json, public/llms.txt, public/agent.md, and public/agent.json match canonical English frontmatter with zero drift.
+ *   6. public/catalog.json, public/llms.txt, public/llms-full.txt, public/agent.md, and public/agent.json match canonical English frontmatter with zero drift.
  *   7. Cross-language translation metadata/DOI parity and no-stale-claims rules pass across es/fa/fr.
  *   8. Homepage configs and start-here content align with active FRC 700.000–700.007 and FRC 830.000–830.005,
  *      do not feature FRC 700.777 as current, and contain no inflated Born-rule/self-duality claims.

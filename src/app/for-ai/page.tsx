@@ -14,6 +14,7 @@ export default function ForAIPage() {
     { label: 'Agent Quickstart', path: '/agent.md', note: 'Concise stance, routing, and grounding rules.' },
     { label: 'Agent Manifest', path: '/agent.json', note: 'Structured canon, paper route, and concept DOIs.' },
     { label: 'LLM Discovery', path: '/llms.txt', note: 'Current overview, paper map, and claim boundaries.' },
+    { label: 'Full AI Corpus Digest', path: '/llms-full.txt', note: 'One bounded plain-text file: Two-Register Charter, every paper with status labels, abstracts, live DOIs and alphaXiv listings, falsification ledger, roadmap, and citation rules.' },
     { label: 'Catalog', path: '/catalog.json', note: 'Structured metadata for corpus discovery.' },
     { label: 'Falsification Ledger (JSON)', path: '/falsification-ledger.json', note: 'Typed record of negative gates, contradictions, obstructions, and demoted 2025 claims.' },
     { label: 'Falsification Ledger (Web)', path: '/en/falsifications', note: 'Human-readable public falsification & negative-gate ledger.' },

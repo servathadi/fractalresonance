@@ -4,6 +4,10 @@ This static vault contains the living **Fractal Resonance Coherence (FRC)** corp
 
 Updated: 2026-12-08. Generated deterministically from `content/en/papers/` and `/catalog.json` (41 active papers; 49 published English papers total). Reading order does not rank evidence or imply peer review.
 
+**Full corpus digest:** [`/llms-full.txt`](https://fractalresonance.com/llms-full.txt) — one bounded plain-text file with the Two-Register Charter, every published English paper (status labels, abstracts, live DOIs, alphaXiv listings), the falsification ledger, roadmap, changelog, public replication repository, and citation and AI-disclosure rules.
+
+**Sister Site (Separate Cultural/Philosophy Chronicle):** [Shabrang](https://shabrang.ca) hosts *The Liquid Fortress* in a separate register; it is not part of the FRC corpus and supplies no evidence for FRC physics claims. AI index: [https://shabrang.ca/llms.txt](https://shabrang.ca/llms.txt) · full digest: [https://shabrang.ca/llms-full.txt](https://shabrang.ca/llms-full.txt).
+
 For a single self-contained model briefing with no required links, use `FRC-100-100` (v1.1) at `/FRC-100-100.md`. It summarizes the current stance but does not override primary evidence papers. This file remains the concise routing and grounding guide.
 
 ## 1) Canonical route
@@ -141,6 +145,7 @@ Prior series release (does not include later preprints without DOIs): concept DO
 
 ## Machine-readable resources
 
+- `/llms-full.txt`
 - `/agent.json`
 - `/llms.txt`
 - `/catalog.json`
@@ -152,3 +157,5 @@ Prior series release (does not include later preprints without DOIs): concept DO
 - `/sitemap.xml`
 - `/video-sitemap.xml`
 - `/robots.txt`
+- Public Lean 4 and telemetry replication repository: https://github.com/servathadi/frc-formal-and-telemetry
+- Sister site (separate register): https://shabrang.ca/llms.txt · https://shabrang.ca/llms-full.txt
