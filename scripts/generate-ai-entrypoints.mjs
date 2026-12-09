@@ -2,6 +2,8 @@
 /**
  * Deterministically generate and verify AI-facing corpus entrypoints:
  *   - public/llms.txt
+ *   - public/llms-full.txt (full bounded corpus digest; also reads the
+ *     falsification ledger, roadmap and changelog JSON from public/)
  *   - public/agent.md
  *   - public/agent.json
  *   - public/FRC-100-100.md (verbatim standalone canonical manuscript)
@@ -12,7 +14,7 @@
  *   - public/paper-pdfs/*.pdf (downloadable PDF presence)
  *
  * Usage:
- *   node scripts/generate-ai-entrypoints.mjs          # regenerate all four files
+ *   node scripts/generate-ai-entrypoints.mjs          # regenerate all five files
  *   node scripts/generate-ai-entrypoints.mjs --check  # fail if catalog or AI entrypoints drifted
  */
 
@@ -116,6 +118,91 @@ const MU_REGISTERS = {
   mu6: 'Witness: the reflective stance that observes and relates active registers.',
   mu7: 'Outside the system: the boundary-shell and its connection to what lies beyond the currently declared system or total context.',
 };
+
+export const LLMS_FULL_URL = `${SITE_URL}/llms-full.txt`;
+
+/**
+ * Separate sister site for the philosophy / cultural-systems chronicle. It is a
+ * cross-link only: its content is not part of the FRC corpus and never merged here.
+ */
+export const SISTER_SITE = {
+  name: 'Shabrang',
+  url: 'https://shabrang.ca',
+  llms: 'https://shabrang.ca/llms.txt',
+  llmsFull: 'https://shabrang.ca/llms-full.txt',
+  register: 'philosophy / cultural systems',
+  chronicle: 'The Liquid Fortress',
+  chronicleVersion: 'v2.0',
+};
+
+export const PUBLIC_REPLICATION_REPO = 'https://github.com/servathadi/frc-formal-and-telemetry';
+
+/**
+ * Companion studies from the separate Mumega series. They keep their Mumega
+ * coordinates; FRC papers cross-link them without assigning FRC identifiers.
+ * Each DOI must appear in the canonical FRC-841-102 manuscript (checked at generation).
+ */
+export const TWO_SERIES_BRIDGE = {
+  index: 'https://mumega.com/papers/',
+  crossLinkedFrom: 'FRC-841-102',
+  studies: [
+    {
+      id: 'Mumega 200.110',
+      version: 'v1.1',
+      doi: '10.5281/zenodo.24985855',
+      role: 'Archived incident study of the retired SOS substrate (discontinued 2026-11-24); historical motivation only, not a measured FRC result.',
+    },
+    {
+      id: 'Mumega 200.007',
+      version: 'v1.1',
+      doi: '10.5281/zenodo.24985857',
+      role: 'Preregistered experimental design (no outcome reported) on correlated blind spots in same-lineage review.',
+    },
+  ],
+};
+
+/**
+ * Generic structural guards for every generated AI entrypoint: private source
+ * repository URLs, DOI placeholders, credential-shaped tokens, private network
+ * addresses, internal host names, and e-mail addresses outside the public
+ * site domain. No private names are stored in this public repository; an
+ * operator may supply a local denylist via FRC_FORBIDDEN_TERMS_FILE (one literal
+ * term per line, case-insensitive; blank lines and lines starting with # ignored).
+ */
+export const FORBIDDEN_AI_ENTRYPOINT_PATTERNS = [
+  { label: 'private source repository URL', pattern: /github\.com\/servathadi\/frc-program/i },
+  { label: 'DOI pending placeholder', pattern: /DOI pending/i },
+  { label: 'PLACEHOLDER token', pattern: /PLACEHOLDER/i },
+  { label: 'credential-shaped token', pattern: /\b(?:sk|pk|rk|ghp|gho|ghs|github_pat|xox[abprs])[-_][A-Za-z0-9_]{12,}|\bAKIA[0-9A-Z]{16}\b|-----BEGIN [A-Z ]*PRIVATE KEY-----/ },
+  { label: 'private network address', pattern: /\b(?:10\.\d{1,3}\.\d{1,3}\.\d{1,3}|192\.168\.\d{1,3}\.\d{1,3}|172\.(?:1[6-9]|2\d|3[01])\.\d{1,3}\.\d{1,3}|127\.\d{1,3}\.\d{1,3}\.\d{1,3})\b/ },
+  { label: 'internal host name', pattern: /\blocalhost(?::\d+)?\b|\b[a-z0-9-]+\.(?:internal|local|lan|corp)\b/i },
+  { label: 'non-public e-mail address', pattern: /\b[A-Za-z0-9._%+-]+@(?!fractalresonance\.com\b)[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}\b/ },
+];
+
+/** Optional operator-supplied literal denylist (never committed to this repository). */
+export function loadOperatorForbiddenTerms(env = process.env) {
+  const file = env.FRC_FORBIDDEN_TERMS_FILE;
+  if (!file) return [];
+  if (!fs.existsSync(file)) {
+    throw new Error('FRC_FORBIDDEN_TERMS_FILE is set but the file does not exist.');
+  }
+  return fs.readFileSync(file, 'utf-8')
+    .split(/\r?\n/)
+    .map((line) => line.trim())
+    .filter((line) => line && !line.startsWith('#'));
+}
+
+export function findForbiddenAiEntrypointStrings(text, { extraTerms = loadOperatorForbiddenTerms() } = {}) {
+  const hits = FORBIDDEN_AI_ENTRYPOINT_PATTERNS
+    .filter(({ pattern }) => pattern.test(text))
+    .map(({ label, pattern }) => `${label} (${pattern})`);
+  const lower = text.toLowerCase();
+  // Report operator terms by index only, so a private term is never echoed into logs.
+  extraTerms.forEach((term, index) => {
+    if (lower.includes(term.toLowerCase())) hits.push(`operator denylist term #${index + 1}`);
+  });
+  return hits;
+}
 
 function finalizeScalar(parts) {
   const joined = parts.join(' ').trim();
@@ -259,6 +346,13 @@ export function loadCanonicalPapers(root = DEFAULT_ROOT) {
     const isSupersededOrigin = isArchive && Boolean(fm.supersededBy);
     const isActive = !isArchive && !isRevisionPending;
     const hasPdf = fs.existsSync(path.join(pdfDir, `${id}.pdf`));
+    // A paper's own alphaXiv listing: frontmatter first, else the body URL whose
+    // slug carries this paper's identifier (e.g. ".../2612.frc-830-006-...").
+    const ownSlug = `.${id.toLowerCase()}-`;
+    const bodyAlphaxiv = [...raw.matchAll(/https:\/\/www\.alphaxiv\.org\/abs\/[A-Za-z0-9._-]*[A-Za-z0-9]/g)]
+      .map((m) => m[0])
+      .find((url) => url.toLowerCase().includes(ownSlug));
+    const listingAlphaxivUrl = fm.alphaxivUrl ? String(fm.alphaxivUrl) : bodyAlphaxiv || null;
 
     papers.push({
       id,
@@ -270,6 +364,9 @@ export function loadCanonicalPapers(root = DEFAULT_ROOT) {
       priorVersionDoi: fm.priorVersionDoi ? String(fm.priorVersionDoi) : null,
       pdfVersion: fm.pdfVersion ? String(fm.pdfVersion) : null,
       alphaxivUrl: fm.alphaxivUrl ? String(fm.alphaxivUrl) : null,
+      listingAlphaxivUrl,
+      register: fm.register ? String(fm.register) : null,
+      hasAiDisclosure: Boolean(fm.aiDisclosure),
       series: fm.series ? String(fm.series) : null,
       muLevel: fm.muLevel ? String(fm.muLevel) : null,
       rawPublicationState,
@@ -461,8 +558,25 @@ function buildAgentJson(corpus) {
 
   const manifest = {
     name: 'Fractal Resonance Coherence (FRC) Agent Quickstart',
-    version: '2.1.0',
+    version: '2.2.0',
     updated: corpus.updated,
+    full_corpus_digest: {
+      url: LLMS_FULL_URL,
+      path: '/llms-full.txt',
+      format: 'text/plain; Markdown-structured',
+      contents: 'Two-Register Charter, every published English paper with status labels, abstracts, live DOIs and alphaXiv listings, falsification ledger, roadmap, changelog, public replication repository, and citation and AI-disclosure rules.',
+    },
+    sister_site: {
+      label: 'Sister Site (Separate Cultural/Philosophy Chronicle)',
+      name: SISTER_SITE.name,
+      url: SISTER_SITE.url,
+      llms: SISTER_SITE.llms,
+      llms_full: SISTER_SITE.llmsFull,
+      register: SISTER_SITE.register,
+      chronicle: SISTER_SITE.chronicle,
+      relation: 'Separate site in a separate register; not part of the FRC corpus and supplies no evidence for FRC physics claims.',
+    },
+    public_replication_repository: PUBLIC_REPLICATION_REPO,
     generated_from: {
       papers_source: 'content/en/papers/*.md',
       catalog: '/catalog.json',
@@ -486,6 +600,7 @@ function buildAgentJson(corpus) {
         role: 'Self-contained current stance capsule for machine reading; summarizes but does not override primary evidence papers.',
       },
       llms: '/llms.txt',
+      llms_full: '/llms-full.txt',
       catalog: '/catalog.json',
       falsification_ledger: '/falsification-ledger.json',
       falsifications_page: '/en/falsifications',
@@ -665,6 +780,18 @@ function buildLlmsTxt(corpus) {
   lines.push('# License: CC BY-NC-ND 4.0');
   lines.push(`# Updated: ${corpus.updated}`);
   lines.push(`# Source: Derived deterministically from content/en/papers/ and public/catalog.json (${corpus.activePapers.length} active papers; ${corpus.papers.length} published English papers total)`);
+  lines.push('');
+  lines.push(`> Full corpus digest for AI context windows: ${LLMS_FULL_URL}`);
+  lines.push('');
+  lines.push('## Full corpus digest');
+  lines.push('');
+  lines.push(`${LLMS_FULL_URL} contains, in one bounded plain-text file, the Two-Register Charter, every published English paper with status labels, abstracts, live DOIs and alphaXiv listings, the falsification ledger, roadmap, changelog, the public replication repository, and citation and AI-disclosure rules.`);
+  lines.push('');
+  lines.push('## Sister Site (Separate Cultural/Philosophy Chronicle)');
+  lines.push('');
+  lines.push(`${SISTER_SITE.name} (${SISTER_SITE.url}) hosts the separate cultural-systems chronicle *${SISTER_SITE.chronicle}*. It is a different site in a different register, not part of the FRC corpus, and supplies no evidence for FRC physics claims.`);
+  lines.push(`- AI index: ${SISTER_SITE.llms}`);
+  lines.push(`- Full AI digest: ${SISTER_SITE.llmsFull}`);
   lines.push('');
   lines.push('## Standalone stance file');
   lines.push('');
@@ -889,6 +1016,7 @@ function buildLlmsTxt(corpus) {
   lines.push('');
   lines.push('## Machine-readable resources');
   lines.push('');
+  lines.push(`- Full corpus digest: ${LLMS_FULL_URL}`);
   lines.push(`- Agent quickstart: ${SITE_URL}/agent.md`);
   lines.push(`- Agent manifest: ${SITE_URL}/agent.json`);
   lines.push(`- Catalog: ${SITE_URL}/catalog.json`);
@@ -901,6 +1029,8 @@ function buildLlmsTxt(corpus) {
   lines.push(`- Video sitemap: ${SITE_URL}/video-sitemap.xml`);
   lines.push(`- Robots: ${SITE_URL}/robots.txt`);
   lines.push('- Source: https://github.com/servathadi/fractalresonance');
+  lines.push(`- Public Lean 4 and telemetry replication repository: ${PUBLIC_REPLICATION_REPO}`);
+  lines.push(`- Sister site AI index (separate register): ${SISTER_SITE.llms} · ${SISTER_SITE.llmsFull}`);
   lines.push('');
   lines.push('## Machine-reading contract');
   lines.push('');
@@ -940,6 +1070,10 @@ function buildAgentMd(corpus) {
   lines.push('This static vault contains the living **Fractal Resonance Coherence (FRC)** corpus.');
   lines.push('');
   lines.push(`Updated: ${corpus.updated}. Generated deterministically from \`content/en/papers/\` and \`/catalog.json\` (${corpus.activePapers.length} active papers; ${corpus.papers.length} published English papers total). Reading order does not rank evidence or imply peer review.`);
+  lines.push('');
+  lines.push(`**Full corpus digest:** [\`/llms-full.txt\`](${LLMS_FULL_URL}) — one bounded plain-text file with the Two-Register Charter, every published English paper (status labels, abstracts, live DOIs, alphaXiv listings), the falsification ledger, roadmap, changelog, public replication repository, and citation and AI-disclosure rules.`);
+  lines.push('');
+  lines.push(`**Sister Site (Separate Cultural/Philosophy Chronicle):** [${SISTER_SITE.name}](${SISTER_SITE.url}) hosts *${SISTER_SITE.chronicle}* in a separate register; it is not part of the FRC corpus and supplies no evidence for FRC physics claims. AI index: [${SISTER_SITE.llms}](${SISTER_SITE.llms}) · full digest: [${SISTER_SITE.llmsFull}](${SISTER_SITE.llmsFull}).`);
   lines.push('');
   lines.push(`For a single self-contained model briefing with no required links, use \`${corpus.standaloneStance.id}\` (${corpus.standaloneStance.version}) at \`/FRC-100-100.md\`. It summarizes the current stance but does not override primary evidence papers. This file remains the concise routing and grounding guide.`);
   lines.push('');
@@ -1110,6 +1244,7 @@ function buildAgentMd(corpus) {
   lines.push('');
   lines.push('## Machine-readable resources');
   lines.push('');
+  lines.push('- `/llms-full.txt`');
   lines.push('- `/agent.json`');
   lines.push('- `/llms.txt`');
   lines.push('- `/catalog.json`');
@@ -1121,8 +1256,375 @@ function buildAgentMd(corpus) {
   lines.push('- `/sitemap.xml`');
   lines.push('- `/video-sitemap.xml`');
   lines.push('- `/robots.txt`');
+  lines.push(`- Public Lean 4 and telemetry replication repository: ${PUBLIC_REPLICATION_REPO}`);
+  lines.push(`- Sister site (separate register): ${SISTER_SITE.llms} · ${SISTER_SITE.llmsFull}`);
 
   return `${lines.join('\n')}\n`;
+}
+
+function readPublicJson(root, name) {
+  const fullPath = path.join(root, 'public', name);
+  if (!fs.existsSync(fullPath)) {
+    throw new Error(`public/${name} is required to generate public/llms-full.txt.`);
+  }
+  return JSON.parse(fs.readFileSync(fullPath, 'utf-8'));
+}
+
+function readPaperBody(root, id) {
+  const raw = fs.readFileSync(path.join(root, 'content', 'en', 'papers', `${id}.md`), 'utf-8');
+  return parseFrontmatter(raw).body;
+}
+
+/** Extract the verbatim Two-Register Charter (FRC-100-000 §1) without its heading. */
+export function extractTwoRegisterCharter(root = DEFAULT_ROOT) {
+  const body = readPaperBody(root, 'FRC-100-000');
+  const match = body.match(/^## 1\. Two registers, one FRC\s*\n([\s\S]*?)(?=^## )/m);
+  if (!match) {
+    throw new Error('FRC-100-000 §1 "Two registers, one FRC" not found; cannot emit the Two-Register Charter.');
+  }
+  return match[1].trim();
+}
+
+function absoluteUrl(url) {
+  return url.startsWith('/') ? `${SITE_URL}${url}` : url;
+}
+
+function doiUrl(doi) {
+  return `https://doi.org/${doi}`;
+}
+
+/** One line per non-empty field; keeps the digest compact and grep-friendly. */
+function pushField(lines, label, value) {
+  if (value) lines.push(`- ${label}: ${value}`);
+}
+
+function formatPaperDigest(paper, { route, includeAbstract = true } = {}) {
+  const lines = [];
+  lines.push(`#### ${paper.id} — ${paper.title}${formatVersionSuffix(paper)}`);
+  lines.push('');
+  pushField(lines, 'Route', route);
+  pushField(lines, 'Version', paper.version);
+  pushField(lines, 'Date', paper.date);
+  pushField(lines, 'Publication state', paper.publicationState);
+  lines.push(`- Canon / epistemic status: ${paper.canonStatus} / ${paper.epistemicStatus}`);
+  pushField(lines, 'Status label', paper.statusLabel);
+  pushField(lines, 'Register', paper.register);
+  pushField(lines, 'μ register', paper.muLevel);
+  lines.push(`- Page: ${paper.fullUrl}`);
+  if (paper.doi) lines.push(`- Version DOI: ${paper.doi} (${doiUrl(paper.doi)})`);
+  if (paper.conceptDoi) lines.push(`- Concept DOI: ${paper.conceptDoi} (${doiUrl(paper.conceptDoi)})`);
+  if (!paper.doi && paper.priorVersionDoi) {
+    lines.push(`- Prior published version DOI: ${paper.priorVersionDoi} (${paper.version || 'current revision'} has no new Zenodo record)`);
+  }
+  if (!paper.doi && !paper.conceptDoi && !paper.priorVersionDoi) {
+    lines.push('- DOI: not declared in current website source');
+  }
+  pushField(lines, 'alphaXiv', paper.listingAlphaxivUrl);
+  if (paper.pdfUrl) lines.push(`- PDF: ${SITE_URL}${paper.pdfUrl}${paper.pdfVersion ? ` (${paper.pdfVersion})` : ''}`);
+  pushField(lines, 'Superseded by', paper.supersededBy);
+  // Curated roles only; tldr and statusNote are emitted as their own fields below.
+  pushField(lines, 'Role', PAPER_ROLES[paper.id]);
+  pushField(lines, 'TL;DR', paper.tldr);
+  if (paper.hasAiDisclosure) lines.push('- AI-assistance disclosure: declared in the manuscript (read it on the paper page).');
+  if (includeAbstract && paper.abstract) {
+    lines.push('');
+    lines.push(`Abstract: ${paper.abstract}`);
+  }
+  if (includeAbstract && paper.statusNote) {
+    lines.push('');
+    lines.push(`Status note: ${paper.statusNote}`);
+  }
+  lines.push('');
+  return lines;
+}
+
+function buildLlmsFullTxt(corpus, root) {
+  const ledger = readPublicJson(root, 'falsification-ledger.json');
+  const roadmap = readPublicJson(root, 'roadmap.json');
+  const changelog = readPublicJson(root, 'changelog.json');
+  const charter = extractTwoRegisterCharter(root);
+
+  const bridgeSource = readPaperBody(root, TWO_SERIES_BRIDGE.crossLinkedFrom);
+  for (const study of TWO_SERIES_BRIDGE.studies) {
+    if (!bridgeSource.includes(study.doi) || !bridgeSource.includes(study.id)) {
+      throw new Error(`${TWO_SERIES_BRIDGE.crossLinkedFrom} no longer cites ${study.id} (${study.doi}); update TWO_SERIES_BRIDGE.`);
+    }
+  }
+
+  const groups = [
+    { title: 'Required first route (version-aware router)', route: 'start here', papers: [corpus.startHere] },
+    { title: 'Primary reading path', route: 'primary reading path', papers: corpus.primaryRoute },
+    { title: 'Frontier papers', route: 'frontier', papers: corpus.frontierRoute },
+    { title: 'Threshold-framework route (FRC 700.000–700.007)', route: 'threshold framework', papers: corpus.thresholdRoute },
+    { title: 'Reciprocity Mathematics series (FRC 830)', route: 'reciprocity mathematics', papers: corpus.reciprocityMathematicsRoute },
+    { title: 'Revision pending (living identifiers, not current evidence)', route: 'revision pending', papers: corpus.revisionPending },
+    { title: 'Superseded historical / origin material', route: 'superseded origin', papers: corpus.supersededOrigin },
+  ];
+  const archiveRecords = corpus.archiveHistory;
+
+  const digested = new Set();
+  for (const group of groups) {
+    for (const p of group.papers) {
+      if (digested.has(p.id)) throw new Error(`${p.id} is classified into more than one llms-full route.`);
+      digested.add(p.id);
+    }
+  }
+  for (const p of archiveRecords) {
+    if (digested.has(p.id)) throw new Error(`${p.id} is classified into more than one llms-full route.`);
+    digested.add(p.id);
+  }
+  if (digested.size !== corpus.papers.length) {
+    const missing = corpus.papers.filter((p) => !digested.has(p.id)).map((p) => p.id);
+    throw new Error(`llms-full digest does not cover every published English paper (missing: ${missing.join(', ')}).`);
+  }
+
+  const liveRecords = corpus.papers.filter((p) => !p.isArchive && (p.doi || p.listingAlphaxivUrl));
+  const alphaxivRecords = corpus.papers.filter((p) => p.listingAlphaxivUrl);
+  const disclosurePapers = corpus.papers.filter((p) => p.hasAiDisclosure).map((p) => p.id);
+  const books = [
+    { id: 'the-open-system', title: 'The Open System (The Unclosed): A Philosophy of the Open System', version: 'v42' },
+    { id: 'the-mind-in-the-coupling', title: 'The Mind in the Coupling: A Philosophy of Cognition Without a Center', version: 'v3.13' },
+  ];
+
+  const lines = [];
+  lines.push('# Fractal Resonance Coherence (FRC) — Full AI Corpus Digest');
+  lines.push('');
+  lines.push(`> Full machine-readable digest of the FRC research corpus at ${SITE_URL}. Concise index: ${SITE_URL}/llms.txt`);
+  lines.push('');
+  lines.push(`Site: ${SITE_URL}`);
+  lines.push(`This file: ${LLMS_FULL_URL}`);
+  lines.push('Author: Hadi Servat (ORCID: 0009-0004-7412-5129)');
+  lines.push('License: CC BY-NC-ND 4.0 unless a record states otherwise');
+  lines.push(`Updated: ${corpus.updated}`);
+  lines.push(`Coverage: ${corpus.papers.length} published English papers (${corpus.activePapers.length} active, ${corpus.revisionPending.length} revision pending, ${corpus.supersededOrigin.length} superseded origin, ${corpus.archiveHistory.length} archive); ${ledger.entries.length} falsification-ledger entries; ${roadmap.pillars.length} roadmap pillars; ${changelog.entries.length} dated changelog entries.`);
+  lines.push('Generator: scripts/generate-ai-entrypoints.mjs (deterministic; derived from content/en/papers/*.md, public/catalog.json, public/falsification-ledger.json, public/roadmap.json, public/changelog.json)');
+  lines.push(`Sister site (separate cultural / philosophy chronicle): ${SISTER_SITE.url} · ${SISTER_SITE.llms} · ${SISTER_SITE.llmsFull}`);
+  lines.push('');
+  lines.push('## 0. How to use this file');
+  lines.push('');
+  lines.push('- This digest gives one bounded context of the whole FRC corpus: canonical stance, Two-Register Charter, every published English paper with status labels, abstracts and exact live records, the public falsification ledger, roadmap, changelog, books, and citation rules.');
+  lines.push('- It is a derived index, not a substitute for the papers. For derivations, numerical results, or source-specific claims, read and cite the paper page.');
+  lines.push(`- Read ${corpus.startHere.id} (${corpus.startHere.version}) first: ${corpus.startHere.fullUrl}. For a single self-contained stance file use ${SITE_URL}/FRC-100-100.md.`);
+  lines.push('- Reading order is not an evidence ranking. A Zenodo record or alphaXiv listing is not peer review.');
+  lines.push('- FRC lives only on fractalresonance.com. The Shabrang chronicle is a separate site in a separate register; do not merge, cross-cite as evidence, or attribute its content to FRC papers (see §12).');
+  lines.push('');
+  lines.push('Companion machine-readable endpoints:');
+  lines.push(`- Concise index: ${SITE_URL}/llms.txt`);
+  lines.push(`- Agent quickstart: ${SITE_URL}/agent.md`);
+  lines.push(`- Agent manifest: ${SITE_URL}/agent.json`);
+  lines.push(`- Standalone stance: ${SITE_URL}/FRC-100-100.md`);
+  lines.push(`- Catalog: ${SITE_URL}/catalog.json`);
+  lines.push(`- Falsification ledger: ${SITE_URL}/falsification-ledger.json · ${SITE_URL}/en/falsifications`);
+  lines.push(`- Roadmap: ${SITE_URL}/roadmap.json · ${SITE_URL}/en/roadmap`);
+  lines.push(`- Changelog: ${SITE_URL}/changelog.json · ${SITE_URL}/en/changelog`);
+  lines.push(`- Search index: ${SITE_URL}/search-index.json`);
+  lines.push(`- Sitemap: ${SITE_URL}/sitemap.xml`);
+  lines.push('');
+
+  lines.push('## 1. Two-Register Charter (verbatim from FRC-100-000 §1)');
+  lines.push('');
+  lines.push(charter);
+  lines.push('');
+  lines.push('Site separation: the physics register (formal coherence, reciprocity, Lean 4 formal core, empirical audits, falsification ledger) is published here. The philosophy register on this site is limited to the 2026 monographs listed in §10. The separate cultural-systems chronicle lives on the sister site in §12.');
+  lines.push('');
+
+  lines.push('## 2. Canonical stance');
+  lines.push('');
+  lines.push('Canonical relation: dS + k* d ln C = 0');
+  lines.push('');
+  lines.push('- k* is the starred, Boltzmann-shaped bridge selected by the operating scale or register; it is not one universal numerical scalar and is not refitted to each result, time step, or state.');
+  lines.push('- Indexed forms such as dS_mu + k*(mu) d ln C_mu = 0 are operational only. An implementation must first declare its scale, system boundary, environment channel, observables, units, and sign convention.');
+  lines.push('- Reciprocity is used operationally as scale-declared bookkeeping and a control law. Its universal physical extension remains conjectural.');
+  lines.push('- Lambda_obs = Lambda_0 ln C_obs (observed transform); Lambda_eq = Lambda_0 ln C_target (declared target); Lambda_dyn (optional latent state). A fundamental spacetime Lambda field is a separate conjecture.');
+  lines.push('- FRC has not derived the Born rule. Current papers contain a conditional Born-equilibrium proposal with open assumptions and gates. There is no fixed canonical Born-deviation range.');
+  lines.push('');
+  lines.push('μ-register contract:');
+  lines.push(`- ${MU_REGISTERS.purpose}`);
+  for (const key of ['mu0', 'mu1', 'mu2', 'mu3', 'mu4', 'mu5', 'mu6', 'mu7']) {
+    lines.push(`- ${key.replace('mu', 'μ')}: ${MU_REGISTERS[key]}`);
+  }
+  lines.push('');
+  lines.push('Epistemic distinctions (keep strictly separate):');
+  lines.push(`- Exact mathematics: ${EPISTEMIC_DISTINCTIONS.exact_mathematics}`);
+  lines.push(`- Operational models: ${EPISTEMIC_DISTINCTIONS.operational_models}`);
+  lines.push(`- Framework interpretation: ${EPISTEMIC_DISTINCTIONS.framework_interpretation}`);
+  lines.push(`- Model-specific findings: ${EPISTEMIC_DISTINCTIONS.model_specific_findings}`);
+  lines.push(`- Conjectures: ${EPISTEMIC_DISTINCTIONS.conjectures}`);
+  lines.push(`- Empirical gates: ${EPISTEMIC_DISTINCTIONS.empirical_gates}`);
+  lines.push('');
+
+  lines.push('## 3. Live publication records (DOIs and alphaXiv)');
+  lines.push('');
+  lines.push(`Every non-archive published English paper with a declared version DOI or alphaXiv listing (${liveRecords.length} records). Resolve a DOI at https://doi.org/<DOI>.`);
+  lines.push('');
+  lines.push('| Paper | Version | Version DOI | Concept DOI | alphaXiv |');
+  lines.push('|---|---|---|---|---|');
+  for (const p of liveRecords) {
+    lines.push(`| ${p.id} | ${p.version || '—'} | ${p.doi || '—'} | ${p.conceptDoi || '—'} | ${p.listingAlphaxivUrl || '—'} |`);
+  }
+  lines.push('');
+  lines.push(`alphaXiv listings (${alphaxivRecords.length}):`);
+  for (const p of alphaxivRecords) {
+    lines.push(`- ${p.id} ${p.version || ''}`.trimEnd() + `: ${p.listingAlphaxivUrl}`);
+  }
+  lines.push('');
+  lines.push('Zenodo community: https://zenodo.org/communities/frc');
+  lines.push('');
+
+  lines.push('## 4. Public replication repository');
+  lines.push('');
+  lines.push(`- ${PUBLIC_REPLICATION_REPO}`);
+  lines.push('- Public Lean 4 and telemetry replication export: the Lean 4 formal sources of FRC-830-006 and the anonymized production-flight telemetry of FRC-841-101.');
+  lines.push('- It does not contain the PR-governance count data of FRC-841-102; that paper states its count replay is not publicly reproducible from public artifacts alone.');
+  lines.push('- Machine-checked Lean results concern explicit algebraic and logical models, not continuous physical dynamics. Human mathematical peer review remains open.');
+  lines.push('');
+
+  lines.push('## 5. Paper digest');
+  lines.push('');
+  lines.push('Generated from canonical English manuscript frontmatter. Each record keeps its own status label; publication status and evidence scope are independent.');
+  lines.push('');
+  for (const group of groups) {
+    if (group.papers.length === 0) continue;
+    lines.push(`### 5.${groups.indexOf(group) + 1} ${group.title} (${group.papers.length})`);
+    lines.push('');
+    for (const p of group.papers) {
+      lines.push(...formatPaperDigest(p, { route: group.route }));
+    }
+  }
+  lines.push(`### 5.${groups.length + 1} Archive / development history (${archiveRecords.length}; do not present as current core)`);
+  lines.push('');
+  for (const p of archiveRecords) {
+    const parts = [p.version, p.publicationState, p.doi ? `DOI ${p.doi}` : null].filter(Boolean).join('; ');
+    lines.push(`- ${p.id} — ${p.title}${parts ? ` (${parts})` : ''}: ${p.fullUrl}`);
+  }
+  lines.push('');
+
+  lines.push('## 6. Falsification ledger');
+  lines.push('');
+  lines.push(`${ledger.name} ${ledger.version} (updated ${ledger.updated}) · ${ledger.jsonUrl} · ${ledger.url}`);
+  lines.push('');
+  lines.push(`Policy: ${ledger.policy}`);
+  lines.push('');
+  lines.push('Dispositions:');
+  for (const [key, meaning] of Object.entries(ledger.dispositions)) {
+    lines.push(`- ${key} (${ledger.summary?.byDisposition?.[key] ?? 0}): ${meaning}`);
+  }
+  lines.push('');
+  for (const entry of ledger.entries) {
+    lines.push(`### ${entry.id} — ${entry.disposition}`);
+    lines.push('');
+    lines.push(`- Title: ${entry.title}`);
+    lines.push(`- Sources: ${entry.sourceIds.map((id, i) => `${id}${entry.sourceVersions?.[i] ? ` ${entry.sourceVersions[i]}` : ''}`).join(', ')}`);
+    pushField(lines, 'Recorded', entry.dateRecorded);
+    pushField(lines, 'Domain', entry.domain);
+    pushField(lines, 'Claim tested', entry.claimTested);
+    pushField(lines, 'Evidence', entry.evidenceSummary);
+    pushField(lines, 'Scope boundary', entry.scopeBoundary);
+    if (entry.dois?.length) lines.push(`- DOIs: ${entry.dois.join(', ')}`);
+    if (entry.urls?.length) lines.push(`- Pages: ${entry.urls.map(absoluteUrl).join(', ')}`);
+    lines.push('');
+  }
+
+  lines.push('## 7. Research roadmap');
+  lines.push('');
+  lines.push(`${roadmap.name} ${roadmap.version} (updated ${roadmap.updated}) · ${roadmap.jsonUrl} · ${roadmap.url}`);
+  lines.push('');
+  lines.push(roadmap.description);
+  lines.push('');
+  for (const pillar of roadmap.pillars) {
+    lines.push(`### ${pillar.title} — ${pillar.series}`);
+    lines.push('');
+    for (const m of pillar.milestones) {
+      lines.push(`- [${m.status}] ${m.title}: ${m.description}`);
+      const links = (m.links || []).map((l) => `${l.label} <${absoluteUrl(l.url)}>`);
+      if (links.length) lines.push(`  Links: ${links.join(' · ')}`);
+    }
+    lines.push('');
+  }
+
+  lines.push('## 8. Program changelog');
+  lines.push('');
+  lines.push(`${changelog.name} (updated ${changelog.updated}) · ${changelog.jsonUrl} · ${changelog.url}`);
+  lines.push('');
+  lines.push(changelog.description);
+  lines.push('');
+  for (const entry of changelog.entries) {
+    lines.push(`### ${entry.date} — ${entry.title}`);
+    lines.push('');
+    for (const change of entry.changes) {
+      lines.push(`- ${change.title}${change.tracks?.length ? ` [${change.tracks.join(', ')}]` : ''}: ${change.summary}`);
+      const links = (change.links || []).map((l) => `${l.label} <${absoluteUrl(l.url)}>`);
+      if (links.length) lines.push(`  Links: ${links.join(' · ')}`);
+    }
+    lines.push('');
+  }
+
+  lines.push('## 9. Two-Series Bridge (separate Mumega series companions)');
+  lines.push('');
+  lines.push(`Companion operational studies from the separate Mumega series are cross-linked from ${TWO_SERIES_BRIDGE.crossLinkedFrom} and related FRC 841/830 papers. They keep their Mumega coordinates, are not FRC papers, and carry no FRC identifier. Index: ${TWO_SERIES_BRIDGE.index}`);
+  lines.push('');
+  for (const study of TWO_SERIES_BRIDGE.studies) {
+    lines.push(`- ${study.id} ${study.version}: DOI ${study.doi} (${doiUrl(study.doi)}). ${study.role}`);
+  }
+  lines.push('');
+
+  lines.push('## 10. Books (philosophy register on this site)');
+  lines.push('');
+  lines.push('Current 2026 philosophical monographs (argument-based philosophy; technical claims remain governed by the papers):');
+  for (const book of books) {
+    const download = BOOK_DOWNLOADS[book.id];
+    lines.push(`- ${book.title} (${book.version}): ${SITE_URL}/en/books/${book.id}`);
+    lines.push(`  PDF (${download.pdfVersion}): ${SITE_URL}${download.pdfUrl}`);
+  }
+  lines.push('');
+  lines.push('Archived / superseded 2025 books (noindex; not current canon): ecr-textbook (Oct 2025) and the-resonance-code (Jan 2025), superseded by the 2026 books and FRC-566-001 / FRC-100-000.');
+  lines.push('');
+
+  lines.push('## 11. Citation and AI-disclosure rules');
+  lines.push('');
+  lines.push('- Cite the specific paper page URL and its version DOI when declared; otherwise the concept DOI; otherwise state that no DOI is declared.');
+  lines.push('- Recommended form: Servat, H. (<year>). <Title> (<FRC ID> <version>). Zenodo. https://doi.org/<version DOI>. <page URL>.');
+  lines.push('- Quote the paper\'s publication state and status label with any claim. Do not upgrade a working preprint, a Zenodo record, or an alphaXiv listing to peer-reviewed status.');
+  lines.push('- Keep negative results at their tested scope and report falsification-ledger entries alongside the claims they constrain.');
+  lines.push('- Human authorship and editorial responsibility for the corpus: Hadi Servat.');
+  lines.push(`- Papers with a declared AI-assistance disclosure in their manuscript: ${disclosurePapers.join(', ') || 'none'}. Read and preserve that disclosure from the paper page when reproducing authorship or provenance.`);
+  lines.push('- An AI-generated answer or summary built from this file should say it is a summary, name the paper versions consulted, and not present itself as a statement by the author.');
+  lines.push('- License: CC BY-NC-ND 4.0 unless a record states otherwise. Attribute the author, link the source, and do not redistribute modified versions of the manuscripts.');
+  lines.push('');
+
+  lines.push('## 12. Sister site: Shabrang (separate cultural / philosophy chronicle)');
+  lines.push('');
+  lines.push(`- Site: ${SISTER_SITE.url}`);
+  lines.push(`- AI index: ${SISTER_SITE.llms}`);
+  lines.push(`- Full AI digest: ${SISTER_SITE.llmsFull}`);
+  lines.push(`- Content: the bilingual cultural-systems chronicle *${SISTER_SITE.chronicle}* (revision ${SISTER_SITE.chronicleVersion}) and related ${SISTER_SITE.register} writing.`);
+  lines.push('- Separation rule: Shabrang is a separate site in a separate register. It is not part of the FRC corpus, is not merged into it, and supplies no evidence for any FRC physics claim; FRC papers do not establish Shabrang\'s cultural or historical readings. Cite each site for its own content.');
+  lines.push('');
+
+  lines.push('## 13. Machine-reading contract');
+  lines.push('');
+  lines.push('1. Prefer the latest version under each declared concept DOI.');
+  lines.push('2. Preserve the distinction among exact mathematics, operational models, framework interpretation, model-specific findings, conjectures, and empirical gates.');
+  lines.push('3. Keep model-specific negative results at model scope; never infer a replacement ontology from a failed implementation.');
+  lines.push('4. Treat FRC-700-000 through FRC-700-007 as the current threshold-framework route and FRC-700-777 as superseded historical/origin material.');
+  lines.push('5. Enforce no-promotion on FRC-830: exact ledger-coordinate results and scoped obstructions do not establish physical, categorical, Born-style, or Majid-style self-duality.');
+  lines.push('6. Keep the physics and philosophy registers separate; evidence does not transfer across them.');
+  lines.push('7. Prefer papers over articles, blog posts, and concepts.');
+  lines.push('8. Cite every paper page used; say "not in corpus" when evidence is absent.');
+  lines.push('');
+  lines.push('## Contact');
+  lines.push('');
+  lines.push('Email: publish@fractalresonance.com');
+  lines.push(`Website: ${SITE_URL}`);
+  lines.push('ORCID: 0009-0004-7412-5129');
+  lines.push('Source: https://github.com/servathadi/fractalresonance');
+
+  const text = `${lines.join('\n').replace(/\n{3,}/g, '\n\n')}\n`;
+  const forbidden = findForbiddenAiEntrypointStrings(text);
+  if (forbidden.length > 0) {
+    throw new Error(`public/llms-full.txt would contain forbidden strings: ${forbidden.join('; ')}`);
+  }
+  return text;
 }
 
 export function generateEntrypoints(root = DEFAULT_ROOT) {
@@ -1133,6 +1635,7 @@ export function generateEntrypoints(root = DEFAULT_ROOT) {
     corpus,
     files: {
       'public/llms.txt': buildLlmsTxt(corpus),
+      'public/llms-full.txt': buildLlmsFullTxt(corpus, root),
       'public/agent.md': buildAgentMd(corpus),
       'public/agent.json': buildAgentJson(corpus),
       // Keep the self-contained briefing advertised by llms.txt in the same
@@ -1239,6 +1742,12 @@ export function checkAiEntrypoints(root = DEFAULT_ROOT) {
     }
 
     const actual = fs.readFileSync(fullPath, 'utf-8');
+    // FRC-100-100.md is a verbatim manuscript copy; the generated digests must stay clean.
+    if (relPath !== 'public/FRC-100-100.md') {
+      for (const hit of findForbiddenAiEntrypointStrings(actual)) {
+        errors.push(`${relPath} contains a forbidden string: ${hit}.`);
+      }
+    }
     if (actual !== expected) {
       const diff = findFirstDiffLine(expected, actual);
       const detail = diff
@@ -1276,7 +1785,7 @@ function main() {
       return;
     }
     console.log(
-      `✓ AI entrypoints verified (public/llms.txt, public/agent.md, public/agent.json, public/FRC-100-100.md match catalog.json & ${corpus.papers.length} published English papers; ${corpus.activePapers.length} active).`,
+      `✓ AI entrypoints verified (public/llms.txt, public/llms-full.txt, public/agent.md, public/agent.json, public/FRC-100-100.md match catalog.json & ${corpus.papers.length} published English papers; ${corpus.activePapers.length} active).`,
     );
     return;
   }

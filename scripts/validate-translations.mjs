@@ -143,6 +143,7 @@ export function validateTranslations(root = DEFAULT_ROOT) {
     'search-index-fa.json',
     'search-index-fr.json',
     'llms.txt',
+    'llms-full.txt',
     'agent.md',
     'agent.json',
   ];

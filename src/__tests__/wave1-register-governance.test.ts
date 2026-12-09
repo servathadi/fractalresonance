@@ -27,10 +27,13 @@ function makeTempRepoCopy(mutate?: (tmpRoot: string) => void): string {
   for (const file of [
     'catalog.json',
     'llms.txt',
+    'llms-full.txt',
     'agent.md',
     'agent.json',
     'FRC-100-100.md',
     'falsification-ledger.json',
+    'roadmap.json',
+    'changelog.json',
     'search-index.json',
     'search-index-en.json',
     'search-index-es.json',

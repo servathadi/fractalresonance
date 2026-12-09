@@ -5,6 +5,18 @@
 # Updated: 2026-12-08
 # Source: Derived deterministically from content/en/papers/ and public/catalog.json (41 active papers; 49 published English papers total)
 
+> Full corpus digest for AI context windows: https://fractalresonance.com/llms-full.txt
+
+## Full corpus digest
+
+https://fractalresonance.com/llms-full.txt contains, in one bounded plain-text file, the Two-Register Charter, every published English paper with status labels, abstracts, live DOIs and alphaXiv listings, the falsification ledger, roadmap, changelog, the public replication repository, and citation and AI-disclosure rules.
+
+## Sister Site (Separate Cultural/Philosophy Chronicle)
+
+Shabrang (https://shabrang.ca) hosts the separate cultural-systems chronicle *The Liquid Fortress*. It is a different site in a different register, not part of the FRC corpus, and supplies no evidence for FRC physics claims.
+- AI index: https://shabrang.ca/llms.txt
+- Full AI digest: https://shabrang.ca/llms-full.txt
+
 ## Standalone stance file
 
 For one self-contained model briefing with no required links, use FRC-100-100 (v1.1):
@@ -365,6 +377,7 @@ Archived / superseded 2025 books (excluded from active canon, noindex):
 
 ## Machine-readable resources
 
+- Full corpus digest: https://fractalresonance.com/llms-full.txt
 - Agent quickstart: https://fractalresonance.com/agent.md
 - Agent manifest: https://fractalresonance.com/agent.json
 - Catalog: https://fractalresonance.com/catalog.json
@@ -377,6 +390,8 @@ Archived / superseded 2025 books (excluded from active canon, noindex):
 - Video sitemap: https://fractalresonance.com/video-sitemap.xml
 - Robots: https://fractalresonance.com/robots.txt
 - Source: https://github.com/servathadi/fractalresonance
+- Public Lean 4 and telemetry replication repository: https://github.com/servathadi/frc-formal-and-telemetry
+- Sister site AI index (separate register): https://shabrang.ca/llms.txt · https://shabrang.ca/llms-full.txt
 
 ## Machine-reading contract
 

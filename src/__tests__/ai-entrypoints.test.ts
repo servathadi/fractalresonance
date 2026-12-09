@@ -48,6 +48,7 @@ describe('AI-facing entrypoints generation and drift checks', () => {
     expect(readPublic('llms.txt')).toBe(first['public/llms.txt']);
     expect(readPublic('agent.md')).toBe(first['public/agent.md']);
     expect(readPublic('agent.json')).toBe(first['public/agent.json']);
+    expect(readPublic('llms-full.txt')).toBe(first['public/llms-full.txt']);
   });
 
   it('matches the active paper set and versions in public/catalog.json across all three files', () => {
@@ -172,7 +173,17 @@ describe('AI-facing entrypoints generation and drift checks', () => {
       fs.symlinkSync(path.join(root, 'content'), path.join(tmpRoot, 'content'));
       fs.mkdirSync(path.join(tmpRoot, 'public'), { recursive: true });
       fs.symlinkSync(path.join(root, 'public', 'paper-pdfs'), path.join(tmpRoot, 'public', 'paper-pdfs'));
-      for (const file of ['catalog.json', 'llms.txt', 'agent.md', 'agent.json', 'FRC-100-100.md']) {
+      for (const file of [
+        'catalog.json',
+        'falsification-ledger.json',
+        'roadmap.json',
+        'changelog.json',
+        'llms.txt',
+        'llms-full.txt',
+        'agent.md',
+        'agent.json',
+        'FRC-100-100.md',
+      ]) {
         fs.copyFileSync(path.join(root, 'public', file), path.join(tmpRoot, 'public', file));
       }
 
@@ -186,6 +197,10 @@ describe('AI-facing entrypoints generation and drift checks', () => {
       expect(driftResult.errors.some((e) => e.includes('public/llms.txt'))).toBe(true);
 
       fs.copyFileSync(path.join(root, 'public', 'llms.txt'), llmsPath);
+      const fullPath = path.join(tmpRoot, 'public', 'llms-full.txt');
+      fs.appendFileSync(fullPath, '\n# manual drift\n');
+      expect(checkAiEntrypoints(tmpRoot).errors.some((e) => e.includes('public/llms-full.txt is out of sync'))).toBe(true);
+      fs.copyFileSync(path.join(root, 'public', 'llms-full.txt'), fullPath);
       const stancePath = path.join(tmpRoot, 'public', 'FRC-100-100.md');
       fs.writeFileSync(stancePath, 'stale briefing\n');
       expect(checkAiEntrypoints(tmpRoot).errors.some((e) => e.includes('public/FRC-100-100.md is out of sync'))).toBe(true);
