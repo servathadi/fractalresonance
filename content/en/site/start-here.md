@@ -61,7 +61,7 @@ Preserve historical extra suffixes such as `100.002.001` and `100.006.002` exact
 
 ## Staged oscillator benchmark
 
-[FRC 650.001 v0.1 — When Does Synchronization Reduce Dissipation?](/en/papers/FRC-650-001) is a locally staged release candidate dated 2026-12-10. Its [DOI 10.5281/zenodo.25065266](https://doi.org/10.5281/zenodo.25065266) is reserved and unsubmitted; archive publication and the independent Claude gate remain pending. The three staircase losses are retained: constant state-entropy slope near locking, unilateral acceleration with higher EPR, and strong phase-only coupling with soft amplitudes. The 550 finite-generator evaluations and bounded Gaussian/sign Lean results do not establish a universal dissipation law.
+[FRC 650.001 v0.1 — When Does Synchronization Reduce Dissipation?](/en/papers/FRC-650-001) is a locally staged release candidate dated 2026-12-10. Its [DOI 10.5281/zenodo.25065266](https://doi.org/10.5281/zenodo.25065266) is reserved and unsubmitted; archive publication and the independent Claude gate remain pending. The three staircase losses are retained: constant state-entropy slope near locking, unilateral acceleration with higher EPR, and strong phase-only coupling with soft amplitudes. The revised benchmark has 558 finite-generator evaluations (550 grid evaluations plus eight size-reversal probes): 24/24 sampled UP-forcing wedge cells remain negative at N=80, while two probes reverse by N=240. Bounded Lean results now check coupling cancellation from the uncancelled EPR formula. The review disclosure names Claude (claude-opus-5-5); no final verdict is asserted. These source-specific results do not establish a universal dissipation law.
 
 ## New working preprints merged in the source corpus
 

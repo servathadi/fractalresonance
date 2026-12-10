@@ -22,15 +22,15 @@ const read = (name: string) => fs.readFileSync(path.join(process.cwd(), 'public'
 describe('FRC 650.001 local release candidate', () => {
   it('preserves frozen PDF bytes and exposes the figure used by the manuscript', () => {
     const bytes = fs.readFileSync(path.join(process.cwd(), 'public/paper-pdfs', `${id}.pdf`));
-    expect(bytes.length).toBe(428302);
-    expect(crypto.createHash('sha256').update(bytes).digest('hex')).toBe('6eac99a5c7b5359cfaf34aa68b02933be80711a364514840b8a06f8110cf665c');
+    expect(bytes.length).toBe(451174);
+    expect(crypto.createHash('sha256').update(bytes).digest('hex')).toBe('98f2d989e80b50cf2bbdd527517f7a118637c1b311d40c1ffabe86021764d68d');
     const paper = getPaper('en', id)!;
     const images = [...paper.body.matchAll(/!\[[^\]]*\]\(([^)]+)\)/g)];
     expect(images).toHaveLength(1);
     for (const [, src] of images) expect(fs.existsSync(path.join(process.cwd(), 'public', src))).toBe(true);
     expect(paper.frontmatter.cover).toBe('/media/en/papers/FRC-650-001/summary.png');
     const figure = fs.readFileSync(path.join(process.cwd(), 'public', paper.frontmatter.cover!));
-    expect(crypto.createHash('sha256').update(figure).digest('hex')).toBe('19fe645cf77945b0998ebb08837ed7b1810393d27e73741c70073f9e6540c977');
+    expect(crypto.createHash('sha256').update(figure).digest('hex')).toBe('c941dbb30b619a9082ba66fa1d65644b6f2583fa6dd35681dd00095e67bc35c8');
   });
 
   it('keeps the reserved DOI and pending independent gate distinct from CMS visibility', () => {
@@ -42,7 +42,10 @@ describe('FRC 650.001 local release candidate', () => {
     expect(fm.statusNote).toContain('unsubmitted');
     expect(fm.statusNote).toContain('independent Claude gate pending');
     expect(paper.raw).not.toMatch(/alphaxiv\.org|Zenodo DOI live|review ACCEPT/);
-    for (const text of ['arXiv:2512.09718v3', 'arXiv:2604.24553v3', 'Constant $k^*$ loses', 'Unilateral UP-forcing loses', 'Strong phase-only coupling on soft amplitudes loses', '37/37', '18/18', '550 evaluations total', 'Antigravity / Gemini 4 Neon', 'gpt-6.1-sol', 'Claude']) expect(paper.raw).toContain(text);
+    for (const text of ['arXiv:2512.09718v3', 'arXiv:2604.24553v3', 'Constant $k^*$ loses', 'Unilateral UP-forcing loses', 'Strong phase-only coupling on soft amplitudes loses', '37/37', '18/18', '550 grid evaluations', '558 evaluations total', '24/24', 'not a uniform threshold for all 24 wedge points', 'Source [1, Eq. (49a)] omits', 'Uncancelled Eq. (9)', 'kernel uses both coupling assumptions and checks cancellation to (12)', 'Antigravity / Gemini 4 Neon', 'gpt-6.1-sol', 'claude-opus-5-5']) expect(paper.raw).toContain(text);
+    expect(fm.abstract).toContain('558 finite-generator evaluations');
+    expect(fm.tldr).toContain('558 finite-generator evaluations');
+    expect(fm).toMatchObject({ aiDisclosure: expect.stringContaining('Claude (claude-opus-5-5)') });
     expect(findForbiddenAiEntrypointStrings(paper.raw)).toEqual([]);
   });
 
@@ -58,6 +61,9 @@ describe('FRC 650.001 local release candidate', () => {
     const prose = element.cloneNode(true) as HTMLElement;
     prose.querySelectorAll('pre, code').forEach((node) => node.remove());
     expect(prose.textContent).not.toContain('$');
+    expect(element.querySelector('sup a[href="#normalization-note"]')).not.toBeNull();
+    expect(element.querySelector('h4#normalization-note')).not.toBeNull();
+    expect(prose.textContent).not.toContain('[^normalization]');
     for (const anchor of element.querySelectorAll('a')) {
       const href = anchor.getAttribute('href')!;
       expect(href).toMatch(/^(?:https:\/\/|\/paper-pdfs\/|#)/);
@@ -87,6 +93,8 @@ describe('FRC 650.001 local release candidate', () => {
     const entry = agent.frontier_route.find((p: { id: string }) => p.id === id);
     expect(catalog).toMatchObject({ doi, version: 'v0.1', epistemicStatus: 'frontier' });
     expect(catalog.taxons).toContain('frc-650');
+    expect(catalog.abstract).toContain('558 finite-generator evaluations');
+    expect(search.abstract).toContain('558 finite-generator evaluations');
     expect(search.taxons).toContain('frc-650');
     expect(search.epistemicStatus).toBe('frontier');
     expect(entry).toMatchObject({ doi, pdf_url: `/paper-pdfs/${id}.pdf` });
@@ -104,6 +112,9 @@ describe('FRC 650.001 local release candidate', () => {
     const digest = read('llms-full.txt').split(`#### ${id} — `)[1].split('\n#### ')[0];
     expect(digest).toContain('DOI reserved');
     expect(digest).toContain('independent Claude gate pending');
+    expect(digest).toContain('558 finite-generator evaluations');
+    expect(digest).toContain('24/24');
+    expect(digest).toContain('claude-opus-5-5');
     expect(digest).not.toMatch(/^- alphaXiv:/m);
     const liveTable = read('llms-full.txt').split('## 3. Live publication records')[1].split('### Reserved identifiers')[0];
     expect(liveTable).not.toContain(id);

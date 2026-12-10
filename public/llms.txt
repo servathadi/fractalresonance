@@ -285,7 +285,7 @@ Version: v0.1
 Status: working preprint (v0.1, DOI reserved; archive publication and independent Claude gate pending) | canon: frontier | epistemic: analytical-calibration-and-numerical-benchmark | status label: release-candidate; doi-reserved-unsubmitted; independent-review-pending; model-specific
 Version DOI: 10.5281/zenodo.25065266
 PDF: https://fractalresonance.com/paper-pdfs/FRC-650-001.pdf
-Role: Conditional oscillator calibration: constant state-entropy slope fails near locking, unilateral acceleration can raise EPR, and strong phase-only coupling with soft amplitudes can lose. 550 finite-generator evaluations; bounded Gaussian/sign Lean results, no universal dissipation law.
+Role: Conditional oscillator calibration: constant state-entropy slope fails near locking, unilateral acceleration can raise EPR, and strong phase-only coupling with soft amplitudes can lose. 558 finite-generator evaluations; 24/24 UP-forcing wedge cells remain negative at N=80, with two probes reversing by N=240. Bounded Gaussian/sign Lean results, no universal dissipation law.
 
 FRC-787-101: Quantum Turbulence Dissipation and Reciprocity Scaling: A Preregistered Experimental Interface Proposal v0.1
 URL: https://fractalresonance.com/en/papers/FRC-787-101

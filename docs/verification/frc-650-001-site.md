@@ -1,5 +1,7 @@
 # FRC 650.001 v0.1 — local website staging
 
+Historical receipt for initial site commit `9f3c55bbddaafb7cbe357050b501d25302905f62`. Its artifact hashes describe that initial candidate; the updated candidate is recorded in [the revision receipt](frc-650-001-site-revision.md).
+
 Date: 2026-12-10. Branch: `river/frc-650-001-site`.
 Freshly fetched base: `dc02fed3c82edd6a568f414b6438c6b3c79671fc` (`origin/main`).
 Observed local runtime model: `gpt-6.1-sol`, effort `high`; this is a local runtime record, not an independent provider attestation.
