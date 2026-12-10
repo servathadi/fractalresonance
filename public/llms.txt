@@ -292,6 +292,7 @@ Version: v0.1
 Status: working preprint (v0.1, Zenodo DOI live) | canon: frontier | epistemic: retrospective-observational-audit | status label: negative-liveness-results; incomplete-provenance; observational-only; independent-cross-family-review-completed
 Concept DOI: 10.5281/zenodo.24985852
 Version DOI: 10.5281/zenodo.24985853
+PDF: https://fractalresonance.com/paper-pdfs/FRC-841-101.pdf
 Role: Working preprint v0.1 merged on servathadi/frc-program/main (PR #52, 99bfc5fd) after independent cross-family Antigravity review. Zenodo version DOI 10.5281/zenodo.24985853 (concept DOI 10.5281/zenodo.24985852; https://zenodo.org/records/24985853) is live and accepted in zenodo.org/communities/frc as of 2026-12-08; alphaXiv: https://www.alphaxiv.org/abs/2612.frc-841-101-live-system-multi-agent-coordination-audit; public telemetry replication repository: https://github.com/servathadi/frc-formal-and-telemetry. Human peer review and physical validation are not claimed.
 
 FRC-841-102: From Simulated Commons to Production Governance: Receipt-Verified Adjudication, Agent-Bound Identity, and Operational Failure Modes in a Live Multi-Agent Software Kernel v0.1
@@ -300,6 +301,7 @@ Version: v0.1
 Status: working preprint (v0.1, Zenodo DOI live) | canon: frontier | epistemic: retrospective-documentary-audit | status label: retrospective-documentary-audit; observational-only; incomplete-provenance; independent-review-open
 Concept DOI: 10.5281/zenodo.24985860
 Version DOI: 10.5281/zenodo.24985861
+PDF: https://fractalresonance.com/paper-pdfs/FRC-841-102.pdf
 Role: 150 merged changes in a strict 30-day window: 10 with two documented positive gate roles, 46 with one, 94 unattributed; 0/150 exact reviewer-model attestations. Documentary receipts, not authenticated independent execution.
 
 ## Current threshold-framework route (FRC 700.000–700.007)
