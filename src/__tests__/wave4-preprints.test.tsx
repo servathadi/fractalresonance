@@ -111,13 +111,14 @@ describe('Wave 4 working preprints and permanent coordinates', () => {
       expect(entry.epistemicStatus).toBe('frontier');
       expect(entry.doi).toBe(doi ?? undefined);
       expect(entry.conceptDoi).toBe(conceptDoi ?? undefined);
-      expect(entry.pdfUrl).toBeUndefined(); // The PDFs are distributed from Zenodo, not hosted here.
+      expect(entry.pdfUrl).toBeUndefined(); // Catalog entries do not carry paper PDF URLs.
       expect(entry.publicationState).toBe(stateOf(id, doi));
       expect(search.documents.find((item: { id: string }) => item.id === id).epistemicStatus).toBe('frontier');
       const ai = routes.find((item: { id: string }) => item.id === id);
       expect(ai.publication_state).toBe(stateOf(id, doi));
       expect(ai.doi).toBe(doi ?? undefined);
-      expect(ai.pdf_url).toBeUndefined();
+      if (doi) expect(ai.pdf_url).toBe(`/paper-pdfs/${id}.pdf`);
+      else expect(ai.pdf_url).toBeUndefined(); // FRC 566.031 has no local PDF.
     }
   });
 

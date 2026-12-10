@@ -29,7 +29,7 @@ describe('Homepage and start-here current research map (#313)', () => {
     expect(map.reciprocityMathematics.sharedVersionDoi).toBe('10.5281/zenodo.21385392');
     for (const p of map.reciprocityMathematics.papers) {
       expect(p.href).toBe(`/en/papers/${p.id}`);
-      expect(p.pdfHref).toBe(p.id === 'FRC-830-006' ? null : `/paper-pdfs/${p.id}.pdf`);
+      expect(p.pdfHref).toBe(`/paper-pdfs/${p.id}.pdf`);
     }
 
     expect(map.thresholdPapers.map((p) => p.id)).toEqual([
@@ -68,13 +68,13 @@ describe('Homepage and start-here current research map (#313)', () => {
         React.createElement(ResearchMapSection, { data: map, lang }),
       );
 
-      // All 8 active FRC 700 threshold papers and all 6 FRC 830 papers present
+      // All 8 active FRC 700 threshold papers and all 7 FRC 830 papers present
       for (let i = 0; i <= 7; i += 1) {
         const id = `FRC-700-${String(i).padStart(3, '0')}`;
         expect(html).toContain(id);
         expect(html).toContain(`/en/papers/${id}`);
       }
-      for (let i = 0; i <= 5; i += 1) {
+      for (let i = 0; i <= 6; i += 1) {
         const id = `FRC-830-${String(i).padStart(3, '0')}`;
         expect(html).toContain(id);
         expect(html).toContain(`/en/papers/${id}`);

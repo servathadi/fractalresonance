@@ -602,6 +602,7 @@ Status note: v0.1 working preprint merged on servathadi/frc-program/main (PR #58
 - Version DOI: 10.5281/zenodo.24985853 (https://doi.org/10.5281/zenodo.24985853)
 - Concept DOI: 10.5281/zenodo.24985852 (https://doi.org/10.5281/zenodo.24985852)
 - alphaXiv: https://www.alphaxiv.org/abs/2612.frc-841-101-live-system-multi-agent-coordination-audit
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-841-101.pdf
 - AI-assistance disclosure: declared in the manuscript (read it on the paper page).
 
 Abstract: A retrospective audit of 225 sanitized production flights over 99.13 days and 48 merged repository PRs finds 42 shared-task/artifact admission holds with no launched run recorded, but 94/99 failures classified as watchdog/stalled reaps. Duration variability, bursty arrivals, and 154/225 unknown harness labels limit transfer from periodic pacing models and automated cross-family gate enforcement. Every negative result and classification discrepancy is retained.
@@ -622,6 +623,7 @@ Status note: Working preprint v0.1 merged on servathadi/frc-program/main (PR #52
 - Version DOI: 10.5281/zenodo.24985861 (https://doi.org/10.5281/zenodo.24985861)
 - Concept DOI: 10.5281/zenodo.24985860 (https://doi.org/10.5281/zenodo.24985860)
 - alphaXiv: https://www.alphaxiv.org/abs/2612.frc-841-102-simulated-commons-to-production-governance
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-841-102.pdf
 - TL;DR: 150 merged changes in a strict 30-day window: 10 with two documented positive gate roles, 46 with one, 94 unattributed; 0/150 exact reviewer-model attestations. Documentary receipts, not authenticated independent execution.
 - AI-assistance disclosure: declared in the manuscript (read it on the paper page).
 
@@ -878,6 +880,7 @@ Abstract: FRC has an exact normalized entropy-coherence ledger involution D(x,y)
 - Version DOI: 10.5281/zenodo.24985849 (https://doi.org/10.5281/zenodo.24985849)
 - Concept DOI: 10.5281/zenodo.24985848 (https://doi.org/10.5281/zenodo.24985848)
 - alphaXiv: https://www.alphaxiv.org/abs/2612.frc-830-006-machine-checked-formal-core-lean4
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-830-006.pdf
 - TL;DR: Seven transparent target propositions, seven Lean-checked core proofs, zero external packages in the root, an isolated pinned companion, and explicit limits on what the checks establish.
 - AI-assistance disclosure: declared in the manuscript (read it on the paper page).
 

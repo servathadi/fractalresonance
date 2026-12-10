@@ -976,6 +976,7 @@
       "status_label": "negative-liveness-results; incomplete-provenance; observational-only; independent-cross-family-review-completed",
       "concept_doi": "10.5281/zenodo.24985852",
       "doi": "10.5281/zenodo.24985853",
+      "pdf_url": "/paper-pdfs/FRC-841-101.pdf",
       "role": "Working preprint v0.1 merged on servathadi/frc-program/main (PR #52, 99bfc5fd) after independent cross-family Antigravity review. Zenodo version DOI 10.5281/zenodo.24985853 (concept DOI 10.5281/zenodo.24985852; https://zenodo.org/records/24985853) is live and accepted in zenodo.org/communities/frc as of 2026-12-08; alphaXiv: https://www.alphaxiv.org/abs/2612.frc-841-101-live-system-multi-agent-coordination-audit; public telemetry replication repository: https://github.com/servathadi/frc-formal-and-telemetry. Human peer review and physical validation are not claimed."
     },
     {
@@ -990,6 +991,7 @@
       "status_label": "retrospective-documentary-audit; observational-only; incomplete-provenance; independent-review-open",
       "concept_doi": "10.5281/zenodo.24985860",
       "doi": "10.5281/zenodo.24985861",
+      "pdf_url": "/paper-pdfs/FRC-841-102.pdf",
       "role": "150 merged changes in a strict 30-day window: 10 with two documented positive gate roles, 46 with one, 94 unattributed; 0/150 exact reviewer-model attestations. Documentary receipts, not authenticated independent execution."
     }
   ],
@@ -1204,7 +1206,8 @@
       "epistemic_status": "machine-checked-formal-core",
       "status_label": "seven-scoped-formal-results; independent-cross-family-review-completed; no-physical-promotion",
       "concept_doi": "10.5281/zenodo.24985848",
-      "doi": "10.5281/zenodo.24985849"
+      "doi": "10.5281/zenodo.24985849",
+      "pdf_url": "/paper-pdfs/FRC-830-006.pdf"
     }
   ],
   "revision_pending_records": [
