@@ -86,6 +86,7 @@ export function PapersIndex({
     const series: PapersGridItem['series'] =
       id?.startsWith('FRC-100') ? '100'
       : id?.startsWith('FRC-566') ? '566'
+      : id?.startsWith('FRC-650') ? '650'
       : id?.startsWith('FRC-700') ? '700'
       : id?.startsWith('FRC-8') ? '800'
       : 'other';
@@ -133,6 +134,7 @@ export function PapersIndex({
         <div className="flex flex-wrap gap-2 mt-5">
           <TaxonomyLink taxon="frc-100" basePath={basePath} lang={lang} className="tag hover:text-frc-gold hover:border-frc-gold transition-colors" />
           <TaxonomyLink taxon="frc-566" basePath={basePath} lang={lang} className="tag hover:text-frc-gold hover:border-frc-gold transition-colors" />
+          <TaxonomyLink taxon="frc-650" basePath={basePath} lang={lang} className="tag hover:text-frc-gold hover:border-frc-gold transition-colors" />
           <TaxonomyLink taxon="frc-700" basePath={basePath} lang={lang} className="tag hover:text-frc-gold hover:border-frc-gold transition-colors" />
           <TaxonomyLink taxon="frc-800" basePath={basePath} lang={lang} className="tag hover:text-frc-gold hover:border-frc-gold transition-colors" />
         </div>

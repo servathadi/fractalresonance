@@ -17,6 +17,10 @@ const SERIES_ALIASES: Record<string, string> = {
   '566-series': 'frc-566',
   'frc-566': 'frc-566',
   'frc 566': 'frc-566',
+  '650': 'frc-650',
+  '650-series': 'frc-650',
+  'frc-650': 'frc-650',
+  'frc 650': 'frc-650',
   '700': 'frc-700',
   '700-series': 'frc-700',
   'frc-700': 'frc-700',
@@ -71,6 +75,14 @@ export const TAXONOMY: TaxonomyEntry[] = [
       es: 'Artículos vivos sobre reciprocidad entropía-coherencia, realizaciones declaradas y pruebas matemáticas o de cierre acotadas.',
       fr: 'Articles vivants sur la réciprocité entropie-cohérence, les réalisations déclarées et les tests mathématiques ou de fermeture délimités.',
       fa: 'مقاله‌های زنده درباره تقابل آنتروپی-همدوسی، تحقق‌های اعلام‌شده، و آزمون‌های ریاضی یا بستارِ محدود.',
+    },
+  },
+  {
+    slug: 'frc-650',
+    group: 'series',
+    labels: { en: 'FRC 650 series', es: 'Serie FRC 650', fr: 'Série FRC 650', fa: 'سری FRC 650' },
+    descriptions: {
+      en: 'Stochastic oscillator benchmarks with declared entropy, coherence and dissipation observables, model assumptions and negative results.',
     },
   },
   {
@@ -193,6 +205,7 @@ export function deriveSeriesTaxon(id?: string): string | undefined {
   if (!id) return undefined;
   if (/^FRC-100(?:-|$)/i.test(id)) return 'frc-100';
   if (/^FRC-566(?:-|$)/i.test(id)) return 'frc-566';
+  if (/^FRC-650(?:-|$)/i.test(id)) return 'frc-650';
   if (/^FRC-700(?:-|$)/i.test(id)) return 'frc-700';
   if (/^FRC-(?:8(?:[0-4][0-9]|[0-9]{2}))(?:-|$)/i.test(id)) return 'frc-800';
   return undefined;

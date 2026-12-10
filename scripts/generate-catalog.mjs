@@ -41,6 +41,7 @@ const ARCHIVED_CONTENT_IDS = {
 const TAXON_ALIASES = {
   '100': 'frc-100', '100-series': 'frc-100', 'frc-100': 'frc-100', 'frc-100-series': 'frc-100',
   '566': 'frc-566', '566-series': 'frc-566', 'frc-566': 'frc-566', 'frc-566-series': 'frc-566',
+  '650': 'frc-650', '650-series': 'frc-650', 'frc-650': 'frc-650', 'frc-650-series': 'frc-650',
   '700': 'frc-700', '700-series': 'frc-700', 'frc-700': 'frc-700', 'frc-700-series': 'frc-700',
   '800': 'frc-800', '800-series': 'frc-800', 'frc-800': 'frc-800',
   ai: 'ai', ia: 'ai', coherence: 'coherence', coherencia: 'coherence', 'cohérence': 'coherence', 'همدوسی': 'coherence',
@@ -58,6 +59,7 @@ function canonicalTaxon(value) {
 function deriveSeriesTaxon(id) {
   if (/^FRC-100(?:-|$)/i.test(id || '')) return 'frc-100';
   if (/^FRC-566(?:-|$)/i.test(id || '')) return 'frc-566';
+  if (/^FRC-650(?:-|$)/i.test(id || '')) return 'frc-650';
   if (/^FRC-700(?:-|$)/i.test(id || '')) return 'frc-700';
   if (/^FRC-8(?:[0-4][0-9]|[0-9]{2})(?:-|$)/i.test(id || '')) return 'frc-800';
   return null;

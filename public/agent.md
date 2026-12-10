@@ -2,11 +2,15 @@
 
 This static vault contains the living **Fractal Resonance Coherence (FRC)** corpus.
 
-Updated: 2026-12-08. Generated deterministically from `content/en/papers/` and `/catalog.json` (41 active papers; 49 published English papers total). Reading order does not rank evidence or imply peer review.
+Updated: 2026-12-10. Generated deterministically from `content/en/papers/` and `/catalog.json` (42 active papers; 50 published English papers total). Reading order does not rank evidence or imply peer review.
 
 **Full corpus digest:** [`/llms-full.txt`](https://fractalresonance.com/llms-full.txt) — one bounded plain-text file with the Two-Register Charter, every published English paper (status labels, abstracts, live DOIs, alphaXiv listings), the falsification ledger, roadmap, changelog, public replication repository, and citation and AI-disclosure rules.
 
 **Sister Site (Separate Cultural/Philosophy Chronicle):** [Shabrang](https://shabrang.ca) hosts *The Liquid Fortress* in a separate register; it is not part of the FRC corpus and supplies no evidence for FRC physics claims. AI index: [https://shabrang.ca/llms.txt](https://shabrang.ca/llms.txt) · full digest: [https://shabrang.ca/llms-full.txt](https://shabrang.ca/llms-full.txt).
+
+Per-paper license declarations (take precedence over the site default):
+- FRC-650-001: CC-BY-4.0
+- FRC-787-787: CC BY-NC-ND 4.0 (manuscript); mixed-license external audit artifacts
 
 For a single self-contained model briefing with no required links, use `FRC-100-100` (v1.1) at `/FRC-100-100.md`. It summarizes the current stance but does not override primary evidence papers. This file remains the concise routing and grounding guide.
 
@@ -48,7 +52,7 @@ For a single self-contained model briefing with no required links, use `FRC-100-
 - **Current core (16):** `FRC-100-000`, `FRC-566-001`, `FRC-566-030`, `FRC-100-001`, `FRC-100-005`, `FRC-100-002`, `FRC-100-100`, `FRC-100-003`, `FRC-100-004`, `FRC-100-006`, `FRC-100-006-002`, `FRC-100-007`, `FRC-100-008`, `FRC-100-009`, `FRC-100-010`, `FRC-100-011`.
 - **Current threshold-framework route (8):** `FRC-700-000` through `FRC-700-007` — active FRC 700 framework preprints (independent review pending) superseding `FRC-700-777`.
 - **Current Reciprocity Mathematics series (7):** `FRC-830-000` through `FRC-830-006` — terminology charter, formal mathematics, and scoped lift obstructions; accurate no-promotion boundary applies.
-- **Frontier (10):** `FRC-100-002-001`, `FRC-787-787`, `FRC-826-829`, `FRC-840-101`, `FRC-841-004`, `FRC-841-100`, `FRC-566-031`, `FRC-787-101`, `FRC-841-101`, `FRC-841-102`.
+- **Frontier (11):** `FRC-100-002-001`, `FRC-787-787`, `FRC-826-829`, `FRC-840-101`, `FRC-841-004`, `FRC-841-100`, `FRC-566-031`, `FRC-650-001`, `FRC-787-101`, `FRC-841-101`, `FRC-841-102`.
 - **Revision pending (2):** `FRC-566-010`, `FRC-566-020` retain living identifiers but must not be used as current evidence.
 - **Superseded historical / origin material:** `FRC-16D-001` (v2.0 (Technical Specification), archived; superseded by FRC-700-000 through FRC-700-007); `FRC-16D-920` (v2.0 (Safety Standard), archived; superseded by FRC-700-000 through FRC-700-007); `FRC-700-777` (v1.0, archived; superseded by FRC-700-000 through FRC-700-007). Do not present as the current 700-series framework or primary physical evidence.
 - **Archive / development history:** `FRC-821-100`, `FRC-840-001`, `FRC-840-LTM-001`. Do not present as current core.
@@ -109,12 +113,13 @@ Prior series release (does not include later preprints without DOIs): concept DO
 
 ## 9) Frontier papers
 
-- [`FRC-787-787`](/en/papers/FRC-787-787) v1.2 — preprint; Concept DOI `10.5281/zenodo.21266619`, Version DOI `10.5281/zenodo.21328432`. Operational and latent coherence-transport protocol awaiting held-out platform validation.
+- [`FRC-787-787`](/en/papers/FRC-787-787) v1.2 — preprint; Concept DOI `10.5281/zenodo.21266619`, Version DOI `10.5281/zenodo.21328432`; License: CC BY-NC-ND 4.0 (manuscript); mixed-license external audit artifacts. Operational and latent coherence-transport protocol awaiting held-out platform validation.
 - [`FRC-826-829`](/en/papers/FRC-826-829) v1.5 — preprint; Concept DOI `10.5281/zenodo.21254441`, Version DOI `10.5281/zenodo.21298186`. Status-labeled mathematical foundations and open problems.
 - [`FRC-840-101`](/en/papers/FRC-840-101) (version not declared in website frontmatter) — Concept DOI `10.5281/zenodo.20416011`, Version DOI `10.5281/zenodo.20416012`. Phase-attention boundary and Recall Smearing Theorem for fixed-state recurrent models.
 - [`FRC-841-004`](/en/papers/FRC-841-004) (version not declared in website frontmatter) — frontier proposal; no Zenodo DOI registered. Frontier architecture proposal; does not establish a new computing paradigm, computational advantage, or validated physical implementation.
 - [`FRC-841-100`](/en/papers/FRC-841-100) v0.2 — working paper (v0.2, pending independent peer review); Concept DOI `10.5281/zenodo.24760114`, Version DOI `10.5281/zenodo.24867488`. Working paper v0.2 (live on Zenodo and alphaXiv; pending independent peer review): signed phase pacing beneath discrete governance, with established probability and splay models attributed, analytical results checked numerically rather than formal machine-checked proofs, and preregistered R6 coordinator-degradation results. Reliable leases remain preferred when available; signed pacing loses to backoff at every R6 level and assumes reliable peer broadcasts and an available ledger. Phase dynamics govern only cadence, backpressure, and telemetry, never identity, authority, or review decisions.
 - [`FRC-566-031`](/en/papers/FRC-566-031) v0.1 — working preprint (v0.1, source merged); no Zenodo DOI registered in current source. Working preprint v0.1 merged on servathadi/frc-program/main (PR #54, 46866344) after independent cross-family Antigravity review. No DOI or release deposit; human peer review and physical validation are not claimed.
+- [`FRC-650-001`](/en/papers/FRC-650-001) v0.1 — working preprint (v0.1, published on Zenodo; internal technical gate R2 GREEN); Concept DOI `10.5281/zenodo.25065265`, Version DOI `10.5281/zenodo.25065266`; License: CC-BY-4.0. Conditional oscillator calibration: constant state-entropy slope fails near locking, unilateral acceleration can raise EPR, and strong phase-only coupling with soft amplitudes can lose. 558 finite-generator evaluations; 24/24 UP-forcing wedge cells remain negative at N=80, with two probes reversing by N=240. Bounded Gaussian/sign Lean results, no universal dissipation law.
 - [`FRC-787-101`](/en/papers/FRC-787-101) v0.1 — working preprint; no Zenodo DOI registered in current source. A proposed quantum-turbulence test with independent channels, G0–G6 kill conditions, and an exact-mimic identifiability boundary; no experimental validation.
 - [`FRC-841-101`](/en/papers/FRC-841-101) v0.1 — working preprint (v0.1, Zenodo DOI live); Concept DOI `10.5281/zenodo.24985852`, Version DOI `10.5281/zenodo.24985853`. Working preprint v0.1 merged on servathadi/frc-program/main (PR #52, 99bfc5fd) after independent cross-family Antigravity review. Zenodo version DOI 10.5281/zenodo.24985853 (concept DOI 10.5281/zenodo.24985852; https://zenodo.org/records/24985853) is live and accepted in zenodo.org/communities/frc as of 2026-12-08; alphaXiv: https://www.alphaxiv.org/abs/2612.frc-841-101-live-system-multi-agent-coordination-audit; public telemetry replication repository: https://github.com/servathadi/frc-formal-and-telemetry. Human peer review and physical validation are not claimed.
 - [`FRC-841-102`](/en/papers/FRC-841-102) v0.1 — working preprint (v0.1, Zenodo DOI live); Concept DOI `10.5281/zenodo.24985860`, Version DOI `10.5281/zenodo.24985861`. 150 merged changes in a strict 30-day window: 10 with two documented positive gate roles, 46 with one, 94 unattributed; 0/150 exact reviewer-model attestations. Documentary receipts, not authenticated independent execution.

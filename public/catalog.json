@@ -1,7 +1,7 @@
 {
   "$schema": "https://fractalresonance.com/catalog.schema.json",
   "version": "1.0.0",
-  "generated": "2026-12-08T20:59:03.775Z",
+  "generated": "2026-12-10T20:39:00.142Z",
   "site": {
     "url": "https://fractalresonance.com",
     "name": "Fractal Resonance Coherence",
@@ -10,9 +10,9 @@
   },
   "statistics": {
     "languages": 4,
-    "totalItems": 180,
+    "totalItems": 181,
     "byType": {
-      "papers": 79,
+      "papers": 80,
       "articles": 28,
       "concepts": 36,
       "topics": 8,
@@ -21,7 +21,7 @@
       "people": 4
     },
     "byLanguage": {
-      "en": 78,
+      "en": 79,
       "es": 34,
       "fa": 34,
       "fr": 34
@@ -978,6 +978,47 @@
           ],
           "status": "published",
           "wordCount": 2098
+        },
+        {
+          "id": "FRC-650-001",
+          "title": "When Does Synchronization Reduce Dissipation? Testing FRC Reciprocity Against Thermodynamically Consistent Stochastic Oscillators",
+          "url": "https://fractalresonance.com/en/papers/FRC-650-001",
+          "path": "/en/papers/FRC-650-001",
+          "abstract": "Synchronization does not determine dissipation without a specified dynamics, observable and comparison path. We use the FRC expression $dS+k^*d\\ln C=0$ as a testable measurement device and calibrate it against two thermodynamically specified oscillator families. A finite-state Markov benchmark implements the rates of Chudak, Esposito and Ptaszyński, while a source-based comparison retains the amplitude-current decomposition of Burnet, Kharbanda, Tobias and Sabass. Three failures are load-bearing. First, constant state-entropy slope fails near phase locking: an unwrapped Gaussian gives exactly $k^*_{\\rm state}=1/(2|\\ln C|)$, with $S-\\tfrac12\\ln(-\\ln C)$ constant. Second, synchronization can increase entropy production under unilateral acceleration; the deterministic synchronized-versus-free contrast is nonpositive precisely when $\\omega(K_Xf_X-K_Yf_Y)\\leq0$, for positive total coupling and inverse temperature. Third, soft radial fluctuations permit phase coupling to increase dissipation even with reciprocal interactions; strong coupling produces $k\\ln(k/T_{\\rm eff})$ growth. Full Cartesian coupling supplies a bounded positive example with reduced dissipation and improved temporal coherence. Lean verifies the displayed Gaussian calculus and sign implications, including coupling cancellation, not their stochastic derivations. Across 558 finite-generator evaluations the maximum stationary residual is $5.68\\times10^{-14}$; explicit sign reversals with system size distinguish finite-size deviations from exact deterministic identities. The resulting staircase is a conditional diagnostic, not a universal entropy-production principle.",
+          "date": "2026-12-10",
+          "author": "Hadi Servat",
+          "doi": "10.5281/zenodo.25065266",
+          "conceptDoi": "10.5281/zenodo.25065265",
+          "alphaxivUrl": "https://www.alphaxiv.org/abs/2612.frc-650-001-synchronization-dissipation-reciprocity",
+          "version": "v0.1",
+          "statusLabel": "zenodo-v0.1-live; internal-independent-technical-gate-r2-green; model-specific",
+          "statusNote": "Published on Zenodo v0.1 as of 2026-12-10: version DOI 10.5281/zenodo.25065266, concept DOI 10.5281/zenodo.25065265; record https://zenodo.org/records/25065266 created 2026-12-10T19:47:39Z, CC-BY-4.0, accepted into zenodo.org/communities/frc. Public discussion mirror: https://www.alphaxiv.org/abs/2612.frc-650-001-synchronization-dissipation-reciprocity. Claude (claude-opus-5-5) manuscript R2 GREEN (P0 0 / P1 0 / P2 0) is an internal independent technical gate on frozen PDF SHA-256 98f2d989e80b50cf2bbdd527517f7a118637c1b311d40c1ffabe86021764d68d, not external journal peer acceptance. Physics = Coherence; the 558-evaluation benchmark, 24/24 negative N=80 wedge cells, two N=240 reversal probes and bounded formalization retain their source-specific limits.",
+          "publicationState": "working preprint (v0.1, published on Zenodo; internal technical gate R2 GREEN)",
+          "epistemicStatus": "frontier",
+          "retrievalPriority": 80,
+          "canonStatus": "frontier",
+          "cover": "/media/en/papers/FRC-650-001/summary.png",
+          "tier": "applied",
+          "series": "FRC 650 — Stochastic Oscillator Benchmarks",
+          "tags": [
+            "coherence",
+            "entropy",
+            "reciprocity",
+            "kuramoto",
+            "stochastic-oscillators",
+            "thermodynamics"
+          ],
+          "taxons": [
+            "coherence",
+            "entropy",
+            "reciprocity",
+            "kuramoto",
+            "stochastic-oscillators",
+            "thermodynamics",
+            "frc-650"
+          ],
+          "status": "published",
+          "wordCount": 3774
         },
         {
           "id": "FRC-700-000",

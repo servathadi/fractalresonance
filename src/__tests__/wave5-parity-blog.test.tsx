@@ -102,5 +102,5 @@ describe('Wave 5 working revisions and program dispatch', () => {
     for (const record of ['24874058', '24874059', '24874061', '24874062', '24874069']) expect(container.querySelector(`a[href="https://doi.org/10.5281/zenodo.${record}"]`)).not.toBeNull();
     unmount();
     for (const text of ['94/99', '68.4%', '1.21', '2.99', '55 objections', '17.885932', 'Test Idea / Structural Analogy']) expect(post.body).toContain(text);
-  }, 60_000); // Real feeds and sitemap traverse all four locales of the corpus.
+  }, 90_000); // Match program-record coverage: real feeds and sitemap traverse all four locales.
 });
