@@ -1,7 +1,7 @@
 {
   "name": "Fractal Resonance Coherence (FRC) Agent Quickstart",
   "version": "2.2.0",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "full_corpus_digest": {
     "url": "https://fractalresonance.com/llms-full.txt",
     "path": "/llms-full.txt",
@@ -25,8 +25,8 @@
     "generator": "scripts/generate-ai-entrypoints.mjs"
   },
   "catalog_summary": {
-    "published_english_papers": 49,
-    "active_papers": 41,
+    "published_english_papers": 50,
+    "active_papers": 42,
     "revision_pending": 2,
     "superseded_origin": 3,
     "archive": 3
@@ -137,6 +137,7 @@
       "FRC-841-004",
       "FRC-841-100",
       "FRC-566-031",
+      "FRC-650-001",
       "FRC-787-101",
       "FRC-841-101",
       "FRC-841-102"
@@ -410,6 +411,15 @@
       "epistemic_status": "exact-algebra-and-reproducible-simulation",
       "status_label": "r2-null-gain; target-leakage-exposed; comparator-domain-erratum; independent-cross-family-review-completed",
       "url": "/en/papers/FRC-566-031"
+    },
+    {
+      "id": "FRC-650-001",
+      "version": "v0.1",
+      "publication_state": "working preprint (v0.1, DOI reserved; archive publication and independent Claude gate pending)",
+      "canon_status": "frontier",
+      "epistemic_status": "analytical-calibration-and-numerical-benchmark",
+      "status_label": "release-candidate; doi-reserved-unsubmitted; independent-review-pending; model-specific",
+      "url": "/en/papers/FRC-650-001"
     },
     {
       "id": "FRC-700-000",
@@ -951,6 +961,21 @@
       "status_label": "r2-null-gain; target-leakage-exposed; comparator-domain-erratum; independent-cross-family-review-completed",
       "doi_status": "not declared in current website source",
       "role": "Working preprint v0.1 merged on servathadi/frc-program/main (PR #54, 46866344) after independent cross-family Antigravity review. No DOI or release deposit; human peer review and physical validation are not claimed."
+    },
+    {
+      "id": "FRC-650-001",
+      "title": "When Does Synchronization Reduce Dissipation? Testing FRC Reciprocity Against Thermodynamically Consistent Stochastic Oscillators",
+      "url": "/en/papers/FRC-650-001",
+      "version": "v0.1",
+      "date": "2026-12-10",
+      "publication_state": "working preprint (v0.1, DOI reserved; archive publication and independent Claude gate pending)",
+      "canon_status": "frontier",
+      "epistemic_status": "analytical-calibration-and-numerical-benchmark",
+      "status_label": "release-candidate; doi-reserved-unsubmitted; independent-review-pending; model-specific",
+      "doi": "10.5281/zenodo.25065266",
+      "doi_status": "reserved; archive publication unproven",
+      "pdf_url": "/paper-pdfs/FRC-650-001.pdf",
+      "role": "Conditional oscillator calibration: constant state-entropy slope fails near locking, unilateral acceleration can raise EPR, and strong phase-only coupling with soft amplitudes can lose. 550 finite-generator evaluations; bounded Gaussian/sign Lean results, no universal dissipation law."
     },
     {
       "id": "FRC-787-101",

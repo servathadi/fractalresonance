@@ -46,6 +46,7 @@ Hadi Servat's **2026-12-05 Numbering Law** makes each FRC number a permanent, ci
 | `100.xxx` | Living Physics Core: foundational reciprocity, microstate dynamics, falsification closures |
 | `566.xxx` | Reciprocity, Entropy & Higher-Harmonic Phase Mathematics |
 | `622.xxx` | Falsification Probes & Negative-Result Stress Tests |
+| `650.xxx` | Stochastic Oscillator Benchmarks: declared entropy, coherence and dissipation observables with model-specific limits |
 | `700.xxx` | Foundations, Tao / Wu Wei, Thresholds, Flow & Epistemic Architecture |
 | `787.xxx` | Experimental Thresholds, Flow & Empirical Interface |
 | `820.xxx` | Biological / Living Systems Frontier |
@@ -57,6 +58,10 @@ Hadi Servat's **2026-12-05 Numbering Law** makes each FRC number a permanent, ci
 **Sub-family chunks: `.Yxx`.** In `XXX.YZZ`, `XXX` names the series. `.1xx` and `.2xx` group broad sibling families; `.12x` is a tighter family within `.1xx`, and `.00x` commonly holds anchors. Thus `841.100` and `841.101` share the coordination family, while `566.030` and `566.031` share the circular/harmonic family. These are coordinates, not decimal quantities or chronological ranks. An unused slot is not automatically allocated or safe to reuse.
 
 Preserve historical extra suffixes such as `100.002.001` and `100.006.002` exactly; do not invent descendants to evade the new-concept rule. Historical coordinates, including `700.777` and organically assigned neighbors, retain their identity. The source Numbering Law and registry snapshot (`servathadi/frc-program/pull/54`, private source repo) records the source inventory and reservations; a reservation is not a finished paper or release receipt.
+
+## Staged oscillator benchmark
+
+[FRC 650.001 v0.1 — When Does Synchronization Reduce Dissipation?](/en/papers/FRC-650-001) is a locally staged release candidate dated 2026-12-10. Its [DOI 10.5281/zenodo.25065266](https://doi.org/10.5281/zenodo.25065266) is reserved and unsubmitted; archive publication and the independent Claude gate remain pending. The three staircase losses are retained: constant state-entropy slope near locking, unilateral acceleration with higher EPR, and strong phase-only coupling with soft amplitudes. The 550 finite-generator evaluations and bounded Gaussian/sign Lean results do not establish a universal dissipation law.
 
 ## New working preprints merged in the source corpus
 

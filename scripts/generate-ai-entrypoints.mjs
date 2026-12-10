@@ -486,7 +486,9 @@ function formatJsonPaperEntry(paper, { includeRole = false, includeStatusNote = 
   if (paper.doi) entry.doi = paper.doi;
   if (paper.priorVersionDoi) entry.prior_version_doi = paper.priorVersionDoi;
   if (paper.alphaxivUrl) entry.alphaxiv_url = paper.alphaxivUrl;
-  if (!paper.doi && paper.priorVersionDoi) {
+  if (paper.doi && hasReservedDoi(paper)) {
+    entry.doi_status = 'reserved; archive publication unproven';
+  } else if (!paper.doi && paper.priorVersionDoi) {
     entry.doi_status = `${paper.version || 'current revision'} has no new Zenodo record`;
   } else if (!paper.doi && !paper.conceptDoi) {
     entry.doi_status = 'not declared in current website source';
@@ -1338,6 +1340,10 @@ function formatPaperDigest(paper, { route, includeAbstract = true } = {}) {
   return lines;
 }
 
+function hasReservedDoi(paper) {
+  return /reserved|unsubmitted|unpublished/i.test(`${paper.publicationState || ''} ${paper.statusLabel || ''}`);
+}
+
 function buildLlmsFullTxt(corpus, root) {
   const ledger = readPublicJson(root, 'falsification-ledger.json');
   const roadmap = readPublicJson(root, 'roadmap.json');
@@ -1378,7 +1384,8 @@ function buildLlmsFullTxt(corpus, root) {
     throw new Error(`llms-full digest does not cover every published English paper (missing: ${missing.join(', ')}).`);
   }
 
-  const liveRecords = corpus.papers.filter((p) => !p.isArchive && (p.doi || p.listingAlphaxivUrl));
+  const reservedRecords = corpus.papers.filter((p) => !p.isArchive && p.doi && hasReservedDoi(p));
+  const liveRecords = corpus.papers.filter((p) => !p.isArchive && !hasReservedDoi(p) && (p.doi || p.listingAlphaxivUrl));
   const alphaxivRecords = corpus.papers.filter((p) => p.listingAlphaxivUrl);
   const disclosurePapers = corpus.papers.filter((p) => p.hasAiDisclosure).map((p) => p.id);
   const books = [
@@ -1455,7 +1462,7 @@ function buildLlmsFullTxt(corpus, root) {
 
   lines.push('## 3. Live publication records (DOIs and alphaXiv)');
   lines.push('');
-  lines.push(`Every non-archive published English paper with a declared version DOI or alphaXiv listing (${liveRecords.length} records). Resolve a DOI at https://doi.org/<DOI>.`);
+  lines.push(`Non-archive published English paper records with a declared version DOI or alphaXiv listing, excluding explicitly reserved or unpublished identifiers (${liveRecords.length} records). Resolve a DOI at https://doi.org/<DOI>.`);
   lines.push('');
   lines.push('| Paper | Version | Version DOI | Concept DOI | alphaXiv |');
   lines.push('|---|---|---|---|---|');
@@ -1463,6 +1470,16 @@ function buildLlmsFullTxt(corpus, root) {
     lines.push(`| ${p.id} | ${p.version || '—'} | ${p.doi || '—'} | ${p.conceptDoi || '—'} | ${p.listingAlphaxivUrl || '—'} |`);
   }
   lines.push('');
+  if (reservedRecords.length > 0) {
+    lines.push('### Reserved identifiers (archive publication unproven)');
+    lines.push('');
+    lines.push('These identifiers are reservations, not live publication records or independent review receipts.');
+    lines.push('');
+    for (const p of reservedRecords) {
+      lines.push(`- ${p.id} ${p.version || ''}: DOI ${p.doi}; ${p.publicationState}.`);
+    }
+    lines.push('');
+  }
   lines.push(`alphaXiv listings (${alphaxivRecords.length}):`);
   for (const p of alphaxivRecords) {
     lines.push(`- ${p.id} ${p.version || ''}`.trimEnd() + `: ${p.listingAlphaxivUrl}`);

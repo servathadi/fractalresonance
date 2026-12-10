@@ -15,7 +15,7 @@ export interface PapersGridItem {
   date?: string;
   href: string;
   tags: string[];
-  series: '100' | '566' | '700' | '800' | 'other';
+  series: '100' | '566' | '650' | '700' | '800' | 'other';
   doi?: string;
   conceptDoi?: string;
   canonStatus: PaperCanonStatus;
@@ -189,7 +189,7 @@ export function PapersGridClient({ items, lang = 'en' }: { items: PapersGridItem
   const searchParams = useSearchParams();
   const t = DICT[lang] || DICT['en'];
   const rawSeries = searchParams?.get('series');
-  const series: 'All' | PapersGridItem['series'] = rawSeries === '100' || rawSeries === '566' || rawSeries === '700' || rawSeries === '800' || rawSeries === 'other' ? rawSeries : 'All';
+  const series: 'All' | PapersGridItem['series'] = rawSeries === '100' || rawSeries === '566' || rawSeries === '650' || rawSeries === '700' || rawSeries === '800' || rawSeries === 'other' ? rawSeries : 'All';
   const rawScope = searchParams?.get('scope');
   const scope: 'current' | 'all' | 'archive' = rawScope === 'all' || rawScope === 'archive' ? rawScope : 'current';
   const tag = searchParams?.get('tag') ? canonicalizeTaxon(searchParams.get('tag') || '') : 'All';
@@ -239,6 +239,7 @@ export function PapersGridClient({ items, lang = 'en' }: { items: PapersGridItem
   const seriesBadge: Record<PapersGridItem['series'], string> = {
     '100': '100',
     '566': '566',
+    '650': '650',
     '700': `700 · ${t.thresholdBadge}`,
     '800': '800',
     other: '—',
@@ -289,7 +290,7 @@ export function PapersGridClient({ items, lang = 'en' }: { items: PapersGridItem
         </div>
 
         <div className="flex flex-wrap gap-2">
-          {(['All', '100', '566', '700', '800', 'other'] as const).map((s) => (
+          {(['All', '100', '566', '650', '700', '800', 'other'] as const).map((s) => (
             <Link
               key={s}
               href={filterHref({ series: s })}

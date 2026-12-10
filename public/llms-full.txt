@@ -6,8 +6,8 @@ Site: https://fractalresonance.com
 This file: https://fractalresonance.com/llms-full.txt
 Author: Hadi Servat (ORCID: 0009-0004-7412-5129)
 License: CC BY-NC-ND 4.0 unless a record states otherwise
-Updated: 2026-12-08
-Coverage: 49 published English papers (41 active, 2 revision pending, 3 superseded origin, 3 archive); 13 falsification-ledger entries; 4 roadmap pillars; 6 dated changelog entries.
+Updated: 2026-12-10
+Coverage: 50 published English papers (42 active, 2 revision pending, 3 superseded origin, 3 archive); 13 falsification-ledger entries; 4 roadmap pillars; 6 dated changelog entries.
 Generator: scripts/generate-ai-entrypoints.mjs (deterministic; derived from content/en/papers/*.md, public/catalog.json, public/falsification-ledger.json, public/roadmap.json, public/changelog.json)
 Sister site (separate cultural / philosophy chronicle): https://shabrang.ca · https://shabrang.ca/llms.txt · https://shabrang.ca/llms-full.txt
 
@@ -73,7 +73,7 @@ Epistemic distinctions (keep strictly separate):
 
 ## 3. Live publication records (DOIs and alphaXiv)
 
-Every non-archive published English paper with a declared version DOI or alphaXiv listing (35 records). Resolve a DOI at https://doi.org/<DOI>.
+Non-archive published English paper records with a declared version DOI or alphaXiv listing, excluding explicitly reserved or unpublished identifiers (35 records). Resolve a DOI at https://doi.org/<DOI>.
 
 | Paper | Version | Version DOI | Concept DOI | alphaXiv |
 |---|---|---|---|---|
@@ -112,6 +112,12 @@ Every non-archive published English paper with a declared version DOI or alphaXi
 | FRC-841-100 | v0.2 | 10.5281/zenodo.24867488 | 10.5281/zenodo.24760114 | https://www.alphaxiv.org/abs/2612.frc-841-100-phase-coupled-coordination-discrete-governance |
 | FRC-841-101 | v0.1 | 10.5281/zenodo.24985853 | 10.5281/zenodo.24985852 | https://www.alphaxiv.org/abs/2612.frc-841-101-live-system-multi-agent-coordination-audit |
 | FRC-841-102 | v0.1 | 10.5281/zenodo.24985861 | 10.5281/zenodo.24985860 | https://www.alphaxiv.org/abs/2612.frc-841-102-simulated-commons-to-production-governance |
+
+### Reserved identifiers (archive publication unproven)
+
+These identifiers are reservations, not live publication records or independent review receipts.
+
+- FRC-650-001 v0.1: DOI 10.5281/zenodo.25065266; working preprint (v0.1, DOI reserved; archive publication and independent Claude gate pending).
 
 alphaXiv listings (6):
 - FRC-100-006 v2.0: https://www.alphaxiv.org/abs/2611.frc-100-006-born-rule-equilibrium-admissibility-gates
@@ -468,7 +474,7 @@ Abstract: FRC 100.011 v1.3 is the vocabulary and claim-status crosswalk for the 
 
 Status note: Wave 1 translation table release (v1.3): live on Zenodo (Version DOI 10.5281/zenodo.24575217; Concept DOI 10.5281/zenodo.21284063; supersedes prior published v1.2, 10.5281/zenodo.21298180).
 
-### 5.3 Frontier papers (9)
+### 5.3 Frontier papers (10)
 
 #### FRC-787-787 — Lambda-Flight v1.2: Operational and Latent Coherence Transport Models
 
@@ -571,6 +577,25 @@ Status note: Working paper v0.2, pending independent peer review. Live on Zenodo
 Abstract: Balanced three-phase states cancel the first harmonic while retaining the third, but harmonic magnitudes alone cannot identify temporal order or global phase orientation. We independently reproduce the supplied notebook's exact comparator, exhaustive coloring, diffusion, pulse, and standard-map forecasting examples. Adding the second harmonic to a forecast baseline with past stretching has an interval spanning zero; a future-target leakage control is explicitly invalid for forecasting. We supply a domain erratum for the cosine-based fuzzy complement in FRC 841.004 and distinguish finite numerical checks from the separately reserved formal-proof coordinate FRC 830.006.
 
 Status note: Working preprint v0.1 merged on servathadi/frc-program/main (PR #54, 46866344) after independent cross-family Antigravity review. No DOI or release deposit; human peer review and physical validation are not claimed.
+
+#### FRC-650-001 — When Does Synchronization Reduce Dissipation? Testing FRC Reciprocity Against Thermodynamically Consistent Stochastic Oscillators v0.1
+
+- Route: frontier
+- Version: v0.1
+- Date: 2026-12-10
+- Publication state: working preprint (v0.1, DOI reserved; archive publication and independent Claude gate pending)
+- Canon / epistemic status: frontier / analytical-calibration-and-numerical-benchmark
+- Status label: release-candidate; doi-reserved-unsubmitted; independent-review-pending; model-specific
+- Register: physics
+- Page: https://fractalresonance.com/en/papers/FRC-650-001
+- Version DOI: 10.5281/zenodo.25065266 (https://doi.org/10.5281/zenodo.25065266)
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-650-001.pdf
+- TL;DR: Conditional oscillator calibration: constant state-entropy slope fails near locking, unilateral acceleration can raise EPR, and strong phase-only coupling with soft amplitudes can lose. 550 finite-generator evaluations; bounded Gaussian/sign Lean results, no universal dissipation law.
+- AI-assistance disclosure: declared in the manuscript (read it on the paper page).
+
+Abstract: Synchronization does not determine dissipation without a specified dynamics, observable and comparison path. We use the FRC expression $dS+k^*d\ln C=0$ as a testable measurement device and calibrate it against two thermodynamically specified oscillator families. A finite-state Markov benchmark implements the rates of Chudak, Esposito and Ptaszyński, while a source-based comparison retains the amplitude-current decomposition of Burnet, Kharbanda, Tobias and Sabass. Three failures are load-bearing. First, constant state-entropy slope fails near phase locking: an unwrapped Gaussian gives exactly $k^*_{\rm state}=1/(2|\ln C|)$, with $S-\tfrac12\ln(-\ln C)$ constant. Second, synchronization can increase entropy production under unilateral acceleration; the deterministic synchronized-versus-free contrast is nonpositive precisely when $\omega(K_Xf_X-K_Yf_Y)\leq0$, for positive total coupling and inverse temperature. Third, soft radial fluctuations permit phase coupling to increase dissipation even with reciprocal interactions; strong coupling produces $k\ln(k/T_{\rm eff})$ growth. Full Cartesian coupling supplies a bounded positive example with reduced dissipation and improved temporal coherence. Lean verifies the displayed Gaussian calculus and sign implications, not their stochastic derivations. Across 550 finite-generator points the maximum stationary residual is $1.07\times10^{-14}$; convergence tests distinguish finite-size deviations from exact deterministic identities. The resulting staircase is a conditional diagnostic, not a universal entropy-production principle.
+
+Status note: Local release candidate v0.1 dated 2026-12-10. DOI 10.5281/zenodo.25065266 is reserved and unsubmitted; archive publication and independent Claude gate pending. No alphaXiv listing or independent peer acceptance is claimed. Physics = Coherence. Gaussian state entropy, finite-state EPR contrasts, and soft-amplitude source results retain separate assumptions and limits.
 
 #### FRC-787-101 — Quantum Turbulence Dissipation and Reciprocity Scaling: A Preregistered Experimental Interface Proposal v0.1
 
@@ -1269,7 +1294,7 @@ Archived / superseded 2025 books (noindex; not current canon): ecr-textbook (Oct
 - Quote the paper's publication state and status label with any claim. Do not upgrade a working preprint, a Zenodo record, or an alphaXiv listing to peer-reviewed status.
 - Keep negative results at their tested scope and report falsification-ledger entries alongside the claims they constrain.
 - Human authorship and editorial responsibility for the corpus: Hadi Servat.
-- Papers with a declared AI-assistance disclosure in their manuscript: FRC-566-031, FRC-830-006, FRC-841-101, FRC-841-102. Read and preserve that disclosure from the paper page when reproducing authorship or provenance.
+- Papers with a declared AI-assistance disclosure in their manuscript: FRC-566-031, FRC-650-001, FRC-830-006, FRC-841-101, FRC-841-102. Read and preserve that disclosure from the paper page when reproducing authorship or provenance.
 - An AI-generated answer or summary built from this file should say it is a summary, name the paper versions consulted, and not present itself as a statement by the author.
 - License: CC BY-NC-ND 4.0 unless a record states otherwise. Attribute the author, link the source, and do not redistribute modified versions of the manuscripts.
 

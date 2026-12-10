@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T20:59:03.019Z",
+  "generated": "2026-12-10T19:25:21.672Z",
   "documents": [
     {
       "id": "FRC-100-000",
@@ -655,6 +655,39 @@
       "version": "v0.1",
       "muLevel": "mu4",
       "doi": null,
+      "conceptDoi": null,
+      "epistemicStatus": "frontier",
+      "retrievalPriority": 80
+    },
+    {
+      "id": "FRC-650-001",
+      "type": "papers",
+      "lang": "en",
+      "title": "When Does Synchronization Reduce Dissipation? Testing FRC Reciprocity Against Thermodynamically Consistent Stochastic Oscillators",
+      "abstract": "Synchronization does not determine dissipation without a specified dynamics, observable and comparison path. We use the FRC expression $dS+k^*d\\ln C=0$ as a testable measurement device and calibrate it against two thermodynamically specified oscillator families. A finite-state Markov benchmark implements the rates of Chudak, Esposito and Ptaszyński, while a source-based comparison retains the amplitude-current decomposition of Burnet, Kharbanda, Tobias and Sabass. Three failures are load-bearing. First, constant state-entropy slope fails near phase locking: an unwrapped Gaussian gives exactly $k^*_{\\rm state}=1/(2|\\ln C|)$, with $S-\\tfrac12\\ln(-\\ln C)$ constant. Second, synchronization can increase entropy production under unilateral acceleration; the deterministic synchronized-versus-free contrast is nonpositive precisely when $\\omega(K_Xf_X-K_Yf_Y)\\leq0$, for positive total coupling and inverse temperature. Third, soft radial fluctuations permit phase coupling to increase dissipation even with reciprocal interactions; strong coupling produces $k\\ln(k/T_{\\rm eff})$ growth. Full Cartesian coupling supplies a bounded positive example with reduced dissipation and improved temporal coherence. Lean verifies the displayed Gaussian calculus and sign implications, not their stochastic derivations. Across 550 finite-generator points the maximum stationary residual is $1.07\\times10^{-14}$; convergence tests distinguish finite-size deviations from exact deterministic identities. The resulting staircase is a conditional diagnostic, not a universal entropy-production principle.",
+      "tags": [
+        "coherence",
+        "entropy",
+        "reciprocity",
+        "kuramoto",
+        "stochastic-oscillators",
+        "thermodynamics"
+      ],
+      "taxons": [
+        "coherence",
+        "entropy",
+        "reciprocity",
+        "kuramoto",
+        "stochastic-oscillators",
+        "thermodynamics",
+        "frc-650"
+      ],
+      "content": "FRC 650.001 v0.1 > Local staging · v0.1 · DOI reserved and unsubmitted · independent Claude gate pending. The date 2026-12-10 is the manuscript's declared publication date; archive publication has not been established. The reserved Zenodo DOI is not a live-publication or peer-review receipt. Release requires the independent Claude gate and Zenodo publication; no alphaXiv listing is asserted. > > Frozen PDF: Download FRC 650.001 v0.1 (428,302 bytes; SHA-256 ). This HTML carrier adapts metadata,...",
+      "url": "/en/papers/FRC-650-001",
+      "date": "Thu Dec 10 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
+      "version": "v0.1",
+      "muLevel": null,
+      "doi": "10.5281/zenodo.25065266",
       "conceptDoi": null,
       "epistemicStatus": "frontier",
       "retrievalPriority": 80
@@ -4214,15 +4247,15 @@
     }
   ],
   "stats": {
-    "total": 139,
+    "total": 140,
     "byLang": {
-      "en": 85,
+      "en": 86,
       "es": 18,
       "fa": 18,
       "fr": 18
     },
     "byType": {
-      "papers": 71,
+      "papers": 72,
       "articles": 4,
       "concepts": 16,
       "topics": 8,

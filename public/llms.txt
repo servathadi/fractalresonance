@@ -2,8 +2,8 @@
 # https://fractalresonance.com
 # Author: Hadi Servat (ORCID: 0009-0004-7412-5129)
 # License: CC BY-NC-ND 4.0
-# Updated: 2026-12-08
-# Source: Derived deterministically from content/en/papers/ and public/catalog.json (41 active papers; 49 published English papers total)
+# Updated: 2026-12-10
+# Source: Derived deterministically from content/en/papers/ and public/catalog.json (42 active papers; 50 published English papers total)
 
 > Full corpus digest for AI context windows: https://fractalresonance.com/llms-full.txt
 
@@ -81,8 +81,8 @@ Current threshold-framework route (8 papers):
 Current Reciprocity Mathematics series (7 papers):
 - FRC-830-000 through FRC-830-006: terminology charter, formal mathematics, and sharp lift obstructions. FRC-830-005 v0.3 (Zenodo DOI 10.5281/zenodo.24572231, live on alphaXiv; 42/42 independent Python verification checks passing, formal human peer review pending) excludes every affine/CPTP qubit channel on any nonempty open coherent subset of the Bloch ball (1D-circle sharp); empty-interior, projective-instrument, and d>=3 gates remain open, and no physical, categorical, Born-style, or Majid-style self-duality is established.
 
-Frontier (10 papers):
-- FRC-100-002-001, FRC-787-787, FRC-826-829, FRC-840-101, FRC-841-004, FRC-841-100, FRC-566-031, FRC-787-101, FRC-841-101, FRC-841-102.
+Frontier (11 papers):
+- FRC-100-002-001, FRC-787-787, FRC-826-829, FRC-840-101, FRC-841-004, FRC-841-100, FRC-566-031, FRC-650-001, FRC-787-101, FRC-841-101, FRC-841-102.
 
 Revision pending (2 living identifiers, not current evidence):
 - FRC-566-010, FRC-566-020.
@@ -278,6 +278,14 @@ Version: v0.1
 Status: working preprint (v0.1, source merged) | canon: frontier | epistemic: exact-algebra-and-reproducible-simulation | status label: r2-null-gain; target-leakage-exposed; comparator-domain-erratum; independent-cross-family-review-completed
 DOI: not currently declared.
 Role: Working preprint v0.1 merged on servathadi/frc-program/main (PR #54, 46866344) after independent cross-family Antigravity review. No DOI or release deposit; human peer review and physical validation are not claimed.
+
+FRC-650-001: When Does Synchronization Reduce Dissipation? Testing FRC Reciprocity Against Thermodynamically Consistent Stochastic Oscillators v0.1
+URL: https://fractalresonance.com/en/papers/FRC-650-001
+Version: v0.1
+Status: working preprint (v0.1, DOI reserved; archive publication and independent Claude gate pending) | canon: frontier | epistemic: analytical-calibration-and-numerical-benchmark | status label: release-candidate; doi-reserved-unsubmitted; independent-review-pending; model-specific
+Version DOI: 10.5281/zenodo.25065266
+PDF: https://fractalresonance.com/paper-pdfs/FRC-650-001.pdf
+Role: Conditional oscillator calibration: constant state-entropy slope fails near locking, unilateral acceleration can raise EPR, and strong phase-only coupling with soft amplitudes can lose. 550 finite-generator evaluations; bounded Gaussian/sign Lean results, no universal dissipation law.
 
 FRC-787-101: Quantum Turbulence Dissipation and Reciprocity Scaling: A Preregistered Experimental Interface Proposal v0.1
 URL: https://fractalresonance.com/en/papers/FRC-787-101
