@@ -2,6 +2,10 @@
   "name": "Fractal Resonance Coherence (FRC) Agent Quickstart",
   "version": "2.2.0",
   "updated": "2026-12-10",
+  "paper_license_overrides": {
+    "FRC-650-001": "CC-BY-4.0",
+    "FRC-787-787": "CC BY-NC-ND 4.0 (manuscript); mixed-license external audit artifacts"
+  },
   "full_corpus_digest": {
     "url": "https://fractalresonance.com/llms-full.txt",
     "path": "/llms-full.txt",
@@ -415,10 +419,10 @@
     {
       "id": "FRC-650-001",
       "version": "v0.1",
-      "publication_state": "working preprint (v0.1, DOI reserved; archive publication and independent Claude gate pending)",
+      "publication_state": "working preprint (v0.1, published on Zenodo; internal technical gate R2 GREEN)",
       "canon_status": "frontier",
       "epistemic_status": "analytical-calibration-and-numerical-benchmark",
-      "status_label": "release-candidate; doi-reserved-unsubmitted; independent-review-pending; model-specific",
+      "status_label": "zenodo-v0.1-live; internal-independent-technical-gate-r2-green; model-specific",
       "url": "/en/papers/FRC-650-001"
     },
     {
@@ -891,6 +895,7 @@
       "epistemic_status": "frontier",
       "concept_doi": "10.5281/zenodo.21266619",
       "doi": "10.5281/zenodo.21328432",
+      "license": "CC BY-NC-ND 4.0 (manuscript); mixed-license external audit artifacts",
       "pdf_url": "/paper-pdfs/FRC-787-787.pdf",
       "role": "Operational and latent coherence-transport protocol awaiting held-out platform validation."
     },
@@ -968,12 +973,15 @@
       "url": "/en/papers/FRC-650-001",
       "version": "v0.1",
       "date": "2026-12-10",
-      "publication_state": "working preprint (v0.1, DOI reserved; archive publication and independent Claude gate pending)",
+      "publication_state": "working preprint (v0.1, published on Zenodo; internal technical gate R2 GREEN)",
       "canon_status": "frontier",
       "epistemic_status": "analytical-calibration-and-numerical-benchmark",
-      "status_label": "release-candidate; doi-reserved-unsubmitted; independent-review-pending; model-specific",
+      "status_label": "zenodo-v0.1-live; internal-independent-technical-gate-r2-green; model-specific",
+      "concept_doi": "10.5281/zenodo.25065265",
       "doi": "10.5281/zenodo.25065266",
-      "doi_status": "reserved; archive publication unproven",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.frc-650-001-synchronization-dissipation-reciprocity",
+      "zenodo_url": "https://zenodo.org/records/25065266",
+      "license": "CC-BY-4.0",
       "pdf_url": "/paper-pdfs/FRC-650-001.pdf",
       "role": "Conditional oscillator calibration: constant state-entropy slope fails near locking, unilateral acceleration can raise EPR, and strong phase-only coupling with soft amplitudes can lose. 558 finite-generator evaluations; 24/24 UP-forcing wedge cells remain negative at N=80, with two probes reversing by N=240. Bounded Gaussian/sign Lean results, no universal dissipation law."
     },

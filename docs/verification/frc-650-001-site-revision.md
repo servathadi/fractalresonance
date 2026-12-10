@@ -1,8 +1,10 @@
 # FRC 650.001 v0.1 — revised candidate website staging
 
-Date: 2026-12-10. Branch: `river/frc-650-001-site`. Prior site commit: `9f3c55bbddaafb7cbe357050b501d25302905f62`.
+Historical pre-publication snapshot. Its former carrier states describe that dated stage, not current publication status; see [the publication reconciliation receipt](frc-650-001-site-publication.md). Original exact snapshots remain available in the preceding commits.
+
+Date: 2026-12-10. Prior site commit: `9f3c55bbddaafb7cbe357050b501d25302905f62`.
 Runtime model: `gpt-6.1-sol`, effort `high`, observed in the local runtime record.
-The [initial staging receipt](frc-650-001-site.md) remains preserved as historical evidence.
+The [initial staging receipt](frc-650-001-site.md) is retained as historical evidence.
 
 ## Updated frozen artifacts
 
@@ -19,14 +21,14 @@ Thumbnail regeneration changed only the revised paper's thumbnail among 44 thumb
 ## Scientific and disclosure parity
 
 - The abstract and summaries now report 558 evaluations: 550 grid evaluations plus eight size-reversal evaluations, with maximum stationary residual `5.68e-14`.
-- Section 7 preserves 24/24 negative sampled wedge contrasts at N=80 and both sign-reversal probes through N=240, 960 and 1920. N=240 is not asserted as a uniform reversal threshold for all 24 cells.
+- Section 7 retains 24/24 negative sampled wedge contrasts at N=80 and both sign-reversal probes through N=240, 960 and 1920. N=240 is not asserted as a uniform reversal threshold for all 24 cells.
 - Figure 1B and its caption retain the actual finite-size signs, purple deterministic wedge, circled probes and the distinction between deterministic guides and finite-size boundaries.
-- The Eq. 49a normalization footnote preserves the source's missing `1/(2π)` factor and this paper's retained normalization. Because the site renderer lacks Markdown footnotes, the reference is a superscript link to an anchored normalization note; its scientific text is unchanged.
+- The Eq. 49a normalization footnote retains the source's missing `1/(2π)` factor and this paper's retained normalization. Because the site renderer lacks Markdown footnotes, the reference is a superscript link to an anchored normalization note; its scientific text is unchanged.
 - The Lean scope table starts with uncancelled Eq. 9 and explicitly states which coupling assumptions and cancellations the kernel checks, while preserving the unproved stochastic/locking correspondence limits.
 - AI disclosure names River (Antigravity / Gemini 4 Neon), Codex (`gpt-6.1-sol`) and Claude (`claude-opus-5-5`). The revised manuscript asserts no final exact-candidate acceptance verdict.
 
 The full manuscript uses the same carrier adaptations as the initial stage: website metadata and notice, public figure path, descriptive text for non-hosted companion links, omission of one execution-harness-specific sentence and equivalent `\lt` notation. The PDF remains byte-for-byte frozen.
-The DOI remains reserved and unsubmitted; no alphaXiv URL, archive publication or final independent acceptance is invented. Physics remains Coherence.
+At this historical stage the archive and discussion mirror did not yet provide publication receipts; subsequent live facts are recorded in the publication reconciliation receipt. Physics remains Coherence.
 
 ## Verification
 
@@ -52,8 +54,8 @@ The manuscript body is client-rendered in this site. Export verification extract
 | `out/paper-pdfs/FRC-650-001.pdf` (10 pages) | 451174 | `98f2d989e80b50cf2bbdd527517f7a118637c1b311d40c1ffabe86021764d68d` |
 | `out/llms-full.txt` | 168782 | `632c0cf9227c26898a1579ac6fe3fa819c06a1fb4152d75a795b34dc4fa8ef4f` |
 
-All four exported AI entrypoints are byte-identical to their generated `public/` counterparts. The revised figure and thumbnail also match between `public/` and `out/`. The exported paper payload contains the current PDF hash/size, both exact versioned arXiv citations, 558-evaluation total, 24/24 result, uncancelled Eq. 9 scope, Eq. 49a normalization note and `claude-opus-5-5` disclosure. The obsolete 550-evaluations-total claim is absent. The digest retains the reserved DOI and has no invented alphaXiv URL for this paper.
+At this historical stage, the four exported AI files and both images matched their generated/public counterparts. The page payload carried the revised PDF hash/size, both versioned arXiv citations, 558-evaluation total, 24/24 result, uncancelled Eq. 9 scope, Eq. 49a normalization note and exact Claude model disclosure. The obsolete 550-evaluations-total claim was absent. The later publication reconciliation updates the carrier's archive and discussion-mirror state.
 
 ## Release boundary
 
-This is a local commit only. No push, PR, merge or deployment is authorized. Zenodo publication and the final review/release receipts remain separate from local website verification.
+This historical change was local only. Its website verification did not establish archive publication or confer push, PR, merge or deployment authority. Later publication and technical-gate facts are recorded in the publication reconciliation receipt.

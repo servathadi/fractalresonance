@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T19:51:22.362Z",
+  "generated": "2026-12-10T20:38:59.783Z",
   "documents": [
     {
       "id": "FRC-100-000",
@@ -682,13 +682,13 @@
         "thermodynamics",
         "frc-650"
       ],
-      "content": "FRC 650.001 v0.1 > Local staging · v0.1 · DOI reserved and unsubmitted · independent Claude gate pending. The date 2026-12-10 is the manuscript's declared publication date; archive publication has not been established. The reserved Zenodo DOI is not a live-publication or peer-review receipt. Release requires the independent Claude gate and Zenodo publication; no alphaXiv listing is asserted. > > Frozen PDF: Download FRC 650.001 v0.1 (451,174 bytes; SHA-256 ). This HTML carrier adapts metadata,...",
+      "content": "FRC 650.001 v0.1 > Published working preprint · Zenodo v0.1 · internal technical gate R2 GREEN. Version DOI 10.5281/zenodo.25065266 · concept DOI 10.5281/zenodo.25065265 · Zenodo record 25065266, created 2026-12-10T19:47:39Z · CC-BY-4.0 · accepted into the FRC Zenodo community. The alphaXiv public discussion mirror is live. > > Independent technical review. Claude () manuscript R2 GREEN (P0 0 / P1 0 / P2 0) applies to the frozen PDF hash below. This is an internal independent technical gate,...",
       "url": "/en/papers/FRC-650-001",
       "date": "Thu Dec 10 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
       "version": "v0.1",
       "muLevel": null,
       "doi": "10.5281/zenodo.25065266",
-      "conceptDoi": null,
+      "conceptDoi": "10.5281/zenodo.25065265",
       "epistemicStatus": "frontier",
       "retrievalPriority": 80
     },

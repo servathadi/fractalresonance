@@ -1,16 +1,18 @@
 # FRC 650.001 v0.1 — local website staging
 
+Historical pre-publication snapshot. Its former carrier states describe that dated stage, not current publication status; see [the publication reconciliation receipt](frc-650-001-site-publication.md). Original exact snapshots remain available in the preceding commits.
+
 Historical receipt for initial site commit `9f3c55bbddaafb7cbe357050b501d25302905f62`. Its artifact hashes describe that initial candidate; the updated candidate is recorded in [the revision receipt](frc-650-001-site-revision.md).
 
-Date: 2026-12-10. Branch: `river/frc-650-001-site`.
+Date: 2026-12-10.
 Freshly fetched base: `dc02fed3c82edd6a568f414b6438c6b3c79671fc` (`origin/main`).
 Observed local runtime model: `gpt-6.1-sol`, effort `high`; this is a local runtime record, not an independent provider attestation.
 
 ## Scope and release status
 
-The page is a local release candidate. `status: published` is the website's visibility switch; `publicationState` separately preserves the reserved, unsubmitted DOI and pending independent Claude gate. The declared manuscript publication date is 2026-12-10. No archive publication, completed independent review, alphaXiv listing, merge or deployment is asserted.
+This historical receipt describes the initial website candidate before archive publication and completion of the technical gate. `status: published` controlled website visibility; `publicationState` described that earlier release stage separately. The declared manuscript date was 2026-12-10. Subsequent publication and review receipts are recorded in the publication reconciliation receipt.
 
-Version DOI: [10.5281/zenodo.25065266](https://doi.org/10.5281/zenodo.25065266). Human responsibility: Hadi Servat, ORCID `0009-0004-7412-5129`. The paper/text license is CC-BY-4.0; the manuscript identifies MIT for its Lean/Python companions. The AI disclosure preserves River / Antigravity Gemini 4 Neon, Codex `gpt-6.1-sol`, and the required independent Claude gate.
+Version DOI: [10.5281/zenodo.25065266](https://doi.org/10.5281/zenodo.25065266). Human responsibility: Hadi Servat, ORCID `0009-0004-7412-5129`. The paper/text license is CC-BY-4.0; the manuscript identifies MIT for its Lean/Python companions. The AI disclosure retains River / Antigravity Gemini 4 Neon, Codex `gpt-6.1-sol`, and the required independent Claude gate.
 
 The new FRC 650 facet follows the site's existing series-routing conventions in taxonomy, catalog, search and library filters. The paper is classified as frontier work with model-specific analytical calibration, numerical benchmarks and bounded formalization. Physics means Coherence. No retired claims are introduced.
 
@@ -34,9 +36,9 @@ The exact citations `arXiv:2512.09718v3` and `arXiv:2604.24553v3`, all three sta
 
 ## AI parity and publication honesty
 
-`npm run build:ai-entrypoints` is the repository's regeneration command. All four generated AI entrypoints include FRC 650.001 with the reserved DOI, local PDF and pending gate. Repeated generation is byte-identical. The new regression coverage checks catalog/search parity, the FRC 650 route, figure/PDF fidelity, mathematical rendering, public links and disclosure/status boundaries.
+`npm run build:ai-entrypoints` is the repository's regeneration command. At this historical stage, all four AI entrypoints reflected the earlier archive/review state and local PDF. Repeated generation was byte-identical. The regression coverage checked catalog/search parity, the FRC 650 route, figure/PDF fidelity, mathematical rendering, public links and disclosure/status boundaries.
 
-The full digest's existing live-publication table previously treated every declared DOI as live. The generator now excludes explicitly reserved/unsubmitted identifiers from that table, lists them separately, and supplies `doi_status: reserved; archive publication unproven` in the corresponding JSON route. No alphaXiv URL is assigned to this paper.
+The full digest's existing live-publication table had treated every declared DOI as live. This historical change distinguished pre-publication identifiers from live records and supplied a corresponding JSON status. At that time, this paper had no alphaXiv listing. The later publication reconciliation moves the paper into the live table.
 
 The manuscript and generated entrypoints pass the existing generic forbidden-string guard. Added source lines contain no local filesystem paths, dispatch/seat identifiers or private repository URLs. Existing catalog records are unchanged apart from the new paper and aggregate/generated metadata.
 
@@ -60,8 +62,8 @@ Validation has 141 legacy warning lines across 33 source files unchanged from th
 | `out/paper-pdfs/FRC-650-001.pdf` | 428302 | `6eac99a5c7b5359cfaf34aa68b02933be80711a364514840b8a06f8110cf665c` |
 | `out/llms-full.txt` | 168440 | `db3436f98a6c6ef3fb56965b3586584bf6636bf8dd752a01592743580577850e` |
 
-All four AI files in `out/` are byte-identical to their generated `public/` counterparts. The exported paper HTML contains both exact versioned arXiv citations, the pending Claude gate, the reserved DOI, the frozen inline figure and the direct PDF download. The exported FRC 650 tag page and sitemap include the new paper/series routes. The exported figure is byte-identical to its frozen source. The corresponding exported JSON route retains the reserved DOI status and has no alphaXiv URL.
+At this historical stage, all four exported AI files matched their generated counterparts. The page carried both exact versioned arXiv citations, the earlier archive/review state, the frozen figure and direct PDF download. The FRC 650 tag page and sitemap included the paper/series routes. The exported figure matched its frozen source. These historical export hashes describe the initial candidate, before its subsequent publication reconciliation.
 
-## Remaining release gates
+## Historical release gates
 
-Independent Claude review and Zenodo publication of record `25065266` remain required. Reserved/pending website labels must be reconciled with the actual release receipts before publication. This staging task authorizes no push, PR, merge or deployment.
+At this historical stage, independent technical review and archive publication were separate release obligations. The publication reconciliation receipt records their later completion. Local verification does not authorize a push, PR, merge or deployment.

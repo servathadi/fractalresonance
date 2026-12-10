@@ -365,6 +365,8 @@ export function loadCanonicalPapers(root = DEFAULT_ROOT) {
       pdfVersion: fm.pdfVersion ? String(fm.pdfVersion) : null,
       alphaxivUrl: fm.alphaxivUrl ? String(fm.alphaxivUrl) : null,
       listingAlphaxivUrl,
+      zenodoUrl: fm.zenodoUrl ? String(fm.zenodoUrl) : null,
+      license: fm.license ? String(fm.license) : null,
       register: fm.register ? String(fm.register) : null,
       hasAiDisclosure: Boolean(fm.aiDisclosure),
       series: fm.series ? String(fm.series) : null,
@@ -469,6 +471,20 @@ function getPaperRole(paper) {
   return PAPER_ROLES[paper.id] || paper.tldr || paper.statusNote || null;
 }
 
+function getPaperLicenseOverride(paper) {
+  const license = String(paper.license || '').trim();
+  const normalized = license.replace(/\s*\(manuscript\)\s*/gi, '').replace(/[^a-z0-9]/gi, '').toLowerCase();
+  return license && normalized !== 'ccbyncnd40' ? license : null;
+}
+
+function appendPaperLicenseDeclarations(lines, corpus) {
+  const exceptions = corpus.papers.filter((paper) => getPaperLicenseOverride(paper));
+  if (exceptions.length === 0) return;
+  lines.push('Per-paper license declarations (take precedence over the site default):');
+  for (const paper of exceptions) lines.push(`- ${paper.id}: ${getPaperLicenseOverride(paper)}`);
+  lines.push('');
+}
+
 function formatJsonPaperEntry(paper, { includeRole = false, includeStatusNote = false } = {}) {
   const entry = {
     id: paper.id,
@@ -486,6 +502,9 @@ function formatJsonPaperEntry(paper, { includeRole = false, includeStatusNote = 
   if (paper.doi) entry.doi = paper.doi;
   if (paper.priorVersionDoi) entry.prior_version_doi = paper.priorVersionDoi;
   if (paper.alphaxivUrl) entry.alphaxiv_url = paper.alphaxivUrl;
+  if (paper.zenodoUrl) entry.zenodo_url = paper.zenodoUrl;
+  const license = getPaperLicenseOverride(paper);
+  if (license) entry.license = license;
   if (paper.doi && hasReservedDoi(paper)) {
     entry.doi_status = 'reserved; archive publication unproven';
   } else if (!paper.doi && paper.priorVersionDoi) {
@@ -562,6 +581,10 @@ function buildAgentJson(corpus) {
     name: 'Fractal Resonance Coherence (FRC) Agent Quickstart',
     version: '2.2.0',
     updated: corpus.updated,
+    paper_license_overrides: Object.fromEntries(
+      corpus.papers.filter((paper) => getPaperLicenseOverride(paper))
+        .map((paper) => [paper.id, getPaperLicenseOverride(paper)]),
+    ),
     full_corpus_digest: {
       url: LLMS_FULL_URL,
       path: '/llms-full.txt',
@@ -779,10 +802,11 @@ function buildLlmsTxt(corpus) {
   lines.push('# Fractal Resonance Coherence (FRC)');
   lines.push(`# ${SITE_URL}`);
   lines.push('# Author: Hadi Servat (ORCID: 0009-0004-7412-5129)');
-  lines.push('# License: CC BY-NC-ND 4.0');
+  lines.push('# Site default license: CC BY-NC-ND 4.0 (per-paper declarations take precedence)');
   lines.push(`# Updated: ${corpus.updated}`);
   lines.push(`# Source: Derived deterministically from content/en/papers/ and public/catalog.json (${corpus.activePapers.length} active papers; ${corpus.papers.length} published English papers total)`);
   lines.push('');
+  appendPaperLicenseDeclarations(lines, corpus);
   lines.push(`> Full corpus digest for AI context windows: ${LLMS_FULL_URL}`);
   lines.push('');
   lines.push('## Full corpus digest');
@@ -890,6 +914,8 @@ function buildLlmsTxt(corpus) {
       lines.push(`Prior published version DOI: ${p.priorVersionDoi} (${p.version} has no new Zenodo record)`);
     }
     if (p.alphaxivUrl) lines.push(`alphaXiv: ${p.alphaxivUrl}`);
+    if (p.zenodoUrl) lines.push(`Zenodo record: ${p.zenodoUrl}`);
+    if (getPaperLicenseOverride(p)) lines.push(`License: ${getPaperLicenseOverride(p)}`);
     if (p.pdfUrl) lines.push(`PDF: ${SITE_URL}${p.pdfUrl}`);
     const role = getPaperRole(p);
     if (role) lines.push(`Role: ${role}`);
@@ -909,6 +935,9 @@ function buildLlmsTxt(corpus) {
     } else if (!p.conceptDoi) {
       lines.push('DOI: not currently declared.');
     }
+    if (p.alphaxivUrl) lines.push(`alphaXiv: ${p.alphaxivUrl}`);
+    if (p.zenodoUrl) lines.push(`Zenodo record: ${p.zenodoUrl}`);
+    if (getPaperLicenseOverride(p)) lines.push(`License: ${getPaperLicenseOverride(p)}`);
     if (p.pdfUrl) lines.push(`PDF: ${SITE_URL}${p.pdfUrl}`);
     const role = getPaperRole(p);
     if (role) lines.push(`Role: ${role}`);
@@ -1077,6 +1106,7 @@ function buildAgentMd(corpus) {
   lines.push('');
   lines.push(`**Sister Site (Separate Cultural/Philosophy Chronicle):** [${SISTER_SITE.name}](${SISTER_SITE.url}) hosts *${SISTER_SITE.chronicle}* in a separate register; it is not part of the FRC corpus and supplies no evidence for FRC physics claims. AI index: [${SISTER_SITE.llms}](${SISTER_SITE.llms}) · full digest: [${SISTER_SITE.llmsFull}](${SISTER_SITE.llmsFull}).`);
   lines.push('');
+  appendPaperLicenseDeclarations(lines, corpus);
   lines.push(`For a single self-contained model briefing with no required links, use \`${corpus.standaloneStance.id}\` (${corpus.standaloneStance.version}) at \`/FRC-100-100.md\`. It summarizes the current stance but does not override primary evidence papers. This file remains the concise routing and grounding guide.`);
   lines.push('');
   lines.push('## 1) Canonical route');
@@ -1215,7 +1245,8 @@ function buildAgentMd(corpus) {
       : p.doi
         ? `DOI \`${p.doi}\``
         : (p.publicationState && /doi/i.test(p.publicationState) ? '' : 'no Zenodo DOI registered in current source');
-    const detailParts = [p.publicationState, doiPart].filter(Boolean).join('; ');
+    const license = getPaperLicenseOverride(p);
+    const detailParts = [p.publicationState, doiPart, license ? `License: ${license}` : null].filter(Boolean).join('; ');
     const role = getPaperRole(p);
     lines.push(`- [\`${p.id}\`](${p.url})${versionPart} — ${detailParts}. ${role}`);
   }
@@ -1312,9 +1343,11 @@ function formatPaperDigest(paper, { route, includeAbstract = true } = {}) {
   pushField(lines, 'Status label', paper.statusLabel);
   pushField(lines, 'Register', paper.register);
   pushField(lines, 'μ register', paper.muLevel);
+  pushField(lines, 'License', getPaperLicenseOverride(paper));
   lines.push(`- Page: ${paper.fullUrl}`);
   if (paper.doi) lines.push(`- Version DOI: ${paper.doi} (${doiUrl(paper.doi)})`);
   if (paper.conceptDoi) lines.push(`- Concept DOI: ${paper.conceptDoi} (${doiUrl(paper.conceptDoi)})`);
+  pushField(lines, 'Zenodo record', paper.zenodoUrl);
   if (!paper.doi && paper.priorVersionDoi) {
     lines.push(`- Prior published version DOI: ${paper.priorVersionDoi} (${paper.version || 'current revision'} has no new Zenodo record)`);
   }
@@ -1407,6 +1440,7 @@ function buildLlmsFullTxt(corpus, root) {
   lines.push('Generator: scripts/generate-ai-entrypoints.mjs (deterministic; derived from content/en/papers/*.md, public/catalog.json, public/falsification-ledger.json, public/roadmap.json, public/changelog.json)');
   lines.push(`Sister site (separate cultural / philosophy chronicle): ${SISTER_SITE.url} · ${SISTER_SITE.llms} · ${SISTER_SITE.llmsFull}`);
   lines.push('');
+  appendPaperLicenseDeclarations(lines, corpus);
   lines.push('## 0. How to use this file');
   lines.push('');
   lines.push('- This digest gives one bounded context of the whole FRC corpus: canonical stance, Two-Register Charter, every published English paper with status labels, abstracts and exact live records, the public falsification ledger, roadmap, changelog, books, and citation rules.');
@@ -1462,7 +1496,7 @@ function buildLlmsFullTxt(corpus, root) {
 
   lines.push('## 3. Live publication records (DOIs and alphaXiv)');
   lines.push('');
-  lines.push(`Non-archive published English paper records with a declared version DOI or alphaXiv listing, excluding explicitly reserved or unpublished identifiers (${liveRecords.length} records). Resolve a DOI at https://doi.org/<DOI>.`);
+  lines.push(`Non-archive published English paper records with live publication identifiers (${liveRecords.length} records). Resolve a DOI at https://doi.org/<DOI>.`);
   lines.push('');
   lines.push('| Paper | Version | Version DOI | Concept DOI | alphaXiv |');
   lines.push('|---|---|---|---|---|');

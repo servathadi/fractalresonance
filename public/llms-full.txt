@@ -11,6 +11,10 @@ Coverage: 50 published English papers (42 active, 2 revision pending, 3 supersed
 Generator: scripts/generate-ai-entrypoints.mjs (deterministic; derived from content/en/papers/*.md, public/catalog.json, public/falsification-ledger.json, public/roadmap.json, public/changelog.json)
 Sister site (separate cultural / philosophy chronicle): https://shabrang.ca · https://shabrang.ca/llms.txt · https://shabrang.ca/llms-full.txt
 
+Per-paper license declarations (take precedence over the site default):
+- FRC-650-001: CC-BY-4.0
+- FRC-787-787: CC BY-NC-ND 4.0 (manuscript); mixed-license external audit artifacts
+
 ## 0. How to use this file
 
 - This digest gives one bounded context of the whole FRC corpus: canonical stance, Two-Register Charter, every published English paper with status labels, abstracts and exact live records, the public falsification ledger, roadmap, changelog, books, and citation rules.
@@ -73,7 +77,7 @@ Epistemic distinctions (keep strictly separate):
 
 ## 3. Live publication records (DOIs and alphaXiv)
 
-Non-archive published English paper records with a declared version DOI or alphaXiv listing, excluding explicitly reserved or unpublished identifiers (35 records). Resolve a DOI at https://doi.org/<DOI>.
+Non-archive published English paper records with live publication identifiers (36 records). Resolve a DOI at https://doi.org/<DOI>.
 
 | Paper | Version | Version DOI | Concept DOI | alphaXiv |
 |---|---|---|---|---|
@@ -91,6 +95,7 @@ Non-archive published English paper records with a declared version DOI or alpha
 | FRC-566-010 | — | 10.5281/zenodo.17526506 | — | — |
 | FRC-566-020 | — | 10.5281/zenodo.17526513 | — | — |
 | FRC-566-030 | v1.3 | 10.5281/zenodo.21298184 | 10.5281/zenodo.21253574 | — |
+| FRC-650-001 | v0.1 | 10.5281/zenodo.25065266 | 10.5281/zenodo.25065265 | https://www.alphaxiv.org/abs/2612.frc-650-001-synchronization-dissipation-reciprocity |
 | FRC-700-000 | v0.1 | 10.5281/zenodo.24575404 | 10.5281/zenodo.24575403 | — |
 | FRC-700-001 | v0.1 | 10.5281/zenodo.24575404 | 10.5281/zenodo.24575403 | — |
 | FRC-700-002 | v0.1 | 10.5281/zenodo.24575404 | 10.5281/zenodo.24575403 | — |
@@ -113,14 +118,9 @@ Non-archive published English paper records with a declared version DOI or alpha
 | FRC-841-101 | v0.1 | 10.5281/zenodo.24985853 | 10.5281/zenodo.24985852 | https://www.alphaxiv.org/abs/2612.frc-841-101-live-system-multi-agent-coordination-audit |
 | FRC-841-102 | v0.1 | 10.5281/zenodo.24985861 | 10.5281/zenodo.24985860 | https://www.alphaxiv.org/abs/2612.frc-841-102-simulated-commons-to-production-governance |
 
-### Reserved identifiers (archive publication unproven)
-
-These identifiers are reservations, not live publication records or independent review receipts.
-
-- FRC-650-001 v0.1: DOI 10.5281/zenodo.25065266; working preprint (v0.1, DOI reserved; archive publication and independent Claude gate pending).
-
-alphaXiv listings (6):
+alphaXiv listings (7):
 - FRC-100-006 v2.0: https://www.alphaxiv.org/abs/2611.frc-100-006-born-rule-equilibrium-admissibility-gates
+- FRC-650-001 v0.1: https://www.alphaxiv.org/abs/2612.frc-650-001-synchronization-dissipation-reciprocity
 - FRC-830-005 v0.3: https://www.alphaxiv.org/abs/2611.frc-830-005-quantum-born-reciprocity-obstruction
 - FRC-830-006 v0.2: https://www.alphaxiv.org/abs/2612.frc-830-006-machine-checked-formal-core-lean4
 - FRC-841-100 v0.2: https://www.alphaxiv.org/abs/2612.frc-841-100-phase-coupled-coordination-discrete-governance
@@ -484,6 +484,7 @@ Status note: Wave 1 translation table release (v1.3): live on Zenodo (Version DO
 - Publication state: preprint
 - Canon / epistemic status: frontier / frontier
 - μ register: mu4
+- License: CC BY-NC-ND 4.0 (manuscript); mixed-license external audit artifacts
 - Page: https://fractalresonance.com/en/papers/FRC-787-787
 - Version DOI: 10.5281/zenodo.21328432 (https://doi.org/10.5281/zenodo.21328432)
 - Concept DOI: 10.5281/zenodo.21266619 (https://doi.org/10.5281/zenodo.21266619)
@@ -583,19 +584,23 @@ Status note: Working preprint v0.1 merged on servathadi/frc-program/main (PR #54
 - Route: frontier
 - Version: v0.1
 - Date: 2026-12-10
-- Publication state: working preprint (v0.1, DOI reserved; archive publication and independent Claude gate pending)
+- Publication state: working preprint (v0.1, published on Zenodo; internal technical gate R2 GREEN)
 - Canon / epistemic status: frontier / analytical-calibration-and-numerical-benchmark
-- Status label: release-candidate; doi-reserved-unsubmitted; independent-review-pending; model-specific
+- Status label: zenodo-v0.1-live; internal-independent-technical-gate-r2-green; model-specific
 - Register: physics
+- License: CC-BY-4.0
 - Page: https://fractalresonance.com/en/papers/FRC-650-001
 - Version DOI: 10.5281/zenodo.25065266 (https://doi.org/10.5281/zenodo.25065266)
+- Concept DOI: 10.5281/zenodo.25065265 (https://doi.org/10.5281/zenodo.25065265)
+- Zenodo record: https://zenodo.org/records/25065266
+- alphaXiv: https://www.alphaxiv.org/abs/2612.frc-650-001-synchronization-dissipation-reciprocity
 - PDF: https://fractalresonance.com/paper-pdfs/FRC-650-001.pdf
 - TL;DR: Conditional oscillator calibration: constant state-entropy slope fails near locking, unilateral acceleration can raise EPR, and strong phase-only coupling with soft amplitudes can lose. 558 finite-generator evaluations; 24/24 UP-forcing wedge cells remain negative at N=80, with two probes reversing by N=240. Bounded Gaussian/sign Lean results, no universal dissipation law.
 - AI-assistance disclosure: declared in the manuscript (read it on the paper page).
 
 Abstract: Synchronization does not determine dissipation without a specified dynamics, observable and comparison path. We use the FRC expression $dS+k^*d\ln C=0$ as a testable measurement device and calibrate it against two thermodynamically specified oscillator families. A finite-state Markov benchmark implements the rates of Chudak, Esposito and Ptaszyński, while a source-based comparison retains the amplitude-current decomposition of Burnet, Kharbanda, Tobias and Sabass. Three failures are load-bearing. First, constant state-entropy slope fails near phase locking: an unwrapped Gaussian gives exactly $k^*_{\rm state}=1/(2|\ln C|)$, with $S-\tfrac12\ln(-\ln C)$ constant. Second, synchronization can increase entropy production under unilateral acceleration; the deterministic synchronized-versus-free contrast is nonpositive precisely when $\omega(K_Xf_X-K_Yf_Y)\leq0$, for positive total coupling and inverse temperature. Third, soft radial fluctuations permit phase coupling to increase dissipation even with reciprocal interactions; strong coupling produces $k\ln(k/T_{\rm eff})$ growth. Full Cartesian coupling supplies a bounded positive example with reduced dissipation and improved temporal coherence. Lean verifies the displayed Gaussian calculus and sign implications, including coupling cancellation, not their stochastic derivations. Across 558 finite-generator evaluations the maximum stationary residual is $5.68\times10^{-14}$; explicit sign reversals with system size distinguish finite-size deviations from exact deterministic identities. The resulting staircase is a conditional diagnostic, not a universal entropy-production principle.
 
-Status note: Local release candidate v0.1 dated 2026-12-10. DOI 10.5281/zenodo.25065266 is reserved and unsubmitted; archive publication and independent Claude gate pending. No alphaXiv listing or independent peer acceptance is claimed. Physics = Coherence. This revised candidate names Claude (claude-opus-5-5) and retains the 24/24 negative N=80 wedge cells and two N=240 reversal probes; a final exact-commit/PDF review receipt remains required. Gaussian state entropy, finite-state EPR contrasts, and soft-amplitude source results retain separate assumptions and limits.
+Status note: Published on Zenodo v0.1 as of 2026-12-10: version DOI 10.5281/zenodo.25065266, concept DOI 10.5281/zenodo.25065265; record https://zenodo.org/records/25065266 created 2026-12-10T19:47:39Z, CC-BY-4.0, accepted into zenodo.org/communities/frc. Public discussion mirror: https://www.alphaxiv.org/abs/2612.frc-650-001-synchronization-dissipation-reciprocity. Claude (claude-opus-5-5) manuscript R2 GREEN (P0 0 / P1 0 / P2 0) is an internal independent technical gate on frozen PDF SHA-256 98f2d989e80b50cf2bbdd527517f7a118637c1b311d40c1ffabe86021764d68d, not external journal peer acceptance. Physics = Coherence; the 558-evaluation benchmark, 24/24 negative N=80 wedge cells, two N=240 reversal probes and bounded formalization retain their source-specific limits.
 
 #### FRC-787-101 — Quantum Turbulence Dissipation and Reciprocity Scaling: A Preregistered Experimental Interface Proposal v0.1
 
