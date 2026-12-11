@@ -10,6 +10,7 @@
  */
 
 import { bookDistribution } from './book-distribution';
+import { bookChapterPoster } from './book-chapter-posters';
 
 const SITE_URL = 'https://fractalresonance.com';
 
@@ -599,13 +600,17 @@ export function schemaBook(book: BookMeta) {
   }
 
   if (book.chapters && book.chapters.length > 0) {
-    schema.hasPart = book.chapters.map(ch => ({
-      '@type': 'Chapter',
-      '@id': `${SITE_URL}/${ch.lang}/books/${ch.bookId}/chapter/${ch.id}`,
-      url: `${SITE_URL}/${ch.lang}/books/${ch.bookId}/chapter/${ch.id}`,
-      name: ch.title,
-      position: ch.position,
-    }));
+    schema.hasPart = book.chapters.map(ch => {
+      const poster = bookChapterPoster(ch.lang, ch.bookId, ch.id);
+      return {
+        '@type': 'Chapter',
+        '@id': `${SITE_URL}/${ch.lang}/books/${ch.bookId}/chapter/${ch.id}`,
+        url: `${SITE_URL}/${ch.lang}/books/${ch.bookId}/chapter/${ch.id}`,
+        name: ch.title,
+        position: ch.position,
+        ...(poster && { image: `${SITE_URL}${poster.jpeg}` }),
+      };
+    });
   }
 
   return schema;

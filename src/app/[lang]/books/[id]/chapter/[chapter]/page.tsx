@@ -1,5 +1,7 @@
 import Link from 'next/link';
 import { bookDistribution } from '@/lib/book-distribution';
+import { bookChapterPoster } from '@/lib/book-chapter-posters';
+import { BookChapterPoster } from '@/components/BookChapterPoster';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { SchemaScript } from '@/components/SchemaScript';
@@ -90,6 +92,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const chapterUrl = `/${lang}/books/${fm.id}/chapter/${chapter}`;
   const alternates = getAlternateLanguages('books', fm.id);
   const isArchived = getContentEpistemicStatus('book', fm) === 'archive' || fm.noindex === true;
+  const poster = isArchived ? null : bookChapterPoster(lang, id, chapter);
 
   const metadata = generatePageMetadata({
       type: 'book',
@@ -104,6 +107,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const distribution = bookDistribution(lang, id);
   return {
     ...metadata,
+    ...(poster && {
+      openGraph: {
+        ...metadata.openGraph,
+        images: [{ url: `https://fractalresonance.com${poster.jpeg}`, width: poster.width, height: poster.height, alt: poster.alt }],
+      },
+      twitter: {
+        ...metadata.twitter,
+        card: 'summary_large_image' as const,
+        images: [{ url: `https://fractalresonance.com${poster.jpeg}`, alt: poster.alt }],
+      },
+    }),
     alternates: {
       ...metadata.alternates,
       ...(distribution && { types: { 'text/markdown': `https://fractalresonance.com${distribution.chapterMarkdown(chapter)}` } }),
@@ -122,6 +136,9 @@ export default async function BookChapterPage({ params }: Props) {
   const glossary = getGlossary(lang, { basePath, view: 'kasra' });
   const fm = book.frontmatter;
   const distribution = bookDistribution(lang, id);
+
+  const isArchived = getContentEpistemicStatus('book', fm) === 'archive' || fm.noindex === true;
+  const poster = isArchived ? null : bookChapterPoster(lang, id, chapter);
 
   // Get chapters directly from chapter files
   const chapters = getBookChapters(lang, id);
@@ -209,6 +226,8 @@ export default async function BookChapterPage({ params }: Props) {
               </Link>
             </div>
           </header>
+
+          {poster && <BookChapterPoster poster={poster} />}
 
           {getContentEpistemicStatus('book', fm) === 'archive' && (
             <ArchivedBookBanner lang={lang} bookId={fm.id} statusNote={fm.statusNote} />
