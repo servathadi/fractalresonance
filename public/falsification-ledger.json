@@ -1,7 +1,7 @@
 {
   "name": "Fractal Resonance Coherence (FRC) Public Falsification & Negative-Gate Ledger",
   "version": "1.1.0",
-  "updated": "2026-12-05",
+  "updated": "2026-12-11",
   "url": "https://fractalresonance.com/en/falsifications",
   "jsonUrl": "https://fractalresonance.com/falsification-ledger.json",
   "generator": "scripts/generate-falsification-ledger.mjs",
@@ -14,16 +14,128 @@
     "DEMOTED": "Earlier claim, origin note, or book edition superseded by the 2026 status-labeled corpus and quarantined to historical archive (noindex)."
   },
   "summary": {
-    "totalEntries": 13,
+    "totalEntries": 16,
     "byDisposition": {
       "NO_GAIN": 3,
-      "CONTRADICTED": 3,
+      "CONTRADICTED": 5,
       "UNDERPOWERED": 1,
-      "STRUCTURAL_OBSTRUCTION": 1,
+      "STRUCTURAL_OBSTRUCTION": 2,
       "DEMOTED": 5
     }
   },
   "entries": [
+    {
+      "id": "FL-650-001-OPEN-LEDGER",
+      "title": "System-Only Open Ledger: Confirmation of FRC 566.030 v1.3, Not a Boltzmann-Bridge Failure",
+      "sourceIds": [
+        "FRC-650-001",
+        "FRC-566-030",
+        "FRC-826-829"
+      ],
+      "sourceVersions": [
+        "v0.2",
+        "v1.3",
+        "v1.5"
+      ],
+      "dateRecorded": "2026-12-11",
+      "disposition": "STRUCTURAL_OBSTRUCTION",
+      "domain": "Stochastic Oscillators / System-Only Entropy Accounting",
+      "claimTested": "Whether a system-only state-entropy/coherence ledger can be forced to close without independently accounted bath exchange, or its non-constancy can be called a failure of the predeclared Boltzmann bridge.",
+      "evidenceSummary": "FRC 650.001 v0.2 §§2,4,8 confirms the non-constant system-only ledger Q_sys = S_rel + ln C already established without a bath channel by FRC 566.030 v1.3 (10.5281/zenodo.21298184), with the distinction retained in FRC 826.829 v1.5. The predeclared scale-invariant Boltzmann bridge k*_{mu_nat} = 1 in nats is not a state-fitted curve slope. The local slopes are alpha_sys and alpha_EPR; dQ_sys/d ln C = 1 - alpha_sys. For the unwrapped Gaussian, alpha_sys = 1/(2|ln C|). Converting the prior von Mises C=r coordinate to C=r^2 gives alpha_sys = kappa*r/2. Version 0.2 retracts the first-failure characterization while retaining all eight Lean theorems and all 558 finite-generator evaluations.",
+      "metrics": {
+        "predeclared_bridge_nats": 1,
+        "gaussian_local_slope": "alpha_sys = 1/(2|ln C|)",
+        "open_ledger_derivative": "dQ_sys/d ln C = 1 - alpha_sys",
+        "coherence_coordinate_conversion": "C=r to C=r^2: alpha_sys = kappa*r/2"
+      },
+      "scopeBoundary": "This is a system-only closure obstruction and prior-result confirmation, not a refutation of the canonical bridge. The Markov benchmark adds a thermodynamically specified bath and independently channel-resolved EPR; a fully closed reciprocity test still requires independently accounted bath/environment entropy exchange. Stationary EPR is a rate and is not automatically the entropy differential along a stationary-state sweep. No bath exchange is inferred by fitting either local slope; open-system universality remains unproved.",
+      "urls": [
+        "/en/papers/FRC-650-001",
+        "/en/papers/FRC-566-030",
+        "/en/papers/FRC-826-829"
+      ],
+      "dois": [
+        "10.5281/zenodo.25076574",
+        "10.5281/zenodo.21298184",
+        "10.5281/zenodo.21298186"
+      ]
+    },
+    {
+      "id": "FL-650-001-THERMODYNAMIC-SIGN",
+      "title": "Thermodynamic Non-Forcing Boundary: Synchronization Can Raise Dissipation",
+      "sourceIds": [
+        "FRC-650-001"
+      ],
+      "sourceVersions": [
+        "v0.2"
+      ],
+      "dateRecorded": "2026-12-11",
+      "disposition": "CONTRADICTED",
+      "domain": "Stochastic Oscillators / Deterministic Contrast and Finite-Size Benchmark",
+      "claimTested": "That locking or greater coherence alone forces reduced entropy production, or the deterministic contrast sign can be applied unchanged at every finite system size.",
+      "evidenceSummary": "FRC 650.001 v0.2 §3.2 Eqs. (9)–(12) gives Delta EPR_sf <= 0 iff omega(K_X f_X - K_Y f_Y) <= 0 for beta>0, K=K_X+K_Y>0 in the stated synchronized-versus-free comparison; equality holds at zero product and a positive product raises dissipation. Unilateral acceleration with K_Y=0, K_X>0 and 0<f_X<f_Y gives the positive counterexample. Section 7 retains 18/18 positive lower-drive unilateral contrasts at N=120. In the separate N=80 sign map, all 24/24 sampled deterministic UP-forcing wedge cells instead have negative contrasts, from -0.0255570 to -0.00226083; only two checked probes are shown reversing by N=240. The full benchmark has 558 finite-generator evaluations, including eight size-reversal evaluations, with maximum stationary residual 5.68e-14.",
+      "metrics": {
+        "finite_generator_evaluations": 558,
+        "grid_evaluations_counting_overlaps": 550,
+        "additional_size_reversal_evaluations": 8,
+        "max_stationary_residual": 5.68e-14,
+        "unilateral_lower_drive_positive_cells_N120": 18,
+        "unilateral_lower_drive_sampled_cells_N120": 18,
+        "negative_wedge_cells_N80": 24,
+        "sampled_wedge_cells_N80": 24,
+        "wedge_contrast_min_N80": -0.025557,
+        "wedge_contrast_max_N80": -0.00226083,
+        "checked_size_reversal_probes": 2,
+        "checked_probe_reversal_N": 240
+      },
+      "scopeBoundary": "The exact deterministic sign equivalence uses the supplied EPR expression, positive beta and total coupling, and the synchronized comparison (locked regime |omega| <= K). It is not a general d(EPR)/d ln C theorem or an exact finite-N boundary. N=240 is a reversal result for two probes, not a uniform threshold for all 24 wedge cells. Lean checks the algebraic sign and coupling cancellation, not locking, local detailed balance, stationarity or convergence in N. Reciprocal effective coupling K_X=K_Y with identical kinetic prefactors is distinct from equal numerical weights a_X=a_Y. The 558 evaluations are stationary numerical computations, not independent Monte Carlo samples or physical experiments.",
+      "urls": [
+        "/en/papers/FRC-650-001"
+      ],
+      "dois": [
+        "10.5281/zenodo.25076574"
+      ],
+      "externalLinks": [
+        {
+          "label": "Published FRC 650.001 v0.2 PDF",
+          "url": "https://fractalresonance.com/paper-pdfs/FRC-650-001.pdf"
+        }
+      ]
+    },
+    {
+      "id": "FL-650-001-SOFT-AMPLITUDE",
+      "title": "Soft-Amplitude Oscillators: Phase-Only Energetic Inference Fails at Strong Coupling",
+      "sourceIds": [
+        "FRC-650-001"
+      ],
+      "sourceVersions": [
+        "v0.2"
+      ],
+      "dateRecorded": "2026-12-11",
+      "disposition": "CONTRADICTED",
+      "domain": "Stochastic Oscillators / Source-Based Amplitude-Current Comparison",
+      "claimTested": "That reciprocal phase coupling and phase locking suffice to reduce dissipation when radial amplitudes remain soft, or phase-only reduction captures all energetic costs.",
+      "evidenceSummary": "FRC 650.001 v0.2 §5 Eqs. (16)–(19) retains the Burnet et al. amplitude-current decomposition: falling mean-frequency costs can be outweighed by local-velocity variance and radial Fisher costs. Strong attractive phase coupling in the stated finite-positive-temperature family produces k ln(k/T_eff) EPR growth. The leading logarithmic term is carried by sigma_var with a radially weighted phase-Fisher representation; radial Fisher is subleading. Weak detuned phase coupling can still reduce EPR when S>F in the source response coefficients. Full Cartesian coupling supplies a bounded positive coexistence example, using temporal coherence rather than the paper's squared phase-order observable.",
+      "metrics": {
+        "strong_phase_coupling_growth": "k ln(k/T_eff)",
+        "leading_logarithmic_channel": "sigma_var (radially weighted phase-Fisher representation)",
+        "radial_Fisher_contribution": "subleading",
+        "weak_coupling_reduction_condition": "S > F (source response coefficients)"
+      },
+      "scopeBoundary": "This is a source-based comparison, not a new soft-amplitude simulation: no stationary PDE or Langevin trajectory for that family was independently solved in the FRC companion. Lean verifies only the final weak-coupling algebraic sign equivalence, not the response equation, expansion, remainder control or strong-coupling asymptotic. Cartesian coupling is not necessary for every EPR reduction; no monotonic improvement across all couplings, temperatures or oscillator families follows. The joint non-reciprocal, soft-radial problem remains open.",
+      "urls": [
+        "/en/papers/FRC-650-001"
+      ],
+      "dois": [
+        "10.5281/zenodo.25076574"
+      ],
+      "externalLinks": [
+        {
+          "label": "alphaXiv (FRC 650.001 v0.2)",
+          "url": "https://www.alphaxiv.org/abs/2612.frc-650-001-synchronization-dissipation-reciprocity"
+        }
+      ]
+    },
     {
       "id": "FL-841-101-LIVE-LIVENESS",
       "title": "Live Production Fleet: Admission Does Not Assure Liveness, Periodic Pacing, or Complete Provenance",

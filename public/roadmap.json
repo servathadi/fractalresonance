@@ -1,7 +1,7 @@
 {
   "name": "Research roadmap",
   "version": "1.0.0",
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "url": "https://fractalresonance.com/en/roadmap",
   "jsonUrl": "https://fractalresonance.com/roadmap.json",
   "description": "Four program pillars, shipped records, and the next falsifiable gates. Active next items are plans without promised dates; shipped describes the named artifact, not established physical truth.",
@@ -59,11 +59,15 @@
           "id": "formal-source-audit",
           "status": "Verified / Shipped",
           "title": "FRC 830.006 v0.2: pinned T1–T7 correspondence and live N8 checks",
-          "description": "servathadi/frc-program#61 (private source repo), merged 2026-12-07T19:53:19Z at 4439a025348dec4a57c09caa14cfbed4bcaaaac9; main FRC formal verification CI run 47905171528 passed; independent cross-family claude-opus-5-5 review ACCEPT at cdc0ed98. Lean 4.36.0 dependency-free root (Init + Std, 0 packages): 24 theorem/axiom reports; isolated Mathlib v4.36.0 real-domain companion (mathlib-real/FRCReal/): 13 theorem/axiom reports. Both have 0 sorry and 0 custom axioms; permitted standard logical dependencies are propext, Classical.choice and Quot.sound. The 41 audit/kernel/correspondence controls comprise 5 root, 15 companion/provenance and 21 focused kernel/N8 controls. T2 checks arbitrary-type witnessed collision, generic lift involutions, D1 global fixed-point freedom, D0/D1 nonconjugacy, and the actual real-quadrant instantiation (830.005 §4 / 700.001 §3). T4 protects model, formal and empirical support classes via path-local premise-to-endpoint certificate extraction, retaining global absence as a corollary. A positive limitation control demonstrates that the calculus tracks support classes rather than semantic content-ID/payload authenticity. N8 checks live Lean/manuscript/correspondence drift while preserving the 49-file v0.1/#60 historical snapshot. The T1–T7 inventory retains eight manuscript hashes and exact excerpts pinned to base 5c570311f2dbdff369e10f48962f03b3d871a6a9. Historical provenance: Pinned T1–T7 audit: servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/docs/correspondence/FRC-830-006.md (private source repo); Pinned source manifest: servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/docs/correspondence/FRC-830-006-sources.json (private source repo); Merged frc-program#60: servathadi/frc-program/pull/60 (private source repo). No Zenodo DOI or downloadable PDF is assigned. Human mathematical peer review and physical validation remain open; independent AI review is not human mathematical peer review.",
+          "description": "servathadi/frc-program#61 (private source repo), merged 2026-12-07T19:53:19Z at 4439a025348dec4a57c09caa14cfbed4bcaaaac9; main FRC formal verification CI run 47905171528 passed; independent cross-family claude-opus-5-5 review ACCEPT at cdc0ed98. Lean 4.36.0 dependency-free root (Init + Std, 0 packages): 24 theorem/axiom reports; isolated Mathlib v4.36.0 real-domain companion (mathlib-real/FRCReal/): 13 theorem/axiom reports. Both have 0 sorry and 0 custom axioms; permitted standard logical dependencies are propext, Classical.choice and Quot.sound. The 41 audit/kernel/correspondence controls comprise 5 root, 15 companion/provenance and 21 focused kernel/N8 controls. T2 checks arbitrary-type witnessed collision, generic lift involutions, D1 global fixed-point freedom, D0/D1 nonconjugacy, and the actual real-quadrant instantiation (830.005 §4 / 700.001 §3). T4 protects model, formal and empirical support classes via path-local premise-to-endpoint certificate extraction, retaining global absence as a corollary. A positive limitation control demonstrates that the calculus tracks support classes rather than semantic content-ID/payload authenticity. N8 checks live Lean/manuscript/correspondence drift while preserving the 49-file v0.1/#60 historical snapshot. The T1–T7 inventory retains eight manuscript hashes and exact excerpts pinned to base 5c570311f2dbdff369e10f48962f03b3d871a6a9. Historical provenance: Pinned T1–T7 audit: servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/docs/correspondence/FRC-830-006.md (private source repo); Pinned source manifest: servathadi/frc-program/blob/7c37934467ba8c496f147e42af8401cf52b177f9/docs/correspondence/FRC-830-006-sources.json (private source repo); Merged frc-program#60: servathadi/frc-program/pull/60 (private source repo). FRC 830.006 v0.2 is live on Zenodo (10.5281/zenodo.24985849) and alphaXiv; the byte-verified direct /paper-pdfs/FRC-830-006.pdf mirror shipped 2026-12-10. Human mathematical peer review and physical validation remain open; independent AI review is not human mathematical peer review.",
           "links": [
             {
               "label": "Public reading: FRC-830-006",
               "url": "/en/papers/FRC-830-006"
+            },
+            {
+              "label": "FRC 830.006 v0.2 PDF",
+              "url": "/paper-pdfs/FRC-830-006.pdf"
             }
           ]
         },
@@ -183,7 +187,7 @@
     {
       "id": "living-core",
       "title": "Living physics core & empirical interfaces",
-      "series": "FRC 100.xxx · 566.xxx · 787.xxx",
+      "series": "FRC 100.xxx · 566.xxx · 650.xxx · 787.xxx",
       "milestones": [
         {
           "id": "physics-shipped",
@@ -242,6 +246,94 @@
           ]
         },
         {
+          "id": "dialogue-650-shipped",
+          "status": "Verified / Shipped",
+          "title": "FRC 650.xxx Scientific Dialogue & Threshold Saturation · inaugural v0.2 paper shipped",
+          "description": "FRC 650.001 v0.2 is published on Zenodo (10.5281/zenodo.25076574; concept 10.5281/zenodo.25065265), mirrored on alphaXiv, and available as an English paper page and frozen PDF. Eight zero-sorry Lean 4 theorems and 558 finite-generator evaluations support model-specific calculus and thermodynamic contrasts. The predeclared scale-invariant Boltzmann bridge k*_{mu_nat} = 1 in nats is not a state-fitted curve slope. FRC 566.030 v1.3 (10.5281/zenodo.21298184) already established the non-constant system-only ledger Q_sys = S_rel + ln C without a bath channel; FRC 826.829 v1.5 preserves that distinction. FRC 650.001 uses alpha_sys and alpha_EPR for local slopes and adds a thermodynamically specified bath with channel-resolved entropy production; a fully closed reciprocity test still needs independently accounted bath/environment entropy exchange. The nonpositive deterministic contrast requires omega(K_X f_X - K_Y f_Y) <= 0; unilateral acceleration on the positive-product side and strong phase-only coupling on soft amplitudes retain negative boundaries. Finite-size reversals and formal correspondence limits remain explicit; publication and internal technical review do not establish universality or external peer acceptance.",
+          "links": [
+            {
+              "label": "FRC 650.001 v0.2",
+              "url": "/en/papers/FRC-650-001"
+            },
+            {
+              "label": "10.5281/zenodo.25076574",
+              "url": "https://doi.org/10.5281/zenodo.25076574"
+            },
+            {
+              "label": "Concept DOI 10.5281/zenodo.25065265",
+              "url": "https://doi.org/10.5281/zenodo.25065265"
+            },
+            {
+              "label": "alphaXiv (FRC 650.001 v0.2)",
+              "url": "https://www.alphaxiv.org/abs/2612.frc-650-001-synchronization-dissipation-reciprocity"
+            },
+            {
+              "label": "Frozen FRC 650.001 v0.2 PDF",
+              "url": "/paper-pdfs/FRC-650-001.pdf"
+            }
+          ]
+        },
+        {
+          "id": "dialogue-650-002-active",
+          "status": "Active Next",
+          "title": "FRC 650.002 · non-normal pseudo-coherence bench test",
+          "description": "Active bench test against Troude and Sornette, arXiv:2603.07206 (Pseudo-Coherence and Stochastic Synchronization: A Non-Normal Route to Collective Dynamics without Oscillators). Test the non-normal pseudo-coherence mechanism with declared observables and thermodynamic scope. This is active research planning, with no released FRC 650.002 paper, DOI, result or promised date.",
+          "links": [
+            {
+              "label": "Target paper: arXiv:2603.07206",
+              "url": "https://arxiv.org/abs/2603.07206"
+            },
+            {
+              "label": "FRC 650.001 v0.2",
+              "url": "/en/papers/FRC-650-001"
+            }
+          ]
+        },
+        {
+          "id": "dialogue-650-003-006-planned",
+          "status": "Active Next",
+          "title": "FRC 650.003–006 · planned Scientific Dialogue & Threshold Saturation studies",
+          "description": "Planned continuation of the FRC 650.xxx series. FRC 650.003–006 have no publication or outcome claim here; each study needs its own declared comparison, falsifiable boundary and review before promotion. No promised dates.",
+          "links": [
+            {
+              "label": "Published inaugural benchmark and scope",
+              "url": "/en/papers/FRC-650-001"
+            },
+            {
+              "label": "650-series reading route",
+              "url": "/en/papers?series=650"
+            }
+          ]
+        },
+        {
+          "id": "website-ai-pdf-parity",
+          "status": "Verified / Shipped",
+          "title": "AI-access parity & Wave 4 direct PDF mirrors",
+          "description": "Shipped December 9–10: the live /llms-full.txt corpus digest, aligned /llms.txt and agent entrypoints, the separate shabrang.ca sister-site pointer, and byte-verified direct /paper-pdfs/ mirrors for FRC 830.006 v0.2, FRC 841.101 v0.1 and FRC 841.102 v0.1. These are access and publication-carrier milestones, not additional scientific validation.",
+          "links": [
+            {
+              "label": "Full corpus digest",
+              "url": "/llms-full.txt"
+            },
+            {
+              "label": "Shabrang sister site",
+              "url": "https://shabrang.ca"
+            },
+            {
+              "label": "FRC 830.006 v0.2 PDF",
+              "url": "/paper-pdfs/FRC-830-006.pdf"
+            },
+            {
+              "label": "FRC 841.101 v0.1 PDF",
+              "url": "/paper-pdfs/FRC-841-101.pdf"
+            },
+            {
+              "label": "FRC 841.102 v0.1 PDF",
+              "url": "/paper-pdfs/FRC-841-102.pdf"
+            }
+          ]
+        },
+        {
           "id": "physics-next",
           "status": "Active Next",
           "title": "Wave 3A/3B DOI updates",
@@ -276,8 +368,8 @@
         {
           "id": "physics-negative",
           "status": "Closed Negative",
-          "title": "13 typed falsification-ledger entries",
-          "description": "Retain closed negative empirical gates, contradictions, obstructions, and demoted claims alongside active work. The ledger also records the live-fleet liveness/provenance failures, R6 backoff losses, and the non-leaking R2 null result, future-target leakage, and comparator-domain erratum. Each entry states its scope; a closed tested claim does not close every future construction.",
+          "title": "16 typed falsification-ledger entries",
+          "description": "Retain closed negative empirical gates, contradictions, obstructions, and demoted claims alongside active work. The ledger also records the live-fleet liveness/provenance failures, R6 backoff losses, and the non-leaking R2 null result, future-target leakage, and comparator-domain erratum. Each entry states its scope; a closed tested claim does not close every future construction. FRC 650.001 v0.2 adds the prior system-only open-ledger confirmation, the thermodynamic non-forcing/sign-reversal boundary with finite-size qualifications, and the source-based soft-amplitude phase-only limitation; none refutes the predeclared Boltzmann bridge.",
           "links": [
             {
               "label": "Open falsification ledger",

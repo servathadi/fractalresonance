@@ -1,11 +1,136 @@
 {
   "name": "Program changelog",
   "version": "1.0.0",
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "url": "https://fractalresonance.com/en/changelog",
   "jsonUrl": "https://fractalresonance.com/changelog.json",
   "description": "Dated program milestones with source PRs, commits, and publication records. Source checks, observational results, and publication status retain their separate scopes.",
   "entries": [
+    {
+      "id": "2026-12-11",
+      "date": "2026-12-11",
+      "title": "FRC 650.001 v0.2: inaugural Scientific Dialogue paper, Boltzmann-bridge erratum & monograph cover system",
+      "changes": [
+        {
+          "id": "dialogue-650-001-v02",
+          "tracks": [
+            "Publications",
+            "Formal Core",
+            "Negative Results"
+          ],
+          "title": "FRC 650.001 v0.2 · synchronization, dissipation and the honest staircase",
+          "summary": "The inaugural FRC 650.xxx Scientific Dialogue paper is published on Zenodo (version DOI 10.5281/zenodo.25076574; concept DOI 10.5281/zenodo.25065265), with a live alphaXiv discussion mirror, English paper page and frozen direct PDF. Eight Lean 4 theorems have zero sorry and no custom axioms; 558 finite-generator evaluations retain a maximum stationary residual of 5.68e-14. The formal results check the stated Gaussian calculus and sign algebra, not the stochastic derivations or a universal physical law. The predeclared scale-invariant Boltzmann bridge k*_{mu_nat} = 1 in nats is not a state-fitted curve slope. FRC 566.030 v1.3 (10.5281/zenodo.21298184) already established the non-constant system-only ledger Q_sys = S_rel + ln C without a bath channel; FRC 826.829 v1.5 preserves that distinction. FRC 650.001 uses alpha_sys and alpha_EPR for local slopes and adds a thermodynamically specified bath with channel-resolved entropy production; a fully closed reciprocity test still needs independently accounted bath/environment entropy exchange. The v0.2 erratum retains the C=r versus C=r^2 factor-of-1/2 slope conversion and both thermodynamic losses: unilateral acceleration and strong phase-only coupling with soft amplitudes can raise dissipation. Internal independent technical review is distinct from external journal peer acceptance. Site source: servathadi/fractalresonance#351.",
+          "links": [
+            {
+              "label": "FRC 650.001 v0.2",
+              "url": "/en/papers/FRC-650-001"
+            },
+            {
+              "label": "10.5281/zenodo.25076574",
+              "url": "https://doi.org/10.5281/zenodo.25076574"
+            },
+            {
+              "label": "Concept DOI 10.5281/zenodo.25065265",
+              "url": "https://doi.org/10.5281/zenodo.25065265"
+            },
+            {
+              "label": "alphaXiv (FRC 650.001 v0.2)",
+              "url": "https://www.alphaxiv.org/abs/2612.frc-650-001-synchronization-dissipation-reciprocity"
+            },
+            {
+              "label": "Frozen FRC 650.001 v0.2 PDF",
+              "url": "/paper-pdfs/FRC-650-001.pdf"
+            },
+            {
+              "label": "FRC 566.030 v1.3",
+              "url": "/en/papers/FRC-566-030"
+            },
+            {
+              "label": "FRC 826.829 v1.5",
+              "url": "/en/papers/FRC-826-829"
+            },
+            {
+              "label": "Three scoped FRC 650.001 ledger records",
+              "url": "/en/falsifications#FL-650-001-OPEN-LEDGER"
+            }
+          ]
+        },
+        {
+          "id": "monograph-cover-system",
+          "tracks": [
+            "Website"
+          ],
+          "title": "2:3 obsidian monograph cover & shared English paper OG fallback",
+          "summary": "FRC 650.001 now uses the 2:3 obsidian house-style monograph cover and portrait WebP thumbnail; summary.png remains the scientific body figure. The shared paper metadata route falls back to the frontmatter cover for Open Graph/Twitter previews when no video thumbnail exists, also supplying cover previews for sibling English papers. Source: servathadi/fractalresonance#350, merged 2026-12-11.",
+          "links": [
+            {
+              "label": "FRC 650.001 v0.2",
+              "url": "/en/papers/FRC-650-001"
+            },
+            {
+              "label": "FRC 650.001 monograph cover",
+              "url": "/media/en/papers/FRC-650-001/cover.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-10",
+      "date": "2026-12-10",
+      "title": "December 9–10: AI-access parity, Shabrang cross-link & Wave 4 direct PDF parity",
+      "changes": [
+        {
+          "id": "ai-full-corpus-parity",
+          "tracks": [
+            "Website"
+          ],
+          "title": "December 9 · /llms-full.txt corpus digest & shabrang.ca cross-link",
+          "summary": "The live build-generated /llms-full.txt digest brings the Two-Register Charter, every published English paper with status labels and live records, the full falsification ledger, roadmap and changelog into one bounded plain-text corpus. /llms.txt, /agent.md and /agent.json expose the same reading route and the sister-site pointer to https://shabrang.ca. Shabrang is a separate cultural-systems chronicle, not physical evidence for FRC. Source: servathadi/fractalresonance#347, merged 2026-12-09.",
+          "links": [
+            {
+              "label": "Full corpus digest",
+              "url": "/llms-full.txt"
+            },
+            {
+              "label": "Compact AI entrypoint",
+              "url": "/llms.txt"
+            },
+            {
+              "label": "Agent contract",
+              "url": "/agent.json"
+            },
+            {
+              "label": "Shabrang sister site",
+              "url": "https://shabrang.ca"
+            }
+          ]
+        },
+        {
+          "id": "wave4-direct-pdf-parity",
+          "tracks": [
+            "Website",
+            "Publications"
+          ],
+          "title": "December 10 · Wave 4 direct PDF parity",
+          "summary": "Byte-verified direct /paper-pdfs/ mirrors ship for FRC 830.006 v0.2 (155,951 bytes), FRC 841.101 v0.1 (185,301 bytes) and FRC 841.102 v0.1 (151,379 bytes). The pinned published Zenodo bytes, MD5/SHA-256 hashes and DOI text are checked by the paper-PDF routing tests; catalog and AI entrypoints expose the downloads. This adds access parity without changing the frozen papers or promoting their scientific status. Source: servathadi/fractalresonance#348, merged 2026-12-10.",
+          "links": [
+            {
+              "label": "FRC 830.006 v0.2 PDF",
+              "url": "/paper-pdfs/FRC-830-006.pdf"
+            },
+            {
+              "label": "FRC 841.101 v0.1 PDF",
+              "url": "/paper-pdfs/FRC-841-101.pdf"
+            },
+            {
+              "label": "FRC 841.102 v0.1 PDF",
+              "url": "/paper-pdfs/FRC-841-102.pdf"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-08",
       "date": "2026-12-08",
