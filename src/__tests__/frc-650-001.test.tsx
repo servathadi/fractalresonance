@@ -5,6 +5,7 @@ import { render } from '@testing-library/react';
 import renderMathInElement from 'katex/contrib/auto-render';
 import { describe, expect, it, vi } from 'vitest';
 import { PapersIndex } from '@/components/pages/PapersIndex';
+import { generateMetadata } from '@/app/[lang]/papers/[id]/page';
 import { getContentsByTag, getPaper, getTaxonomyRouteSlugs, isCurrentReadingContent } from '@/lib/content';
 import { renderMarkdown } from '@/lib/markdown';
 import { canonicalizeTaxon, deriveSeriesTaxon } from '@/lib/taxonomy';
@@ -33,9 +34,17 @@ describe('FRC 650.001 published working preprint', () => {
     const images = [...paper.body.matchAll(/!\[[^\]]*\]\(([^)]+)\)/g)];
     expect(images).toHaveLength(1);
     for (const [, src] of images) expect(fs.existsSync(path.join(process.cwd(), 'public', src))).toBe(true);
-    expect(paper.frontmatter.cover).toBe('/media/en/papers/FRC-650-001/summary.png');
-    const figure = fs.readFileSync(path.join(process.cwd(), 'public', paper.frontmatter.cover!));
+    expect(images[0][1]).toBe('/media/en/papers/FRC-650-001/summary.png');
+    expect(paper.frontmatter.cover).toBe('/media/en/papers/FRC-650-001/cover.png');
+    const figure = fs.readFileSync(path.join(process.cwd(), 'public', images[0][1]));
     expect(crypto.createHash('sha256').update(figure).digest('hex')).toBe('c941dbb30b619a9082ba66fa1d65644b6f2583fa6dd35681dd00095e67bc35c8');
+  });
+
+  it('uses the monograph cover for social previews without landscape dimensions', async () => {
+    const metadata = await generateMetadata({ params: Promise.resolve({ lang: 'en', id }) });
+    const cover = `https://fractalresonance.com/media/en/papers/${id}/cover.png`;
+    expect(metadata.openGraph?.images).toEqual([{ url: cover, alt: getPaper('en', id)!.frontmatter.title }]);
+    expect(metadata.twitter).toMatchObject({ card: 'summary_large_image', images: [cover] });
   });
 
   it('records live publication and the internal R2 gate without changing the frozen manuscript', () => {
@@ -92,8 +101,8 @@ describe('FRC 650.001 published working preprint', () => {
     expect(container.querySelector(`a[href="/en/papers/${id}"]`)?.textContent).toContain('published on Zenodo');
     expect(container.querySelector('a[href="/en/papers?series=650"]')).not.toBeNull();
     const thumbnail = container.querySelector(`a[href="/en/papers/${id}"] img`)!;
-    expect(thumbnail).toHaveAttribute('src', '/media/en/papers/FRC-650-001/summary-thumb.webp');
-    expect(thumbnail).toHaveAttribute('data-cover-fit', 'contain');
+    expect(thumbnail).toHaveAttribute('src', '/media/en/papers/FRC-650-001/cover-thumb.webp');
+    expect(thumbnail).toHaveAttribute('data-cover-fit', 'cover');
     expect(fs.statSync(path.join(process.cwd(), 'public', thumbnail.getAttribute('src')!)).size).toBeLessThan(16_000);
   });
 
@@ -102,7 +111,7 @@ describe('FRC 650.001 published working preprint', () => {
     const search = JSON.parse(read('search-index-en.json')).documents.find((p: { id: string }) => p.id === id);
     const agent = JSON.parse(read('agent.json'));
     const entry = agent.frontier_route.find((p: { id: string }) => p.id === id);
-    expect(catalog).toMatchObject({ doi, conceptDoi, alphaxivUrl: alphaxiv, version: 'v0.1', epistemicStatus: 'frontier' });
+    expect(catalog).toMatchObject({ doi, conceptDoi, alphaxivUrl: alphaxiv, version: 'v0.1', epistemicStatus: 'frontier', cover: `/media/en/papers/${id}/cover.png` });
     expect(catalog.taxons).toContain('frc-650');
     expect(catalog.abstract).toContain('558 finite-generator evaluations');
     expect(search.abstract).toContain('558 finite-generator evaluations');
