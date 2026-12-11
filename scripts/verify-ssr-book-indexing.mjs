@@ -7,6 +7,7 @@ import { JSDOM } from 'jsdom';
 import { execFileSync } from 'node:child_process';
 import { generateBookText } from './generate-book-text.mjs';
 import { Parser } from 'htmlparser2';
+import { verifyBookChapterPosters } from './verify-book-chapter-posters.mjs';
 
 export const requiredRoutes = [
   'en/books/the-open-system/chapter/overture',
@@ -163,19 +164,25 @@ export function verifyDistribution(root = process.cwd()) {
     const file = path.join(root, relative);
     if (fs.existsSync(file)) assert(!machinePath.test(fs.readFileSync(file, 'utf8')), `Machine-local path in modified file ${relative}`);
   }
-  // These namespaces include all frozen scientific prose, PDFs and covers.
-  const protectedChanges = execFileSync('git', ['diff', '--name-only', 'origin/main', '--', 'content', 'public/paper-pdfs', 'public/book-pdfs', 'public/media'], { cwd: root, encoding: 'utf8' }).trim();
-  assert.equal(protectedChanges, '', 'Protected manuscript or media bytes changed');
+  // Existing scientific prose, PDFs and media stay frozen. Only the exact
+  // chapter poster additions in the pinned catalog may enter these namespaces.
+  const catalog = JSON.parse(fs.readFileSync(path.join(root, 'src/lib/book-chapter-posters.json'), 'utf8'));
+  const posterAdditions = new Set(Object.values(catalog).flatMap((chapters) => Object.values(chapters).flatMap((poster) => [`public${poster.jpeg}`, `public${poster.webp}`])));
+  const protectedChanges = execFileSync('git', ['diff', '--name-status', 'origin/main', '--', 'content', 'public/paper-pdfs', 'public/book-pdfs', 'public/book-text', 'public/media'], { cwd: root, encoding: 'utf8' }).trim();
+  for (const entry of protectedChanges.split('\n').filter(Boolean)) {
+    const [status, relative] = entry.split('\t');
+    assert(status === 'A' && posterAdditions.has(relative), `Protected manuscript or media bytes changed: ${entry}`);
+  }
   const protectedAssets = [
     ...walk(path.join(root, 'public/paper-pdfs')),
     ...walk(path.join(root, 'public/book-pdfs')),
-    ...walk(path.join(root, 'public/media')).filter((file) => /cover[^/\\]*\.(?:png|webp)$/i.test(file)),
+    ...walk(path.join(root, 'public/media')).filter((file) => /cover[^/\\]*\.[^/\\]+$/i.test(file)),
   ];
   for (const file of protectedAssets) {
     const relative = path.relative(path.join(root, 'public'), file);
     assert(fs.readFileSync(file).equals(fs.readFileSync(path.join(root, 'out', relative))), `Changed exported asset: ${relative}`);
   }
-  return { exportedHtmlPages: htmlFiles.length, sitemapEntries: locations.length, exportedChapters: chapterFiles.length, markdownExports: Object.keys(files).length, markdownTwins: twins, scannedOutputFiles: scannedFiles, machineLocalPathHits: 0, protectedPathsChanged: 0, byteIdenticalExportedAssets: protectedAssets.length, ...verifyCanonicalParity(root, locations, htmlFiles) };
+  return { exportedHtmlPages: htmlFiles.length, sitemapEntries: locations.length, exportedChapters: chapterFiles.length, markdownExports: Object.keys(files).length, markdownTwins: twins, scannedOutputFiles: scannedFiles, machineLocalPathHits: 0, protectedPathsChanged: 0, byteIdenticalExportedAssets: protectedAssets.length, ...verifyCanonicalParity(root, locations, htmlFiles), ...verifyBookChapterPosters(root) };
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
