@@ -2,7 +2,7 @@
 # https://fractalresonance.com
 # Author: Hadi Servat (ORCID: 0009-0004-7412-5129)
 # Site default license: CC BY-NC-ND 4.0 (per-paper declarations take precedence)
-# Updated: 2026-12-10
+# Updated: 2026-12-11
 # Source: Derived deterministically from content/en/papers/ and public/catalog.json (42 active papers; 50 published English papers total)
 
 Per-paper license declarations (take precedence over the site default):
@@ -285,17 +285,17 @@ Status: working preprint (v0.1, source merged) | canon: frontier | epistemic: ex
 DOI: not currently declared.
 Role: Working preprint v0.1 merged on servathadi/frc-program/main (PR #54, 46866344) after independent cross-family Antigravity review. No DOI or release deposit; human peer review and physical validation are not claimed.
 
-FRC-650-001: When Does Synchronization Reduce Dissipation? Testing FRC Reciprocity Against Thermodynamically Consistent Stochastic Oscillators v0.1
+FRC-650-001: When Does Synchronization Reduce Dissipation? Testing FRC Reciprocity Against Thermodynamically Consistent Stochastic Oscillators v0.2
 URL: https://fractalresonance.com/en/papers/FRC-650-001
-Version: v0.1
-Status: working preprint (v0.1, published on Zenodo; internal technical gate R2 GREEN) | canon: frontier | epistemic: analytical-calibration-and-numerical-benchmark | status label: zenodo-v0.1-live; internal-independent-technical-gate-r2-green; model-specific
+Version: v0.2
+Status: working preprint (v0.2, published on Zenodo; internal technical gate GREEN) | canon: frontier | epistemic: analytical-calibration-and-numerical-benchmark | status label: zenodo-v0.2-live; internal-independent-technical-gate-green; model-specific
 Concept DOI: 10.5281/zenodo.25065265
-Version DOI: 10.5281/zenodo.25065266
+Version DOI: 10.5281/zenodo.25076574
 alphaXiv: https://www.alphaxiv.org/abs/2612.frc-650-001-synchronization-dissipation-reciprocity
-Zenodo record: https://zenodo.org/records/25065266
+Zenodo record: https://zenodo.org/records/25076574
 License: CC-BY-4.0
 PDF: https://fractalresonance.com/paper-pdfs/FRC-650-001.pdf
-Role: Conditional oscillator calibration: constant state-entropy slope fails near locking, unilateral acceleration can raise EPR, and strong phase-only coupling with soft amplitudes can lose. 558 finite-generator evaluations; 24/24 UP-forcing wedge cells remain negative at N=80, with two probes reversing by N=240. Bounded Gaussian/sign Lean results, no universal dissipation law.
+Role: Erratum: the predeclared scale-invariant Boltzmann bridge k* = 1 in nats remains fixed; local slopes alpha_sys and alpha_EPR vary. Confirms FRC 566.030 v1.3 and FRC 826.829 v1.5 system-only open-ledger results, with the C=r versus C=r^2 factor-of-1/2 conversion. Two thermodynamic losses remain: unilateral acceleration can raise EPR, and strong phase-only coupling with soft amplitudes can lose. 558 finite-generator evaluations; 24/24 negative N=80 wedge cells, two probes reversing by N=240; bounded Lean results.
 
 FRC-787-101: Quantum Turbulence Dissipation and Reciprocity Scaling: A Preregistered Experimental Interface Proposal v0.1
 URL: https://fractalresonance.com/en/papers/FRC-787-101

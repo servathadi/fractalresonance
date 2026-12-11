@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T01:35:15.971Z",
+  "generated": "2026-12-11T02:53:53.191Z",
   "documents": [
     {
       "id": "FRC-100-000",
@@ -664,7 +664,7 @@
       "type": "papers",
       "lang": "en",
       "title": "When Does Synchronization Reduce Dissipation? Testing FRC Reciprocity Against Thermodynamically Consistent Stochastic Oscillators",
-      "abstract": "Synchronization does not determine dissipation without a specified dynamics, observable and comparison path. We use the FRC expression $dS+k^*d\\ln C=0$ as a testable measurement device and calibrate it against two thermodynamically specified oscillator families. A finite-state Markov benchmark implements the rates of Chudak, Esposito and Ptaszyński, while a source-based comparison retains the amplitude-current decomposition of Burnet, Kharbanda, Tobias and Sabass. Three failures are load-bearing. First, constant state-entropy slope fails near phase locking: an unwrapped Gaussian gives exactly $k^*_{\\rm state}=1/(2|\\ln C|)$, with $S-\\tfrac12\\ln(-\\ln C)$ constant. Second, synchronization can increase entropy production under unilateral acceleration; the deterministic synchronized-versus-free contrast is nonpositive precisely when $\\omega(K_Xf_X-K_Yf_Y)\\leq0$, for positive total coupling and inverse temperature. Third, soft radial fluctuations permit phase coupling to increase dissipation even with reciprocal interactions; strong coupling produces $k\\ln(k/T_{\\rm eff})$ growth. Full Cartesian coupling supplies a bounded positive example with reduced dissipation and improved temporal coherence. Lean verifies the displayed Gaussian calculus and sign implications, including coupling cancellation, not their stochastic derivations. Across 558 finite-generator evaluations the maximum stationary residual is $5.68\\times10^{-14}$; explicit sign reversals with system size distinguish finite-size deviations from exact deterministic identities. The resulting staircase is a conditional diagnostic, not a universal entropy-production principle.",
+      "abstract": "Synchronization does not determine dissipation without a specified dynamics, observable and comparison path. We use the FRC expression $dS+k^*d\\ln C=0$ as a testable measurement device and calibrate it against two thermodynamically specified oscillator families. A finite-state Markov benchmark implements the rates of Chudak, Esposito and Ptaszyński, while a source-based comparison retains the amplitude-current decomposition of Burnet, Kharbanda, Tobias and Sabass. The scale-invariant Boltzmann bridge is predeclared as $k^*_{\\mu_{\\rm nat}}=1$ in nats, not fitted to a state or curve. An unwrapped Gaussian gives the local system-only exchange slope $\\alpha_{\\rm sys}=1/(2|\\ln C|)$, with $S-\\tfrac12\\ln(-\\ln C)$ constant. The non-constant system-only ledger $Q_{\\rm sys}=S_{\\rm rel}+\\ln C$ confirms the open-ledger result already established by FRC 566.030 v1.3 [3] and FRC 826.829 v1.5 [4]; it does not refute their bridge. Two thermodynamic losses remain load-bearing. First, synchronization can increase entropy production under unilateral acceleration; the deterministic synchronized-versus-free contrast is nonpositive precisely when $\\omega(K_Xf_X-K_Yf_Y)\\leq0$, for positive total coupling and inverse temperature. Second, soft radial fluctuations permit phase coupling to increase dissipation even with reciprocal interactions; strong coupling produces $k\\ln(k/T_{\\rm eff})$ growth. Full Cartesian coupling supplies a bounded positive example with reduced dissipation and improved temporal coherence. Lean verifies the displayed Gaussian calculus and sign implications, including coupling cancellation, not their stochastic derivations. Across 558 finite-generator evaluations the maximum stationary residual is $5.68\\times10^{-14}$; explicit sign reversals with system size distinguish finite-size deviations from exact deterministic identities. The resulting staircase is a conditional diagnostic, not a universal entropy-production principle.",
       "tags": [
         "coherence",
         "entropy",
@@ -682,12 +682,12 @@
         "thermodynamics",
         "frc-650"
       ],
-      "content": "FRC 650.001 v0.1 > Published working preprint · Zenodo v0.1 · internal technical gate R2 GREEN. Version DOI 10.5281/zenodo.25065266 · concept DOI 10.5281/zenodo.25065265 · Zenodo record 25065266, created 2026-12-10T19:47:39Z · CC-BY-4.0 · accepted into the FRC Zenodo community. The alphaXiv public discussion mirror is live. > > Independent technical review. Claude () manuscript R2 GREEN (P0 0 / P1 0 / P2 0) applies to the frozen PDF hash below. This is an internal independent technical gate,...",
+      "content": "FRC 650.001 v0.2 > Published working preprint · Zenodo v0.2 · Erratum and FRC 566.030 alignment. Published 2026-12-11: version DOI 10.5281/zenodo.25076574 · concept DOI 10.5281/zenodo.25065265 · Zenodo record 25076574 · CC-BY-4.0 · FRC Zenodo community. The alphaXiv v0.2 discussion mirror is live. Supersedes v0.1 DOI 10.5281/zenodo.25065266. > > Erratum. The predeclared scale-invariant Boltzmann bridge $k^{\\mu{\\rm nat}}=1$ remains fixed; measured local slopes are $\\alpha{\\rm sys}$ and...",
       "url": "/en/papers/FRC-650-001",
-      "date": "Thu Dec 10 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
-      "version": "v0.1",
+      "date": "Fri Dec 11 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
+      "version": "v0.2",
       "muLevel": null,
-      "doi": "10.5281/zenodo.25065266",
+      "doi": "10.5281/zenodo.25076574",
       "conceptDoi": "10.5281/zenodo.25065265",
       "epistemicStatus": "frontier",
       "retrievalPriority": 80
