@@ -11,9 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-open-system-v42.pd
 
 Book: [The Open System (The Unclosed): A Philosophy of the Open System](https://fractalresonance.com/en/books/the-open-system) · [Full Markdown](https://fractalresonance.com/book-text/the-open-system.md) · [Argument Map](https://fractalresonance.com/book-text/the-open-system-map.md)
 
-# **Chapter 12 — The Ground Is**
-
-
 We have placed almost everyone. The thinkers of the flow, who described the dance. The thinkers of the ground, who described the source. And the rare ones who held both faces at once — the closest to this book — who, having affirmed the ground and the dance together, took one last step at the very end: they named the ground, and the name they gave it was mind.
 
 This book takes a last step too. It does not stop at a nameless blank, a ground bowed to and left unsaid — a blank invites the hand to fill it, and what rushes in to fill a blank left at the root of things is exactly a reader's, or a god's, or a hungry idea's projection. So it does not leave a blank. It says what is actually there. It names the ground, and the name is Being.

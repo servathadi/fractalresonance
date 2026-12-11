@@ -11,9 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-open-system-v42.pd
 
 Book: [The Open System (The Unclosed): A Philosophy of the Open System](https://fractalresonance.com/en/books/the-open-system) · [Full Markdown](https://fractalresonance.com/book-text/the-open-system.md) · [Argument Map](https://fractalresonance.com/book-text/the-open-system-map.md)
 
-# **Chapter 9 — To Distinguish Is to Create**
-
-
 This whole book has been doing one thing, over and over, and it is time to look at the thing itself.
 
 We have been making distinctions. We cut the flow from the ground. We cut things from the flow — the flame, the whirlpool, the rock. We cut time into crystal and flame and smoke. We cut the nesting into levels — matter, life, feeling, thought, symbol, witness. Every step of understanding has been a cut: a drawing of a line where before there was undivided flow, a naming of this as distinct from that. That is what we have been doing to understand the world.

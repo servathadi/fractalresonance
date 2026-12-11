@@ -11,8 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-mind-in-the-coupli
 
 Book: [The Mind in the Coupling: A Philosophy of Cognition Without a Center](https://fractalresonance.com/en/books/the-mind-in-the-coupling) · [Full Markdown](https://fractalresonance.com/book-text/the-mind-in-the-coupling.md) · [Argument Map](https://fractalresonance.com/book-text/the-mind-in-the-coupling-map.md)
 
-# Chapter 6 — Where Attention Rests
-
 Three musicians who have never played together sit down to improvise. For the first minute the music is tentative. Then something catches. The bassist leans into a figure, the drummer answers, the pianist drops back to make room, and a performance appears that none is playing alone. Call it joint action before calling it a joint mind. What makes this trio swing while another clatters may include attention, timing, skill, expectation, and mutual adaptation. The chapter follows attention while leaving room for the rest.
 
 *The Unclosed* offered a philosophical account of choosing as attention settling at a loaded fork. I will use that image here without treating it as settled cognitive science. The question is whether a group has an operational analogue: a measurable allocation of shared resources that changes what the group does next.

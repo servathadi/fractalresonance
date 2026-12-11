@@ -19,7 +19,10 @@ export function generateBookText(root = ROOT) {
     const toc = book.chapters.map((chapter) => `- [${chapter.title}](${chapter.url}) · [Markdown](${chapter.markdownUrl})`).join('\n');
     files[`public/book-text/${book.id}.md`] = `${header(book, book.title, book.url)}\n## Contents\n\n${toc}\n\n${absoluteLinks(book.body)}\n\n${book.chapters.map((chapter) => absoluteLinks(chapter.body)).join('\n\n')}\n`;
     for (const chapter of book.chapters) {
-      files[`public/book-text/${book.id}/${chapter.slug}.md`] = `${header(book, chapter.title, chapter.url)}\nBook: [${book.title}](${book.url}) · [Full Markdown](${book.markdownUrl}) · [Argument Map](${book.mapUrl})\n\n${absoluteLinks(chapter.body)}\n`;
+      const heading = chapter.body.match(/^#\s+([^\n]+)(?:\n+|$)/);
+      const headingTitle = heading?.[1].replace(/\s*\{#[^}]+\}\s*$/, '').replace(/[*`]/g, '').trim();
+      const prose = heading && headingTitle === chapter.title ? chapter.body.slice(heading[0].length) : chapter.body;
+      files[`public/book-text/${book.id}/${chapter.slug}.md`] = `${header(book, chapter.title, chapter.url)}\nBook: [${book.title}](${book.url}) · [Full Markdown](${book.markdownUrl}) · [Argument Map](${book.mapUrl})\n\n${absoluteLinks(prose)}\n`;
     }
     const map = maps[book.id];
     if (map.version !== book.version) throw new Error(`Argument map needs review for ${book.id} ${book.version}`);

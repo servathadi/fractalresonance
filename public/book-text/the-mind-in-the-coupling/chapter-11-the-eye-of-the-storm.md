@@ -11,8 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-mind-in-the-coupli
 
 Book: [The Mind in the Coupling: A Philosophy of Cognition Without a Center](https://fractalresonance.com/en/books/the-mind-in-the-coupling) · [Full Markdown](https://fractalresonance.com/book-text/the-mind-in-the-coupling.md) · [Argument Map](https://fractalresonance.com/book-text/the-mind-in-the-coupling-map.md)
 
-# Chapter 11 — The Eye of the Storm
-
 Begin where the last chapters left a tool unused. Relations can reorganize a person: instruction, imitation, trust, practice, argument, and shared work can loosen an old basin and help form another. These are not one phase-locking mechanism, and the teacher is not mechanically a higher-coherence attractor. The valley image still holds. We often leave one groove with help from people, evidence, and environments that make another path possible.
 
 Picture it as weather, because the image is useful even where it is not exact. A teacher can become an eye around which attention turns. Such centers often appear where an old order meets a new question. The image does not prove a universal gradient law of teaching; it lets us ask whether the center steadies inquiry or gathers a storm around itself.

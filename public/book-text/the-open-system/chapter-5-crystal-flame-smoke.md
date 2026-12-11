@@ -11,9 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-open-system-v42.pd
 
 Book: [The Open System (The Unclosed): A Philosophy of the Open System](https://fractalresonance.com/en/books/the-open-system) · [Full Markdown](https://fractalresonance.com/book-text/the-open-system.md) · [Argument Map](https://fractalresonance.com/book-text/the-open-system-map.md)
 
-# **Chapter 5 — Crystal, Flame, Smoke**
-
-
 We have been following the box that was never there — out of space, then out of time, where an uncaused event turned out to be a box in time, and forbidden. Now we stay with time, but we change the question. Not whether events are determined. How time itself is built. What the past is, what the present is, what the future is — and why only one of the three is ever the place where anything happens.
 
 We carry the usual picture without examining it. The past is gone, fixed, dead behind us. The future is open, empty, waiting ahead. The present is a thin moving line between them, sliding from the empty future into the dead past. It is a tidy picture and it is wrong in all three parts. Let me give you a different one, and I will use three things you can see: a crystal, a flame, the smoke that rises off it.

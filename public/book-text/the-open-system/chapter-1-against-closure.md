@@ -11,9 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-open-system-v42.pd
 
 Book: [The Open System (The Unclosed): A Philosophy of the Open System](https://fractalresonance.com/en/books/the-open-system) · [Full Markdown](https://fractalresonance.com/book-text/the-open-system.md) · [Argument Map](https://fractalresonance.com/book-text/the-open-system-map.md)
 
-# **Chapter 1 — Against Closure**
-
-
 The Overture left us with a strange claim, and I want to spend this chapter earning it slowly, because everything else rests here.
 
 The claim is that the perfectly isolated system — the sealed box, the thing cut off from every relevant exchange and interaction — has not been found in nature. Closed and isolated models remain indispensable, and a thermodynamically closed system need not be isolated. My target is not the model. It is the promotion of perfect severance from an idealization into an ontology.

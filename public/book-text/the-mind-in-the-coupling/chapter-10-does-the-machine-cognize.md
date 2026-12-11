@@ -11,8 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-mind-in-the-coupli
 
 Book: [The Mind in the Coupling: A Philosophy of Cognition Without a Center](https://fractalresonance.com/en/books/the-mind-in-the-coupling) · [Full Markdown](https://fractalresonance.com/book-text/the-mind-in-the-coupling.md) · [Argument Map](https://fractalresonance.com/book-text/the-mind-in-the-coupling-map.md)
 
-# Chapter 10 — Does the Machine Cognize?
-
 Every uncontroversial cognizer in this book so far has been alive. Then, in the space of a few years, we built nonliving systems that take in words and give back words, converse, plan, model, argue, and explain. Their software is not literally a lattice of numbers acting alone; hardware, data, interfaces, prompts, tools, and people complete the operating system. And the question remains the one this book has been walking toward: under what functional definition, if any, does that coupled system think?
 
 The talk around this question is the worst talk I know of on any serious subject, and the reason is the reason this book spent a whole chapter on five words. Nearly everyone arguing about the machine has melted *thinking* and *feeling* into one cloud, and so the argument has curdled into two camps shouting past each other, both wrong in the same way. I am going to answer the question with the tools we have built, and the answer has two halves that must be held apart with both hands, because the whole of it lives in the gap between them.

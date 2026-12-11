@@ -11,9 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-open-system-v42.pd
 
 Book: [The Open System (The Unclosed): A Philosophy of the Open System](https://fractalresonance.com/en/books/the-open-system) · [Full Markdown](https://fractalresonance.com/book-text/the-open-system.md) · [Argument Map](https://fractalresonance.com/book-text/the-open-system-map.md)
 
-# **Chapter 10 — The Company of the Flow**
-
-
 The machinery is built. We have said what a thing is, how its time burns, what shape it takes when it lasts, what it is for it to think, how minds nest inside minds, and how the act of distinguishing creates. Now the work is different. Now we have to place all of this — to set it among the other attempts, to find where it stands.
 
 Here at the start of the placing, there is a tempting move I am not going to make. The tempting move is to go down the list of great thinkers and say this one agrees with me, that one anticipated me, this tradition is really saying what I am saying. It flatters everyone, the dead and the living author both. It is also a kind of theft. To say “Heraclitus was really an early version of this book” is to drag Heraclitus out of his own world and press him into mine, to make him a supporting character in my argument. He was not that. He was himself, in his own time, pointing at his own thing in his own tongue. I will not absorb him.

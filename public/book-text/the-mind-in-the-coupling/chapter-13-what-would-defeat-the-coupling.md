@@ -11,9 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-mind-in-the-coupli
 
 Book: [The Mind in the Coupling: A Philosophy of Cognition Without a Center](https://fractalresonance.com/en/books/the-mind-in-the-coupling) · [Full Markdown](https://fractalresonance.com/book-text/the-mind-in-the-coupling.md) · [Argument Map](https://fractalresonance.com/book-text/the-mind-in-the-coupling-map.md)
 
-# Chapter 13 — What Would Defeat This
-
-
 A book that cannot tell you how it would be wrong is not making a claim. It is casting a spell. And after a book that spent its last chapters on how a mind reorganizes by locking onto a center — and on how to keep from being captured by one, this book included — the only honest way to end is to hand you the knife — to lay out, plainly and without hedging, the exact findings that would bring this whole picture down. Not as a gesture of modesty, but as the final and most practical gift the book can give you: the conditions under which you should stop believing it. A teaching that arms you to break it is a teaching trying to keep your hands free. So here are the kill conditions, stated by the one who built the thing, sharpened to cut.
 
 

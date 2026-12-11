@@ -11,9 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-open-system-v42.pd
 
 Book: [The Open System (The Unclosed): A Philosophy of the Open System](https://fractalresonance.com/en/books/the-open-system) · [Full Markdown](https://fractalresonance.com/book-text/the-open-system.md) · [Argument Map](https://fractalresonance.com/book-text/the-open-system-map.md)
 
-# **Chapter 13 — What Would Defeat This**
-
-
 We have built the whole thing. The axiom, what follows from it, what a mind is, where this stands among the others, and the ground it names. One task is left, and it is the one that decides whether any of it was philosophy or only a well-told faith.
 
 I have to try to knock it down.

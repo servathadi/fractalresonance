@@ -11,8 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-open-system-v42.pd
 
 Book: [The Open System (The Unclosed): A Philosophy of the Open System](https://fractalresonance.com/en/books/the-open-system) · [Full Markdown](https://fractalresonance.com/book-text/the-open-system.md) · [Argument Map](https://fractalresonance.com/book-text/the-open-system-map.md)
 
-# **Appendix B — The Doubts: Objections, Limits, and Where This Could Fail**
-
 ## § B.0 — On This Room {#b-0}
 
 The body of this book states its claims at full strength. That was a choice, and this room is what the choice costs. Every limit the argument carries — every concession, every unresolved objection, every place where a claim stops short of what a careless reader might hear in it — is kept here, whole, in one place. Nothing in this appendix was invented to answer a critic. All of it was in the book before, scattered through the chapters, interrupting the claims it bounded. It is gathered now so that the claims can speak and the doubts can be read as one honest ledger.

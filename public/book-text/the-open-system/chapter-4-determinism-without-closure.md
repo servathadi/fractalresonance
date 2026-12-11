@@ -11,9 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-open-system-v42.pd
 
 Book: [The Open System (The Unclosed): A Philosophy of the Open System](https://fractalresonance.com/en/books/the-open-system) · [Full Markdown](https://fractalresonance.com/book-text/the-open-system.md) · [Argument Map](https://fractalresonance.com/book-text/the-open-system-map.md)
 
-# **Chapter 4 — Determinism Without Closure**
-
-
 Chapter 3 left us with a question that has been waiting since the start. If nothing is ever sealed — if every thing is a flow open to every other, leaking and pulling and exchanging without stop — then is anything ever truly cut loose? Is anything ever random?
 
 This is not a small question. It sits under everything. Whether the world is, at bottom, lawful or chancy decides what kind of place we are living in. And the answer most people carry is that the world is chancy at the bottom — that physics found, in the last century, real randomness woven into the floor of things. Quantum events, we are told, are not just unpredictable to us. They are undetermined in themselves. The universe rolls dice.

@@ -11,9 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-open-system-v42.pd
 
 Book: [The Open System (The Unclosed): A Philosophy of the Open System](https://fractalresonance.com/en/books/the-open-system) · [Full Markdown](https://fractalresonance.com/book-text/the-open-system.md) · [Argument Map](https://fractalresonance.com/book-text/the-open-system-map.md)
 
-# **Chapter 2 — The Two Stillnesses**
-
-
 We need to step carefully here.
 
 Chapter 1 took something away. It removed the resting place as a final metaphysical picture: the stopped clock, the sealed room where relation itself goes quiet. We did not abolish rest frames, stationary states, or equilibrium. We found instead that none of them licenses the stronger claim that a finite thing has become absolutely inert and severed.

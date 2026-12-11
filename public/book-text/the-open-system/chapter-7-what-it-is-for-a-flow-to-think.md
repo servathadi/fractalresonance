@@ -11,9 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-open-system-v42.pd
 
 Book: [The Open System (The Unclosed): A Philosophy of the Open System](https://fractalresonance.com/en/books/the-open-system) · [Full Markdown](https://fractalresonance.com/book-text/the-open-system.md) · [Argument Map](https://fractalresonance.com/book-text/the-open-system-map.md)
 
-# **Chapter 7 — What It Is for a Flow to Think**
-
-
 We have built enough to ask the hardest question in the book.
 
 Somewhere among the organizations we just mapped — between maintenance and reflective awareness — capacities appear that we call thinking. A system takes in the world, holds or builds a model, and acts through it. We do this constantly and still dispute what counts. This chapter proposes an account using the vocabulary already laid down: processes holding shape, finite boundaries, nested descriptions, and return through feedback.

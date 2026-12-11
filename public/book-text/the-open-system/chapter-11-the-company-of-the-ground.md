@@ -11,9 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-open-system-v42.pd
 
 Book: [The Open System (The Unclosed): A Philosophy of the Open System](https://fractalresonance.com/en/books/the-open-system) · [Full Markdown](https://fractalresonance.com/book-text/the-open-system.md) · [Argument Map](https://fractalresonance.com/book-text/the-open-system-map.md)
 
-# **Chapter 11 — The Company of the Ground**
-
-
 The last chapter found the company of the flow — the many minds who looked at the world and came back pointing at the moving, the becoming, the process. There is another company, and it is usually set against the first. These are the thinkers who looked hard and came back pointing the opposite way: not at the flow, but at something still, changeless, beneath or behind all the moving. The philosophers of permanence against the philosophers of change. The textbooks line them up as enemies.
 
 I do not think they are enemies. I think they were looking at the other end of the same thing — and we already know what that other end is, because we bowed to it in Chapter 2. The undivided ground. The uncut. The still source the moving world is differentiated from. This chapter is about the company that looked there, at the ground, while the flow-thinkers looked at the dance — and about why the two companies, who seem to contradict each other completely, are actually describing the two faces of one reality.

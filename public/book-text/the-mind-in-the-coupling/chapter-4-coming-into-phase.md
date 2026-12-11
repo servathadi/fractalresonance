@@ -11,9 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-mind-in-the-coupli
 
 Book: [The Mind in the Coupling: A Philosophy of Cognition Without a Center](https://fractalresonance.com/en/books/the-mind-in-the-coupling) · [Full Markdown](https://fractalresonance.com/book-text/the-mind-in-the-coupling.md) · [Argument Map](https://fractalresonance.com/book-text/the-mind-in-the-coupling-map.md)
 
-# Chapter 4 — Coming Into Phase
-
-
 A crowd is clapping after a concert — scattered, ragged, every pair of hands on its own clock. And then, with no one calling it, no conductor, no count, the noise gathers itself and the whole hall is clapping as one, a single great beat where a moment ago there were ten thousand small ones. You have heard it happen. It is a little eerie every time, because nobody decides it. It simply arrives. Thousands of separate things fall into step with no one in charge of the stepping.
 
 That is the thing this chapter is about, and it opens the question I left lying on the ground. The four proposed conditions can in principle be distributed across separate units — a colony, a network, a crowd. What gathers a scatter into coordinated action? For genuine oscillators one answer is old and exact: coupling can pull their phases toward a common rhythm. That mechanism matters, but it is not the only kind of coordination in this chapter, and synchrony by itself is not enough to make a thinker.

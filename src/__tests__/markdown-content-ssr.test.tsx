@@ -8,6 +8,16 @@ import { getBook, getBookChapters, getPaper, getBlogPosts } from '@/lib/content'
 import renderMathInElement from 'katex/contrib/auto-render';
 
 describe('MarkdownContent without JavaScript', () => {
+  it.each([
+    '<p>$a &lt; b$</p>', '<p>$a &gt; b$</p>', '<p>$a &#60; b$</p>',
+    '<p>$$\\begin{aligned}a &amp;= b\\end{aligned}$$</p>',
+  ])('renders entity-containing math as one coalesced text node: %s', (html) => {
+    const markup = renderToString(<MarkdownContent html={html} />);
+    const doc = new DOMParser().parseFromString(markup, 'text/html');
+    expect(doc.querySelectorAll('.katex')).toHaveLength(1);
+    expect(doc.querySelectorAll('.katex-error')).toHaveLength(0);
+  });
+
   it('exports sanitized semantic prose, tables, lists and accessible math on first render', () => {
     const html = '<h1 id="title">Title</h1><p>Readable prose $x^2$.</p>'
       + '<blockquote>A quotation</blockquote><ul><li>A list</li></ul>'
@@ -32,6 +42,21 @@ describe('MarkdownContent without JavaScript', () => {
     expect(doc.querySelector('pre code')?.textContent).toBe('$x$');
     expect(doc.querySelector('code .katex')).toBeNull();
     expect(doc.querySelector('a[href^="javascript:"]')).toBeNull();
+  });
+
+  it.each([
+    '<p onclick="alert(1)">$a &lt; b$</p><a href="javascript:alert(1)">bad</a>',
+    '<p>$\\href{javascript:alert(1)}{x}$ $\\url{javascript:alert(2)}$</p>',
+    '<p>$\\htmlClass{evil}{x}$ $\\htmlStyle{color:red}{x}$ $\\htmlData{a=b}{x}$ $\\includegraphics{x.png}$</p>',
+    '<p>$\\text{&lt;/script&gt;&lt;script&gt;alert(1)&lt;/script&gt;}$</p>',
+    '<math><mi>x</mi></math><svg><script>alert(1)</script></svg>',
+    '<p><img src="x" onerror="alert(1)"><br>$a &gt; b$</p><hr><pre><span>$literal$</span></pre><code>$also_literal$</code>',
+  ])('preserves sanitization and untrusted-TeX protections after coalescing: %s', (html) => {
+    const doc = new DOMParser().parseFromString(renderToString(<MarkdownContent html={html} />), 'text/html');
+    expect(doc.querySelector('script, .evil, [href^="javascript:"], [src^="javascript:"]')).toBeNull();
+    expect([...doc.querySelectorAll('*')].flatMap((element) => [...element.attributes]).filter((attribute) => /^on/i.test(attribute.name))).toEqual([]);
+    expect(doc.querySelector('pre .katex, code .katex')).toBeNull();
+    if (html.includes('$literal$')) expect(doc.querySelector('pre')?.textContent).toBe('$literal$');
   });
 
   it.each(['the-open-system', 'the-mind-in-the-coupling'])('renders every chapter of %s before hydration', (id) => {
@@ -100,7 +125,7 @@ describe('MarkdownContent without JavaScript', () => {
     const consoleError = vi.spyOn(console, 'error').mockImplementation((...args) => errors.push(args));
     const container = document.createElement('div');
     document.body.appendChild(container);
-    const html = '<h2>Heading</h2><p>Same $k^*$ and $$C + H = 0$$.</p><code>$literal$</code>';
+    const html = '<h2>Heading</h2><p>Same $k^*$ and $$C + H = 0$$; $a &lt; b$ and $a &gt; b$.</p><code>$literal$</code>';
     container.innerHTML = renderToString(<MarkdownContent html={html} />);
     const before = container.innerHTML;
     let root: ReturnType<typeof hydrateRoot>;

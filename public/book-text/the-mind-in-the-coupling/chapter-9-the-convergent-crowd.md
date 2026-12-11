@@ -11,9 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-mind-in-the-coupli
 
 Book: [The Mind in the Coupling: A Philosophy of Cognition Without a Center](https://fractalresonance.com/en/books/the-mind-in-the-coupling) · [Full Markdown](https://fractalresonance.com/book-text/the-mind-in-the-coupling.md) · [Argument Map](https://fractalresonance.com/book-text/the-mind-in-the-coupling-map.md)
 
-# Chapter 9 — The Convergent Crowd
-
-
 The ball is in the air, and for one suspended second fifty thousand people are doing nearly the same thing. Watching the same arc. Holding the same breath. And then it crosses the line, and the place comes up off its feet in a single roar, every face turned toward one event. It looks like one thing, pointed and alight. The appearance is powerful. The chapter's work is to ask what lies beneath it without confusing convergence with a new subject.
 
 That is the floor I have been climbing toward, the highest this book will reach, and it is the most tempting to overstate. Something measurable happens when a crowd stops merely sharing a symbol and turns toward one event together. Attention converges, but not perfectly and not in one hidden variable. The question is whether the aggregate does more than display many aligned individual responses.

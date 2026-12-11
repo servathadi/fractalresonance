@@ -1,58 +1,71 @@
-# Static Markdown rendering and book distribution verification
+# Static Markdown and book distribution: R2 verification
 
-Date: 2026-12-11. Item: 478. Runtime model: `gpt-6.1-sol`, read from this execution's runtime `turn_context.model` (not inferred from a configured default).
+Date: 2026-12-11. Item: 478. Builder runtime model: `gpt-6.1-sol`, verified from the execution's runtime context.
 
-Rebased base: fetched `origin/main` at `2b1090be93f28f0a77b149ba369fe69fe3c8d8c6` (PR #352, FRC 650 program records). Frozen implementation commit: `20b47a98c32a22dcde25fac588d10768ae5833bd`. Branch: `river/ssr-markdown-ai-book-indexing`. The final receipt-only successor commit is reported through Orca; a commit cannot embed its own SHA. Gate that reported final head, whose executable code and substantive public data are identical to the frozen implementation. Independent review, remote publication, merge and deployment remain pending.
+Base: `2b1090be93f28f0a77b149ba369fe69fe3c8d8c6`. R1 audited head: `03b09a772e3131612c6863962ae63de15493869d`. Branch: `river/ssr-markdown-ai-book-indexing`. The R2 revision identifier accompanies this receipt in the completion record; it cannot be embedded recursively in its own commit. Independent R2 review remains pending. No push, pull request, merge or deployment is included.
 
-The rebase was conflict-free. `git range-diff 27fea826..1716ad6 2b1090be..20b47a9` reports the implementation patch unchanged. PR #352's changelog, roadmap, falsification ledger, ledger generator, formal-link tests, program-sync tests and program-update tests remain byte-identical to its merged tree. The inherited phase-1 integrity test retains PR #352's 16-entry ledger expectations plus the book fixture inputs from Item #478. Relative to PR #352, the full AI digest changes only its book discovery section; all FRC 650 records remain intact and synchronized with the canonical generators.
+## Corrections
 
-## Cause and correction
+The original SSR correction populated prose during rendering, but detected math inside a sanitizer callback that could receive only part of a text node. Entity decoding split expressions containing `<`, `>` or `&`. The renderer now sanitizes with the unchanged tag/attribute policy, then parses that safe HTML and coalesces adjacent text callbacks before detecting math. It copies only sanitized tag bytes, escapes decoded plain text, preserves literal `pre`/`code`, and inserts KaTeX output with `trust: false`.
 
-`MarkdownContent` initialized its HTML state to an empty string. Sanitization and KaTeX rendering ran only in effects, which static export does not execute. The baseline build therefore emitted empty Markdown containers even though the serialized React payload contained the manuscript.
+Protected TeX is also escaped when Markdown becomes HTML. Without this boundary escaping, expressions such as `$0<r(1)<1$` could be interpreted as HTML before either math renderer saw them. This changes no manuscript words or TeX. The parser dependency is explicitly declared at the same `htmlparser2` version 8.0.2 already used by the sanitizer; no dependency was upgraded.
 
-The component now sanitizes and renders KaTeX synchronously through the same DOM-free function on the server and first client render. Effects add glossary and formula interactions. The existing tag/attribute policy, heading conversion, math delimiters, code exclusions, error policy and untrusted-TeX policy remain in effect. MathML is emitted alongside KaTeX's visual HTML, with CSS margins rounded to match the previous DOM backend. Book wrappers no longer suppress hydration warnings.
+The unnecessary `trailingSlash: true` setting is removed. Verification uses the standard flat `.html` export layout and checks actual exported canonical, Open Graph and language-alternate URLs. The established slashless URL convention, sitemap, JSON-LD and AI links remain aligned in the export.
 
-The static export uses directory indexes (`trailingSlash: true`), making the requested chapter, book and paper `index.html` artifacts directly inspectable. Canonical page identities remain the same.
+Per-chapter Markdown now omits the redundant source H1 when it repeats the generated title. All 31 chapter exports contain exactly one H1; the remaining prose and full-book exports retain the source content. The two full books, two argument maps, 55 objection links, PDF aliases and discovery metadata remain under the deterministic generation/drift contract.
 
-## Distribution contract
+## Complete corpus math parity
 
-The current English inventory is read from the existing download registry and canonical book frontmatter. HTML and Markdown share chapter ordering. The generator produces 35 Markdown artifacts: two full books, 31 chapters (17 Open System and 14 Mind in the Coupling), and two editorial argument maps (2,358 and 1,859 words respectively). The maps disclose AI assistance, are explicitly separate from the manuscript text, and preserve the philosophy register, technical limits and consciousness firewall. The Open System map includes all 55 numbered Appendix B objection links.
+`src/__tests__/corpus-math-parity.test.tsx` enumerates every public content type in every locale, including archived books and all chapters. It compares the real component's `renderToString` formula/error counts with the previous DOM auto-render path, using the same Markdown input and delimiter policy. It asserts the exact inventory size and pins the independently identified high-risk examples.
 
-Full and chapter exports preserve the complete source body, converting site-root links to absolute public URLs. Headers identify author, ORCID, version, register, license, canonical page, stable latest PDF and exact versioned PDF. Current English book and chapter heads advertise their exact Markdown twin. Translations do not incorrectly advertise English text as a translated twin.
+- Documents: **527 checked, 527 exact formula/error-count matches, zero regressions**.
+- Formulas: **7,627 on each path**.
+- Error expressions: **21 on each path**, preserving existing source-level TeX errors rather than claiming a zero-error corpus.
+- Locale inventory: English 212; Spanish 105; Persian 105; French 105.
+- Type inventory: papers 80; articles 36; blog posts 15; topics 56; people 12; book landing bodies 10; concepts 36; book chapters 282.
 
-The standard build regenerates the exports and managed PDF aliases. Validation detects changed, missing or stale Markdown files and redirect drift. Alias generation rejects overlapping redirect rules and checks target file presence. Existing versioned PDF URLs remain available alongside stable latest aliases. Both AI text entrypoints and both agent entrypoints expose full books, maps and every chapter's HTML/Markdown pair.
+The failing-first run reproduced **42 mismatches among 527 documents**, with a reference total of 7,608 formulas. Coalescing repaired the entity losses; the full check then exposed two documents with raw TeX being interpreted as HTML. Escaping protected math corrected those boundaries. The corrected input gives both the reference and SSR paths 7,627 formulas. This input correction is explicit; the receipt does not present the historical reference total as unchanged.
 
-## Verification
+| Pinned example | SSR formulas | Auto-render formulas |
+| --- | ---: | ---: |
+| `en/papers/FRC-841-100` | 544 | 544 |
+| `en/papers/FRC-830-005` | 466 | 466 |
+| `en/papers/FRC-100-006` | 600 | 600 |
+| `en/papers/FRC-100-000` | 58 | 58 |
+| `es/papers/FRC-566-001` | 74 | 74 |
+| `fa/papers/FRC-566-001` | 74 | 74 |
+| `fr/papers/FRC-566-001` | 74 | 74 |
 
-All final commands exited 0:
+These seven counts were also asserted directly in the final flat HTML exports after removing every script/style element; all seven matched exactly.
 
-- `npm run validate`: content validation, translation parity, book/AI drift checks, governance and program records passed, including all 16 ledger entries from the merged program records. Content validation retains 141 existing warnings.
-- `CI=1 npm test -- --run`: 39 files and 279 tests passed, including PR #352's six program-sync tests, 13 SSR/math/hydration regressions and the book generation/discovery tests.
-- `npm run build`: 1,128 static generation entries completed; 1,117 HTML files exported. Existing KaTeX missing-character metric warnings remain visible in the build log; they are not parse failures.
-- `node scripts/verify-ssr-book-indexing.mjs`: six required bodies passed; 908 unique sitemap entries include every one of the 282 exported chapter routes. All 35 Markdown artifacts match their generated bytes, and all 33 current English landing/chapter pages have exact head alternates and visible Markdown links.
-- Output scanning found zero machine-local paths across 2,363 text outputs and across all modified/added repository files. The protected source diff is empty. Exported copies of 43 paper PDFs, three book PDFs and 87 PNG/WebP cover assets are byte-identical to their public sources (133 files).
+Focused tests additionally cover named/numeric entities, aligned ampersands, script/attribute/URL injection, untrusted TeX HTML commands, code literals, void elements, prop updates and hydration. The prose/mathematical-tree/normalized visual-markup comparison remains a narrower regression test; it is not represented as full-corpus visual coverage.
 
-The table measures the Markdown container after all script/style elements are removed. HTML characters are the parsed container's `innerHTML.length`; text characters are whitespace-collapsed `textContent.length`, including accessible KaTeX content and TeX annotations. Every baseline HTML/text count was exactly zero. The before column retains the original measured `27fea826` baseline; it is not a new baseline export of PR #352, which changes no renderer or protected manuscript bytes. The after column is reverified on the rebased export. Landing pages contain their canonical index/intro body; the complete books are available through their chapters and full-book Markdown.
+## Final commands and export checks
 
-| Export under `out/` | HTML characters before → after | Text characters before → after | Paragraphs | MathML expressions |
+- `npm run validate`: exit 0, including 16 ledger entries and deterministic book/AI drift checks; 141 existing content warnings.
+- `CI=1 npm test -- --run`: exit 0; **42 files, 295 tests passed**.
+- `npm run build`: exit 0; 1,128 generation entries, **1,116 HTML exports**. Font-metric warnings remain visible; the full-corpus error-count contract is reported above.
+- `node scripts/verify-ssr-book-indexing.mjs`: exit 0; **908 unique sitemap URLs**, **282/282 chapter routes**, **35 Markdown files**, **33 exact Markdown twins**, **133 byte-identical protected assets**, and **zero machine-local paths in 2,362 text outputs and modified/added source files**.
+
+The exported-head scan checks every declared canonical, `og:url` and language alternate for a trailing slash: **zero failures**, including **1,016 canonical-bearing pages** and **2,407 language links**. Of 900 exported HTML pages referenced by the sitemap, all **812 declared canonicals** and **411 declared Open Graph URLs** match their corresponding slashless sitemap URL exactly. All six required pages and all 33 current book/chapter pages require complete matching canonical and Open Graph declarations.
+
+Existing gaps are reported separately: five sitemap URLs have no exported HTML page; 88 available sitemap pages declare no canonical and 489 declare no `og:url`. These absences predate R2; metadata-producing route files are unchanged. They are not counted as successful metadata declarations. The root redirect and two JSON sitemap resources have no HTML metadata contract.
+
+Six catalog/search generation timestamps were excluded from the correction commit only after confirming that every other JSON value matched the audited parent.
+
+Script/style elements are removed before measuring `.markdown-content`. HTML characters are parsed `innerHTML.length`; text characters are whitespace-collapsed `textContent.length`, including accessible math/TeX annotations. The six current counts equal R1's counts, with flat filenames restored. The original pre-SSR baseline was zero on all six pages.
+
+| Export under `out/` | HTML characters | Text characters | Paragraphs | MathML |
 | --- | ---: | ---: | ---: | ---: |
-| `en/books/the-open-system/chapter/overture/index.html` | 0 → 8,882 | 0 → 8,680 | 25 | 0 |
-| `en/books/the-open-system/chapter/chapter-1-against-closure/index.html` | 0 → 16,506 | 0 → 16,037 | 42 | 0 |
-| `en/books/the-open-system/index.html` | 0 → 851 | 0 → 585 | 2 | 0 |
-| `en/books/the-mind-in-the-coupling/index.html` | 0 → 497 | 0 → 395 | 2 | 0 |
-| `en/papers/FRC-650-001/index.html` | 0 → 592,473 | 0 → 42,110 | 77 | 261 |
-| `en/papers/FRC-566-001/index.html` | 0 → 98,508 | 0 → 8,156 | 43 | 43 |
-
-The original pre-rebase local Orca browser comparison of FRC-566-001 at a 3008 × 1692 viewport found identical body width (720 px), height (5303.3359375 px), font, size and color before/after. All 43 formula heights match. Six formula widths differ by 0.0078125 CSS px, the maximum observed width delta; the other 37 match exactly. The mathematical and normalized visual markup parity tests pass again after rebasing. The browser sample was not repeated for this rebase; renderer and manuscript bytes are unchanged. This is a measured desktop sample, not an exhaustive screenshot comparison at every viewport.
-
-The generators were checked repeatedly for identical bytes and for rejection of perturbed, missing and stale outputs. Tests also prove redirect drift and wildcard collisions fail. After the rebased build, all 14 public entrypoint/program files (catalog, five search indexes, both AI text indexes, both agent entrypoints, changelog, roadmap, ledger and redirects) matched their exported copies byte-for-byte. Six unrelated catalog/search timestamp changes were then excluded only after verifying their substantive JSON exactly matched the frozen implementation. The final successor changes only this receipt.
+| `en/books/the-open-system/chapter/overture.html` | 8,882 | 8,680 | 25 | 0 |
+| `en/books/the-open-system/chapter/chapter-1-against-closure.html` | 16,506 | 16,037 | 42 | 0 |
+| `en/books/the-open-system.html` | 851 | 585 | 2 | 0 |
+| `en/books/the-mind-in-the-coupling.html` | 497 | 395 | 2 | 0 |
+| `en/papers/FRC-650-001.html` | 592,473 | 42,110 | 77 | 261 |
+| `en/papers/FRC-566-001.html` | 98,508 | 8,156 | 43 | 43 |
 
 ## Evidence limits
 
-The new renderer was first tested against failing SSR regressions. Tests compare complete normalized prose, mathematical trees and normalized visual KaTeX markup with the prior auto-render path, and hydrate the six real target bodies while collecting React errors. A separate export verifier removes every script and style element before inspecting the Markdown container; serialized React payloads cannot satisfy that check.
+UNPROVEN: exhaustive screenshots and production-browser console capture across every route and viewport. The full-corpus check proves formula/error-count parity, while the focused tests prove the stated semantic, security and hydration cases. Browser screenshots and supported console capture on the served final export would close the remaining visual/runtime coverage gap.
 
-UNPROVEN: exhaustive browser screenshots and production-browser console capture. The desktop DOM sample and six real-body hydration tests were checked; Orca rejects raw console/error commands for its paired desktop page. Supported browser console capture and before/after screenshots across the route families and target viewports would close this remaining coverage gap.
-
-The first rebuild encountered an internal Webpack `WasmHash` error. Its generated cache was moved aside and a clean build was run. Isolated AI/governance fixtures were extended with the new canonical book inputs after the full suite exposed their missing registry/PDF context. These corrections retain strict drift detection rather than silently falling back to another checkout.
-
-Native Mupot identity and inbox context were inaccessible because this dispatched runtime exposes no native Mupot connector. No sovereign peer identity is asserted. Coordination uses the assigned Orca task. No push, pull request, merge, deployment or independent gate verdict is part of this receipt.
+The protected manuscript, PDF, cover and brand namespaces remain unchanged from the base. PR #352's program records and non-book AI digest content are preserved. Appendix B retains its authored explicit-anchor syntax; the argument map's 55 objection links target canonical HTML anchors. Portability of that source syntax across every Markdown renderer is unchanged.

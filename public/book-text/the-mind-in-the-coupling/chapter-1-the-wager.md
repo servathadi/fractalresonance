@@ -11,8 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-mind-in-the-coupli
 
 Book: [The Mind in the Coupling: A Philosophy of Cognition Without a Center](https://fractalresonance.com/en/books/the-mind-in-the-coupling) · [Full Markdown](https://fractalresonance.com/book-text/the-mind-in-the-coupling.md) · [Argument Map](https://fractalresonance.com/book-text/the-mind-in-the-coupling-map.md)
 
-# Chapter 1 — The Wager
-
 Something is reading these words right now, and I want to ask a simple question about it. Where is it?
 
 You would point, I think, to your head. Behind the eyes, behind the bone — the brain in its dark room, doing the reading. That is where we have kept the mind for as long as anyone can remember. Inside. Sealed in the skull, a private chamber where the thinking happens and from which it never leaks. It is the most natural picture in the world, and almost everyone carries it, and this book is going to take it gently apart.

@@ -41,7 +41,8 @@ describe('Book distribution and discovery', () => {
       const slug = chapter.filename.replace(/\.md$/, '');
       const single = read(`public/book-text/${id}/${slug}.md`);
       const prose = chapter.body.trim().replace(/\]\(\//g, `](${site}/`);
-      expect(single).toContain(prose);
+      expect(single.match(/^#\s+.+$/gm), slug).toHaveLength(1);
+      expect(single).toContain(prose.replace(/^#\s+[^\n]+(?:\n+|$)/, ''));
       expect(full).toContain(prose);
       expect(map).toContain(`${site}/en/books/${id}/chapter/${slug}`);
       expect(map).toContain(`${site}/book-text/${id}/${slug}.md`);

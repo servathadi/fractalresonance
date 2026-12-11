@@ -11,9 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-open-system-v42.pd
 
 Book: [The Open System (The Unclosed): A Philosophy of the Open System](https://fractalresonance.com/en/books/the-open-system) · [Full Markdown](https://fractalresonance.com/book-text/the-open-system.md) · [Argument Map](https://fractalresonance.com/book-text/the-open-system-map.md)
 
-# **Chapter 8 — Minds Inside Minds**
-
-
 The last chapter left us with a hypothesis we have to face, because its consequences are large.
 
 If cognition is carried by coupling rather than a privileged unit, then it can occur at more than one organizational level. Cells couple into bodies; bodies couple into families, colonies, and societies. By *mind* here I mean a system that passes the functional tests — taking in information, maintaining an organization, acting adaptively, and adding explanatory or predictive value beyond its units considered separately. *Minds inside minds* is the claim that those tests can be passed at more than one level at once. *(See [Appendix B.9](https://fractalresonance.com/en/books/the-open-system/chapter/appendix-b-the-doubts#b-9).)*

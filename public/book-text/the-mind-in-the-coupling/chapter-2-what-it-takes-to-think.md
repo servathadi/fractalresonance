@@ -11,9 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-mind-in-the-coupli
 
 Book: [The Mind in the Coupling: A Philosophy of Cognition Without a Center](https://fractalresonance.com/en/books/the-mind-in-the-coupling) · [Full Markdown](https://fractalresonance.com/book-text/the-mind-in-the-coupling.md) · [Argument Map](https://fractalresonance.com/book-text/the-mind-in-the-coupling-map.md)
 
-# Chapter 2 — What It Takes to Think
-
-
 We ended the last chapter holding a problem we made for ourselves. Mind is a motion, not a stuff — but not every motion is a mind. The whirlpool turns and never has a thought. The flame burns and knows nothing. A river runs ten thousand years and never once wonders where it is going. So if mind is a motion, it is a particular one, and the work now is to say which. What turning wakes?
 
 I am going to propose four conditions, and make them clear enough to be challenged. Feedback. Recursion. Basins. And openness held far from rest. They are not four parts bolted side by side. They are four things a flow may need to do for functional cognition to appear. I do not yet have a theorem that they are necessary and sufficient, or a universal number at which a current becomes a mind. Let me bring them in one at a time and show why each belongs in the candidate criterion.

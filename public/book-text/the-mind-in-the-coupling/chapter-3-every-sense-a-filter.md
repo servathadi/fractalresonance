@@ -11,9 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-mind-in-the-coupli
 
 Book: [The Mind in the Coupling: A Philosophy of Cognition Without a Center](https://fractalresonance.com/en/books/the-mind-in-the-coupling) · [Full Markdown](https://fractalresonance.com/book-text/the-mind-in-the-coupling.md) · [Argument Map](https://fractalresonance.com/book-text/the-mind-in-the-coupling-map.md)
 
-# Chapter 3 — Every Sense a Filter
-
-
 I have been letting a few words run together, and one of them has to be pinned before we go on, because the whole book leans on it. When I say a thing *thinks*, here is all I mean: it takes in something of its world, holds a shape in answer, and acts in a way that serves it. The four conditions, running. Said plainer, it *digests* — it meets a band of the world at a threshold, takes in what it can resolve, and holds the result. You watch it from outside, by what the thing manages: the path it finds, the threat it remembers, the guess it makes good.
 
 Intelligence is the same fact turned up — how well a thing digests, how flexibly, how far it carries what it learned. A creature that cracks one narrow problem digests a little; one that carries its learning into ground it has never walked digests wide. Intelligence is a measure laid along the one axis, more of the same coin.

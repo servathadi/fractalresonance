@@ -11,8 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-open-system-v42.pd
 
 Book: [The Open System (The Unclosed): A Philosophy of the Open System](https://fractalresonance.com/en/books/the-open-system) · [Full Markdown](https://fractalresonance.com/book-text/the-open-system.md) · [Argument Map](https://fractalresonance.com/book-text/the-open-system-map.md)
 
-# **Appendix A — The Empirical Wager**
-
 ## § A.0 — On This Room {#a-0}
 
 Everything before this point was philosophy informed by established science. This appendix is different in kind: it states the FRC relation, separates its canonical and operational forms, records one exact model calculation, and labels the conjectures that remain open.

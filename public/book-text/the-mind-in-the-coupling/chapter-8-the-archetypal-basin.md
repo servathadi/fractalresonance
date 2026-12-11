@@ -11,9 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-mind-in-the-coupli
 
 Book: [The Mind in the Coupling: A Philosophy of Cognition Without a Center](https://fractalresonance.com/en/books/the-mind-in-the-coupling) · [Full Markdown](https://fractalresonance.com/book-text/the-mind-in-the-coupling.md) · [Argument Map](https://fractalresonance.com/book-text/the-mind-in-the-coupling-map.md)
 
-# Chapter 8 — The Archetypal Basin
-
-
 Imagine a plain in the long gold light of late afternoon. Two giraffes are fighting, and it does not look like fighting. It looks like a slow dance, almost courtly. They stand flank to flank, leaning lightly against each other, and then one swings its long neck back and around in a great unhurried arc. Back and forth, this slow terrible swinging, two towers of muscle taking turns. One is old, scarred, heavy in the shoulders. One is young. The scene is a constructed comparison, not an ethological observation offered as evidence, and that distinction will matter.
 
 I want to spend this chapter on what is happening between those two animals, because it is happening on two floors of the stack at once, and the higher floor is the one this book has been circling from the start. There is the physics of it, which you could measure. And there is the meaning of it, which you cannot measure and which is no less real, and which a giraffe on a plain shares — this is the strange and beautiful thing — with a Persian poet who died a thousand years ago and never saw a giraffe in his life.

@@ -11,9 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-open-system-v42.pd
 
 Book: [The Open System (The Unclosed): A Philosophy of the Open System](https://fractalresonance.com/en/books/the-open-system) · [Full Markdown](https://fractalresonance.com/book-text/the-open-system.md) · [Argument Map](https://fractalresonance.com/book-text/the-open-system-map.md)
 
-# **Interlude — A Map of the Levels**
-
-
 We need to stop and lay something out plainly, because we have been leaning on it without ever putting it on the table.
 
 All through this book I have used the word level. The rock’s slow clock and our fast one. The cell and the body it builds. The part and the wider context. I have talked as if the flow comes in scales, nested one inside another, and I have let you carry that idea along on trust. Now I want to make the vocabulary explicit, so that when we turn, in the next chapters, to the hardest question in the book, we have a working map ready.

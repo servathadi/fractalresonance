@@ -7,6 +7,7 @@
 
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import sanitizeHtml from 'sanitize-html';
+import { Parser } from 'htmlparser2';
 import { createPortal } from 'react-dom';
 import katex from 'katex';
 import 'katex/dist/katex.min.css';
@@ -219,14 +220,37 @@ export function MarkdownContent({ html, glossary }: MarkdownContentProps) {
  * Keep this DOM-free so SSR, hydration and later prop changes share one path.
  */
 function renderContentHtml(html: string): string {
+  const sanitized = sanitizeHtml(html, SANITIZE_OPTIONS);
   const ancestors: string[] = [];
   const ignored = new Set(['pre', 'code', 'script', 'noscript', 'style', 'textarea']);
-  return sanitizeHtml(html, {
-    ...SANITIZE_OPTIONS,
-    onOpenTag: (name) => { ancestors.push(name); },
-    onCloseTag: () => { ancestors.pop(); },
-    textFilter: (text) => ancestors.some((name) => ignored.has(name)) ? text : renderMathText(text),
+  let result = '';
+  let text = '';
+  const flushText = () => {
+    // Entity decoding can emit several callbacks for one DOM text node.
+    // Coalesce them before looking for paired math delimiters, then escape
+    // plain text again so decoded markup can never become authored HTML.
+    const escaped = text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    result += ancestors.some((name) => ignored.has(name)) ? escaped : renderMathText(escaped);
+    text = '';
+  };
+  const parser = new Parser({
+    ontext: (chunk) => { text += chunk; },
+    onopentag: (name, _attributes, implied) => {
+      flushText();
+      if (!implied) result += sanitized.slice(parser.startIndex, parser.endIndex + 1);
+      ancestors.push(name);
+    },
+    onclosetag: (_name, implied) => {
+      flushText();
+      if (!implied) result += sanitized.slice(parser.startIndex, parser.endIndex + 1);
+      ancestors.pop();
+    },
+    onend: flushText,
   });
+  // Copy only already-sanitized tag bytes. Generated KaTeX HTML is appended
+  // separately, with trust:false, preserving its SVG and MathML namespaces.
+  parser.end(sanitized);
+  return result;
 }
 
 function renderMathText(text: string): string {

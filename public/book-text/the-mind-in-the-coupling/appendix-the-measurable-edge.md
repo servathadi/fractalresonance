@@ -11,8 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-mind-in-the-coupli
 
 Book: [The Mind in the Coupling: A Philosophy of Cognition Without a Center](https://fractalresonance.com/en/books/the-mind-in-the-coupling) · [Full Markdown](https://fractalresonance.com/book-text/the-mind-in-the-coupling.md) · [Argument Map](https://fractalresonance.com/book-text/the-mind-in-the-coupling-map.md)
 
-# Appendix — The Measurable Edge
-
 ## 1. What this appendix is allowed to do
 
 The body of this book walked. It argued in plain language, with thought experiments and giraffes and stadiums, because its central proposal — that cognition depends on organized relations and that healthy couplings preserve correction — should be intelligible before it is formalized. That was deliberate. A philosophy that needs you to trust its formulas before you can examine its ideas has put a toll booth in front of its own argument.

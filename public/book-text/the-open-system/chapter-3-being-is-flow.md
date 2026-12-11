@@ -11,8 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-open-system-v42.pd
 
 Book: [The Open System (The Unclosed): A Philosophy of the Open System](https://fractalresonance.com/en/books/the-open-system) · [Full Markdown](https://fractalresonance.com/book-text/the-open-system.md) · [Argument Map](https://fractalresonance.com/book-text/the-open-system-map.md)
 
-# **Chapter 3 — Being Is Flow**
-
 The ground we bowed to, we do not speak of again. The other question is the one with work in it, and it is this: what is it to *be* a thing, when the last chapter has taken away both the rest a thing could settle into and the seal it could hide behind?
 
 Take a rock. The hardest case — the thing that most insists it just sits there. Solid. The same today as yesterday. A finished noun if the world has one.

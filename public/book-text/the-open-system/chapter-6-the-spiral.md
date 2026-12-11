@@ -11,9 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-open-system-v42.pd
 
 Book: [The Open System (The Unclosed): A Philosophy of the Open System](https://fractalresonance.com/en/books/the-open-system) · [Full Markdown](https://fractalresonance.com/book-text/the-open-system.md) · [Argument Map](https://fractalresonance.com/book-text/the-open-system-map.md)
 
-# **Chapter 6 — The Spiral**
-
-
 We have asked what a thing is, whether its events are caused, and how its time is built. One question is left in this part of the book, and it is about shape. When a flow lasts — when it goes on long enough to hold a form across time — what form does it take?
 
 There is a family of shapes a returning, restless flow often finds: turning forms. A spiral is a curve winding around a center while changing radius; a vortex is a rotating flow field; a torus is a topology; a limit cycle is a periodic orbit in state space. Distinct objects, often related within a single system. This chapter argues why turning forms recur under rotation, convergence, transport, growth, and return — and why that recurrence is one of the most fertile facts a philosophy of flow can hold. *(See [Appendix B.6](https://fractalresonance.com/en/books/the-open-system/chapter/appendix-b-the-doubts#b-6).)*

@@ -11,9 +11,6 @@ Versioned PDF URL: https://fractalresonance.com/book-pdfs/the-mind-in-the-coupli
 
 Book: [The Mind in the Coupling: A Philosophy of Cognition Without a Center](https://fractalresonance.com/en/books/the-mind-in-the-coupling) · [Full Markdown](https://fractalresonance.com/book-text/the-mind-in-the-coupling.md) · [Argument Map](https://fractalresonance.com/book-text/the-mind-in-the-coupling-map.md)
 
-# Chapter 5 — Anchored or Adrift
-
-
 The last chapter ended on a splinter, so let me pull it. Coordination can amplify a system's capacity, and that power is blind to whether the result is true. But the machinery is not identical in a brain, a crowd, and an instrument, and contact with the world does not guarantee truth. The fork is narrower and more useful: does the coupled system remain answerable to independent evidence, corrective feedback, and held-out consequences, or does it increasingly train on its own outputs? Anchored systems can still be wrong. Self-referential systems can still occasionally be right. The difference is whether error has a road back in.
 
 
