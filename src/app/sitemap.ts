@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { getPapers, getArticles, getConcepts, getBooks, getBlogPosts, getTopics, getPeople, getLanguages, getAlternateLanguages, getStaticPageAlternates, getAllTags, getContentsByTag, isCurrentReadingContent } from '@/lib/content';
+import { getPapers, getArticles, getConcepts, getBooks, getBookChapters, matchesPerspectiveView, getBlogPosts, getTopics, getPeople, getLanguages, getAlternateLanguages, getStaticPageAlternates, getAllTags, getContentsByTag, isCurrentReadingContent } from '@/lib/content';
 
 export const dynamic = 'force-static';
 
@@ -162,6 +162,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
           changeFrequency: 'monthly',
           priority: 0.9,
           alternates: { languages: alternates },
+        });
+      }
+    }
+  }
+
+  // Use the same inventory and view as chapter generateStaticParams, including
+  // historical chapter routes that are still exported. Do not advertise a
+  // translated alternate unless that exact chapter exists in that language.
+  for (const lang of languages) {
+    for (const book of getBooks(lang).filter((b) => matchesPerspectiveView(b.frontmatter.perspective, 'kasra'))) {
+      for (const chapter of getBookChapters(lang, book.frontmatter.id)) {
+        entries.push({
+          url: `${SITE_URL}/${lang}/books/${book.frontmatter.id}/chapter/${chapter.filename.replace(/\.md$/, '')}`,
+          lastModified: parseValidDate(book.frontmatter.date) ?? siteLastModified,
+          changeFrequency: 'monthly',
+          priority: 0.7,
         });
       }
     }

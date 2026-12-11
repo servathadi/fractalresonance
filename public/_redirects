@@ -1,4 +1,8 @@
 # v1 URL compatibility — preserve all existing routes
+# BEGIN generated latest-book aliases
+/book-pdfs/the-open-system.pdf  /book-pdfs/the-open-system-v42.pdf  302
+/book-pdfs/the-mind-in-the-coupling.pdf  /book-pdfs/the-mind-in-the-coupling-v3.13.pdf  302
+# END generated latest-book aliases
 /papers  /en/papers  301
 /papers/:id.pdf  /paper-pdfs/:id.pdf  301
 /papers/*  /en/papers/:splat  301

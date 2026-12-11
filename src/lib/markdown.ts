@@ -130,7 +130,9 @@ export function renderMarkdown(
 
   // Restore protected math, inline code, and fenced code blocks
   for (let i = 0; i < mathSpans.length; i++) {
-    html = html.replace(`%%MATH_SPAN_${i}%%`, () => mathSpans[i]);
+    // TeX is text in the HTML document. In particular, <r and <C must not
+    // become HTML tags before either the SSR or browser math renderer runs.
+    html = html.replace(`%%MATH_SPAN_${i}%%`, () => escapeHtml(mathSpans[i]));
   }
   for (let i = 0; i < inlineCodeSpans.length; i++) {
     html = html.replace(`%%INLINE_CODE_${i}%%`, () => inlineCodeSpans[i]);

@@ -9,6 +9,8 @@
  * Data-level: Dataset
  */
 
+import { bookDistribution } from './book-distribution';
+
 const SITE_URL = 'https://fractalresonance.com';
 
 // ─── Types ─────────────────────────────────────────────────────────────────
@@ -578,7 +580,7 @@ export function schemaBook(book: BookMeta) {
     '@id': `${SITE_URL}/${book.lang}/books/${book.id}`,
     name: book.title,
     description: book.description,
-    author: { '@id': `${SITE_URL}/#author` },
+    author: { '@id': `${SITE_URL}/#author`, '@type': 'Person', name: book.author, sameAs: 'https://orcid.org/0009-0004-7412-5129' },
     publisher: { '@id': `${SITE_URL}/#org` },
     inLanguage: book.lang,
     isAccessibleForFree: true,
@@ -588,11 +590,19 @@ export function schemaBook(book: BookMeta) {
   if (book.datePublished) schema.datePublished = book.datePublished;
   if (book.image) schema.image = book.image.startsWith('/') ? `${SITE_URL}${book.image}` : book.image;
   if (book.isbn) schema.isbn = book.isbn;
+  const distribution = bookDistribution(book.lang, book.id);
+  if (distribution) {
+    schema.encoding = [
+      { '@type': 'MediaObject', encodingFormat: 'application/pdf', contentUrl: `${SITE_URL}${distribution.pdf}` },
+      { '@type': 'MediaObject', encodingFormat: 'text/markdown', contentUrl: `${SITE_URL}${distribution.markdown}` },
+    ];
+  }
 
   if (book.chapters && book.chapters.length > 0) {
     schema.hasPart = book.chapters.map(ch => ({
       '@type': 'Chapter',
       '@id': `${SITE_URL}/${ch.lang}/books/${ch.bookId}/chapter/${ch.id}`,
+      url: `${SITE_URL}/${ch.lang}/books/${ch.bookId}/chapter/${ch.id}`,
       name: ch.title,
       position: ch.position,
     }));

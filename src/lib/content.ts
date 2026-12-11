@@ -6,6 +6,7 @@
  * No shell commands or child processes are used.
  */
 
+import { sortChapterFilenames } from './book-order.mjs';
 import fs from 'fs';
 import path from 'path';
 import type { PaperMeta, ConceptMeta } from './schema';
@@ -771,66 +772,6 @@ export function getBookChapters(lang: string, id: string): BookChapter[] {
       extractTitleFromBody(parsed.body, fallbackTitle);
     return { filename, title, body: parsed.body };
   });
-}
-
-/**
- * Sort chapter filenames in proper book order:
- * 1. Preface
- * 2. Reader's overture / Introduction
- * 3. Parts with chapters (Part I → Ch 1-10, Part II → Ch 11-20, etc.)
- * 4. Appendices (A-Z)
- * 5. Acknowledgments / Afterword
- */
-function sortChapterFilenames(a: string, b: string): number {
-  return getChapterSortKey(a) - getChapterSortKey(b);
-}
-
-function getChapterSortKey(filename: string): number {
-  const lower = filename.toLowerCase();
-
-  // Front matter (0-99)
-  if (lower.startsWith('preface')) return 10;
-  if (lower.includes('reader') || lower.includes('overture')) return 20;
-  if (lower.startsWith('introduction')) return 30;
-
-  // Parts: part-i = 100, part-ii = 200, part-iii = 300
-  const partMatch = lower.match(/^part[_-]?(i{1,3}|iv|v|[0-9]+)/);
-  if (partMatch) {
-    const partNum = romanOrNumToInt(partMatch[1]);
-    return 100 * partNum;
-  }
-
-  // Chapters: extract number, place after corresponding part
-  // chapter-1 to chapter-10 → 101-110 (after Part I = 100)
-  // chapter-11 to chapter-20 → 201-210 (after Part II = 200)
-  const chapterMatch = lower.match(/^chapter[_-]?(\d+)/);
-  if (chapterMatch) {
-    const chNum = parseInt(chapterMatch[1], 10);
-    const partGroup = Math.ceil(chNum / 10); // 1-10 → Part 1, 11-20 → Part 2, etc.
-    const offset = ((chNum - 1) % 10) + 1; // 1-10 within each part
-    return 100 * partGroup + offset;
-  }
-
-  // Back matter (1000+)
-  const appendixMatch = lower.match(/^appendix[_-]?([a-z])/);
-  if (appendixMatch) {
-    return 1000 + (appendixMatch[1].charCodeAt(0) - 96); // a=1, b=2, etc.
-  }
-
-  if (lower.startsWith('acknowledgment') || lower.startsWith('afterword')) return 1100;
-  if (lower.startsWith('bibliography') || lower.startsWith('reference')) return 1110;
-  if (lower.startsWith('index')) return 1120;
-
-  // Unknown files go to end
-  return 9000;
-}
-
-function romanOrNumToInt(val: string): number {
-  const lower = val.toLowerCase();
-  const romanMap: Record<string, number> = { i: 1, ii: 2, iii: 3, iv: 4, v: 5 };
-  if (romanMap[lower]) return romanMap[lower];
-  const num = parseInt(val, 10);
-  return isNaN(num) ? 999 : num;
 }
 
 /** Get all concepts for a language */
