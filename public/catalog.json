@@ -1,7 +1,7 @@
 {
   "$schema": "https://fractalresonance.com/catalog.schema.json",
   "version": "1.0.0",
-  "generated": "2026-12-10T20:39:00.142Z",
+  "generated": "2026-12-11T01:35:16.651Z",
   "site": {
     "url": "https://fractalresonance.com",
     "name": "Fractal Resonance Coherence",
@@ -997,7 +997,7 @@
           "epistemicStatus": "frontier",
           "retrievalPriority": 80,
           "canonStatus": "frontier",
-          "cover": "/media/en/papers/FRC-650-001/summary.png",
+          "cover": "/media/en/papers/FRC-650-001/cover.png",
           "tier": "applied",
           "series": "FRC 650 — Stochastic Oscillator Benchmarks",
           "tags": [

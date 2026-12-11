@@ -76,7 +76,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const canonicalUrl = `/${lang}/papers/${fm.id}`;
   const alternates = getAlternateLanguages('papers', fm.id);
 
-  const ogImage = fm.video?.thumbnailUrl;
+  const ogImage = fm.video?.thumbnailUrl || fm.cover;
 
   const baseMetadata = generatePageMetadata({
     type: 'article',
@@ -94,6 +94,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   return {
     ...baseMetadata,
+    // Cover posters have their own aspect ratio; do not label them as landscape video thumbnails.
+    ...(fm.cover && !fm.video?.thumbnailUrl && {
+      openGraph: {
+        ...baseMetadata.openGraph,
+        images: [{
+          url: fm.cover.startsWith('http') ? fm.cover : `https://fractalresonance.com${fm.cover}`,
+          alt: fm.title,
+        }],
+      },
+    }),
     other: generateCitationMetadata({
       title: fm.title,
       author,
