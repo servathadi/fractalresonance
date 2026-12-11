@@ -27,10 +27,12 @@ describe('book downloads and catalog contract', () => {
       ...['public/llms.txt', 'public/agent.md'].flatMap(file => pdfPaths(read(file))),
       ...['en', 'es', 'fa', 'fr'].flatMap(lang => getBooks(lang).flatMap(book => pdfPaths(book.frontmatter))),
     ];
-    expect(new Set(refs)).toEqual(new Set(Object.values(downloads).map(d => d.pdfUrl)));
+    const aliases = Object.keys(downloads).map(id => `/book-pdfs/${id}.pdf`);
+    expect(new Set(refs)).toEqual(new Set([...Object.values(downloads).map(d => d.pdfUrl), ...aliases]));
     for (const ref of refs) {
       expect(ref).toMatch(/^\/book-pdfs\//);
-      const bytes = fs.readFileSync(path.join(process.cwd(), 'public', ref));
+      const target = aliases.includes(ref) ? redirects.find(rule => rule.split(/\s+/)[0] === ref)!.split(/\s+/)[1] : ref;
+      const bytes = fs.readFileSync(path.join(process.cwd(), 'public', target));
       expect(bytes.length).toBeGreaterThan(0);
       expect(bytes.subarray(0, 5).toString()).toBe('%PDF-');
     }

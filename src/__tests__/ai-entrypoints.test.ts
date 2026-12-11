@@ -173,6 +173,9 @@ describe('AI-facing entrypoints generation and drift checks', () => {
       fs.symlinkSync(path.join(root, 'content'), path.join(tmpRoot, 'content'));
       fs.mkdirSync(path.join(tmpRoot, 'public'), { recursive: true });
       fs.symlinkSync(path.join(root, 'public', 'paper-pdfs'), path.join(tmpRoot, 'public', 'paper-pdfs'));
+      fs.symlinkSync(path.join(root, 'public', 'book-pdfs'), path.join(tmpRoot, 'public', 'book-pdfs'));
+      fs.mkdirSync(path.join(tmpRoot, 'src/lib'), { recursive: true });
+      fs.copyFileSync(path.join(root, 'src/lib/book-downloads.json'), path.join(tmpRoot, 'src/lib/book-downloads.json'));
       for (const file of [
         'catalog.json',
         'falsification-ledger.json',

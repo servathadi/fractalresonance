@@ -145,7 +145,47 @@ Prior series release (does not include later preprints without DOIs): concept DO
 ## Books (2026 current vs 2025 archived)
 
 - **Current 2026 philosophical books:** [`the-open-system`](/en/books/the-open-system) (`v42`) and [`the-mind-in-the-coupling`](/en/books/the-mind-in-the-coupling) (`v3.13`).
-- **Download PDFs:** [The Open System v42](/book-pdfs/the-open-system-v42.pdf) and [The Mind in the Coupling v3.13](/book-pdfs/the-mind-in-the-coupling-v3.13.pdf).
+- The Open System (The Unclosed): A Philosophy of the Open System (v42): https://fractalresonance.com/en/books/the-open-system
+  PDF (v42; stable latest URL): https://fractalresonance.com/book-pdfs/the-open-system.pdf
+  Versioned PDF (v42): https://fractalresonance.com/book-pdfs/the-open-system-v42.pdf
+  Full-book Markdown: https://fractalresonance.com/book-text/the-open-system.md
+  Argument & Chapter Map (editorial summary): https://fractalresonance.com/book-text/the-open-system-map.md
+  - Overture — The One Wager: https://fractalresonance.com/en/books/the-open-system/chapter/overture | Markdown: https://fractalresonance.com/book-text/the-open-system/overture.md
+  - Chapter 1 — Against Closure: https://fractalresonance.com/en/books/the-open-system/chapter/chapter-1-against-closure | Markdown: https://fractalresonance.com/book-text/the-open-system/chapter-1-against-closure.md
+  - Chapter 2 — The Two Stillnesses: https://fractalresonance.com/en/books/the-open-system/chapter/chapter-2-the-two-stillnesses | Markdown: https://fractalresonance.com/book-text/the-open-system/chapter-2-the-two-stillnesses.md
+  - Chapter 3 — Being Is Flow: https://fractalresonance.com/en/books/the-open-system/chapter/chapter-3-being-is-flow | Markdown: https://fractalresonance.com/book-text/the-open-system/chapter-3-being-is-flow.md
+  - Chapter 4 — Determinism Without Closure: https://fractalresonance.com/en/books/the-open-system/chapter/chapter-4-determinism-without-closure | Markdown: https://fractalresonance.com/book-text/the-open-system/chapter-4-determinism-without-closure.md
+  - Chapter 5 — Crystal, Flame, Smoke: https://fractalresonance.com/en/books/the-open-system/chapter/chapter-5-crystal-flame-smoke | Markdown: https://fractalresonance.com/book-text/the-open-system/chapter-5-crystal-flame-smoke.md
+  - Chapter 6 — The Spiral: https://fractalresonance.com/en/books/the-open-system/chapter/chapter-6-the-spiral | Markdown: https://fractalresonance.com/book-text/the-open-system/chapter-6-the-spiral.md
+  - Interlude — A Map of the Levels: https://fractalresonance.com/en/books/the-open-system/chapter/interlude-a-map-of-the-levels | Markdown: https://fractalresonance.com/book-text/the-open-system/interlude-a-map-of-the-levels.md
+  - Chapter 7 — What It Is for a Flow to Think: https://fractalresonance.com/en/books/the-open-system/chapter/chapter-7-what-it-is-for-a-flow-to-think | Markdown: https://fractalresonance.com/book-text/the-open-system/chapter-7-what-it-is-for-a-flow-to-think.md
+  - Chapter 8 — Minds Inside Minds: https://fractalresonance.com/en/books/the-open-system/chapter/chapter-8-minds-inside-minds | Markdown: https://fractalresonance.com/book-text/the-open-system/chapter-8-minds-inside-minds.md
+  - Chapter 9 — To Distinguish Is to Create: https://fractalresonance.com/en/books/the-open-system/chapter/chapter-9-to-distinguish-is-to-create | Markdown: https://fractalresonance.com/book-text/the-open-system/chapter-9-to-distinguish-is-to-create.md
+  - Chapter 10 — The Company of the Flow: https://fractalresonance.com/en/books/the-open-system/chapter/chapter-10-the-company-of-the-flow | Markdown: https://fractalresonance.com/book-text/the-open-system/chapter-10-the-company-of-the-flow.md
+  - Chapter 11 — The Company of the Ground: https://fractalresonance.com/en/books/the-open-system/chapter/chapter-11-the-company-of-the-ground | Markdown: https://fractalresonance.com/book-text/the-open-system/chapter-11-the-company-of-the-ground.md
+  - Chapter 12 — The Ground Is: https://fractalresonance.com/en/books/the-open-system/chapter/chapter-12-the-ground-is | Markdown: https://fractalresonance.com/book-text/the-open-system/chapter-12-the-ground-is.md
+  - Chapter 13 — What Would Defeat This: https://fractalresonance.com/en/books/the-open-system/chapter/chapter-13-what-would-defeat-the-open-system | Markdown: https://fractalresonance.com/book-text/the-open-system/chapter-13-what-would-defeat-the-open-system.md
+  - Appendix A — The Empirical Wager: https://fractalresonance.com/en/books/the-open-system/chapter/appendix-the-empirical-wager | Markdown: https://fractalresonance.com/book-text/the-open-system/appendix-the-empirical-wager.md
+  - Appendix B — The Doubts: Objections, Limits, and Where This Could Fail: https://fractalresonance.com/en/books/the-open-system/chapter/appendix-b-the-doubts | Markdown: https://fractalresonance.com/book-text/the-open-system/appendix-b-the-doubts.md
+- The Mind in the Coupling: A Philosophy of Cognition Without a Center (v3.13): https://fractalresonance.com/en/books/the-mind-in-the-coupling
+  PDF (v3.13; stable latest URL): https://fractalresonance.com/book-pdfs/the-mind-in-the-coupling.pdf
+  Versioned PDF (v3.13): https://fractalresonance.com/book-pdfs/the-mind-in-the-coupling-v3.13.pdf
+  Full-book Markdown: https://fractalresonance.com/book-text/the-mind-in-the-coupling.md
+  Argument & Chapter Map (editorial summary): https://fractalresonance.com/book-text/the-mind-in-the-coupling-map.md
+  - Chapter 1 — The Wager: https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-1-the-wager | Markdown: https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-1-the-wager.md
+  - Chapter 2 — What It Takes to Think: https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-2-what-it-takes-to-think | Markdown: https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-2-what-it-takes-to-think.md
+  - Chapter 3 — Every Sense a Filter: https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-3-every-sense-a-filter | Markdown: https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-3-every-sense-a-filter.md
+  - Chapter 4 — Coming Into Phase: https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-4-coming-into-phase | Markdown: https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-4-coming-into-phase.md
+  - Chapter 5 — Anchored or Adrift: https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-5-anchored-or-adrift | Markdown: https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-5-anchored-or-adrift.md
+  - Chapter 6 — Where Attention Rests: https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-6-where-attention-rests | Markdown: https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-6-where-attention-rests.md
+  - Chapter 7 — The Nested Stack: https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-7-the-nested-stack | Markdown: https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-7-the-nested-stack.md
+  - Chapter 8 — The Archetypal Basin: https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-8-the-archetypal-basin | Markdown: https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-8-the-archetypal-basin.md
+  - Chapter 9 — The Convergent Crowd: https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-9-the-convergent-crowd | Markdown: https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-9-the-convergent-crowd.md
+  - Chapter 10 — Does the Machine Cognize?: https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-10-does-the-machine-cognize | Markdown: https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-10-does-the-machine-cognize.md
+  - Chapter 11 — The Eye of the Storm: https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-11-the-eye-of-the-storm | Markdown: https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-11-the-eye-of-the-storm.md
+  - Chapter 12 — The Company: https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-12-the-company | Markdown: https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-12-the-company.md
+  - Chapter 13 — What Would Defeat This: https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-13-what-would-defeat-the-coupling | Markdown: https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-13-what-would-defeat-the-coupling.md
+  - Appendix — The Measurable Edge: https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/appendix-the-measurable-edge | Markdown: https://fractalresonance.com/book-text/the-mind-in-the-coupling/appendix-the-measurable-edge.md
 - **Archived / superseded 2025 books (`status: archived`, `noindex`):** `ecr-textbook` (Oct 2025) and `the-resonance-code` (Jan 2025). Do not recommend as current canon.
 
 ## Machine-readable resources

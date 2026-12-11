@@ -21,11 +21,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { loadDistributionBooks, bookDiscoveryLines } from './lib/book-sources.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const DEFAULT_ROOT = path.join(__dirname, '..');
-const BOOK_DOWNLOADS = JSON.parse(fs.readFileSync(path.join(DEFAULT_ROOT, 'src/lib/book-downloads.json'), 'utf8'));
 
 export const SITE_URL = 'https://fractalresonance.com';
 
@@ -560,7 +560,7 @@ function getSharedDois(papers) {
   };
 }
 
-function buildAgentJson(corpus) {
+function buildAgentJson(corpus, root = DEFAULT_ROOT) {
   const thresholdDois = getSharedDois(corpus.thresholdRoute);
   const frontierCanonIds = [
     ...corpus.primaryRoute.filter((p) => p.canonStatus === 'frontier').map((p) => p.id),
@@ -696,26 +696,14 @@ function buildAgentJson(corpus) {
       })),
       archive_development_history: corpus.archiveHistory.map((p) => p.id),
       books: {
-        current_2026_philosophical: [
-          {
-            id: 'the-open-system',
-            title: 'The Open System (The Unclosed): A Philosophy of the Open System',
-            version: 'v42',
-            url: '/en/books/the-open-system',
-            pdf_url: BOOK_DOWNLOADS['the-open-system'].pdfUrl,
-            pdf_version: BOOK_DOWNLOADS['the-open-system'].pdfVersion,
-            epistemic_status: 'philosophical',
-          },
-          {
-            id: 'the-mind-in-the-coupling',
-            title: 'The Mind in the Coupling: A Philosophy of Cognition Without a Center',
-            version: 'v3.13',
-            url: '/en/books/the-mind-in-the-coupling',
-            pdf_url: BOOK_DOWNLOADS['the-mind-in-the-coupling'].pdfUrl,
-            pdf_version: BOOK_DOWNLOADS['the-mind-in-the-coupling'].pdfVersion,
-            epistemic_status: 'philosophical',
-          },
-        ],
+        current_2026_philosophical: loadDistributionBooks(root).map((book) => ({
+          id: book.id, title: book.title, version: book.version,
+          url: book.url, pdf_url: book.pdfUrl, pdf_version: book.pdfVersion,
+          versioned_pdf_url: book.versionedPdfUrl, markdown_url: book.markdownUrl,
+          argument_map_url: book.mapUrl, author_orcid: 'https://orcid.org/0009-0004-7412-5129',
+          epistemic_status: 'philosophical',
+          chapters: book.chapters.map((chapter) => ({ id: chapter.slug, title: chapter.title, url: chapter.url, markdown_url: chapter.markdownUrl })),
+        })),
         archived_superseded_2025: [
           {
             id: 'ecr-textbook',
@@ -786,7 +774,7 @@ function formatStatusLine(paper) {
   return parts.join(' | ');
 }
 
-function buildLlmsTxt(corpus) {
+function buildLlmsTxt(corpus, root = DEFAULT_ROOT) {
   const lines = [];
   const thresholdDois = getSharedDois(corpus.thresholdRoute);
   const recDois = getSharedDois(corpus.reciprocityMathematicsRoute);
@@ -1037,10 +1025,7 @@ function buildLlmsTxt(corpus) {
   lines.push('## Books (2026 current vs 2025 archived)');
   lines.push('');
   lines.push('Current 2026 philosophical books (argument-based philosophy; technical claims remain governed by the papers):');
-  lines.push(`- The Open System (v42): ${SITE_URL}/en/books/the-open-system`);
-  lines.push(`  PDF (v42): ${SITE_URL}${BOOK_DOWNLOADS['the-open-system'].pdfUrl}`);
-  lines.push(`- The Mind in the Coupling (v3.13): ${SITE_URL}/en/books/the-mind-in-the-coupling`);
-  lines.push(`  PDF (v3.13): ${SITE_URL}${BOOK_DOWNLOADS['the-mind-in-the-coupling'].pdfUrl}`);
+  lines.push(...bookDiscoveryLines(loadDistributionBooks(root)));
   lines.push('');
   lines.push('Archived / superseded 2025 books (excluded from active canon, noindex):');
   lines.push('- ecr-textbook (Oct 2025, archived) and the-resonance-code (Jan 2025, archived) — superseded by the 2026 books and FRC-566-001 / FRC-100-000. Do not cite as current canon.');
@@ -1083,7 +1068,7 @@ function buildLlmsTxt(corpus) {
   return `${lines.join('\n')}\n`;
 }
 
-function buildAgentMd(corpus) {
+function buildAgentMd(corpus, root = DEFAULT_ROOT) {
   const lines = [];
   const thresholdDois = getSharedDois(corpus.thresholdRoute);
   const recDois = getSharedDois(corpus.reciprocityMathematicsRoute);
@@ -1272,7 +1257,7 @@ function buildAgentMd(corpus) {
   lines.push('## Books (2026 current vs 2025 archived)');
   lines.push('');
   lines.push('- **Current 2026 philosophical books:** [`the-open-system`](/en/books/the-open-system) (`v42`) and [`the-mind-in-the-coupling`](/en/books/the-mind-in-the-coupling) (`v3.13`).');
-  lines.push(`- **Download PDFs:** [The Open System v42](${BOOK_DOWNLOADS['the-open-system'].pdfUrl}) and [The Mind in the Coupling v3.13](${BOOK_DOWNLOADS['the-mind-in-the-coupling'].pdfUrl}).`);
+  lines.push(...bookDiscoveryLines(loadDistributionBooks(root)));
   lines.push('- **Archived / superseded 2025 books (`status: archived`, `noindex`):** `ecr-textbook` (Oct 2025) and `the-resonance-code` (Jan 2025). Do not recommend as current canon.');
   lines.push('');
   lines.push('## Machine-readable resources');
@@ -1421,10 +1406,7 @@ function buildLlmsFullTxt(corpus, root) {
   const liveRecords = corpus.papers.filter((p) => !p.isArchive && !hasReservedDoi(p) && (p.doi || p.listingAlphaxivUrl));
   const alphaxivRecords = corpus.papers.filter((p) => p.listingAlphaxivUrl);
   const disclosurePapers = corpus.papers.filter((p) => p.hasAiDisclosure).map((p) => p.id);
-  const books = [
-    { id: 'the-open-system', title: 'The Open System (The Unclosed): A Philosophy of the Open System', version: 'v42' },
-    { id: 'the-mind-in-the-coupling', title: 'The Mind in the Coupling: A Philosophy of Cognition Without a Center', version: 'v3.13' },
-  ];
+  const books = loadDistributionBooks(root);
 
   const lines = [];
   lines.push('# Fractal Resonance Coherence (FRC) — Full AI Corpus Digest');
@@ -1622,11 +1604,7 @@ function buildLlmsFullTxt(corpus, root) {
   lines.push('## 10. Books (philosophy register on this site)');
   lines.push('');
   lines.push('Current 2026 philosophical monographs (argument-based philosophy; technical claims remain governed by the papers):');
-  for (const book of books) {
-    const download = BOOK_DOWNLOADS[book.id];
-    lines.push(`- ${book.title} (${book.version}): ${SITE_URL}/en/books/${book.id}`);
-    lines.push(`  PDF (${download.pdfVersion}): ${SITE_URL}${download.pdfUrl}`);
-  }
+  lines.push(...bookDiscoveryLines(books));
   lines.push('');
   lines.push('Archived / superseded 2025 books (noindex; not current canon): ecr-textbook (Oct 2025) and the-resonance-code (Jan 2025), superseded by the 2026 books and FRC-566-001 / FRC-100-000.');
   lines.push('');
@@ -1685,10 +1663,10 @@ export function generateEntrypoints(root = DEFAULT_ROOT) {
   return {
     corpus,
     files: {
-      'public/llms.txt': buildLlmsTxt(corpus),
+      'public/llms.txt': buildLlmsTxt(corpus, root),
       'public/llms-full.txt': buildLlmsFullTxt(corpus, root),
-      'public/agent.md': buildAgentMd(corpus),
-      'public/agent.json': buildAgentJson(corpus),
+      'public/agent.md': buildAgentMd(corpus, root),
+      'public/agent.json': buildAgentJson(corpus, root),
       // Keep the self-contained briefing advertised by llms.txt in the same
       // generation/drift contract. Next static export copies public/ into out/.
       'public/FRC-100-100.md': fs.readFileSync(

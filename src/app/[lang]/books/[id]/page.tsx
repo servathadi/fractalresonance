@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import downloads from '@/lib/book-downloads.json';
+import { bookDistribution } from '@/lib/book-distribution';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { SchemaScript } from '@/components/SchemaScript';
@@ -53,7 +54,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const alternates = getAlternateLanguages('books', fm.id);
   const isArchived = getContentEpistemicStatus('book', fm) === 'archive' || fm.noindex === true;
 
-  return generatePageMetadata({
+  const metadata = generatePageMetadata({
     type: 'book',
     title: fm.title,
     description: fm.abstract || '',
@@ -64,6 +65,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     tags: Array.isArray(fm.tags) ? fm.tags : [],
     noindex: isArchived,
   }, alternates);
+  const distribution = bookDistribution(lang, id);
+  return {
+    ...metadata,
+    alternates: {
+      ...metadata.alternates,
+      ...(distribution && { types: { 'text/markdown': `https://fractalresonance.com${distribution.markdown}` } }),
+    },
+  };
 }
 
 export default async function BookPage({ params }: Props) {
@@ -76,6 +85,7 @@ export default async function BookPage({ params }: Props) {
   const pageBacklinks = backlinks[id] || [];
   const glossary = getGlossary(lang, { basePath, view: 'kasra' });
   const fm = book.frontmatter;
+  const distribution = bookDistribution(lang, id);
 
   // Get chapters directly from chapter files (not from combined body)
   const chapters = getBookChapters(lang, id);
@@ -169,6 +179,12 @@ export default async function BookPage({ params }: Props) {
                       Download PDF ({BOOK_PDFS[id].pdfVersion})
                     </a>
                   )}
+                  {distribution && (
+                    <>
+                      <a href={distribution.markdown} className="text-frc-gold hover:underline">Markdown (.md)</a>
+                      <a href={distribution.argumentMap} className="text-frc-gold hover:underline">Argument Map</a>
+                    </>
+                  )}
                 </div>
                 {Array.isArray(book.frontmatter.tags) && book.frontmatter.tags.length > 0 && (
                   <div className="flex flex-wrap gap-2 mt-4">
@@ -246,7 +262,7 @@ export default async function BookPage({ params }: Props) {
             </section>
           )}
 
-          <div className="content-body min-w-0 max-w-full overflow-x-hidden" suppressHydrationWarning>
+          <div className="content-body min-w-0 max-w-full overflow-x-hidden">
             <MarkdownContent html={renderedBody} glossary={glossary} />
           </div>
 

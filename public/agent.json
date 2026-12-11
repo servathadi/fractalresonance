@@ -223,19 +223,217 @@
           "id": "the-open-system",
           "title": "The Open System (The Unclosed): A Philosophy of the Open System",
           "version": "v42",
-          "url": "/en/books/the-open-system",
-          "pdf_url": "/book-pdfs/the-open-system-v42.pdf",
+          "url": "https://fractalresonance.com/en/books/the-open-system",
+          "pdf_url": "https://fractalresonance.com/book-pdfs/the-open-system.pdf",
           "pdf_version": "v42",
-          "epistemic_status": "philosophical"
+          "versioned_pdf_url": "https://fractalresonance.com/book-pdfs/the-open-system-v42.pdf",
+          "markdown_url": "https://fractalresonance.com/book-text/the-open-system.md",
+          "argument_map_url": "https://fractalresonance.com/book-text/the-open-system-map.md",
+          "author_orcid": "https://orcid.org/0009-0004-7412-5129",
+          "epistemic_status": "philosophical",
+          "chapters": [
+            {
+              "id": "overture",
+              "title": "Overture — The One Wager",
+              "url": "https://fractalresonance.com/en/books/the-open-system/chapter/overture",
+              "markdown_url": "https://fractalresonance.com/book-text/the-open-system/overture.md"
+            },
+            {
+              "id": "chapter-1-against-closure",
+              "title": "Chapter 1 — Against Closure",
+              "url": "https://fractalresonance.com/en/books/the-open-system/chapter/chapter-1-against-closure",
+              "markdown_url": "https://fractalresonance.com/book-text/the-open-system/chapter-1-against-closure.md"
+            },
+            {
+              "id": "chapter-2-the-two-stillnesses",
+              "title": "Chapter 2 — The Two Stillnesses",
+              "url": "https://fractalresonance.com/en/books/the-open-system/chapter/chapter-2-the-two-stillnesses",
+              "markdown_url": "https://fractalresonance.com/book-text/the-open-system/chapter-2-the-two-stillnesses.md"
+            },
+            {
+              "id": "chapter-3-being-is-flow",
+              "title": "Chapter 3 — Being Is Flow",
+              "url": "https://fractalresonance.com/en/books/the-open-system/chapter/chapter-3-being-is-flow",
+              "markdown_url": "https://fractalresonance.com/book-text/the-open-system/chapter-3-being-is-flow.md"
+            },
+            {
+              "id": "chapter-4-determinism-without-closure",
+              "title": "Chapter 4 — Determinism Without Closure",
+              "url": "https://fractalresonance.com/en/books/the-open-system/chapter/chapter-4-determinism-without-closure",
+              "markdown_url": "https://fractalresonance.com/book-text/the-open-system/chapter-4-determinism-without-closure.md"
+            },
+            {
+              "id": "chapter-5-crystal-flame-smoke",
+              "title": "Chapter 5 — Crystal, Flame, Smoke",
+              "url": "https://fractalresonance.com/en/books/the-open-system/chapter/chapter-5-crystal-flame-smoke",
+              "markdown_url": "https://fractalresonance.com/book-text/the-open-system/chapter-5-crystal-flame-smoke.md"
+            },
+            {
+              "id": "chapter-6-the-spiral",
+              "title": "Chapter 6 — The Spiral",
+              "url": "https://fractalresonance.com/en/books/the-open-system/chapter/chapter-6-the-spiral",
+              "markdown_url": "https://fractalresonance.com/book-text/the-open-system/chapter-6-the-spiral.md"
+            },
+            {
+              "id": "interlude-a-map-of-the-levels",
+              "title": "Interlude — A Map of the Levels",
+              "url": "https://fractalresonance.com/en/books/the-open-system/chapter/interlude-a-map-of-the-levels",
+              "markdown_url": "https://fractalresonance.com/book-text/the-open-system/interlude-a-map-of-the-levels.md"
+            },
+            {
+              "id": "chapter-7-what-it-is-for-a-flow-to-think",
+              "title": "Chapter 7 — What It Is for a Flow to Think",
+              "url": "https://fractalresonance.com/en/books/the-open-system/chapter/chapter-7-what-it-is-for-a-flow-to-think",
+              "markdown_url": "https://fractalresonance.com/book-text/the-open-system/chapter-7-what-it-is-for-a-flow-to-think.md"
+            },
+            {
+              "id": "chapter-8-minds-inside-minds",
+              "title": "Chapter 8 — Minds Inside Minds",
+              "url": "https://fractalresonance.com/en/books/the-open-system/chapter/chapter-8-minds-inside-minds",
+              "markdown_url": "https://fractalresonance.com/book-text/the-open-system/chapter-8-minds-inside-minds.md"
+            },
+            {
+              "id": "chapter-9-to-distinguish-is-to-create",
+              "title": "Chapter 9 — To Distinguish Is to Create",
+              "url": "https://fractalresonance.com/en/books/the-open-system/chapter/chapter-9-to-distinguish-is-to-create",
+              "markdown_url": "https://fractalresonance.com/book-text/the-open-system/chapter-9-to-distinguish-is-to-create.md"
+            },
+            {
+              "id": "chapter-10-the-company-of-the-flow",
+              "title": "Chapter 10 — The Company of the Flow",
+              "url": "https://fractalresonance.com/en/books/the-open-system/chapter/chapter-10-the-company-of-the-flow",
+              "markdown_url": "https://fractalresonance.com/book-text/the-open-system/chapter-10-the-company-of-the-flow.md"
+            },
+            {
+              "id": "chapter-11-the-company-of-the-ground",
+              "title": "Chapter 11 — The Company of the Ground",
+              "url": "https://fractalresonance.com/en/books/the-open-system/chapter/chapter-11-the-company-of-the-ground",
+              "markdown_url": "https://fractalresonance.com/book-text/the-open-system/chapter-11-the-company-of-the-ground.md"
+            },
+            {
+              "id": "chapter-12-the-ground-is",
+              "title": "Chapter 12 — The Ground Is",
+              "url": "https://fractalresonance.com/en/books/the-open-system/chapter/chapter-12-the-ground-is",
+              "markdown_url": "https://fractalresonance.com/book-text/the-open-system/chapter-12-the-ground-is.md"
+            },
+            {
+              "id": "chapter-13-what-would-defeat-the-open-system",
+              "title": "Chapter 13 — What Would Defeat This",
+              "url": "https://fractalresonance.com/en/books/the-open-system/chapter/chapter-13-what-would-defeat-the-open-system",
+              "markdown_url": "https://fractalresonance.com/book-text/the-open-system/chapter-13-what-would-defeat-the-open-system.md"
+            },
+            {
+              "id": "appendix-the-empirical-wager",
+              "title": "Appendix A — The Empirical Wager",
+              "url": "https://fractalresonance.com/en/books/the-open-system/chapter/appendix-the-empirical-wager",
+              "markdown_url": "https://fractalresonance.com/book-text/the-open-system/appendix-the-empirical-wager.md"
+            },
+            {
+              "id": "appendix-b-the-doubts",
+              "title": "Appendix B — The Doubts: Objections, Limits, and Where This Could Fail",
+              "url": "https://fractalresonance.com/en/books/the-open-system/chapter/appendix-b-the-doubts",
+              "markdown_url": "https://fractalresonance.com/book-text/the-open-system/appendix-b-the-doubts.md"
+            }
+          ]
         },
         {
           "id": "the-mind-in-the-coupling",
           "title": "The Mind in the Coupling: A Philosophy of Cognition Without a Center",
           "version": "v3.13",
-          "url": "/en/books/the-mind-in-the-coupling",
-          "pdf_url": "/book-pdfs/the-mind-in-the-coupling-v3.13.pdf",
+          "url": "https://fractalresonance.com/en/books/the-mind-in-the-coupling",
+          "pdf_url": "https://fractalresonance.com/book-pdfs/the-mind-in-the-coupling.pdf",
           "pdf_version": "v3.13",
-          "epistemic_status": "philosophical"
+          "versioned_pdf_url": "https://fractalresonance.com/book-pdfs/the-mind-in-the-coupling-v3.13.pdf",
+          "markdown_url": "https://fractalresonance.com/book-text/the-mind-in-the-coupling.md",
+          "argument_map_url": "https://fractalresonance.com/book-text/the-mind-in-the-coupling-map.md",
+          "author_orcid": "https://orcid.org/0009-0004-7412-5129",
+          "epistemic_status": "philosophical",
+          "chapters": [
+            {
+              "id": "chapter-1-the-wager",
+              "title": "Chapter 1 — The Wager",
+              "url": "https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-1-the-wager",
+              "markdown_url": "https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-1-the-wager.md"
+            },
+            {
+              "id": "chapter-2-what-it-takes-to-think",
+              "title": "Chapter 2 — What It Takes to Think",
+              "url": "https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-2-what-it-takes-to-think",
+              "markdown_url": "https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-2-what-it-takes-to-think.md"
+            },
+            {
+              "id": "chapter-3-every-sense-a-filter",
+              "title": "Chapter 3 — Every Sense a Filter",
+              "url": "https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-3-every-sense-a-filter",
+              "markdown_url": "https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-3-every-sense-a-filter.md"
+            },
+            {
+              "id": "chapter-4-coming-into-phase",
+              "title": "Chapter 4 — Coming Into Phase",
+              "url": "https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-4-coming-into-phase",
+              "markdown_url": "https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-4-coming-into-phase.md"
+            },
+            {
+              "id": "chapter-5-anchored-or-adrift",
+              "title": "Chapter 5 — Anchored or Adrift",
+              "url": "https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-5-anchored-or-adrift",
+              "markdown_url": "https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-5-anchored-or-adrift.md"
+            },
+            {
+              "id": "chapter-6-where-attention-rests",
+              "title": "Chapter 6 — Where Attention Rests",
+              "url": "https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-6-where-attention-rests",
+              "markdown_url": "https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-6-where-attention-rests.md"
+            },
+            {
+              "id": "chapter-7-the-nested-stack",
+              "title": "Chapter 7 — The Nested Stack",
+              "url": "https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-7-the-nested-stack",
+              "markdown_url": "https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-7-the-nested-stack.md"
+            },
+            {
+              "id": "chapter-8-the-archetypal-basin",
+              "title": "Chapter 8 — The Archetypal Basin",
+              "url": "https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-8-the-archetypal-basin",
+              "markdown_url": "https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-8-the-archetypal-basin.md"
+            },
+            {
+              "id": "chapter-9-the-convergent-crowd",
+              "title": "Chapter 9 — The Convergent Crowd",
+              "url": "https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-9-the-convergent-crowd",
+              "markdown_url": "https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-9-the-convergent-crowd.md"
+            },
+            {
+              "id": "chapter-10-does-the-machine-cognize",
+              "title": "Chapter 10 — Does the Machine Cognize?",
+              "url": "https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-10-does-the-machine-cognize",
+              "markdown_url": "https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-10-does-the-machine-cognize.md"
+            },
+            {
+              "id": "chapter-11-the-eye-of-the-storm",
+              "title": "Chapter 11 — The Eye of the Storm",
+              "url": "https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-11-the-eye-of-the-storm",
+              "markdown_url": "https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-11-the-eye-of-the-storm.md"
+            },
+            {
+              "id": "chapter-12-the-company",
+              "title": "Chapter 12 — The Company",
+              "url": "https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-12-the-company",
+              "markdown_url": "https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-12-the-company.md"
+            },
+            {
+              "id": "chapter-13-what-would-defeat-the-coupling",
+              "title": "Chapter 13 — What Would Defeat This",
+              "url": "https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/chapter-13-what-would-defeat-the-coupling",
+              "markdown_url": "https://fractalresonance.com/book-text/the-mind-in-the-coupling/chapter-13-what-would-defeat-the-coupling.md"
+            },
+            {
+              "id": "appendix-the-measurable-edge",
+              "title": "Appendix — The Measurable Edge",
+              "url": "https://fractalresonance.com/en/books/the-mind-in-the-coupling/chapter/appendix-the-measurable-edge",
+              "markdown_url": "https://fractalresonance.com/book-text/the-mind-in-the-coupling/appendix-the-measurable-edge.md"
+            }
+          ]
         }
       ],
       "archived_superseded_2025": [

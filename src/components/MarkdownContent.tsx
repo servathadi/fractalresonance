@@ -1,14 +1,14 @@
 'use client';
 
 /**
- * MarkdownContent — Client component for rendering sanitized markdown HTML
+ * MarkdownContent — SSR HTML with client-side interactive enhancements
  * with interactive tooltips for wikilinks and formulas.
  */
 
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import sanitizeHtml from 'sanitize-html';
 import { createPortal } from 'react-dom';
-import renderMathInElement from 'katex/contrib/auto-render';
+import katex from 'katex';
 import 'katex/dist/katex.min.css';
 import { matchFormula, type FormulaInfo } from '@/lib/formulas';
 
@@ -65,7 +65,9 @@ const SANITIZE_OPTIONS: sanitizeHtml.IOptions = {
 
 export function MarkdownContent({ html, glossary }: MarkdownContentProps) {
   const containerRef = useRef<HTMLDivElement>(null);
-  const [sanitizedHtml, setSanitizedHtml] = useState('');
+  // The server and first client render must produce the same complete HTML.
+  // Effects only attach interactions; they never supply or replace the prose.
+  const sanitizedHtml = useMemo(() => renderContentHtml(html), [html]);
   
   // Tooltip state - use timeout to avoid interference with clicks
   const [tooltipData, setTooltipData] = useState<{
@@ -80,29 +82,11 @@ export function MarkdownContent({ html, glossary }: MarkdownContentProps) {
   } | null>(null);
 
   useEffect(() => {
-    // Sanitize on mount/change to avoid hydration mismatch if we used dangerouslySetInnerHTML directly with SSR
-    // But since this is a client component receiving HTML string, we can just sanitize and set.
-    setSanitizedHtml(sanitizeHtml(html, SANITIZE_OPTIONS));
-  }, [html]);
-
-  useEffect(() => {
     const container = containerRef.current;
     if (!container) return;
 
-    // Math: render $...$ and $$...$$ using KaTeX auto-render.
-    // Content is local markdown, so we can keep options permissive.
+    // Math is already rendered on the server. Add formula hover affordances only.
     try {
-      renderMathInElement(container, {
-        delimiters: [
-          { left: '$$', right: '$$', display: true },
-          { left: '$', right: '$', display: false },
-        ],
-        throwOnError: false,
-        strict: false,
-        ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
-      });
-
-      // After KaTeX renders, find formulas and make them interactive
       const katexElements = container.querySelectorAll('.katex');
       katexElements.forEach((el) => {
         const textContent = el.textContent || '';
@@ -226,6 +210,59 @@ export function MarkdownContent({ html, glossary }: MarkdownContentProps) {
       )}
     </>
   );
+}
+
+/**
+ * Sanitize authored HTML first, rendering math only in its escaped text nodes.
+ * KaTeX's own trusted renderer supplies MathML/HTML after sanitization; authored
+ * MathML, styles, event handlers and TeX HTML commands cannot bypass the policy.
+ * Keep this DOM-free so SSR, hydration and later prop changes share one path.
+ */
+function renderContentHtml(html: string): string {
+  const ancestors: string[] = [];
+  const ignored = new Set(['pre', 'code', 'script', 'noscript', 'style', 'textarea']);
+  return sanitizeHtml(html, {
+    ...SANITIZE_OPTIONS,
+    onOpenTag: (name) => { ancestors.push(name); },
+    onCloseTag: () => { ancestors.pop(); },
+    textFilter: (text) => ancestors.some((name) => ignored.has(name)) ? text : renderMathText(text),
+  });
+}
+
+function renderMathText(text: string): string {
+  let result = '';
+  let remaining = text;
+  while (remaining.includes('$')) {
+    const start = remaining.indexOf('$');
+    result += remaining.slice(0, start);
+    remaining = remaining.slice(start);
+    const delimiter = remaining.startsWith('$$') ? '$$' : '$';
+    let braces = 0;
+    let end = -1;
+    // Match KaTeX auto-render's brace and escape handling for the existing
+    // $ / $$ delimiter policy (including escaped dollars inside TeX).
+    for (let i = delimiter.length; i < remaining.length; i++) {
+      if (braces <= 0 && remaining.startsWith(delimiter, i)) { end = i; break; }
+      if (remaining[i] === '\\') i++;
+      else if (remaining[i] === '{') braces++;
+      else if (remaining[i] === '}') braces--;
+    }
+    if (end < 0) break;
+    // sanitize-html has escaped these text nodes; restore TeX operators only
+    // for KaTeX, which escapes its output and runs with trust disabled.
+    const math = remaining.slice(delimiter.length, end)
+      .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&amp;/g, '&');
+    const rendered = katex.renderToString(math, {
+      displayMode: delimiter === '$$', throwOnError: false, strict: false, trust: false,
+    });
+    // KaTeX's DOM backend rounds italic-correction margins to four decimal
+    // places; its string backend does not. Preserve the previous visual layout.
+    const matchingMargins = rendered.replace(/style="([^"]*)"/g, (_, style: string) =>
+      `style="${style.replace(/(-?\d*\.?\d+)em/g, (_match, value: string) => `${+Number(value).toFixed(4)}em`)}"`);
+    result += `<span>${matchingMargins}</span>`;
+    remaining = remaining.slice(end + delimiter.length);
+  }
+  return result + remaining;
 }
 
 function Tooltip({ item, rect }: { item: GlossaryItem; rect: DOMRect }) {

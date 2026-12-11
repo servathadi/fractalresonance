@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { bookDistribution } from '@/lib/book-distribution';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { SchemaScript } from '@/components/SchemaScript';
@@ -90,8 +91,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const alternates = getAlternateLanguages('books', fm.id);
   const isArchived = getContentEpistemicStatus('book', fm) === 'archive' || fm.noindex === true;
 
-  return {
-    ...generatePageMetadata({
+  const metadata = generatePageMetadata({
       type: 'book',
       title: `${fm.title} — ${ch.title}`,
       description: fm.abstract || '',
@@ -100,7 +100,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       author,
       tags: Array.isArray(fm.tags) ? [...fm.tags, 'chapter'] : ['chapter'],
       noindex: isArchived,
-    }, alternates),
+    }, alternates);
+  const distribution = bookDistribution(lang, id);
+  return {
+    ...metadata,
+    alternates: {
+      ...metadata.alternates,
+      ...(distribution && { types: { 'text/markdown': `https://fractalresonance.com${distribution.chapterMarkdown(chapter)}` } }),
+    },
     robots: isArchived ? { index: false, follow: true } : { index: true, follow: true },
   };
 }
@@ -114,6 +121,7 @@ export default async function BookChapterPage({ params }: Props) {
   const basePath = `/${lang}`;
   const glossary = getGlossary(lang, { basePath, view: 'kasra' });
   const fm = book.frontmatter;
+  const distribution = bookDistribution(lang, id);
 
   // Get chapters directly from chapter files
   const chapters = getBookChapters(lang, id);
@@ -170,6 +178,9 @@ export default async function BookChapterPage({ params }: Props) {
           </nav>
 
           <header className="mb-10 pb-7 border-b border-frc-blue">
+            {distribution && (
+              <a href={distribution.chapterMarkdown(chapter)} className="inline-block mb-3 text-sm text-frc-gold hover:underline">Markdown (.md)</a>
+            )}
             <div className="flex flex-wrap items-center justify-between gap-3 mb-3">
               <EpistemicBadge
                 status={getContentEpistemicStatus('book', fm)}
@@ -212,7 +223,7 @@ export default async function BookChapterPage({ params }: Props) {
 
           <InlineToc items={tocItems} title="In this chapter" />
 
-          <div className="content-body min-w-0 max-w-full overflow-x-hidden" suppressHydrationWarning>
+          <div className="content-body min-w-0 max-w-full overflow-x-hidden">
             <MarkdownContent html={renderedBody} glossary={glossary} />
           </div>
 

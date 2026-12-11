@@ -15,6 +15,7 @@ function makeTempRepoCopy(mutate?: (tmpRoot: string) => void): string {
   fs.cpSync(path.join(root, 'content'), path.join(tmpRoot, 'content'), { recursive: true });
   fs.mkdirSync(path.join(tmpRoot, 'public'), { recursive: true });
   fs.symlinkSync(path.join(root, 'public', 'paper-pdfs'), path.join(tmpRoot, 'public', 'paper-pdfs'));
+  fs.symlinkSync(path.join(root, 'public', 'book-pdfs'), path.join(tmpRoot, 'public', 'book-pdfs'));
   for (const file of [
     'catalog.json',
     'llms.txt',
@@ -34,6 +35,7 @@ function makeTempRepoCopy(mutate?: (tmpRoot: string) => void): string {
     fs.copyFileSync(path.join(root, 'public', file), path.join(tmpRoot, 'public', file));
   }
   fs.mkdirSync(path.join(tmpRoot, 'src', 'lib'), { recursive: true });
+  fs.copyFileSync(path.join(root, 'src/lib/book-downloads.json'), path.join(tmpRoot, 'src/lib/book-downloads.json'));
   fs.copyFileSync(path.join(root, 'src', 'lib', 'schema.ts'), path.join(tmpRoot, 'src', 'lib', 'schema.ts'));
   if (mutate) mutate(tmpRoot);
   return tmpRoot;
