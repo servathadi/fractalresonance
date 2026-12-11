@@ -1,7 +1,7 @@
 {
   "$schema": "https://fractalresonance.com/catalog.schema.json",
   "version": "1.0.0",
-  "generated": "2026-12-11T01:35:16.651Z",
+  "generated": "2026-12-11T02:53:53.482Z",
   "site": {
     "url": "https://fractalresonance.com",
     "name": "Fractal Resonance Coherence",
@@ -984,16 +984,17 @@
           "title": "When Does Synchronization Reduce Dissipation? Testing FRC Reciprocity Against Thermodynamically Consistent Stochastic Oscillators",
           "url": "https://fractalresonance.com/en/papers/FRC-650-001",
           "path": "/en/papers/FRC-650-001",
-          "abstract": "Synchronization does not determine dissipation without a specified dynamics, observable and comparison path. We use the FRC expression $dS+k^*d\\ln C=0$ as a testable measurement device and calibrate it against two thermodynamically specified oscillator families. A finite-state Markov benchmark implements the rates of Chudak, Esposito and Ptaszyński, while a source-based comparison retains the amplitude-current decomposition of Burnet, Kharbanda, Tobias and Sabass. Three failures are load-bearing. First, constant state-entropy slope fails near phase locking: an unwrapped Gaussian gives exactly $k^*_{\\rm state}=1/(2|\\ln C|)$, with $S-\\tfrac12\\ln(-\\ln C)$ constant. Second, synchronization can increase entropy production under unilateral acceleration; the deterministic synchronized-versus-free contrast is nonpositive precisely when $\\omega(K_Xf_X-K_Yf_Y)\\leq0$, for positive total coupling and inverse temperature. Third, soft radial fluctuations permit phase coupling to increase dissipation even with reciprocal interactions; strong coupling produces $k\\ln(k/T_{\\rm eff})$ growth. Full Cartesian coupling supplies a bounded positive example with reduced dissipation and improved temporal coherence. Lean verifies the displayed Gaussian calculus and sign implications, including coupling cancellation, not their stochastic derivations. Across 558 finite-generator evaluations the maximum stationary residual is $5.68\\times10^{-14}$; explicit sign reversals with system size distinguish finite-size deviations from exact deterministic identities. The resulting staircase is a conditional diagnostic, not a universal entropy-production principle.",
-          "date": "2026-12-10",
+          "abstract": "Synchronization does not determine dissipation without a specified dynamics, observable and comparison path. We use the FRC expression $dS+k^*d\\ln C=0$ as a testable measurement device and calibrate it against two thermodynamically specified oscillator families. A finite-state Markov benchmark implements the rates of Chudak, Esposito and Ptaszyński, while a source-based comparison retains the amplitude-current decomposition of Burnet, Kharbanda, Tobias and Sabass. The scale-invariant Boltzmann bridge is predeclared as $k^*_{\\mu_{\\rm nat}}=1$ in nats, not fitted to a state or curve. An unwrapped Gaussian gives the local system-only exchange slope $\\alpha_{\\rm sys}=1/(2|\\ln C|)$, with $S-\\tfrac12\\ln(-\\ln C)$ constant. The non-constant system-only ledger $Q_{\\rm sys}=S_{\\rm rel}+\\ln C$ confirms the open-ledger result already established by FRC 566.030 v1.3 [3] and FRC 826.829 v1.5 [4]; it does not refute their bridge. Two thermodynamic losses remain load-bearing. First, synchronization can increase entropy production under unilateral acceleration; the deterministic synchronized-versus-free contrast is nonpositive precisely when $\\omega(K_Xf_X-K_Yf_Y)\\leq0$, for positive total coupling and inverse temperature. Second, soft radial fluctuations permit phase coupling to increase dissipation even with reciprocal interactions; strong coupling produces $k\\ln(k/T_{\\rm eff})$ growth. Full Cartesian coupling supplies a bounded positive example with reduced dissipation and improved temporal coherence. Lean verifies the displayed Gaussian calculus and sign implications, including coupling cancellation, not their stochastic derivations. Across 558 finite-generator evaluations the maximum stationary residual is $5.68\\times10^{-14}$; explicit sign reversals with system size distinguish finite-size deviations from exact deterministic identities. The resulting staircase is a conditional diagnostic, not a universal entropy-production principle.",
+          "date": "2026-12-11",
           "author": "Hadi Servat",
-          "doi": "10.5281/zenodo.25065266",
+          "doi": "10.5281/zenodo.25076574",
           "conceptDoi": "10.5281/zenodo.25065265",
           "alphaxivUrl": "https://www.alphaxiv.org/abs/2612.frc-650-001-synchronization-dissipation-reciprocity",
-          "version": "v0.1",
-          "statusLabel": "zenodo-v0.1-live; internal-independent-technical-gate-r2-green; model-specific",
-          "statusNote": "Published on Zenodo v0.1 as of 2026-12-10: version DOI 10.5281/zenodo.25065266, concept DOI 10.5281/zenodo.25065265; record https://zenodo.org/records/25065266 created 2026-12-10T19:47:39Z, CC-BY-4.0, accepted into zenodo.org/communities/frc. Public discussion mirror: https://www.alphaxiv.org/abs/2612.frc-650-001-synchronization-dissipation-reciprocity. Claude (claude-opus-5-5) manuscript R2 GREEN (P0 0 / P1 0 / P2 0) is an internal independent technical gate on frozen PDF SHA-256 98f2d989e80b50cf2bbdd527517f7a118637c1b311d40c1ffabe86021764d68d, not external journal peer acceptance. Physics = Coherence; the 558-evaluation benchmark, 24/24 negative N=80 wedge cells, two N=240 reversal probes and bounded formalization retain their source-specific limits.",
-          "publicationState": "working preprint (v0.1, published on Zenodo; internal technical gate R2 GREEN)",
+          "version": "v0.2",
+          "supersedes": "FRC 650.001 v0.1 (10.5281/zenodo.25065266)",
+          "statusLabel": "zenodo-v0.2-live; internal-independent-technical-gate-green; model-specific",
+          "statusNote": "Published on Zenodo v0.2 as of 2026-12-11: version DOI 10.5281/zenodo.25076574, concept DOI 10.5281/zenodo.25065265; record https://zenodo.org/records/25076574, CC-BY-4.0, community zenodo.org/communities/frc. Supersedes v0.1 DOI 10.5281/zenodo.25065266. The alphaXiv v0.2 discussion mirror is live. Claude (claude-opus-5-5) manuscript GREEN (P0 0 / P1 0 / P2 2 cosmetic Panel C label overlaps) applies to source commit f04a380a60559ff0972291de6a7280bd66f31a9e and PDF SHA-256 5ffa2b5bf88001f24345a873ca8a56eb3c6fb3d7de5fca94ff5253cb42f4a9c1; this is an internal independent technical gate, not external journal peer acceptance. The erratum restores the predeclared scale-invariant Boltzmann bridge and credits FRC 566.030 v1.3 and FRC 826.829 v1.5. Physics = Coherence; finite-size and formal correspondence limits remain explicit.",
+          "publicationState": "working preprint (v0.2, published on Zenodo; internal technical gate GREEN)",
           "epistemicStatus": "frontier",
           "retrievalPriority": 80,
           "canonStatus": "frontier",
@@ -1018,7 +1019,7 @@
             "frc-650"
           ],
           "status": "published",
-          "wordCount": 3774
+          "wordCount": 4841
         },
         {
           "id": "FRC-700-000",

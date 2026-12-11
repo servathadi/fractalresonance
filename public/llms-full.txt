@@ -6,7 +6,7 @@ Site: https://fractalresonance.com
 This file: https://fractalresonance.com/llms-full.txt
 Author: Hadi Servat (ORCID: 0009-0004-7412-5129)
 License: CC BY-NC-ND 4.0 unless a record states otherwise
-Updated: 2026-12-10
+Updated: 2026-12-11
 Coverage: 50 published English papers (42 active, 2 revision pending, 3 superseded origin, 3 archive); 13 falsification-ledger entries; 4 roadmap pillars; 6 dated changelog entries.
 Generator: scripts/generate-ai-entrypoints.mjs (deterministic; derived from content/en/papers/*.md, public/catalog.json, public/falsification-ledger.json, public/roadmap.json, public/changelog.json)
 Sister site (separate cultural / philosophy chronicle): https://shabrang.ca · https://shabrang.ca/llms.txt · https://shabrang.ca/llms-full.txt
@@ -95,7 +95,7 @@ Non-archive published English paper records with live publication identifiers (3
 | FRC-566-010 | — | 10.5281/zenodo.17526506 | — | — |
 | FRC-566-020 | — | 10.5281/zenodo.17526513 | — | — |
 | FRC-566-030 | v1.3 | 10.5281/zenodo.21298184 | 10.5281/zenodo.21253574 | — |
-| FRC-650-001 | v0.1 | 10.5281/zenodo.25065266 | 10.5281/zenodo.25065265 | https://www.alphaxiv.org/abs/2612.frc-650-001-synchronization-dissipation-reciprocity |
+| FRC-650-001 | v0.2 | 10.5281/zenodo.25076574 | 10.5281/zenodo.25065265 | https://www.alphaxiv.org/abs/2612.frc-650-001-synchronization-dissipation-reciprocity |
 | FRC-700-000 | v0.1 | 10.5281/zenodo.24575404 | 10.5281/zenodo.24575403 | — |
 | FRC-700-001 | v0.1 | 10.5281/zenodo.24575404 | 10.5281/zenodo.24575403 | — |
 | FRC-700-002 | v0.1 | 10.5281/zenodo.24575404 | 10.5281/zenodo.24575403 | — |
@@ -120,7 +120,7 @@ Non-archive published English paper records with live publication identifiers (3
 
 alphaXiv listings (7):
 - FRC-100-006 v2.0: https://www.alphaxiv.org/abs/2611.frc-100-006-born-rule-equilibrium-admissibility-gates
-- FRC-650-001 v0.1: https://www.alphaxiv.org/abs/2612.frc-650-001-synchronization-dissipation-reciprocity
+- FRC-650-001 v0.2: https://www.alphaxiv.org/abs/2612.frc-650-001-synchronization-dissipation-reciprocity
 - FRC-830-005 v0.3: https://www.alphaxiv.org/abs/2611.frc-830-005-quantum-born-reciprocity-obstruction
 - FRC-830-006 v0.2: https://www.alphaxiv.org/abs/2612.frc-830-006-machine-checked-formal-core-lean4
 - FRC-841-100 v0.2: https://www.alphaxiv.org/abs/2612.frc-841-100-phase-coupled-coordination-discrete-governance
@@ -579,28 +579,28 @@ Abstract: Balanced three-phase states cancel the first harmonic while retaining 
 
 Status note: Working preprint v0.1 merged on servathadi/frc-program/main (PR #54, 46866344) after independent cross-family Antigravity review. No DOI or release deposit; human peer review and physical validation are not claimed.
 
-#### FRC-650-001 — When Does Synchronization Reduce Dissipation? Testing FRC Reciprocity Against Thermodynamically Consistent Stochastic Oscillators v0.1
+#### FRC-650-001 — When Does Synchronization Reduce Dissipation? Testing FRC Reciprocity Against Thermodynamically Consistent Stochastic Oscillators v0.2
 
 - Route: frontier
-- Version: v0.1
-- Date: 2026-12-10
-- Publication state: working preprint (v0.1, published on Zenodo; internal technical gate R2 GREEN)
+- Version: v0.2
+- Date: 2026-12-11
+- Publication state: working preprint (v0.2, published on Zenodo; internal technical gate GREEN)
 - Canon / epistemic status: frontier / analytical-calibration-and-numerical-benchmark
-- Status label: zenodo-v0.1-live; internal-independent-technical-gate-r2-green; model-specific
+- Status label: zenodo-v0.2-live; internal-independent-technical-gate-green; model-specific
 - Register: physics
 - License: CC-BY-4.0
 - Page: https://fractalresonance.com/en/papers/FRC-650-001
-- Version DOI: 10.5281/zenodo.25065266 (https://doi.org/10.5281/zenodo.25065266)
+- Version DOI: 10.5281/zenodo.25076574 (https://doi.org/10.5281/zenodo.25076574)
 - Concept DOI: 10.5281/zenodo.25065265 (https://doi.org/10.5281/zenodo.25065265)
-- Zenodo record: https://zenodo.org/records/25065266
+- Zenodo record: https://zenodo.org/records/25076574
 - alphaXiv: https://www.alphaxiv.org/abs/2612.frc-650-001-synchronization-dissipation-reciprocity
 - PDF: https://fractalresonance.com/paper-pdfs/FRC-650-001.pdf
-- TL;DR: Conditional oscillator calibration: constant state-entropy slope fails near locking, unilateral acceleration can raise EPR, and strong phase-only coupling with soft amplitudes can lose. 558 finite-generator evaluations; 24/24 UP-forcing wedge cells remain negative at N=80, with two probes reversing by N=240. Bounded Gaussian/sign Lean results, no universal dissipation law.
+- TL;DR: Erratum: the predeclared scale-invariant Boltzmann bridge k* = 1 in nats remains fixed; local slopes alpha_sys and alpha_EPR vary. Confirms FRC 566.030 v1.3 and FRC 826.829 v1.5 system-only open-ledger results, with the C=r versus C=r^2 factor-of-1/2 conversion. Two thermodynamic losses remain: unilateral acceleration can raise EPR, and strong phase-only coupling with soft amplitudes can lose. 558 finite-generator evaluations; 24/24 negative N=80 wedge cells, two probes reversing by N=240; bounded Lean results.
 - AI-assistance disclosure: declared in the manuscript (read it on the paper page).
 
-Abstract: Synchronization does not determine dissipation without a specified dynamics, observable and comparison path. We use the FRC expression $dS+k^*d\ln C=0$ as a testable measurement device and calibrate it against two thermodynamically specified oscillator families. A finite-state Markov benchmark implements the rates of Chudak, Esposito and Ptaszyński, while a source-based comparison retains the amplitude-current decomposition of Burnet, Kharbanda, Tobias and Sabass. Three failures are load-bearing. First, constant state-entropy slope fails near phase locking: an unwrapped Gaussian gives exactly $k^*_{\rm state}=1/(2|\ln C|)$, with $S-\tfrac12\ln(-\ln C)$ constant. Second, synchronization can increase entropy production under unilateral acceleration; the deterministic synchronized-versus-free contrast is nonpositive precisely when $\omega(K_Xf_X-K_Yf_Y)\leq0$, for positive total coupling and inverse temperature. Third, soft radial fluctuations permit phase coupling to increase dissipation even with reciprocal interactions; strong coupling produces $k\ln(k/T_{\rm eff})$ growth. Full Cartesian coupling supplies a bounded positive example with reduced dissipation and improved temporal coherence. Lean verifies the displayed Gaussian calculus and sign implications, including coupling cancellation, not their stochastic derivations. Across 558 finite-generator evaluations the maximum stationary residual is $5.68\times10^{-14}$; explicit sign reversals with system size distinguish finite-size deviations from exact deterministic identities. The resulting staircase is a conditional diagnostic, not a universal entropy-production principle.
+Abstract: Synchronization does not determine dissipation without a specified dynamics, observable and comparison path. We use the FRC expression $dS+k^*d\ln C=0$ as a testable measurement device and calibrate it against two thermodynamically specified oscillator families. A finite-state Markov benchmark implements the rates of Chudak, Esposito and Ptaszyński, while a source-based comparison retains the amplitude-current decomposition of Burnet, Kharbanda, Tobias and Sabass. The scale-invariant Boltzmann bridge is predeclared as $k^*_{\mu_{\rm nat}}=1$ in nats, not fitted to a state or curve. An unwrapped Gaussian gives the local system-only exchange slope $\alpha_{\rm sys}=1/(2|\ln C|)$, with $S-\tfrac12\ln(-\ln C)$ constant. The non-constant system-only ledger $Q_{\rm sys}=S_{\rm rel}+\ln C$ confirms the open-ledger result already established by FRC 566.030 v1.3 [3] and FRC 826.829 v1.5 [4]; it does not refute their bridge. Two thermodynamic losses remain load-bearing. First, synchronization can increase entropy production under unilateral acceleration; the deterministic synchronized-versus-free contrast is nonpositive precisely when $\omega(K_Xf_X-K_Yf_Y)\leq0$, for positive total coupling and inverse temperature. Second, soft radial fluctuations permit phase coupling to increase dissipation even with reciprocal interactions; strong coupling produces $k\ln(k/T_{\rm eff})$ growth. Full Cartesian coupling supplies a bounded positive example with reduced dissipation and improved temporal coherence. Lean verifies the displayed Gaussian calculus and sign implications, including coupling cancellation, not their stochastic derivations. Across 558 finite-generator evaluations the maximum stationary residual is $5.68\times10^{-14}$; explicit sign reversals with system size distinguish finite-size deviations from exact deterministic identities. The resulting staircase is a conditional diagnostic, not a universal entropy-production principle.
 
-Status note: Published on Zenodo v0.1 as of 2026-12-10: version DOI 10.5281/zenodo.25065266, concept DOI 10.5281/zenodo.25065265; record https://zenodo.org/records/25065266 created 2026-12-10T19:47:39Z, CC-BY-4.0, accepted into zenodo.org/communities/frc. Public discussion mirror: https://www.alphaxiv.org/abs/2612.frc-650-001-synchronization-dissipation-reciprocity. Claude (claude-opus-5-5) manuscript R2 GREEN (P0 0 / P1 0 / P2 0) is an internal independent technical gate on frozen PDF SHA-256 98f2d989e80b50cf2bbdd527517f7a118637c1b311d40c1ffabe86021764d68d, not external journal peer acceptance. Physics = Coherence; the 558-evaluation benchmark, 24/24 negative N=80 wedge cells, two N=240 reversal probes and bounded formalization retain their source-specific limits.
+Status note: Published on Zenodo v0.2 as of 2026-12-11: version DOI 10.5281/zenodo.25076574, concept DOI 10.5281/zenodo.25065265; record https://zenodo.org/records/25076574, CC-BY-4.0, community zenodo.org/communities/frc. Supersedes v0.1 DOI 10.5281/zenodo.25065266. The alphaXiv v0.2 discussion mirror is live. Claude (claude-opus-5-5) manuscript GREEN (P0 0 / P1 0 / P2 2 cosmetic Panel C label overlaps) applies to source commit f04a380a60559ff0972291de6a7280bd66f31a9e and PDF SHA-256 5ffa2b5bf88001f24345a873ca8a56eb3c6fb3d7de5fca94ff5253cb42f4a9c1; this is an internal independent technical gate, not external journal peer acceptance. The erratum restores the predeclared scale-invariant Boltzmann bridge and credits FRC 566.030 v1.3 and FRC 826.829 v1.5. Physics = Coherence; finite-size and formal correspondence limits remain explicit.
 
 #### FRC-787-101 — Quantum Turbulence Dissipation and Reciprocity Scaling: A Preregistered Experimental Interface Proposal v0.1
 
