@@ -24,6 +24,7 @@ describe('Homepage and start-here current research map (#313)', () => {
       'FRC-830-004',
       'FRC-830-005',
       'FRC-830-006',
+      'FRC-830-301',
     ]);
     expect(map.reciprocityMathematics.sharedConceptDoi).toBe('10.5281/zenodo.21385391');
     expect(map.reciprocityMathematics.sharedVersionDoi).toBe('10.5281/zenodo.21385392');

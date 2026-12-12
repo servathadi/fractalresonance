@@ -64,6 +64,11 @@ const EMPIRICAL_SUMMARIES: Record<string, { statusCategory: ResearchStatusCatego
 };
 
 const RECIPROCITY_MATH_BADGES: Record<string, { statusCategory: ResearchStatusCategory; statusBadge: string; summary: string }> = {
+  'FRC-830-301': {
+    statusCategory: 'exact-mathematics',
+    statusBadge: 'Working preprint v0.1 · Zenodo DOI live',
+    summary: 'Scoped Lean 4 proofs of binary marginal blindness, metric cut bounds, and conditional multi-boundary accounting. General-q distributions, general Shearer inequalities, and the tensor obstruction are outside the kernel formalization; human mathematical peer review remains open.',
+  },
   'FRC-830-006': {
     statusCategory: 'exact-mathematics',
     statusBadge: 'Working preprint v0.2 · Zenodo DOI live',
