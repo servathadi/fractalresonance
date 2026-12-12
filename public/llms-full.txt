@@ -6,14 +6,15 @@ Site: https://fractalresonance.com
 This file: https://fractalresonance.com/llms-full.txt
 Author: Hadi Servat (ORCID: 0009-0004-7412-5129)
 License: CC BY-NC-ND 4.0 unless a record states otherwise
-Updated: 2026-12-11
-Coverage: 50 published English papers (42 active, 2 revision pending, 3 superseded origin, 3 archive); 16 falsification-ledger entries; 4 roadmap pillars; 8 dated changelog entries.
+Updated: 2026-12-12
+Coverage: 51 published English papers (43 active, 2 revision pending, 3 superseded origin, 3 archive); 16 falsification-ledger entries; 4 roadmap pillars; 8 dated changelog entries.
 Generator: scripts/generate-ai-entrypoints.mjs (deterministic; derived from content/en/papers/*.md, public/catalog.json, public/falsification-ledger.json, public/roadmap.json, public/changelog.json)
 Sister site (separate cultural / philosophy chronicle): https://shabrang.ca · https://shabrang.ca/llms.txt · https://shabrang.ca/llms-full.txt
 
 Per-paper license declarations (take precedence over the site default):
 - FRC-650-001: CC-BY-4.0
 - FRC-787-787: CC BY-NC-ND 4.0 (manuscript); mixed-license external audit artifacts
+- FRC-830-301: CC-BY-4.0
 
 ## 0. How to use this file
 
@@ -77,7 +78,7 @@ Epistemic distinctions (keep strictly separate):
 
 ## 3. Live publication records (DOIs and alphaXiv)
 
-Non-archive published English paper records with live publication identifiers (36 records). Resolve a DOI at https://doi.org/<DOI>.
+Non-archive published English paper records with live publication identifiers (37 records). Resolve a DOI at https://doi.org/<DOI>.
 
 | Paper | Version | Version DOI | Concept DOI | alphaXiv |
 |---|---|---|---|---|
@@ -113,6 +114,7 @@ Non-archive published English paper records with live publication identifiers (3
 | FRC-830-004 | v0.1 | 10.5281/zenodo.21385392 | 10.5281/zenodo.21385391 | — |
 | FRC-830-005 | v0.3 | 10.5281/zenodo.24572231 | 10.5281/zenodo.21385391 | https://www.alphaxiv.org/abs/2611.frc-830-005-quantum-born-reciprocity-obstruction |
 | FRC-830-006 | v0.2 | 10.5281/zenodo.24985849 | 10.5281/zenodo.24985848 | https://www.alphaxiv.org/abs/2612.frc-830-006-machine-checked-formal-core-lean4 |
+| FRC-830-301 | v0.1 | 10.5281/zenodo.25137558 | 10.5281/zenodo.25137557 | — |
 | FRC-840-101 | — | 10.5281/zenodo.20416012 | 10.5281/zenodo.20416011 | — |
 | FRC-841-100 | v0.2 | 10.5281/zenodo.24867488 | 10.5281/zenodo.24760114 | https://www.alphaxiv.org/abs/2612.frc-841-100-phase-coupled-coordination-discrete-governance |
 | FRC-841-101 | v0.1 | 10.5281/zenodo.24985853 | 10.5281/zenodo.24985852 | https://www.alphaxiv.org/abs/2612.frc-841-101-live-system-multi-agent-coordination-audit |
@@ -791,7 +793,7 @@ Abstract: This paper treats the FRC corpus as a declared bounded unit and asks w
 
 Abstract: This handbook is a self-contained entry point to the FRC threshold method. A technically literate reader or fresh AI context can use this paper alone to classify claims, declare a boundary, map inward realization through a selective interface to outward participation, assign boundary-indexed mu roles, distinguish trajectory from story and integration from witness, construct an updated ground, apply the FRC 830 state/ledger constraints, and run the corpus-witness audit. The canonical entropy-coherence relation is stated with its scale-invariant starred Boltzmann bridge and its physical extension remains conjectural. A complete football example, five compact cases, a ten-step workflow, an AI onboarding block, exercises, answers, and a frozen fresh-reader rubric are included. No independent reader or model has yet validated the handbook's usability.
 
-### 5.5 Reciprocity Mathematics series (FRC 830) (7)
+### 5.5 Reciprocity Mathematics series (FRC 830) (8)
 
 #### FRC-830-000 — What Would Make FRC Reciprocity a Duality? v0.1
 
@@ -917,6 +919,28 @@ Abstract: FRC has an exact normalized entropy-coherence ledger involution D(x,y)
 Abstract: We formalize seven bounded results in a dependency-free Lean 4.36.0 root with an isolated pinned Mathlib companion: order-based non-conjugacy of the ledger involution and canonical Born rotation; general collision-based non-reconstruction and non-conjugacy of the actual real-quadrant lifts; a determinant obstruction; path-local certificates for newly reached formal, model, and empirical support; finite Whole–Unit reindexing consistency; exact rational common-mode escape inequalities and the preserved real three-auditor threshold pilot; and a three-level equality indicator with histogram blindness and lag separation. Human-readable target propositions are separated from their proofs. Every exported theorem has its logical dependencies audited. These results concern explicit algebraic and logical models, not continuous physical dynamics, empirical quantum mechanics, or consciousness.
 
 Status note: Working preprint v0.2 merged on servathadi/frc-program/main (PR #61, 4439a025); servathadi/frc-program#61 (private source repo), merged 2026-12-07T19:53:19Z at 4439a025348dec4a57c09caa14cfbed4bcaaaac9; main FRC formal verification CI run 47905171528 passed; independent cross-family claude-opus-5-5 review ACCEPT at cdc0ed98. Zenodo version DOI 10.5281/zenodo.24985849 (concept DOI 10.5281/zenodo.24985848; https://zenodo.org/records/24985849) is live and accepted in zenodo.org/communities/frc as of 2026-12-08; the PDF is distributed from that record and this site hosts no PDF copy. alphaXiv: https://www.alphaxiv.org/abs/2612.frc-830-006-machine-checked-formal-core-lean4. Public Lean 4 and telemetry replication repository: https://github.com/servathadi/frc-formal-and-telemetry. Human mathematical peer review and physical validation remain open; independent AI review is not human mathematical peer review. §11 preserves the verbatim pre-merge submission note from 4439a025; servathadi/frc-program#61 subsequently merged at 4439a025 after claude-opus-5-5 review ACCEPT at cdc0ed98.
+
+#### FRC-830-301 — Multi-Way Coherence Blindness, Metric Cut Bounds, and Multi-Boundary Open-Ledger Accounting v0.1
+
+- Route: reciprocity mathematics
+- Version: v0.1
+- Date: 2026-12-12
+- Publication state: working preprint (v0.1, published on Zenodo; independent cross-family AI review GREEN)
+- Canon / epistemic status: frontier / bounded-machine-checked-mathematics
+- Status label: zenodo-v0.1-live; scoped-lean4-proofs; human-mathematical-peer-review-open
+- Register: physics
+- License: CC-BY-4.0
+- Page: https://fractalresonance.com/en/papers/FRC-830-301
+- Version DOI: 10.5281/zenodo.25137558 (https://doi.org/10.5281/zenodo.25137558)
+- Concept DOI: 10.5281/zenodo.25137557 (https://doi.org/10.5281/zenodo.25137557)
+- Zenodo record: https://zenodo.org/records/25137558
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-830-301.pdf
+- TL;DR: Binary marginal blindness, metric and integer cut bounds, and conditional multi-boundary accounting with explicit composition hypotheses. General-q distributions, general Shearer inequalities, and the tensor obstruction remain outside Lean; no physical reciprocity theorem.
+- AI-assistance disclosure: declared in the manuscript (read it on the paper page).
+
+Abstract: We formalize the classical binary parity-versus-uniform marginal-blindness witness, elementary three-terminal metric cut bounds and integer cut covering, and a conditional multi-boundary accounting lemma in Lean 4.36.0. Real-valued distributions, their normalization, marginal Shannon entropies, and regularized character expectations are linked in the kernel. The toy equal-ledger identity holds only at alphabet size two: its general difference is ln(2/q). Channels satisfying the stated information-projection composition rule make the three-pair cover exactly modular; the XOR toy channel violates that rule. An independent-bit example instantiates Shearer accounting through dimension-normalized information deficits, not physical reciprocity. General Shannon/Shearer inequalities, general-q distribution blindness, and the classical tensor restriction obstruction are outside the kernel formalization.
+
+Status note: Published 2026-12-12 on Zenodo: version DOI 10.5281/zenodo.25137558, concept DOI 10.5281/zenodo.25137557, accepted in zenodo.org/communities/frc. The frozen source records claude-opus-5-5 GREEN (P0=0, P1=0) at predecessor fdb223c9590ec3676b3d27907335f852d0335d6c, with four P2 polish corrections applied and unchanged mathematical proof bytes. This is independent cross-family AI review, not human mathematical peer review or physical validation. The frozen PDF and source bundle retain their historical pre-publication metadata; the site publication metadata reflects the live Zenodo record.
 
 ### 5.6 Revision pending (living identifiers, not current evidence) (2)
 
@@ -1394,7 +1418,7 @@ Archived / superseded 2025 books (noindex; not current canon): ecr-textbook (Oct
 - Quote the paper's publication state and status label with any claim. Do not upgrade a working preprint, a Zenodo record, or an alphaXiv listing to peer-reviewed status.
 - Keep negative results at their tested scope and report falsification-ledger entries alongside the claims they constrain.
 - Human authorship and editorial responsibility for the corpus: Hadi Servat.
-- Papers with a declared AI-assistance disclosure in their manuscript: FRC-566-031, FRC-650-001, FRC-830-006, FRC-841-101, FRC-841-102. Read and preserve that disclosure from the paper page when reproducing authorship or provenance.
+- Papers with a declared AI-assistance disclosure in their manuscript: FRC-566-031, FRC-650-001, FRC-830-006, FRC-830-301, FRC-841-101, FRC-841-102. Read and preserve that disclosure from the paper page when reproducing authorship or provenance.
 - An AI-generated answer or summary built from this file should say it is a summary, name the paper versions consulted, and not present itself as a statement by the author.
 - License: CC BY-NC-ND 4.0 unless a record states otherwise. Attribute the author, link the source, and do not redistribute modified versions of the manuscripts.
 

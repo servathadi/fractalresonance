@@ -1,7 +1,7 @@
 {
   "$schema": "https://fractalresonance.com/catalog.schema.json",
   "version": "1.0.0",
-  "generated": "2026-12-11T02:53:53.482Z",
+  "generated": "2026-12-12T23:02:16.200Z",
   "site": {
     "url": "https://fractalresonance.com",
     "name": "Fractal Resonance Coherence",
@@ -10,9 +10,9 @@
   },
   "statistics": {
     "languages": 4,
-    "totalItems": 181,
+    "totalItems": 182,
     "byType": {
-      "papers": 80,
+      "papers": 81,
       "articles": 28,
       "concepts": 36,
       "topics": 8,
@@ -21,7 +21,7 @@
       "people": 4
     },
     "byLanguage": {
-      "en": 79,
+      "en": 80,
       "es": 34,
       "fa": 34,
       "fr": 34
@@ -1827,6 +1827,46 @@
           ],
           "status": "published",
           "wordCount": 2694
+        },
+        {
+          "id": "FRC-830-301",
+          "title": "Multi-Way Coherence Blindness, Metric Cut Bounds, and Multi-Boundary Open-Ledger Accounting",
+          "url": "https://fractalresonance.com/en/papers/FRC-830-301",
+          "path": "/en/papers/FRC-830-301",
+          "abstract": "We formalize the classical binary parity-versus-uniform marginal-blindness witness, elementary three-terminal metric cut bounds and integer cut covering, and a conditional multi-boundary accounting lemma in Lean 4.36.0. Real-valued distributions, their normalization, marginal Shannon entropies, and regularized character expectations are linked in the kernel. The toy equal-ledger identity holds only at alphabet size two: its general difference is ln(2/q). Channels satisfying the stated information-projection composition rule make the three-pair cover exactly modular; the XOR toy channel violates that rule. An independent-bit example instantiates Shearer accounting through dimension-normalized information deficits, not physical reciprocity. General Shannon/Shearer inequalities, general-q distribution blindness, and the classical tensor restriction obstruction are outside the kernel formalization.",
+          "date": "2026-12-12",
+          "author": "Hadi Servat",
+          "doi": "10.5281/zenodo.25137558",
+          "conceptDoi": "10.5281/zenodo.25137557",
+          "version": "v0.1",
+          "statusLabel": "zenodo-v0.1-live; scoped-lean4-proofs; human-mathematical-peer-review-open",
+          "statusNote": "Published 2026-12-12 on Zenodo: version DOI 10.5281/zenodo.25137558, concept DOI 10.5281/zenodo.25137557, accepted in zenodo.org/communities/frc. The frozen source records claude-opus-5-5 GREEN (P0=0, P1=0) at predecessor fdb223c9590ec3676b3d27907335f852d0335d6c, with four P2 polish corrections applied and unchanged mathematical proof bytes. This is independent cross-family AI review, not human mathematical peer review or physical validation. The frozen PDF and source bundle retain their historical pre-publication metadata; the site publication metadata reflects the live Zenodo record.",
+          "publicationState": "working preprint (v0.1, published on Zenodo; independent cross-family AI review GREEN)",
+          "epistemicStatus": "frontier",
+          "retrievalPriority": 80,
+          "canonStatus": "frontier",
+          "cover": "/media/en/papers/FRC-830-301/cover.png",
+          "tier": "foundational",
+          "series": "FRC 830 — Exact Mathematics and Machine-Checked Formal Core",
+          "tags": [
+            "lean4",
+            "formal-verification",
+            "coherence",
+            "entropy",
+            "multi-boundary-accounting",
+            "marginal-blindness"
+          ],
+          "taxons": [
+            "lean4",
+            "formal-verification",
+            "coherence",
+            "entropy",
+            "multi-boundary-accounting",
+            "marginal-blindness",
+            "frc-800"
+          ],
+          "status": "published",
+          "wordCount": 2984
         },
         {
           "id": "FRC-840-001",

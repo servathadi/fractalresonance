@@ -1,10 +1,11 @@
 {
   "name": "Fractal Resonance Coherence (FRC) Agent Quickstart",
   "version": "2.2.0",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "paper_license_overrides": {
     "FRC-650-001": "CC-BY-4.0",
-    "FRC-787-787": "CC BY-NC-ND 4.0 (manuscript); mixed-license external audit artifacts"
+    "FRC-787-787": "CC BY-NC-ND 4.0 (manuscript); mixed-license external audit artifacts",
+    "FRC-830-301": "CC-BY-4.0"
   },
   "full_corpus_digest": {
     "url": "https://fractalresonance.com/llms-full.txt",
@@ -29,8 +30,8 @@
     "generator": "scripts/generate-ai-entrypoints.mjs"
   },
   "catalog_summary": {
-    "published_english_papers": 50,
-    "active_papers": 42,
+    "published_english_papers": 51,
+    "active_papers": 43,
     "revision_pending": 2,
     "superseded_origin": 3,
     "archive": 3
@@ -169,7 +170,7 @@
       ]
     },
     "reciprocity_mathematics": {
-      "route": "FRC-830-000 through FRC-830-006",
+      "route": "FRC-830-000, FRC-830-001, FRC-830-002, FRC-830-003, FRC-830-004, FRC-830-005, FRC-830-006, FRC-830-301",
       "status": "Current FRC 830 Reciprocity Mathematics series (preprints with paper-specific status labels; exact ledger-coordinate results, typed morphisms, dimension thresholds, and sharp lift obstructions—including FRC-830-005 v0.3 live on Zenodo DOI 10.5281/zenodo.24572231 and alphaXiv, which excludes all open-set affine/CPTP qubit channels on nonempty open coherent subsets of the Bloch ball with 1D-circle sharpness and 42/42 independent Python verification checks passing—do not establish physical, categorical, Born-style, or Majid-style self-duality; empty-interior, projective-instrument, and d>=3 gates remain open alongside formal human peer review).",
       "no_promotion": true,
       "ids": [
@@ -179,7 +180,8 @@
         "FRC-830-003",
         "FRC-830-004",
         "FRC-830-005",
-        "FRC-830-006"
+        "FRC-830-006",
+        "FRC-830-301"
       ]
     },
     "revision_pending": [
@@ -781,6 +783,15 @@
       "epistemic_status": "machine-checked-formal-core",
       "status_label": "seven-scoped-formal-results; independent-cross-family-review-completed; no-physical-promotion",
       "url": "/en/papers/FRC-830-006"
+    },
+    {
+      "id": "FRC-830-301",
+      "version": "v0.1",
+      "publication_state": "working preprint (v0.1, published on Zenodo; independent cross-family AI review GREEN)",
+      "canon_status": "frontier",
+      "epistemic_status": "bounded-machine-checked-mathematics",
+      "status_label": "zenodo-v0.1-live; scoped-lean4-proofs; human-mathematical-peer-review-open",
+      "url": "/en/papers/FRC-830-301"
     },
     {
       "id": "FRC-840-101",
@@ -1439,6 +1450,22 @@
       "concept_doi": "10.5281/zenodo.24985848",
       "doi": "10.5281/zenodo.24985849",
       "pdf_url": "/paper-pdfs/FRC-830-006.pdf"
+    },
+    {
+      "id": "FRC-830-301",
+      "title": "Multi-Way Coherence Blindness, Metric Cut Bounds, and Multi-Boundary Open-Ledger Accounting",
+      "url": "/en/papers/FRC-830-301",
+      "version": "v0.1",
+      "date": "2026-12-12",
+      "publication_state": "working preprint (v0.1, published on Zenodo; independent cross-family AI review GREEN)",
+      "canon_status": "frontier",
+      "epistemic_status": "bounded-machine-checked-mathematics",
+      "status_label": "zenodo-v0.1-live; scoped-lean4-proofs; human-mathematical-peer-review-open",
+      "concept_doi": "10.5281/zenodo.25137557",
+      "doi": "10.5281/zenodo.25137558",
+      "zenodo_url": "https://zenodo.org/records/25137558",
+      "license": "CC-BY-4.0",
+      "pdf_url": "/paper-pdfs/FRC-830-301.pdf"
     }
   ],
   "revision_pending_records": [

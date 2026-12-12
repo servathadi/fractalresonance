@@ -574,7 +574,7 @@ function buildAgentJson(corpus, root = DEFAULT_ROOT) {
 
   const reciprocityRange =
     corpus.reciprocityMathematicsRoute.length > 0
-      ? `${corpus.reciprocityMathematicsRoute[0].id} through ${corpus.reciprocityMathematicsRoute[corpus.reciprocityMathematicsRoute.length - 1].id}`
+      ? corpus.reciprocityMathematicsRoute.map((p) => p.id).join(', ')
       : 'FRC-830-000 through FRC-830-005';
 
   const manifest = {
@@ -873,7 +873,7 @@ function buildLlmsTxt(corpus, root = DEFAULT_ROOT) {
   lines.push(`- ${corpus.thresholdRoute[0].id} through ${corpus.thresholdRoute[corpus.thresholdRoute.length - 1].id}: active FRC 700 threshold-framework preprints (independent review pending), superseding FRC-700-777. They govern evidence, interpretation, and register discipline; they do not establish a physical law, universal μ ontology, or cross-register causation.`);
   lines.push('');
   lines.push(`Current Reciprocity Mathematics series (${corpus.reciprocityMathematicsRoute.length} papers):`);
-  lines.push(`- ${corpus.reciprocityMathematicsRoute[0].id} through ${corpus.reciprocityMathematicsRoute[corpus.reciprocityMathematicsRoute.length - 1].id}: terminology charter, formal mathematics, and sharp lift obstructions. FRC-830-005 v0.3 (Zenodo DOI 10.5281/zenodo.24572231, live on alphaXiv; 42/42 independent Python verification checks passing, formal human peer review pending) excludes every affine/CPTP qubit channel on any nonempty open coherent subset of the Bloch ball (1D-circle sharp); empty-interior, projective-instrument, and d>=3 gates remain open, and no physical, categorical, Born-style, or Majid-style self-duality is established.`);
+  lines.push(`- ${corpus.reciprocityMathematicsRoute.map((p) => p.id).join(', ')}: terminology charter, formal mathematics, and sharp lift obstructions. FRC-830-005 v0.3 (Zenodo DOI 10.5281/zenodo.24572231, live on alphaXiv; 42/42 independent Python verification checks passing, formal human peer review pending) excludes every affine/CPTP qubit channel on any nonempty open coherent subset of the Bloch ball (1D-circle sharp); empty-interior, projective-instrument, and d>=3 gates remain open, and no physical, categorical, Born-style, or Majid-style self-duality is established.`);
   lines.push('');
   lines.push(`Frontier (${frontierIds.length} papers):`);
   lines.push(`- ${frontierIds.join(', ')}.`);
@@ -962,7 +962,7 @@ function buildLlmsTxt(corpus, root = DEFAULT_ROOT) {
     lines.push('');
   }
 
-  lines.push('## Current Reciprocity Mathematics series (FRC 830.000–830.006)');
+  lines.push('## Current Reciprocity Mathematics series (FRC 830.000–830.006; 830.301)');
   lines.push('');
   lines.push('Read FRC-830-000 for the terminology charter, then the declared mathematical results and sharp lift obstructions in FRC-830-001 through FRC-830-005. FRC-830-005 v0.3 has completed independent symbolic/numerical Python verification (42/42 checks) and is live on Zenodo (DOI 10.5281/zenodo.24572231) and alphaXiv (formal human peer review pending). No-promotion boundary: exact ledger-coordinate involutions, typed morphisms, dimension thresholds, one-parameter (ds/dy < 1, sharp at ds/dy = 1), and open-set no-affine/CPTP qubit obstructions (1D-circle sharp) do not establish physical, categorical, Born-style, or Majid-style self-duality; residual empty-interior, projective-instrument, and d>=3 gates remain open.');
   lines.push('');
@@ -1136,7 +1136,7 @@ function buildAgentMd(corpus, root = DEFAULT_ROOT) {
   lines.push('');
   lines.push(`- **Current core (${activeCoreIds.length}):** ${activeCoreIds.map((id) => `\`${id}\``).join(', ')}.`);
   lines.push(`- **Current threshold-framework route (${corpus.thresholdRoute.length}):** \`${corpus.thresholdRoute[0].id}\` through \`${corpus.thresholdRoute[corpus.thresholdRoute.length - 1].id}\` — active FRC 700 framework preprints (independent review pending) superseding \`FRC-700-777\`.`);
-  lines.push(`- **Current Reciprocity Mathematics series (${corpus.reciprocityMathematicsRoute.length}):** \`${corpus.reciprocityMathematicsRoute[0].id}\` through \`${corpus.reciprocityMathematicsRoute[corpus.reciprocityMathematicsRoute.length - 1].id}\` — terminology charter, formal mathematics, and scoped lift obstructions; accurate no-promotion boundary applies.`);
+  lines.push(`- **Current Reciprocity Mathematics series (${corpus.reciprocityMathematicsRoute.length}):** ${corpus.reciprocityMathematicsRoute.map((p) => p.id).join(', ')} — terminology charter, formal mathematics, and scoped lift obstructions; accurate no-promotion boundary applies.`);
   lines.push(`- **Frontier (${frontierIds.length}):** ${frontierIds.map((id) => `\`${id}\``).join(', ')}.`);
   lines.push(`- **Revision pending (${corpus.revisionPending.length}):** ${corpus.revisionPending.map((p) => `\`${p.id}\``).join(', ')} retain living identifiers but must not be used as current evidence.`);
   lines.push(`- **Superseded historical / origin material:** ${corpus.supersededOrigin.map((p) => `\`${p.id}\` (${p.version}, ${p.publicationState}; superseded by ${p.supersededBy})`).join('; ')}. Do not present as the current 700-series framework or primary physical evidence.`);
@@ -1186,7 +1186,7 @@ function buildAgentMd(corpus, root = DEFAULT_ROOT) {
     lines.push(`Shared release: concept DOI \`${thresholdDois.conceptDoi}\`${versionPart}.`);
     lines.push('');
   }
-  lines.push('## 8) Current Reciprocity Mathematics series (FRC 830.000–830.006)');
+  lines.push('## 8) Current Reciprocity Mathematics series (FRC 830.000–830.006; 830.301)');
   lines.push('');
   lines.push('Read `FRC-830-000` for the terminology charter, then the declared mathematical results and sharp lift obstructions in `FRC-830-001` through `FRC-830-005`. `FRC-830-005 v0.3` has completed independent symbolic/numerical Python verification (42/42 checks) and is live on Zenodo (DOI `10.5281/zenodo.24572231`) and alphaXiv (formal human peer review pending). **No-promotion rule:** exact ledger-coordinate involutions, typed morphisms, dimension thresholds, one-parameter (`ds/dy < 1`, sharp at `ds/dy = 1`), and open-set no-affine/CPTP qubit obstructions (1D-circle sharp) do not establish physical, categorical, Born-style, or Majid-style self-duality; residual empty-interior, projective-instrument, and `d >= 3` gates remain open.');
   lines.push('');
@@ -1822,7 +1822,7 @@ function main() {
   const { corpus, written } = writeAiEntrypoints(DEFAULT_ROOT);
   console.log(`✓ Generated ${written.join(', ')}`);
   console.log(
-    `  Published English papers: ${corpus.papers.length} | Active: ${corpus.activePapers.length} | Threshold (700.000–007): ${corpus.thresholdRoute.length} | Reciprocity Math (830.000–006): ${corpus.reciprocityMathematicsRoute.length} | Revision pending: ${corpus.revisionPending.length} | Superseded origin: ${corpus.supersededOrigin.length} | Archive: ${corpus.archiveHistory.length}`,
+    `  Published English papers: ${corpus.papers.length} | Active: ${corpus.activePapers.length} | Threshold (700.000–007): ${corpus.thresholdRoute.length} | Reciprocity Math (830.000–006; 830.301): ${corpus.reciprocityMathematicsRoute.length} | Revision pending: ${corpus.revisionPending.length} | Superseded origin: ${corpus.supersededOrigin.length} | Archive: ${corpus.archiveHistory.length}`,
   );
 }
 

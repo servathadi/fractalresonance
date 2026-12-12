@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T02:53:53.191Z",
+  "generated": "2026-12-12T23:02:15.518Z",
   "documents": [
     {
       "id": "FRC-100-000",
@@ -1304,6 +1304,39 @@
       "muLevel": "mu4",
       "doi": "10.5281/zenodo.24985849",
       "conceptDoi": "10.5281/zenodo.24985848",
+      "epistemicStatus": "frontier",
+      "retrievalPriority": 80
+    },
+    {
+      "id": "FRC-830-301",
+      "type": "papers",
+      "lang": "en",
+      "title": "Multi-Way Coherence Blindness, Metric Cut Bounds, and Multi-Boundary Open-Ledger Accounting",
+      "abstract": "We formalize the classical binary parity-versus-uniform marginal-blindness witness, elementary three-terminal metric cut bounds and integer cut covering, and a conditional multi-boundary accounting lemma in Lean 4.36.0. Real-valued distributions, their normalization, marginal Shannon entropies, and regularized character expectations are linked in the kernel. The toy equal-ledger identity holds only at alphabet size two: its general difference is ln(2/q). Channels satisfying the stated information-projection composition rule make the three-pair cover exactly modular; the XOR toy channel violates that rule. An independent-bit example instantiates Shearer accounting through dimension-normalized information deficits, not physical reciprocity. General Shannon/Shearer inequalities, general-q distribution blindness, and the classical tensor restriction obstruction are outside the kernel formalization.",
+      "tags": [
+        "lean4",
+        "formal-verification",
+        "coherence",
+        "entropy",
+        "multi-boundary-accounting",
+        "marginal-blindness"
+      ],
+      "taxons": [
+        "lean4",
+        "formal-verification",
+        "coherence",
+        "entropy",
+        "multi-boundary-accounting",
+        "marginal-blindness",
+        "frc-800"
+      ],
+      "content": "> Published working preprint · v0.1. Published 2026-12-12: Zenodo record 25137558 · version DOI 10.5281/zenodo.25137558 · concept DOI 10.5281/zenodo.25137557 · accepted in the FRC Zenodo community. > > Download the immutable v0.1 PDF. Paper and PDF: CC-BY-4.0; Lean 4 and Python code: MIT. Lean 4 source in frc-program: dependency-free Comparator and pinned Mathlib companion. > > The frozen manuscript below preserves its review scope and scientific limits. Its source bundle and PDF retain...",
+      "url": "/en/papers/FRC-830-301",
+      "date": "Sat Dec 12 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
+      "version": "v0.1",
+      "muLevel": null,
+      "doi": "10.5281/zenodo.25137558",
+      "conceptDoi": "10.5281/zenodo.25137557",
       "epistemicStatus": "frontier",
       "retrievalPriority": 80
     },
@@ -4247,15 +4280,15 @@
     }
   ],
   "stats": {
-    "total": 140,
+    "total": 141,
     "byLang": {
-      "en": 86,
+      "en": 87,
       "es": 18,
       "fa": 18,
       "fr": 18
     },
     "byType": {
-      "papers": 72,
+      "papers": 73,
       "articles": 4,
       "concepts": 16,
       "topics": 8,
