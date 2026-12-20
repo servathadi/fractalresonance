@@ -17,6 +17,8 @@ describe('FRC 830.006 v0.2 source sync and public provenance', () => {
   it('keeps changelog reading destinations within each milestone subject', () => {
     const changes = getChangelog().entries.flatMap((entry) => entry.changes);
     const subjectPapers: Record<string, string[]> = {
+      'dialogue-650-002-v01': ['FRC-650-002'],
+      'dialogue-650-004-v01': ['FRC-650-004'],
       'dialogue-650-001-v02': ['FRC-650-001', 'FRC-566-030', 'FRC-826-829'],
       'monograph-cover-system': ['FRC-650-001'],
       'ai-full-corpus-parity': [],

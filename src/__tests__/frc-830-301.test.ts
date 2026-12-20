@@ -44,7 +44,8 @@ describe('FRC 830.301 published working preprint', () => {
     expect(paper.raw).toContain('codeLicense: "MIT"');
     const html = renderMarkdown(paper.body, 'en');
     expect(html).toContain('href="/paper-pdfs/FRC-830-301.pdf"');
-    expect(html).toContain('servathadi/frc-program/tree/');
+    expect(html).toContain('https://doi.org/10.5281/zenodo.25137558');
+    expect(html).not.toContain('github.com/servathadi/frc-program');
     expect(html).not.toMatch(/href="(?:\.\.\/|FRC-\d+-\d+\.md)/);
   });
 

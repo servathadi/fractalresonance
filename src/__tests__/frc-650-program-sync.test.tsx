@@ -13,9 +13,9 @@ describe('FRC 650.001 v0.2 program parity (Orca #477)', () => {
     const paper = getPaper('en', 'FRC-650-001')!;
     const changelog = getChangelog();
     const roadmap = getRoadmap();
-    expect(changelog.updated).toBe('2026-12-11');
+    expect(changelog.updated).toBe('2026-12-20');
     expect(roadmap.updated).toBe(changelog.updated);
-    const changes = changelog.entries[0].changes;
+    const changes = changelog.entries.find((e) => e.id === '2026-12-11')!.changes;
     const inaugural = changes.find((c) => c.id === 'dialogue-650-001-v02')!;
     for (const url of [paper.frontmatter.alphaxivUrl, `https://doi.org/${paper.frontmatter.doi}`, `https://doi.org/${paper.frontmatter.conceptDoi}`, '/en/papers/FRC-650-001', '/paper-pdfs/FRC-650-001.pdf']) {
       expect(inaugural.links.map((link) => link.url)).toContain(url);
@@ -26,11 +26,13 @@ describe('FRC 650.001 v0.2 program parity (Orca #477)', () => {
     expect(inaugural.summary).toContain('alpha_sys and alpha_EPR');
     const milestones = roadmap.pillars.flatMap((p) => p.milestones);
     expect(milestones.find((m) => m.id === 'dialogue-650-shipped')?.status).toBe('Verified / Shipped');
-    const active = milestones.find((m) => m.id === 'dialogue-650-002-active')!;
-    expect(active.status).toBe('Active Next');
-    expect(active.links).toContainEqual({ label: 'Target paper: arXiv:2603.07206', url: 'https://arxiv.org/abs/2603.07206' });
-    expect(active.description).toContain('no released FRC 650.002 paper, DOI, result or promised date');
-    expect(milestones.find((m) => m.id === 'dialogue-650-003-006-planned')?.status).toBe('Active Next');
+    const active = milestones.find((m) => m.id === 'dialogue-650-002-published')!;
+    expect(active.status).toBe('Verified / Shipped');
+    expect(active.links).toContainEqual({ label: 'Target paper: arXiv:2603.07206v1', url: 'https://arxiv.org/abs/2603.07206v1' });
+    expect(active.description).toContain('Published 2026-12-20 on Zenodo');
+    expect(active.links.map((l) => l.url)).toContain('/en/papers/FRC-650-002');
+    expect(milestones.find((m) => m.id === 'dialogue-650-004-published')?.status).toBe('Verified / Shipped');
+    expect(milestones.find((m) => m.id === 'dialogue-650-003-005-006-planned')?.status).toBe('Active Next');
     expect(milestones.find((m) => m.id === 'formal-source-audit')?.description).not.toContain('No Zenodo DOI or downloadable PDF is assigned');
     const parity = changelog.entries.find((e) => e.id === '2026-12-09-10')!;
     expect(parity.date).toBe('2026-12-10');
@@ -41,7 +43,7 @@ describe('FRC 650.001 v0.2 program parity (Orca #477)', () => {
 
   it('records the prior-result confirmation and both thermodynamic losses without promoting deterministic or source-based evidence', () => {
     const ledger = getFalsificationLedger();
-    expect(ledger.updated).toBe('2026-12-11');
+    expect(ledger.updated).toBe('2026-12-20');
     const entries = ledger.entries.filter((e) => e.id.startsWith('FL-650-001-'));
     expect(entries).toHaveLength(3);
     for (const entry of entries) {
@@ -73,7 +75,7 @@ describe('FRC 650.001 v0.2 program parity (Orca #477)', () => {
     const roadmap = renderToStaticMarkup(await RoadmapPage({ params }));
     const ledger = renderToStaticMarkup(await FalsificationsPage({ params }));
     for (const html of [changelog, roadmap, ledger]) {
-      expect(html).toContain('2026-12-11');
+      expect(html).toContain('2026-12-20');
       expect(html).toContain('FRC 650.001');
       expect(html).toContain('10.5281/zenodo.25076574');
       expect(html).not.toMatch(/https:\/\/github\.com\/servathadi\/frc-program(?:\/|\b)/);

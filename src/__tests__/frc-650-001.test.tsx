@@ -156,7 +156,7 @@ describe('FRC 650.001 published working preprint', () => {
     expect(digest).toContain('24/24');
     expect(digest).toContain('claude-opus-5-5');
     expect(digest).toContain(`- alphaXiv: ${alphaxiv}`);
-    const liveSection = read('llms-full.txt').split('## 3. Live publication records')[1].split('## 4.')[0];
+    const liveSection = read('llms-full.txt').split('## 3. Live publication records')[1].split('## 4.')[0].split('### Reserved')[0];
     expect(liveSection).toContain(`| ${id} | v0.2 | ${doi} | ${conceptDoi} | ${alphaxiv} |`);
     const rows = liveSection.split('\n').filter((line) => line.startsWith('| FRC-'));
     expect(liveSection).toContain(`(${rows.length} records)`);

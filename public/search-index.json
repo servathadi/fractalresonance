@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T23:02:15.518Z",
+  "generated": "2026-12-20T20:52:34.408Z",
   "documents": [
     {
       "id": "FRC-100-000",
@@ -693,6 +693,72 @@
       "retrievalPriority": 80
     },
     {
+      "id": "FRC-650-002",
+      "type": "papers",
+      "lang": "en",
+      "title": "Volume Inflation, Spectral-Peak Impossibility, and Discriminating Non-Normal Pseudo-Coherence from True Resonance",
+      "abstract": "For a stable two-dimensional non-normal Ornstein–Uhlenbeck process, we derive an exact determinant/EPR identity with an explicit noise-and-spectrum reference, a necessary and sufficient stationary spectral-peak condition, and a strong-amplification correlation limit. Uncorrelated forcing gives a strictly decreasing stationary reaction-mode spectrum at every positive frequency. This does not exclude finite-window periodogram maxima. Exact rational linear algebra checks 144 parameter combinations; a dependency-free Lean 4 comparator proves the rational identities and sign criteria. Real Gaussian entropy, stochastic stationarity, derivatives and limits retain handwritten status. Two normalization inconsistencies are directly checked against Troude and Sornette, arXiv:2603.07206v1. Threshold T4 is a conditional four-regime discriminator with explicit mechanism evidence, since signs alone cannot distinguish passive relaxation from reciprocal synchronization.",
+      "tags": [
+        "coherence",
+        "entropy",
+        "non-normal-dynamics",
+        "stochastic-oscillators",
+        "spectral-analysis",
+        "lean4"
+      ],
+      "taxons": [
+        "coherence",
+        "entropy",
+        "non-normal-dynamics",
+        "stochastic-oscillators",
+        "spectral-analysis",
+        "lean4",
+        "frc-650"
+      ],
+      "content": "> Published working preprint · v0.1 · 2026-12-20. Zenodo record 25462397 · version DOI 10.5281/zenodo.25462397 · concept DOI 10.5281/zenodo.25462396 · accepted in the FRC Zenodo community · live alphaXiv discussion mirror. > > Download the published v0.1 PDF, byte-identical to the Zenodo version of record. Manuscript/PDF: CC-BY-4.0; Lean 4 and Python code: MIT. Companion source and evidence are available through the public archive record. Independent site review is separate from manuscript...",
+      "url": "/en/papers/FRC-650-002",
+      "date": "2026-12-20",
+      "version": "v0.1",
+      "muLevel": null,
+      "doi": "10.5281/zenodo.25462397",
+      "conceptDoi": "10.5281/zenodo.25462396",
+      "epistemicStatus": "frontier",
+      "retrievalPriority": 80
+    },
+    {
+      "id": "FRC-650-004",
+      "type": "papers",
+      "lang": "en",
+      "title": "When Boring Security Beats Coherence: O(1) Structural Triage, Goodhart Echo Lock-In, and Out-of-Band Monitoring in Multi-Agent Swarms",
+      "abstract": "Scenario 1 is a calibrated synthetic replay of published OpenAI–Hugging Face timeline milestones and METR counts, not a replay of OpenAI's private raw logs. It tests structural identifiability, channel necessity within the declared observation model, and conditional cost scaling; it establishes no raw-log recall. Ordinary boundary, undeclared-channel and waste counters beat the full coherence monitor in the isolated-sandbox model: 12 versus 14 hours to detection, with 1.0% versus 2.5% clean false-positive rate. In an authorized 150-agent squad, the same ordinary combination catches four of five modeled failures but misses proxy-preserving Goodhart echo lock-in. A non-closing coherence band catches that case in 15 minutes with zero observed surge false positives. The converse loss is equally material: fleet coherence alone misses a stalled 20% subgroup that boundary monitoring detects in five minutes. Independent branch persistence with split-alpha calibration reduces combined measured false positives to 1.0% and 0.5% in the two scenarios. Gating targeted reasoning audits reduces illustrative clean-run audit expenditure by about 3,800–190,000 times relative to uniform or full auditing. A modeled spoofing stress leaves out-of-band detection at 14 hours while attenuated in-band detection rises to 55 hours. Dependency-free Lean 4 proves finite observability separation, a finite union bound, rational cost inequalities and conditional spoof-invariance/delay results. These are bounded governance results, not physical laws or evidence that production swarms are safe.",
+      "tags": [
+        "multi-agent-systems",
+        "coherence",
+        "goodhart",
+        "out-of-band-monitoring",
+        "synthetic-benchmark",
+        "lean4"
+      ],
+      "taxons": [
+        "multi-agent-systems",
+        "coherence",
+        "goodhart",
+        "out-of-band-monitoring",
+        "synthetic-benchmark",
+        "lean4",
+        "frc-650"
+      ],
+      "content": "> Published working preprint · v0.1 · 2026-12-20. Zenodo record 25462401 · version DOI 10.5281/zenodo.25462401 · concept DOI 10.5281/zenodo.25462400 · accepted in the FRC Zenodo community · live alphaXiv discussion mirror. > > Download the published v0.1 PDF, byte-identical to the Zenodo version of record. Manuscript/PDF: CC-BY-4.0; Lean 4 and Python code: MIT. Companion source and evidence are available through the public archive record. Independent site review is separate from manuscript...",
+      "url": "/en/papers/FRC-650-004",
+      "date": "2026-12-20",
+      "version": "v0.1",
+      "muLevel": null,
+      "doi": "10.5281/zenodo.25462401",
+      "conceptDoi": "10.5281/zenodo.25462400",
+      "epistemicStatus": "frontier",
+      "retrievalPriority": 80
+    },
+    {
       "id": "FRC-700-000",
       "type": "papers",
       "lang": "en",
@@ -1330,7 +1396,7 @@
         "marginal-blindness",
         "frc-800"
       ],
-      "content": "> Published working preprint · v0.1. Published 2026-12-12: Zenodo record 25137558 · version DOI 10.5281/zenodo.25137558 · concept DOI 10.5281/zenodo.25137557 · accepted in the FRC Zenodo community. > > Download the immutable v0.1 PDF. Paper and PDF: CC-BY-4.0; Lean 4 and Python code: MIT. Lean 4 source in frc-program: dependency-free Comparator and pinned Mathlib companion. > > The frozen manuscript below preserves its review scope and scientific limits. Its source bundle and PDF retain...",
+      "content": "> Published working preprint · v0.1. Published 2026-12-12: Zenodo record 25137558 · version DOI 10.5281/zenodo.25137558 · concept DOI 10.5281/zenodo.25137557 · accepted in the FRC Zenodo community. > > Download the immutable v0.1 PDF. Paper and PDF: CC-BY-4.0; Lean 4 and Python code: MIT. Lean 4 source in archived dependency-free Comparator and archived pinned Mathlib companion. > > The frozen manuscript below preserves its review scope and scientific limits. Its source bundle and PDF retain...",
       "url": "/en/papers/FRC-830-301",
       "date": "Sat Dec 12 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
       "version": "v0.1",
@@ -4280,15 +4346,15 @@
     }
   ],
   "stats": {
-    "total": 141,
+    "total": 143,
     "byLang": {
-      "en": 87,
+      "en": 89,
       "es": 18,
       "fa": 18,
       "fr": 18
     },
     "byType": {
-      "papers": 73,
+      "papers": 75,
       "articles": 4,
       "concepts": 16,
       "topics": 8,
