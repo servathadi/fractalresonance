@@ -9,7 +9,7 @@
     {
       "id": "2026-12-20",
       "date": "2026-12-20",
-      "title": "FRC 650.002 and FRC 650.004 v0.1 · release carriers and scoped negative results",
+      "title": "FRC 650.002 and FRC 650.004 v0.1 · Zenodo publication, alphaXiv mirrors and scoped negative results",
       "changes": [
         {
           "id": "dialogue-650-002-v01",
@@ -20,22 +20,30 @@
             "Website"
           ],
           "title": "FRC 650.002 v0.1 · bounded results and two retained losses",
-          "summary": "FRC 650.002 v0.1 derives an exact stationary OU volume/EPR identity and no-peak criterion for uncorrelated forcing, retaining both staircase losses: scalar order does not identify oscillator phase locking, and the bath-free system-only ledger does not close. Troude and Sornette arXiv:2603.07206v1 is the explicit source dialogue. The bridge k*_{mu_nat} = 1 is predeclared. Sixteen standard-axiom rational Lean theorem reports, 25 Python tests and 144 exact cases do not formalize real calculus or stochastic correspondence. Release authorized 2026-12-20; reserved DOI and independent AI manuscript GREEN are separate from archive publication and independent site review.",
+          "summary": "FRC 650.002 v0.1 derives an exact stationary OU volume/EPR identity and no-peak criterion for uncorrelated forcing, retaining both staircase losses: scalar order does not identify oscillator phase locking, and the bath-free system-only ledger does not close. Troude and Sornette arXiv:2603.07206v1 is the explicit source dialogue. The bridge k*_{mu_nat} = 1 is predeclared. Sixteen standard-axiom rational Lean theorem reports, 25 Python tests and 144 exact cases do not formalize real calculus or stochastic correspondence. Published 2026-12-20 on Zenodo, accepted in the FRC community and mirrored on alphaXiv, with a byte-identical published PDF. Independent AI manuscript GREEN and publication remain separate from independent site review and human mathematical peer acceptance.",
           "links": [
             {
               "label": "FRC 650.002 v0.1",
               "url": "/en/papers/FRC-650-002"
             },
             {
-              "label": "Version DOI 10.5281/zenodo.25462397 (reserved)",
+              "label": "Version DOI 10.5281/zenodo.25462397",
               "url": "https://doi.org/10.5281/zenodo.25462397"
             },
             {
-              "label": "Concept DOI 10.5281/zenodo.25462396 (reserved)",
+              "label": "Concept DOI 10.5281/zenodo.25462396",
               "url": "https://doi.org/10.5281/zenodo.25462396"
             },
             {
-              "label": "Frozen v0.1 PDF",
+              "label": "Published Zenodo record",
+              "url": "https://zenodo.org/records/25462397"
+            },
+            {
+              "label": "Live alphaXiv discussion mirror",
+              "url": "https://www.alphaxiv.org/abs/2612.frc-650-002-volume-inflation-and-pseudo-coherence"
+            },
+            {
+              "label": "Published v0.1 PDF",
               "url": "/paper-pdfs/FRC-650-002.pdf"
             },
             {
@@ -53,22 +61,30 @@
             "Website"
           ],
           "title": "FRC 650.004 v0.1 · bounded results and two retained losses",
-          "summary": "FRC 650.004 v0.1 retains both synthetic staircase losses: ordinary security beats full coherence monitoring in the sandbox model, while coherence alone misses a stalled 30/150 subgroup. The narrow Goodhart wedge is conditional on the declared channels. Split-alpha measured FPRs are 1.0% / 0.5%; entropy coherence 0.74 is distinct from target concentration 0.93. Illustrative clean CoT savings are 3,800–190,000 times, excluding telemetry and operations; OOB detection stays 14 h versus 55 h in-band (3.93 times). Eight standard-axiom Lean exports do not certify production safety or historical raw-log recall. Release authorized 2026-12-20; reserved DOI and independent AI manuscript GREEN are separate from archive publication and independent site review.",
+          "summary": "FRC 650.004 v0.1 retains both synthetic staircase losses: ordinary security beats full coherence monitoring in the sandbox model, while coherence alone misses a stalled 30/150 subgroup. The narrow Goodhart wedge is conditional on the declared channels. Split-alpha measured FPRs are 1.0% / 0.5%; entropy coherence 0.74 is distinct from target concentration 0.93. Illustrative clean CoT savings are 3,800–190,000 times, excluding telemetry and operations; OOB detection stays 14 h versus 55 h in-band (3.93 times). Eight standard-axiom Lean exports do not certify production safety or historical raw-log recall. Published 2026-12-20 on Zenodo, accepted in the FRC community and mirrored on alphaXiv, with a byte-identical published PDF. Independent AI manuscript GREEN and publication remain separate from independent site review and human mathematical peer acceptance.",
           "links": [
             {
               "label": "FRC 650.004 v0.1",
               "url": "/en/papers/FRC-650-004"
             },
             {
-              "label": "Version DOI 10.5281/zenodo.25462401 (reserved)",
+              "label": "Version DOI 10.5281/zenodo.25462401",
               "url": "https://doi.org/10.5281/zenodo.25462401"
             },
             {
-              "label": "Concept DOI 10.5281/zenodo.25462400 (reserved)",
+              "label": "Concept DOI 10.5281/zenodo.25462400",
               "url": "https://doi.org/10.5281/zenodo.25462400"
             },
             {
-              "label": "Frozen v0.1 PDF",
+              "label": "Published Zenodo record",
+              "url": "https://zenodo.org/records/25462401"
+            },
+            {
+              "label": "Live alphaXiv discussion mirror",
+              "url": "https://www.alphaxiv.org/abs/2612.frc-650-004-when-boring-security-beats-coherence"
+            },
+            {
+              "label": "Published v0.1 PDF",
               "url": "/paper-pdfs/FRC-650-004.pdf"
             },
             {

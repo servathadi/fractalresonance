@@ -26,12 +26,12 @@ describe('FRC 650.001 v0.2 program parity (Orca #477)', () => {
     expect(inaugural.summary).toContain('alpha_sys and alpha_EPR');
     const milestones = roadmap.pillars.flatMap((p) => p.milestones);
     expect(milestones.find((m) => m.id === 'dialogue-650-shipped')?.status).toBe('Verified / Shipped');
-    const active = milestones.find((m) => m.id === 'dialogue-650-002-active')!;
-    expect(active.status).toBe('Active Next');
+    const active = milestones.find((m) => m.id === 'dialogue-650-002-published')!;
+    expect(active.status).toBe('Verified / Shipped');
     expect(active.links).toContainEqual({ label: 'Target paper: arXiv:2603.07206v1', url: 'https://arxiv.org/abs/2603.07206v1' });
-    expect(active.description).toContain('reserved DOI');
+    expect(active.description).toContain('Published 2026-12-20 on Zenodo');
     expect(active.links.map((l) => l.url)).toContain('/en/papers/FRC-650-002');
-    expect(milestones.find((m) => m.id === 'dialogue-650-004-active')?.status).toBe('Active Next');
+    expect(milestones.find((m) => m.id === 'dialogue-650-004-published')?.status).toBe('Verified / Shipped');
     expect(milestones.find((m) => m.id === 'dialogue-650-003-005-006-planned')?.status).toBe('Active Next');
     expect(milestones.find((m) => m.id === 'formal-source-audit')?.description).not.toContain('No Zenodo DOI or downloadable PDF is assigned');
     const parity = changelog.entries.find((e) => e.id === '2026-12-09-10')!;

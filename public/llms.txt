@@ -303,10 +303,11 @@ Role: Erratum: the predeclared scale-invariant Boltzmann bridge k* = 1 in nats r
 FRC-650-002: Volume Inflation, Spectral-Peak Impossibility, and Discriminating Non-Normal Pseudo-Coherence from True Resonance v0.1
 URL: https://fractalresonance.com/en/papers/FRC-650-002
 Version: v0.1
-Status: working preprint (v0.1; reserved Zenodo DOI; independent cross-family AI manuscript review GREEN) | canon: frontier | epistemic: exact-rational-OU-benchmark-and-bounded-Lean4-comparator | status label: reserved-doi; bounded-formalization; model-specific
+Status: working preprint (v0.1; published on Zenodo; independent cross-family AI manuscript review GREEN) | canon: frontier | epistemic: exact-rational-OU-benchmark-and-bounded-Lean4-comparator | status label: zenodo-v0.1-live; bounded-formalization; model-specific
 Concept DOI: 10.5281/zenodo.25462396
 Version DOI: 10.5281/zenodo.25462397
-Zenodo record: https://doi.org/10.5281/zenodo.25462397
+alphaXiv: https://www.alphaxiv.org/abs/2612.frc-650-002-volume-inflation-and-pseudo-coherence
+Zenodo record: https://zenodo.org/records/25462397
 License: CC-BY-4.0
 PDF: https://fractalresonance.com/paper-pdfs/FRC-650-002.pdf
 Role: Exact OU volume/EPR identity, no uncorrelated stationary spectral peak, and a correlation ceiling below one. Both staircase losses remain; 16 rational Lean 4 theorem reports, 25 Python tests and 144 exact cases. The predeclared bridge k*_{mu_nat} = 1 is not fitted. Real calculus and stochastic correspondence remain handwritten.
@@ -314,10 +315,11 @@ Role: Exact OU volume/EPR identity, no uncorrelated stationary spectral peak, an
 FRC-650-004: When Boring Security Beats Coherence: O(1) Structural Triage, Goodhart Echo Lock-In, and Out-of-Band Monitoring in Multi-Agent Swarms v0.1
 URL: https://fractalresonance.com/en/papers/FRC-650-004
 Version: v0.1
-Status: working preprint (v0.1; reserved Zenodo DOI; independent cross-family AI manuscript review GREEN) | canon: frontier | epistemic: calibrated-synthetic-replay-and-bounded-finite-Lean4-proofs | status label: reserved-doi; bounded-formalization; model-specific
+Status: working preprint (v0.1; published on Zenodo; independent cross-family AI manuscript review GREEN) | canon: frontier | epistemic: calibrated-synthetic-replay-and-bounded-finite-Lean4-proofs | status label: zenodo-v0.1-live; bounded-formalization; model-specific
 Concept DOI: 10.5281/zenodo.25462400
 Version DOI: 10.5281/zenodo.25462401
-Zenodo record: https://doi.org/10.5281/zenodo.25462401
+alphaXiv: https://www.alphaxiv.org/abs/2612.frc-650-004-when-boring-security-beats-coherence
+Zenodo record: https://zenodo.org/records/25462401
 License: CC-BY-4.0
 PDF: https://fractalresonance.com/paper-pdfs/FRC-650-004.pdf
 Role: Ordinary security wins the synthetic sandbox comparison; coherence adds a narrow Goodhart detector but misses a stalled subgroup. Split-alpha clean FPRs are 1.0% / 0.5%; entropy coherence 0.74 differs from target concentration 0.93. Modeled clean CoT savings of 3,800–190,000 times exclude collection and operations. OOB delay stays 14 h versus 55 h in-band (3.93 times); eight bounded Lean exports. No production-safety claim.

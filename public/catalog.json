@@ -1,7 +1,7 @@
 {
   "$schema": "https://fractalresonance.com/catalog.schema.json",
   "version": "1.0.0",
-  "generated": "2026-12-20T20:37:56.305Z",
+  "generated": "2026-12-20T20:52:34.707Z",
   "site": {
     "url": "https://fractalresonance.com",
     "name": "Fractal Resonance Coherence",
@@ -1031,10 +1031,11 @@
           "author": "Hadi Servat",
           "doi": "10.5281/zenodo.25462397",
           "conceptDoi": "10.5281/zenodo.25462396",
+          "alphaxivUrl": "https://www.alphaxiv.org/abs/2612.frc-650-002-volume-inflation-and-pseudo-coherence",
           "version": "v0.1",
-          "statusLabel": "reserved-doi; bounded-formalization; model-specific",
-          "statusNote": "Release authorized 2026-12-20. Version DOI 10.5281/zenodo.25462397 and concept DOI 10.5281/zenodo.25462396 are reserved; archive publication is unproven in this carrier. Independent Claude manuscript GREEN is supplied by the release coordinator; it is not human mathematical peer acceptance. The frozen PDF retains historical pre-release metadata. Scientific limits and both staircase losses remain explicit.",
-          "publicationState": "working preprint (v0.1; reserved Zenodo DOI; independent cross-family AI manuscript review GREEN)",
+          "statusLabel": "zenodo-v0.1-live; bounded-formalization; model-specific",
+          "statusNote": "Published 2026-12-20 on Zenodo: version DOI 10.5281/zenodo.25462397, concept DOI 10.5281/zenodo.25462396; record https://zenodo.org/records/25462397, CC-BY-4.0, accepted in zenodo.org/communities/frc. The alphaXiv discussion mirror is live. The site PDF matches the published version of record byte for byte. The independent Claude manuscript GREEN gate applies to the predecessor identified in the disclosure; it is not human mathematical peer acceptance. Independent site review remains separate. Scientific limits and both staircase losses remain explicit.",
+          "publicationState": "working preprint (v0.1; published on Zenodo; independent cross-family AI manuscript review GREEN)",
           "epistemicStatus": "frontier",
           "retrievalPriority": 80,
           "canonStatus": "frontier",
@@ -1059,7 +1060,7 @@
             "frc-650"
           ],
           "status": "published",
-          "wordCount": 2981
+          "wordCount": 2973
         },
         {
           "id": "FRC-650-004",
@@ -1071,10 +1072,11 @@
           "author": "Hadi Servat",
           "doi": "10.5281/zenodo.25462401",
           "conceptDoi": "10.5281/zenodo.25462400",
+          "alphaxivUrl": "https://www.alphaxiv.org/abs/2612.frc-650-004-when-boring-security-beats-coherence",
           "version": "v0.1",
-          "statusLabel": "reserved-doi; bounded-formalization; model-specific",
-          "statusNote": "Release authorized 2026-12-20. Version DOI 10.5281/zenodo.25462401 and concept DOI 10.5281/zenodo.25462400 are reserved; archive publication is unproven in this carrier. Independent Claude manuscript GREEN is supplied by the release coordinator; it is not human mathematical peer acceptance. The frozen PDF retains historical pre-release metadata. Scientific limits and both staircase losses remain explicit.",
-          "publicationState": "working preprint (v0.1; reserved Zenodo DOI; independent cross-family AI manuscript review GREEN)",
+          "statusLabel": "zenodo-v0.1-live; bounded-formalization; model-specific",
+          "statusNote": "Published 2026-12-20 on Zenodo: version DOI 10.5281/zenodo.25462401, concept DOI 10.5281/zenodo.25462400; record https://zenodo.org/records/25462401, CC-BY-4.0, accepted in zenodo.org/communities/frc. The alphaXiv discussion mirror is live. The site PDF matches the published version of record byte for byte. The independent Claude manuscript GREEN gate applies to the predecessor identified in the disclosure; it is not human mathematical peer acceptance. Independent site review remains separate. Scientific limits and both staircase losses remain explicit.",
+          "publicationState": "working preprint (v0.1; published on Zenodo; independent cross-family AI manuscript review GREEN)",
           "epistemicStatus": "frontier",
           "retrievalPriority": 80,
           "canonStatus": "frontier",
@@ -1099,7 +1101,7 @@
             "frc-650"
           ],
           "status": "published",
-          "wordCount": 3486
+          "wordCount": 3537
         },
         {
           "id": "FRC-700-000",

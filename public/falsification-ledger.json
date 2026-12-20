@@ -44,7 +44,7 @@
         "exact_parameter_cases": 144,
         "exact_identity_residual": 0
       },
-      "scopeBoundary": "The kinematic control does not reproduce Troude and Sornette arXiv:2603.07206v1 simulations or phase extraction. Stationary ensemble PSD and finite-window periodogram maxima are distinct; the theorem does not exclude the latter. Lean proves rational identities and sign criteria, not real calculus, Gaussian probability or stochastic stationarity. Reserved DOI is not evidence of archive publication.",
+      "scopeBoundary": "The kinematic control does not reproduce Troude and Sornette arXiv:2603.07206v1 simulations or phase extraction. Stationary ensemble PSD and finite-window periodogram maxima are distinct; the theorem does not exclude the latter. Lean proves rational identities and sign criteria, not real calculus, Gaussian probability or stochastic stationarity. Zenodo publication is separate from scientific validation.",
       "urls": [
         "/en/papers/FRC-650-002"
       ],
@@ -53,7 +53,7 @@
       ],
       "externalLinks": [
         {
-          "label": "Version DOI (reserved)",
+          "label": "Published version DOI",
           "url": "https://doi.org/10.5281/zenodo.25462397"
         }
       ]
@@ -78,7 +78,7 @@
         "amplification_end": 100,
         "squared_correlation_limit": "1/(2-delta^2) < 1"
       },
-      "scopeBoundary": "Confirms the bath-free limitation in FRC 566.030 v1.3 and FRC 826.829 v1.5; it does not refute the canonical bridge or supply a closed total-ledger identity. State differences and EPR rates require a time/accounting convention before combination. The logarithm, real limits and stochastic correspondence remain handwritten; mechanism evidence is required for the T4 classifier. Reserved DOI does not establish publication.",
+      "scopeBoundary": "Confirms the bath-free limitation in FRC 566.030 v1.3 and FRC 826.829 v1.5; it does not refute the canonical bridge or supply a closed total-ledger identity. State differences and EPR rates require a time/accounting convention before combination. The logarithm, real limits and stochastic correspondence remain handwritten; mechanism evidence is required for the T4 classifier. Zenodo publication is separate from scientific validation.",
       "urls": [
         "/en/papers/FRC-650-002",
         "/en/papers/FRC-566-030",
@@ -112,7 +112,7 @@
         "held_out_traces_per_regime": 200,
         "lean_exports": 8
       },
-      "scopeBoundary": "Calibrated synthetic replay of public milestones and aggregate counts, not private raw logs, retrospective recall or causal prevention. O(1) concerns fixed-dimensional decisions per supplied telemetry window; collection grows with events. Clean modeled CoT savings of 3,800–190,000 times exclude telemetry, operations and errors; no LLM calls or provider charges were measured. OOB remains 14 h versus 55 h in-band by construction (3.93 times), conditional on trusted boundary collection. Reserved DOI does not establish publication.",
+      "scopeBoundary": "Calibrated synthetic replay of public milestones and aggregate counts, not private raw logs, retrospective recall or causal prevention. O(1) concerns fixed-dimensional decisions per supplied telemetry window; collection grows with events. Clean modeled CoT savings of 3,800–190,000 times exclude telemetry, operations and errors; no LLM calls or provider charges were measured. OOB remains 14 h versus 55 h in-band by construction (3.93 times), conditional on trusted boundary collection. Zenodo publication is separate from scientific validation.",
       "urls": [
         "/en/papers/FRC-650-004"
       ],
@@ -121,7 +121,7 @@
       ],
       "externalLinks": [
         {
-          "label": "Version DOI (reserved)",
+          "label": "Published version DOI",
           "url": "https://doi.org/10.5281/zenodo.25462401"
         }
       ]
@@ -148,7 +148,7 @@
         "target_concentration": 0.93,
         "median_entropy_coherence": 0.74
       },
-      "scopeBoundary": "Necessity is relative to four tested structural channels, not all O(1) semantic monitors. Uniform 2% reasoning auditing also catches the wedge under the assumed auditor. Paired finite Lean separation fixes ordinary features; unpaired Monte Carlo traces need not match them. Split-alpha partial_stuck median is 7.5 min. No deployment, physical law, semantic-labeler validity, or production-safety claim; reserved DOI is separate from publication.",
+      "scopeBoundary": "Necessity is relative to four tested structural channels, not all O(1) semantic monitors. Uniform 2% reasoning auditing also catches the wedge under the assumed auditor. Paired finite Lean separation fixes ordinary features; unpaired Monte Carlo traces need not match them. Split-alpha partial_stuck median is 7.5 min. No deployment, physical law, semantic-labeler validity, or production-safety claim; Zenodo publication is separate from scientific validation.",
       "urls": [
         "/en/papers/FRC-650-004"
       ],

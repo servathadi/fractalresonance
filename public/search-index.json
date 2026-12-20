@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T20:37:55.625Z",
+  "generated": "2026-12-20T20:52:34.408Z",
   "documents": [
     {
       "id": "FRC-100-000",
@@ -715,7 +715,7 @@
         "lean4",
         "frc-650"
       ],
-      "content": "> Working preprint · v0.1 · 2026-12-20. Version DOI 10.5281/zenodo.25462397 · concept DOI 10.5281/zenodo.25462396. These are reserved identifiers; this carrier does not establish archive publication. > > Download the frozen v0.1 PDF. Manuscript/PDF: CC-BY-4.0; Lean 4 and Python code: MIT. The archive DOI is the public entry point for the companion source and evidence. The frozen PDF retains historical pre-release metadata; this header records the coordinator-supplied release authorization and...",
+      "content": "> Published working preprint · v0.1 · 2026-12-20. Zenodo record 25462397 · version DOI 10.5281/zenodo.25462397 · concept DOI 10.5281/zenodo.25462396 · accepted in the FRC Zenodo community · live alphaXiv discussion mirror. > > Download the published v0.1 PDF, byte-identical to the Zenodo version of record. Manuscript/PDF: CC-BY-4.0; Lean 4 and Python code: MIT. Companion source and evidence are available through the public archive record. Independent site review is separate from manuscript...",
       "url": "/en/papers/FRC-650-002",
       "date": "2026-12-20",
       "version": "v0.1",
@@ -748,7 +748,7 @@
         "lean4",
         "frc-650"
       ],
-      "content": "> Working preprint · v0.1 · 2026-12-20. Version DOI 10.5281/zenodo.25462401 · concept DOI 10.5281/zenodo.25462400. These are reserved identifiers; this carrier does not establish archive publication. > > Download the frozen v0.1 PDF. Manuscript/PDF: CC-BY-4.0; Lean 4 and Python code: MIT. The archive DOI is the public entry point for the companion source and evidence. The frozen PDF retains historical pre-release metadata; this header records the coordinator-supplied release authorization and...",
+      "content": "> Published working preprint · v0.1 · 2026-12-20. Zenodo record 25462401 · version DOI 10.5281/zenodo.25462401 · concept DOI 10.5281/zenodo.25462400 · accepted in the FRC Zenodo community · live alphaXiv discussion mirror. > > Download the published v0.1 PDF, byte-identical to the Zenodo version of record. Manuscript/PDF: CC-BY-4.0; Lean 4 and Python code: MIT. Companion source and evidence are available through the public archive record. Independent site review is separate from manuscript...",
       "url": "/en/papers/FRC-650-004",
       "date": "2026-12-20",
       "version": "v0.1",
