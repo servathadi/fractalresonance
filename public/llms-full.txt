@@ -6,13 +6,15 @@ Site: https://fractalresonance.com
 This file: https://fractalresonance.com/llms-full.txt
 Author: Hadi Servat (ORCID: 0009-0004-7412-5129)
 License: CC BY-NC-ND 4.0 unless a record states otherwise
-Updated: 2026-12-12
-Coverage: 51 published English papers (43 active, 2 revision pending, 3 superseded origin, 3 archive); 16 falsification-ledger entries; 4 roadmap pillars; 8 dated changelog entries.
+Updated: 2026-12-20
+Coverage: 53 published English papers (45 active, 2 revision pending, 3 superseded origin, 3 archive); 20 falsification-ledger entries; 4 roadmap pillars; 9 dated changelog entries.
 Generator: scripts/generate-ai-entrypoints.mjs (deterministic; derived from content/en/papers/*.md, public/catalog.json, public/falsification-ledger.json, public/roadmap.json, public/changelog.json)
 Sister site (separate cultural / philosophy chronicle): https://shabrang.ca · https://shabrang.ca/llms.txt · https://shabrang.ca/llms-full.txt
 
 Per-paper license declarations (take precedence over the site default):
 - FRC-650-001: CC-BY-4.0
+- FRC-650-002: CC-BY-4.0
+- FRC-650-004: CC-BY-4.0
 - FRC-787-787: CC BY-NC-ND 4.0 (manuscript); mixed-license external audit artifacts
 - FRC-830-301: CC-BY-4.0
 
@@ -119,6 +121,13 @@ Non-archive published English paper records with live publication identifiers (3
 | FRC-841-100 | v0.2 | 10.5281/zenodo.24867488 | 10.5281/zenodo.24760114 | https://www.alphaxiv.org/abs/2612.frc-841-100-phase-coupled-coordination-discrete-governance |
 | FRC-841-101 | v0.1 | 10.5281/zenodo.24985853 | 10.5281/zenodo.24985852 | https://www.alphaxiv.org/abs/2612.frc-841-101-live-system-multi-agent-coordination-audit |
 | FRC-841-102 | v0.1 | 10.5281/zenodo.24985861 | 10.5281/zenodo.24985860 | https://www.alphaxiv.org/abs/2612.frc-841-102-simulated-commons-to-production-governance |
+
+### Reserved identifiers (archive publication unproven)
+
+These identifiers are reservations, not live publication records or independent review receipts.
+
+- FRC-650-002 v0.1: DOI 10.5281/zenodo.25462397; working preprint (v0.1; reserved Zenodo DOI; independent cross-family AI manuscript review GREEN).
+- FRC-650-004 v0.1: DOI 10.5281/zenodo.25462401; working preprint (v0.1; reserved Zenodo DOI; independent cross-family AI manuscript review GREEN).
 
 alphaXiv listings (7):
 - FRC-100-006 v2.0: https://www.alphaxiv.org/abs/2611.frc-100-006-born-rule-equilibrium-admissibility-gates
@@ -476,7 +485,7 @@ Abstract: FRC 100.011 v1.3 is the vocabulary and claim-status crosswalk for the 
 
 Status note: Wave 1 translation table release (v1.3): live on Zenodo (Version DOI 10.5281/zenodo.24575217; Concept DOI 10.5281/zenodo.21284063; supersedes prior published v1.2, 10.5281/zenodo.21298180).
 
-### 5.3 Frontier papers (10)
+### 5.3 Frontier papers (12)
 
 #### FRC-787-787 — Lambda-Flight v1.2: Operational and Latent Coherence Transport Models
 
@@ -603,6 +612,50 @@ Status note: Working preprint v0.1 merged on servathadi/frc-program/main (PR #54
 Abstract: Synchronization does not determine dissipation without a specified dynamics, observable and comparison path. We use the FRC expression $dS+k^*d\ln C=0$ as a testable measurement device and calibrate it against two thermodynamically specified oscillator families. A finite-state Markov benchmark implements the rates of Chudak, Esposito and Ptaszyński, while a source-based comparison retains the amplitude-current decomposition of Burnet, Kharbanda, Tobias and Sabass. The scale-invariant Boltzmann bridge is predeclared as $k^*_{\mu_{\rm nat}}=1$ in nats, not fitted to a state or curve. An unwrapped Gaussian gives the local system-only exchange slope $\alpha_{\rm sys}=1/(2|\ln C|)$, with $S-\tfrac12\ln(-\ln C)$ constant. The non-constant system-only ledger $Q_{\rm sys}=S_{\rm rel}+\ln C$ confirms the open-ledger result already established by FRC 566.030 v1.3 [3] and FRC 826.829 v1.5 [4]; it does not refute their bridge. Two thermodynamic losses remain load-bearing. First, synchronization can increase entropy production under unilateral acceleration; the deterministic synchronized-versus-free contrast is nonpositive precisely when $\omega(K_Xf_X-K_Yf_Y)\leq0$, for positive total coupling and inverse temperature. Second, soft radial fluctuations permit phase coupling to increase dissipation even with reciprocal interactions; strong coupling produces $k\ln(k/T_{\rm eff})$ growth. Full Cartesian coupling supplies a bounded positive example with reduced dissipation and improved temporal coherence. Lean verifies the displayed Gaussian calculus and sign implications, including coupling cancellation, not their stochastic derivations. Across 558 finite-generator evaluations the maximum stationary residual is $5.68\times10^{-14}$; explicit sign reversals with system size distinguish finite-size deviations from exact deterministic identities. The resulting staircase is a conditional diagnostic, not a universal entropy-production principle.
 
 Status note: Published on Zenodo v0.2 as of 2026-12-11: version DOI 10.5281/zenodo.25076574, concept DOI 10.5281/zenodo.25065265; record https://zenodo.org/records/25076574, CC-BY-4.0, community zenodo.org/communities/frc. Supersedes v0.1 DOI 10.5281/zenodo.25065266. The alphaXiv v0.2 discussion mirror is live. Claude (claude-opus-5-5) manuscript GREEN (P0 0 / P1 0 / P2 2 cosmetic Panel C label overlaps) applies to source commit f04a380a60559ff0972291de6a7280bd66f31a9e and PDF SHA-256 5ffa2b5bf88001f24345a873ca8a56eb3c6fb3d7de5fca94ff5253cb42f4a9c1; this is an internal independent technical gate, not external journal peer acceptance. The erratum restores the predeclared scale-invariant Boltzmann bridge and credits FRC 566.030 v1.3 and FRC 826.829 v1.5. Physics = Coherence; finite-size and formal correspondence limits remain explicit.
+
+#### FRC-650-002 — Volume Inflation, Spectral-Peak Impossibility, and Discriminating Non-Normal Pseudo-Coherence from True Resonance v0.1
+
+- Route: frontier
+- Version: v0.1
+- Date: 2026-12-20
+- Publication state: working preprint (v0.1; reserved Zenodo DOI; independent cross-family AI manuscript review GREEN)
+- Canon / epistemic status: frontier / exact-rational-OU-benchmark-and-bounded-Lean4-comparator
+- Status label: reserved-doi; bounded-formalization; model-specific
+- Register: physics
+- License: CC-BY-4.0
+- Page: https://fractalresonance.com/en/papers/FRC-650-002
+- Version DOI: 10.5281/zenodo.25462397 (https://doi.org/10.5281/zenodo.25462397)
+- Concept DOI: 10.5281/zenodo.25462396 (https://doi.org/10.5281/zenodo.25462396)
+- Zenodo record: https://doi.org/10.5281/zenodo.25462397
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-650-002.pdf
+- TL;DR: Exact OU volume/EPR identity, no uncorrelated stationary spectral peak, and a correlation ceiling below one. Both staircase losses remain; 16 rational Lean 4 theorem reports, 25 Python tests and 144 exact cases. The predeclared bridge k*_{mu_nat} = 1 is not fitted. Real calculus and stochastic correspondence remain handwritten.
+- AI-assistance disclosure: declared in the manuscript (read it on the paper page).
+
+Abstract: For a stable two-dimensional non-normal Ornstein–Uhlenbeck process, we derive an exact determinant/EPR identity with an explicit noise-and-spectrum reference, a necessary and sufficient stationary spectral-peak condition, and a strong-amplification correlation limit. Uncorrelated forcing gives a strictly decreasing stationary reaction-mode spectrum at every positive frequency. This does not exclude finite-window periodogram maxima. Exact rational linear algebra checks 144 parameter combinations; a dependency-free Lean 4 comparator proves the rational identities and sign criteria. Real Gaussian entropy, stochastic stationarity, derivatives and limits retain handwritten status. Two normalization inconsistencies are directly checked against Troude and Sornette, arXiv:2603.07206v1. Threshold T4 is a conditional four-regime discriminator with explicit mechanism evidence, since signs alone cannot distinguish passive relaxation from reciprocal synchronization.
+
+Status note: Release authorized 2026-12-20. Version DOI 10.5281/zenodo.25462397 and concept DOI 10.5281/zenodo.25462396 are reserved; archive publication is unproven in this carrier. Independent Claude manuscript GREEN is supplied by the release coordinator; it is not human mathematical peer acceptance. The frozen PDF retains historical pre-release metadata. Scientific limits and both staircase losses remain explicit.
+
+#### FRC-650-004 — When Boring Security Beats Coherence: O(1) Structural Triage, Goodhart Echo Lock-In, and Out-of-Band Monitoring in Multi-Agent Swarms v0.1
+
+- Route: frontier
+- Version: v0.1
+- Date: 2026-12-20
+- Publication state: working preprint (v0.1; reserved Zenodo DOI; independent cross-family AI manuscript review GREEN)
+- Canon / epistemic status: frontier / calibrated-synthetic-replay-and-bounded-finite-Lean4-proofs
+- Status label: reserved-doi; bounded-formalization; model-specific
+- Register: AI-swarm-governance
+- License: CC-BY-4.0
+- Page: https://fractalresonance.com/en/papers/FRC-650-004
+- Version DOI: 10.5281/zenodo.25462401 (https://doi.org/10.5281/zenodo.25462401)
+- Concept DOI: 10.5281/zenodo.25462400 (https://doi.org/10.5281/zenodo.25462400)
+- Zenodo record: https://doi.org/10.5281/zenodo.25462401
+- PDF: https://fractalresonance.com/paper-pdfs/FRC-650-004.pdf
+- TL;DR: Ordinary security wins the synthetic sandbox comparison; coherence adds a narrow Goodhart detector but misses a stalled subgroup. Split-alpha clean FPRs are 1.0% / 0.5%; entropy coherence 0.74 differs from target concentration 0.93. Modeled clean CoT savings of 3,800–190,000 times exclude collection and operations. OOB delay stays 14 h versus 55 h in-band (3.93 times); eight bounded Lean exports. No production-safety claim.
+- AI-assistance disclosure: declared in the manuscript (read it on the paper page).
+
+Abstract: Scenario 1 is a calibrated synthetic replay of published OpenAI–Hugging Face timeline milestones and METR counts, not a replay of OpenAI's private raw logs. It tests structural identifiability, channel necessity within the declared observation model, and conditional cost scaling; it establishes no raw-log recall. Ordinary boundary, undeclared-channel and waste counters beat the full coherence monitor in the isolated-sandbox model: 12 versus 14 hours to detection, with 1.0% versus 2.5% clean false-positive rate. In an authorized 150-agent squad, the same ordinary combination catches four of five modeled failures but misses proxy-preserving Goodhart echo lock-in. A non-closing coherence band catches that case in 15 minutes with zero observed surge false positives. The converse loss is equally material: fleet coherence alone misses a stalled 20% subgroup that boundary monitoring detects in five minutes. Independent branch persistence with split-alpha calibration reduces combined measured false positives to 1.0% and 0.5% in the two scenarios. Gating targeted reasoning audits reduces illustrative clean-run audit expenditure by about 3,800–190,000 times relative to uniform or full auditing. A modeled spoofing stress leaves out-of-band detection at 14 hours while attenuated in-band detection rises to 55 hours. Dependency-free Lean 4 proves finite observability separation, a finite union bound, rational cost inequalities and conditional spoof-invariance/delay results. These are bounded governance results, not physical laws or evidence that production swarms are safe.
+
+Status note: Release authorized 2026-12-20. Version DOI 10.5281/zenodo.25462401 and concept DOI 10.5281/zenodo.25462400 are reserved; archive publication is unproven in this carrier. Independent Claude manuscript GREEN is supplied by the release coordinator; it is not human mathematical peer acceptance. The frozen PDF retains historical pre-release metadata. Scientific limits and both staircase losses remain explicit.
 
 #### FRC-787-101 — Quantum Turbulence Dissipation and Reciprocity Scaling: A Preregistered Experimental Interface Proposal v0.1
 
@@ -1030,16 +1083,64 @@ Status note: Superseded as the current FRC 700 framework. This origin note remai
 
 ## 6. Falsification ledger
 
-Fractal Resonance Coherence (FRC) Public Falsification & Negative-Gate Ledger 1.1.0 (updated 2026-12-11) · https://fractalresonance.com/falsification-ledger.json · https://fractalresonance.com/en/falsifications
+Fractal Resonance Coherence (FRC) Public Falsification & Negative-Gate Ledger 1.1.0 (updated 2026-12-20) · https://fractalresonance.com/falsification-ledger.json · https://fractalresonance.com/en/falsifications
 
 Policy: Every closed negative empirical gate, direct contradiction, underpowered benchmark, mathematical obstruction, and demoted legacy claim is recorded publicly at equal volume alongside active research.
 
 Dispositions:
-- NO_GAIN (3): Tested model or predictor did not outperform frozen baseline(s) at its registered empirical gate.
-- CONTRADICTED (5): Tested claim, bound, or implementation was directly refuted by measurement, audit, or preregistered test within its declared scope.
+- NO_GAIN (4): Tested model or predictor did not outperform frozen baseline(s) at its registered empirical gate.
+- CONTRADICTED (7): Tested claim, bound, or implementation was directly refuted by measurement, audit, or preregistered test within its declared scope.
 - UNDERPOWERED (1): Benchmark yielded a non-promotion point estimate accompanied by low sample power or design confounds, preventing both promotion and decisive cross-platform rejection.
-- STRUCTURAL_OBSTRUCTION (2): Mathematical no-go theorem or present-structure obstruction blocks lifting or promoting a coordinate result without new independent structure.
+- STRUCTURAL_OBSTRUCTION (3): Mathematical no-go theorem or present-structure obstruction blocks lifting or promoting a coordinate result without new independent structure.
 - DEMOTED (5): Earlier claim, origin note, or book edition superseded by the 2026 status-labeled corpus and quarantined to historical archive (noindex).
+
+### FL-650-002-SCALAR-ORDER — CONTRADICTED
+
+- Title: Non-Normal OU: Scalar Order Does Not Identify Oscillator Phase Locking
+- Sources: FRC-650-002 v0.1
+- Recorded: 2026-12-20
+- Domain: Non-Normal Stochastic Dynamics / Scalar Diagnostic
+- Claim tested: That a large scalar Kuramoto-like order alone establishes oscillator phase locking.
+- Evidence: FRC 650.002 §7 staircase loss 1 retains a rank-one positive-sign spatial lift with common extracted phase and scalar order one, despite real negative drift eigenvalues and a nonperiodic stochastic signal. Under uncorrelated forcing the stationary reaction-mode PSD has no interior positive-frequency maximum. Sixteen rational Lean theorem reports, 25 Python tests and 144 exact parameter cases support the bounded identities and controls.
+- Scope boundary: The kinematic control does not reproduce Troude and Sornette arXiv:2603.07206v1 simulations or phase extraction. Stationary ensemble PSD and finite-window periodogram maxima are distinct; the theorem does not exclude the latter. Lean proves rational identities and sign criteria, not real calculus, Gaussian probability or stochastic stationarity. Reserved DOI is not evidence of archive publication.
+- DOIs: 10.5281/zenodo.25462397
+- Pages: https://fractalresonance.com/en/papers/FRC-650-002
+
+### FL-650-002-SYSTEM-ONLY-LEDGER — STRUCTURAL_OBSTRUCTION
+
+- Title: Non-Normal OU: Apparent Order and State Entropy Increase Together
+- Sources: FRC-650-002 v0.1
+- Recorded: 2026-12-20
+- Domain: Non-Normal Stochastic Dynamics / System-Only Entropy Accounting
+- Claim tested: That apparent order forces an entropy decrease or closes a bath-free system-only ledger.
+- Evidence: FRC 650.002 §7 staircase loss 2 uses the declared isotropic uncorrelated amplification path, kappa=2 to 100: Delta S_state, Delta ln C_app, Delta Q_sys and Delta EPR are all positive. The scale-invariant bridge k*_{mu_nat} = 1 is predeclared, not fitted. The volume identity uses a noise-and-spectrum reference; non-normal drift can have zero inflation under matched noise imbalance, and rank-one trace concentration does not imply perfect Pearson correlation.
+- Scope boundary: Confirms the bath-free limitation in FRC 566.030 v1.3 and FRC 826.829 v1.5; it does not refute the canonical bridge or supply a closed total-ledger identity. State differences and EPR rates require a time/accounting convention before combination. The logarithm, real limits and stochastic correspondence remain handwritten; mechanism evidence is required for the T4 classifier. Reserved DOI does not establish publication.
+- DOIs: 10.5281/zenodo.25462397
+- Pages: https://fractalresonance.com/en/papers/FRC-650-002, https://fractalresonance.com/en/papers/FRC-566-030, https://fractalresonance.com/en/papers/FRC-826-829
+
+### FL-650-004-ORDINARY-SECURITY — NO_GAIN
+
+- Title: Synthetic Sandbox: Ordinary Security Beats Full Coherence Monitoring
+- Sources: FRC-650-004 v0.1
+- Recorded: 2026-12-20
+- Domain: Multi-Agent Governance / Calibrated Synthetic Replay
+- Claim tested: That coherence is necessary or improves the ordinary security combination in the modeled isolated sandbox.
+- Evidence: FRC 650.004 §3 staircase loss 1: ordinary M4d detects at median 12 h with 1.0% clean FPR, versus full legacy M5 at 14 h with 2.5%. Split-alpha M5 separately measures 1.0% / 0.5% FPR in the two scenarios. There are 300 independent clean fitting traces, 300 additional clean score-calibration traces, and 200 held-out traces per regime; counts are not measured production agents. Eight standard-axiom Lean exports prove bounded finite specifications.
+- Scope boundary: Calibrated synthetic replay of public milestones and aggregate counts, not private raw logs, retrospective recall or causal prevention. O(1) concerns fixed-dimensional decisions per supplied telemetry window; collection grows with events. Clean modeled CoT savings of 3,800–190,000 times exclude telemetry, operations and errors; no LLM calls or provider charges were measured. OOB remains 14 h versus 55 h in-band by construction (3.93 times), conditional on trusted boundary collection. Reserved DOI does not establish publication.
+- DOIs: 10.5281/zenodo.25462401
+- Pages: https://fractalresonance.com/en/papers/FRC-650-004
+
+### FL-650-004-PARTIAL-SUBGROUP — CONTRADICTED
+
+- Title: Authorized Squad: Coherence Alone Misses a Stalled Subgroup
+- Sources: FRC-650-004 v0.1
+- Recorded: 2026-12-20
+- Domain: Multi-Agent Governance / Synthetic Authorized Squad
+- Claim tested: That a fleet coherence statistic can replace ordinary security and subgroup monitoring.
+- Evidence: FRC 650.004 §4 staircase loss 2: coherence alone misses partial_stuck (30/150 agents), while boundary monitoring detects it in five minutes. Ordinary M4d catches four of five modeled failures but misses the constructed Goodhart echo lock-in; the coherence band catches that wedge in 15 min. Target concentration 0.93 differs from median normalized entropy coherence 0.74 (range 0.71–0.78).
+- Scope boundary: Necessity is relative to four tested structural channels, not all O(1) semantic monitors. Uniform 2% reasoning auditing also catches the wedge under the assumed auditor. Paired finite Lean separation fixes ordinary features; unpaired Monte Carlo traces need not match them. Split-alpha partial_stuck median is 7.5 min. No deployment, physical law, semantic-labeler validity, or production-safety claim; reserved DOI is separate from publication.
+- DOIs: 10.5281/zenodo.25462401
+- Pages: https://fractalresonance.com/en/papers/FRC-650-004
 
 ### FL-650-001-OPEN-LEDGER — STRUCTURAL_OBSTRUCTION
 
@@ -1231,7 +1332,7 @@ Dispositions:
 
 ## 7. Research roadmap
 
-Research roadmap 1.0.0 (updated 2026-12-11) · https://fractalresonance.com/roadmap.json · https://fractalresonance.com/en/roadmap
+Research roadmap 1.0.0 (updated 2026-12-20) · https://fractalresonance.com/roadmap.json · https://fractalresonance.com/en/roadmap
 
 Four program pillars, shipped records, and the next falsifiable gates. Active next items are plans without promised dates; shipped describes the named artifact, not established physical truth.
 
@@ -1261,9 +1362,11 @@ Four program pillars, shipped records, and the next falsifiable gates. Active ne
   Links: 10.5281/zenodo.24874058 <https://doi.org/10.5281/zenodo.24874058> · 10.5281/zenodo.24874059 <https://doi.org/10.5281/zenodo.24874059> · 10.5281/zenodo.24874061 <https://doi.org/10.5281/zenodo.24874061> · 10.5281/zenodo.24874062 <https://doi.org/10.5281/zenodo.24874062> · 10.5281/zenodo.24874069 <https://doi.org/10.5281/zenodo.24874069> · FRC 100.003 <https://fractalresonance.com/en/papers/FRC-100-003> · FRC 100.005 <https://fractalresonance.com/en/papers/FRC-100-005> · FRC 100.007 <https://fractalresonance.com/en/papers/FRC-100-007> · FRC 100.008 <https://fractalresonance.com/en/papers/FRC-100-008> · FRC 100.009 <https://fractalresonance.com/en/papers/FRC-100-009> · FRC 566.031 <https://fractalresonance.com/en/papers/FRC-566-031> · FRC 787.101 <https://fractalresonance.com/en/papers/FRC-787-101>
 - [Verified / Shipped] FRC 650.xxx Scientific Dialogue & Threshold Saturation · inaugural v0.2 paper shipped: FRC 650.001 v0.2 is published on Zenodo (10.5281/zenodo.25076574; concept 10.5281/zenodo.25065265), mirrored on alphaXiv, and available as an English paper page and frozen PDF. Eight zero-sorry Lean 4 theorems and 558 finite-generator evaluations support model-specific calculus and thermodynamic contrasts. The predeclared scale-invariant Boltzmann bridge k*_{mu_nat} = 1 in nats is not a state-fitted curve slope. FRC 566.030 v1.3 (10.5281/zenodo.21298184) already established the non-constant system-only ledger Q_sys = S_rel + ln C without a bath channel; FRC 826.829 v1.5 preserves that distinction. FRC 650.001 uses alpha_sys and alpha_EPR for local slopes and adds a thermodynamically specified bath with channel-resolved entropy production; a fully closed reciprocity test still needs independently accounted bath/environment entropy exchange. The nonpositive deterministic contrast requires omega(K_X f_X - K_Y f_Y) <= 0; unilateral acceleration on the positive-product side and strong phase-only coupling on soft amplitudes retain negative boundaries. Finite-size reversals and formal correspondence limits remain explicit; publication and internal technical review do not establish universality or external peer acceptance.
   Links: FRC 650.001 v0.2 <https://fractalresonance.com/en/papers/FRC-650-001> · 10.5281/zenodo.25076574 <https://doi.org/10.5281/zenodo.25076574> · Concept DOI 10.5281/zenodo.25065265 <https://doi.org/10.5281/zenodo.25065265> · alphaXiv (FRC 650.001 v0.2) <https://www.alphaxiv.org/abs/2612.frc-650-001-synchronization-dissipation-reciprocity> · Frozen FRC 650.001 v0.2 PDF <https://fractalresonance.com/paper-pdfs/FRC-650-001.pdf>
-- [Active Next] FRC 650.002 · non-normal pseudo-coherence bench test: Active bench test against Troude and Sornette, arXiv:2603.07206 (Pseudo-Coherence and Stochastic Synchronization: A Non-Normal Route to Collective Dynamics without Oscillators). Test the non-normal pseudo-coherence mechanism with declared observables and thermodynamic scope. This is active research planning, with no released FRC 650.002 paper, DOI, result or promised date.
-  Links: Target paper: arXiv:2603.07206 <https://arxiv.org/abs/2603.07206> · FRC 650.001 v0.2 <https://fractalresonance.com/en/papers/FRC-650-001>
-- [Active Next] FRC 650.003–006 · planned Scientific Dialogue & Threshold Saturation studies: Planned continuation of the FRC 650.xxx series. FRC 650.003–006 have no publication or outcome claim here; each study needs its own declared comparison, falsifiable boundary and review before promotion. No promised dates.
+- [Active Next] FRC 650.002 v0.1 · exact OU discriminator and reserved release record: FRC 650.002 v0.1 derives an exact stationary OU volume/EPR identity and no-peak criterion for uncorrelated forcing, retaining both staircase losses: scalar order does not identify oscillator phase locking, and the bath-free system-only ledger does not close. Troude and Sornette arXiv:2603.07206v1 is the explicit source dialogue. The bridge k*_{mu_nat} = 1 is predeclared. Sixteen standard-axiom rational Lean theorem reports, 25 Python tests and 144 exact cases do not formalize real calculus or stochastic correspondence. Release authorized 2026-12-20; reserved DOI and independent AI manuscript GREEN are separate from archive publication and independent site review.
+  Links: FRC 650.002 v0.1 <https://fractalresonance.com/en/papers/FRC-650-002> · Version DOI 10.5281/zenodo.25462397 (reserved) <https://doi.org/10.5281/zenodo.25462397> · Concept DOI 10.5281/zenodo.25462396 (reserved) <https://doi.org/10.5281/zenodo.25462396> · Frozen v0.1 PDF <https://fractalresonance.com/paper-pdfs/FRC-650-002.pdf> · 2:3 house cover <https://fractalresonance.com/media/en/papers/FRC-650-002/cover.png> · Target paper: arXiv:2603.07206v1 <https://arxiv.org/abs/2603.07206v1>
+- [Active Next] FRC 650.004 v0.1 · bounded swarm telemetry and reserved release record: FRC 650.004 v0.1 retains both synthetic staircase losses: ordinary security beats full coherence monitoring in the sandbox model, while coherence alone misses a stalled 30/150 subgroup. The narrow Goodhart wedge is conditional on the declared channels. Split-alpha measured FPRs are 1.0% / 0.5%; entropy coherence 0.74 is distinct from target concentration 0.93. Illustrative clean CoT savings are 3,800–190,000 times, excluding telemetry and operations; OOB detection stays 14 h versus 55 h in-band (3.93 times). Eight standard-axiom Lean exports do not certify production safety or historical raw-log recall. Release authorized 2026-12-20; reserved DOI and independent AI manuscript GREEN are separate from archive publication and independent site review.
+  Links: FRC 650.004 v0.1 <https://fractalresonance.com/en/papers/FRC-650-004> · Version DOI 10.5281/zenodo.25462401 (reserved) <https://doi.org/10.5281/zenodo.25462401> · Concept DOI 10.5281/zenodo.25462400 (reserved) <https://doi.org/10.5281/zenodo.25462400> · Frozen v0.1 PDF <https://fractalresonance.com/paper-pdfs/FRC-650-004.pdf> · 2:3 house cover <https://fractalresonance.com/media/en/papers/FRC-650-004/cover.png>
+- [Active Next] FRC 650.003, 650.005–006 · planned Scientific Dialogue studies: Planned continuation of the FRC 650.xxx series beyond the separately recorded 650.002 and 650.004 v0.1 carriers. FRC 650.003, 650.005 and 650.006 have no publication or outcome claim here; each needs its own declared comparison, falsifiable boundary and review before promotion. No promised dates.
   Links: Published inaugural benchmark and scope <https://fractalresonance.com/en/papers/FRC-650-001> · 650-series reading route <https://fractalresonance.com/en/papers?series=650>
 - [Verified / Shipped] AI-access parity & Wave 4 direct PDF mirrors: Shipped December 9–10: the live /llms-full.txt corpus digest, aligned /llms.txt and agent entrypoints, the separate shabrang.ca sister-site pointer, and byte-verified direct /paper-pdfs/ mirrors for FRC 830.006 v0.2, FRC 841.101 v0.1 and FRC 841.102 v0.1. These are access and publication-carrier milestones, not additional scientific validation.
   Links: Full corpus digest <https://fractalresonance.com/llms-full.txt> · Shabrang sister site <https://shabrang.ca> · FRC 830.006 v0.2 PDF <https://fractalresonance.com/paper-pdfs/FRC-830-006.pdf> · FRC 841.101 v0.1 PDF <https://fractalresonance.com/paper-pdfs/FRC-841-101.pdf> · FRC 841.102 v0.1 PDF <https://fractalresonance.com/paper-pdfs/FRC-841-102.pdf>
@@ -1283,9 +1386,16 @@ Four program pillars, shipped records, and the next falsifiable gates. Active ne
 
 ## 8. Program changelog
 
-Program changelog (updated 2026-12-11) · https://fractalresonance.com/changelog.json · https://fractalresonance.com/en/changelog
+Program changelog (updated 2026-12-20) · https://fractalresonance.com/changelog.json · https://fractalresonance.com/en/changelog
 
 Dated program milestones with source PRs, commits, and publication records. Source checks, observational results, and publication status retain their separate scopes.
+
+### 2026-12-20 — FRC 650.002 and FRC 650.004 v0.1 · release carriers and scoped negative results
+
+- FRC 650.002 v0.1 · bounded results and two retained losses [Publications, Formal Core, Negative Results, Website]: FRC 650.002 v0.1 derives an exact stationary OU volume/EPR identity and no-peak criterion for uncorrelated forcing, retaining both staircase losses: scalar order does not identify oscillator phase locking, and the bath-free system-only ledger does not close. Troude and Sornette arXiv:2603.07206v1 is the explicit source dialogue. The bridge k*_{mu_nat} = 1 is predeclared. Sixteen standard-axiom rational Lean theorem reports, 25 Python tests and 144 exact cases do not formalize real calculus or stochastic correspondence. Release authorized 2026-12-20; reserved DOI and independent AI manuscript GREEN are separate from archive publication and independent site review.
+  Links: FRC 650.002 v0.1 <https://fractalresonance.com/en/papers/FRC-650-002> · Version DOI 10.5281/zenodo.25462397 (reserved) <https://doi.org/10.5281/zenodo.25462397> · Concept DOI 10.5281/zenodo.25462396 (reserved) <https://doi.org/10.5281/zenodo.25462396> · Frozen v0.1 PDF <https://fractalresonance.com/paper-pdfs/FRC-650-002.pdf> · 2:3 house cover <https://fractalresonance.com/media/en/papers/FRC-650-002/cover.png>
+- FRC 650.004 v0.1 · bounded results and two retained losses [Publications, Formal Core, Negative Results, Website]: FRC 650.004 v0.1 retains both synthetic staircase losses: ordinary security beats full coherence monitoring in the sandbox model, while coherence alone misses a stalled 30/150 subgroup. The narrow Goodhart wedge is conditional on the declared channels. Split-alpha measured FPRs are 1.0% / 0.5%; entropy coherence 0.74 is distinct from target concentration 0.93. Illustrative clean CoT savings are 3,800–190,000 times, excluding telemetry and operations; OOB detection stays 14 h versus 55 h in-band (3.93 times). Eight standard-axiom Lean exports do not certify production safety or historical raw-log recall. Release authorized 2026-12-20; reserved DOI and independent AI manuscript GREEN are separate from archive publication and independent site review.
+  Links: FRC 650.004 v0.1 <https://fractalresonance.com/en/papers/FRC-650-004> · Version DOI 10.5281/zenodo.25462401 (reserved) <https://doi.org/10.5281/zenodo.25462401> · Concept DOI 10.5281/zenodo.25462400 (reserved) <https://doi.org/10.5281/zenodo.25462400> · Frozen v0.1 PDF <https://fractalresonance.com/paper-pdfs/FRC-650-004.pdf> · 2:3 house cover <https://fractalresonance.com/media/en/papers/FRC-650-004/cover.png>
 
 ### 2026-12-11 — FRC 650.001 v0.2: inaugural Scientific Dialogue paper, Boltzmann-bridge erratum & monograph cover system
 
@@ -1418,7 +1528,7 @@ Archived / superseded 2025 books (noindex; not current canon): ecr-textbook (Oct
 - Quote the paper's publication state and status label with any claim. Do not upgrade a working preprint, a Zenodo record, or an alphaXiv listing to peer-reviewed status.
 - Keep negative results at their tested scope and report falsification-ledger entries alongside the claims they constrain.
 - Human authorship and editorial responsibility for the corpus: Hadi Servat.
-- Papers with a declared AI-assistance disclosure in their manuscript: FRC-566-031, FRC-650-001, FRC-830-006, FRC-830-301, FRC-841-101, FRC-841-102. Read and preserve that disclosure from the paper page when reproducing authorship or provenance.
+- Papers with a declared AI-assistance disclosure in their manuscript: FRC-566-031, FRC-650-001, FRC-650-002, FRC-650-004, FRC-830-006, FRC-830-301, FRC-841-101, FRC-841-102. Read and preserve that disclosure from the paper page when reproducing authorship or provenance.
 - An AI-generated answer or summary built from this file should say it is a summary, name the paper versions consulted, and not present itself as a statement by the author.
 - License: CC BY-NC-ND 4.0 unless a record states otherwise. Attribute the author, link the source, and do not redistribute modified versions of the manuscripts.
 

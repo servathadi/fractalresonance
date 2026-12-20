@@ -63,13 +63,13 @@ describe('Phase 1A site integrity, books archive, and falsification ledger', () 
     }
   });
 
-  it('keeps public/falsification-ledger.json synchronized with 16 publicly auditable entries and accurate pinned source versions', () => {
+  it('keeps public/falsification-ledger.json synchronized with 20 publicly auditable entries and accurate pinned source versions', () => {
     const check = checkFalsificationLedger(root);
     expect(check.errors).toEqual([]);
     expect(check.ok).toBe(true);
 
     const ledger = getFalsificationLedger();
-    expect(ledger.entries).toHaveLength(16);
+    expect(ledger.entries).toHaveLength(20);
 
     const dispositionSet = new Set(VALID_DISPOSITIONS);
     for (const entry of ledger.entries) {

@@ -1,9 +1,11 @@
 {
   "name": "Fractal Resonance Coherence (FRC) Agent Quickstart",
   "version": "2.2.0",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "paper_license_overrides": {
     "FRC-650-001": "CC-BY-4.0",
+    "FRC-650-002": "CC-BY-4.0",
+    "FRC-650-004": "CC-BY-4.0",
     "FRC-787-787": "CC BY-NC-ND 4.0 (manuscript); mixed-license external audit artifacts",
     "FRC-830-301": "CC-BY-4.0"
   },
@@ -30,8 +32,8 @@
     "generator": "scripts/generate-ai-entrypoints.mjs"
   },
   "catalog_summary": {
-    "published_english_papers": 51,
-    "active_papers": 43,
+    "published_english_papers": 53,
+    "active_papers": 45,
     "revision_pending": 2,
     "superseded_origin": 3,
     "archive": 3
@@ -143,6 +145,8 @@
       "FRC-841-100",
       "FRC-566-031",
       "FRC-650-001",
+      "FRC-650-002",
+      "FRC-650-004",
       "FRC-787-101",
       "FRC-841-101",
       "FRC-841-102"
@@ -624,6 +628,24 @@
       "epistemic_status": "analytical-calibration-and-numerical-benchmark",
       "status_label": "zenodo-v0.2-live; internal-independent-technical-gate-green; model-specific",
       "url": "/en/papers/FRC-650-001"
+    },
+    {
+      "id": "FRC-650-002",
+      "version": "v0.1",
+      "publication_state": "working preprint (v0.1; reserved Zenodo DOI; independent cross-family AI manuscript review GREEN)",
+      "canon_status": "frontier",
+      "epistemic_status": "exact-rational-OU-benchmark-and-bounded-Lean4-comparator",
+      "status_label": "reserved-doi; bounded-formalization; model-specific",
+      "url": "/en/papers/FRC-650-002"
+    },
+    {
+      "id": "FRC-650-004",
+      "version": "v0.1",
+      "publication_state": "working preprint (v0.1; reserved Zenodo DOI; independent cross-family AI manuscript review GREEN)",
+      "canon_status": "frontier",
+      "epistemic_status": "calibrated-synthetic-replay-and-bounded-finite-Lean4-proofs",
+      "status_label": "reserved-doi; bounded-formalization; model-specific",
+      "url": "/en/papers/FRC-650-004"
     },
     {
       "id": "FRC-700-000",
@@ -1193,6 +1215,42 @@
       "license": "CC-BY-4.0",
       "pdf_url": "/paper-pdfs/FRC-650-001.pdf",
       "role": "Erratum: the predeclared scale-invariant Boltzmann bridge k* = 1 in nats remains fixed; local slopes alpha_sys and alpha_EPR vary. Confirms FRC 566.030 v1.3 and FRC 826.829 v1.5 system-only open-ledger results, with the C=r versus C=r^2 factor-of-1/2 conversion. Two thermodynamic losses remain: unilateral acceleration can raise EPR, and strong phase-only coupling with soft amplitudes can lose. 558 finite-generator evaluations; 24/24 negative N=80 wedge cells, two probes reversing by N=240; bounded Lean results."
+    },
+    {
+      "id": "FRC-650-002",
+      "title": "Volume Inflation, Spectral-Peak Impossibility, and Discriminating Non-Normal Pseudo-Coherence from True Resonance",
+      "url": "/en/papers/FRC-650-002",
+      "version": "v0.1",
+      "date": "2026-12-20",
+      "publication_state": "working preprint (v0.1; reserved Zenodo DOI; independent cross-family AI manuscript review GREEN)",
+      "canon_status": "frontier",
+      "epistemic_status": "exact-rational-OU-benchmark-and-bounded-Lean4-comparator",
+      "status_label": "reserved-doi; bounded-formalization; model-specific",
+      "concept_doi": "10.5281/zenodo.25462396",
+      "doi": "10.5281/zenodo.25462397",
+      "zenodo_url": "https://doi.org/10.5281/zenodo.25462397",
+      "license": "CC-BY-4.0",
+      "doi_status": "reserved; archive publication unproven",
+      "pdf_url": "/paper-pdfs/FRC-650-002.pdf",
+      "role": "Exact OU volume/EPR identity, no uncorrelated stationary spectral peak, and a correlation ceiling below one. Both staircase losses remain; 16 rational Lean 4 theorem reports, 25 Python tests and 144 exact cases. The predeclared bridge k*_{mu_nat} = 1 is not fitted. Real calculus and stochastic correspondence remain handwritten."
+    },
+    {
+      "id": "FRC-650-004",
+      "title": "When Boring Security Beats Coherence: O(1) Structural Triage, Goodhart Echo Lock-In, and Out-of-Band Monitoring in Multi-Agent Swarms",
+      "url": "/en/papers/FRC-650-004",
+      "version": "v0.1",
+      "date": "2026-12-20",
+      "publication_state": "working preprint (v0.1; reserved Zenodo DOI; independent cross-family AI manuscript review GREEN)",
+      "canon_status": "frontier",
+      "epistemic_status": "calibrated-synthetic-replay-and-bounded-finite-Lean4-proofs",
+      "status_label": "reserved-doi; bounded-formalization; model-specific",
+      "concept_doi": "10.5281/zenodo.25462400",
+      "doi": "10.5281/zenodo.25462401",
+      "zenodo_url": "https://doi.org/10.5281/zenodo.25462401",
+      "license": "CC-BY-4.0",
+      "doi_status": "reserved; archive publication unproven",
+      "pdf_url": "/paper-pdfs/FRC-650-004.pdf",
+      "role": "Ordinary security wins the synthetic sandbox comparison; coherence adds a narrow Goodhart detector but misses a stalled subgroup. Split-alpha clean FPRs are 1.0% / 0.5%; entropy coherence 0.74 differs from target concentration 0.93. Modeled clean CoT savings of 3,800–190,000 times exclude collection and operations. OOB delay stays 14 h versus 55 h in-band (3.93 times); eight bounded Lean exports. No production-safety claim."
     },
     {
       "id": "FRC-787-101",

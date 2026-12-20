@@ -1,11 +1,84 @@
 {
   "name": "Program changelog",
   "version": "1.0.0",
-  "updated": "2026-12-11",
+  "updated": "2026-12-20",
   "url": "https://fractalresonance.com/en/changelog",
   "jsonUrl": "https://fractalresonance.com/changelog.json",
   "description": "Dated program milestones with source PRs, commits, and publication records. Source checks, observational results, and publication status retain their separate scopes.",
   "entries": [
+    {
+      "id": "2026-12-20",
+      "date": "2026-12-20",
+      "title": "FRC 650.002 and FRC 650.004 v0.1 · release carriers and scoped negative results",
+      "changes": [
+        {
+          "id": "dialogue-650-002-v01",
+          "tracks": [
+            "Publications",
+            "Formal Core",
+            "Negative Results",
+            "Website"
+          ],
+          "title": "FRC 650.002 v0.1 · bounded results and two retained losses",
+          "summary": "FRC 650.002 v0.1 derives an exact stationary OU volume/EPR identity and no-peak criterion for uncorrelated forcing, retaining both staircase losses: scalar order does not identify oscillator phase locking, and the bath-free system-only ledger does not close. Troude and Sornette arXiv:2603.07206v1 is the explicit source dialogue. The bridge k*_{mu_nat} = 1 is predeclared. Sixteen standard-axiom rational Lean theorem reports, 25 Python tests and 144 exact cases do not formalize real calculus or stochastic correspondence. Release authorized 2026-12-20; reserved DOI and independent AI manuscript GREEN are separate from archive publication and independent site review.",
+          "links": [
+            {
+              "label": "FRC 650.002 v0.1",
+              "url": "/en/papers/FRC-650-002"
+            },
+            {
+              "label": "Version DOI 10.5281/zenodo.25462397 (reserved)",
+              "url": "https://doi.org/10.5281/zenodo.25462397"
+            },
+            {
+              "label": "Concept DOI 10.5281/zenodo.25462396 (reserved)",
+              "url": "https://doi.org/10.5281/zenodo.25462396"
+            },
+            {
+              "label": "Frozen v0.1 PDF",
+              "url": "/paper-pdfs/FRC-650-002.pdf"
+            },
+            {
+              "label": "2:3 house cover",
+              "url": "/media/en/papers/FRC-650-002/cover.png"
+            }
+          ]
+        },
+        {
+          "id": "dialogue-650-004-v01",
+          "tracks": [
+            "Publications",
+            "Formal Core",
+            "Negative Results",
+            "Website"
+          ],
+          "title": "FRC 650.004 v0.1 · bounded results and two retained losses",
+          "summary": "FRC 650.004 v0.1 retains both synthetic staircase losses: ordinary security beats full coherence monitoring in the sandbox model, while coherence alone misses a stalled 30/150 subgroup. The narrow Goodhart wedge is conditional on the declared channels. Split-alpha measured FPRs are 1.0% / 0.5%; entropy coherence 0.74 is distinct from target concentration 0.93. Illustrative clean CoT savings are 3,800–190,000 times, excluding telemetry and operations; OOB detection stays 14 h versus 55 h in-band (3.93 times). Eight standard-axiom Lean exports do not certify production safety or historical raw-log recall. Release authorized 2026-12-20; reserved DOI and independent AI manuscript GREEN are separate from archive publication and independent site review.",
+          "links": [
+            {
+              "label": "FRC 650.004 v0.1",
+              "url": "/en/papers/FRC-650-004"
+            },
+            {
+              "label": "Version DOI 10.5281/zenodo.25462401 (reserved)",
+              "url": "https://doi.org/10.5281/zenodo.25462401"
+            },
+            {
+              "label": "Concept DOI 10.5281/zenodo.25462400 (reserved)",
+              "url": "https://doi.org/10.5281/zenodo.25462400"
+            },
+            {
+              "label": "Frozen v0.1 PDF",
+              "url": "/paper-pdfs/FRC-650-004.pdf"
+            },
+            {
+              "label": "2:3 house cover",
+              "url": "/media/en/papers/FRC-650-004/cover.png"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-11",
       "date": "2026-12-11",

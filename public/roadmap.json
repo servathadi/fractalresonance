@@ -1,7 +1,7 @@
 {
   "name": "Research roadmap",
   "version": "1.0.0",
-  "updated": "2026-12-11",
+  "updated": "2026-12-20",
   "url": "https://fractalresonance.com/en/roadmap",
   "jsonUrl": "https://fractalresonance.com/roadmap.json",
   "description": "Four program pillars, shipped records, and the next falsifiable gates. Active next items are plans without promised dates; shipped describes the named artifact, not established physical truth.",
@@ -276,24 +276,68 @@
         {
           "id": "dialogue-650-002-active",
           "status": "Active Next",
-          "title": "FRC 650.002 · non-normal pseudo-coherence bench test",
-          "description": "Active bench test against Troude and Sornette, arXiv:2603.07206 (Pseudo-Coherence and Stochastic Synchronization: A Non-Normal Route to Collective Dynamics without Oscillators). Test the non-normal pseudo-coherence mechanism with declared observables and thermodynamic scope. This is active research planning, with no released FRC 650.002 paper, DOI, result or promised date.",
+          "title": "FRC 650.002 v0.1 · exact OU discriminator and reserved release record",
+          "description": "FRC 650.002 v0.1 derives an exact stationary OU volume/EPR identity and no-peak criterion for uncorrelated forcing, retaining both staircase losses: scalar order does not identify oscillator phase locking, and the bath-free system-only ledger does not close. Troude and Sornette arXiv:2603.07206v1 is the explicit source dialogue. The bridge k*_{mu_nat} = 1 is predeclared. Sixteen standard-axiom rational Lean theorem reports, 25 Python tests and 144 exact cases do not formalize real calculus or stochastic correspondence. Release authorized 2026-12-20; reserved DOI and independent AI manuscript GREEN are separate from archive publication and independent site review.",
           "links": [
             {
-              "label": "Target paper: arXiv:2603.07206",
-              "url": "https://arxiv.org/abs/2603.07206"
+              "label": "FRC 650.002 v0.1",
+              "url": "/en/papers/FRC-650-002"
             },
             {
-              "label": "FRC 650.001 v0.2",
-              "url": "/en/papers/FRC-650-001"
+              "label": "Version DOI 10.5281/zenodo.25462397 (reserved)",
+              "url": "https://doi.org/10.5281/zenodo.25462397"
+            },
+            {
+              "label": "Concept DOI 10.5281/zenodo.25462396 (reserved)",
+              "url": "https://doi.org/10.5281/zenodo.25462396"
+            },
+            {
+              "label": "Frozen v0.1 PDF",
+              "url": "/paper-pdfs/FRC-650-002.pdf"
+            },
+            {
+              "label": "2:3 house cover",
+              "url": "/media/en/papers/FRC-650-002/cover.png"
+            },
+            {
+              "label": "Target paper: arXiv:2603.07206v1",
+              "url": "https://arxiv.org/abs/2603.07206v1"
             }
           ]
         },
         {
-          "id": "dialogue-650-003-006-planned",
+          "id": "dialogue-650-004-active",
           "status": "Active Next",
-          "title": "FRC 650.003–006 · planned Scientific Dialogue & Threshold Saturation studies",
-          "description": "Planned continuation of the FRC 650.xxx series. FRC 650.003–006 have no publication or outcome claim here; each study needs its own declared comparison, falsifiable boundary and review before promotion. No promised dates.",
+          "title": "FRC 650.004 v0.1 · bounded swarm telemetry and reserved release record",
+          "description": "FRC 650.004 v0.1 retains both synthetic staircase losses: ordinary security beats full coherence monitoring in the sandbox model, while coherence alone misses a stalled 30/150 subgroup. The narrow Goodhart wedge is conditional on the declared channels. Split-alpha measured FPRs are 1.0% / 0.5%; entropy coherence 0.74 is distinct from target concentration 0.93. Illustrative clean CoT savings are 3,800–190,000 times, excluding telemetry and operations; OOB detection stays 14 h versus 55 h in-band (3.93 times). Eight standard-axiom Lean exports do not certify production safety or historical raw-log recall. Release authorized 2026-12-20; reserved DOI and independent AI manuscript GREEN are separate from archive publication and independent site review.",
+          "links": [
+            {
+              "label": "FRC 650.004 v0.1",
+              "url": "/en/papers/FRC-650-004"
+            },
+            {
+              "label": "Version DOI 10.5281/zenodo.25462401 (reserved)",
+              "url": "https://doi.org/10.5281/zenodo.25462401"
+            },
+            {
+              "label": "Concept DOI 10.5281/zenodo.25462400 (reserved)",
+              "url": "https://doi.org/10.5281/zenodo.25462400"
+            },
+            {
+              "label": "Frozen v0.1 PDF",
+              "url": "/paper-pdfs/FRC-650-004.pdf"
+            },
+            {
+              "label": "2:3 house cover",
+              "url": "/media/en/papers/FRC-650-004/cover.png"
+            }
+          ]
+        },
+        {
+          "id": "dialogue-650-003-005-006-planned",
+          "status": "Active Next",
+          "title": "FRC 650.003, 650.005–006 · planned Scientific Dialogue studies",
+          "description": "Planned continuation of the FRC 650.xxx series beyond the separately recorded 650.002 and 650.004 v0.1 carriers. FRC 650.003, 650.005 and 650.006 have no publication or outcome claim here; each needs its own declared comparison, falsifiable boundary and review before promotion. No promised dates.",
           "links": [
             {
               "label": "Published inaugural benchmark and scope",
