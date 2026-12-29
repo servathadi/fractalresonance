@@ -79,6 +79,11 @@ export function validateProgramUpdateObjects(changelog, roadmap, root = ROOT) {
         if (!STATUSES.has(item.status)) errors.push(`roadmap ${item.id}: invalid status`);
         if (!text(item.title) || !text(item.description)) errors.push(`roadmap ${item.id}: title/description required`);
         links(item.links, `roadmap ${item.id}`);
+        if (item.id === 'physics-negative') {
+          const ledger = JSON.parse(fs.readFileSync(path.join(root, 'public/falsification-ledger.json'), 'utf8'));
+          const expected = `${ledger.entries.length} typed falsification-ledger entries`;
+          if (item.title !== expected) errors.push(`roadmap ${item.id}: title must be "${expected}" to match falsification-ledger.json`);
+        }
       }
     }
   }
