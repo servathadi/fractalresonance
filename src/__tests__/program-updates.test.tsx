@@ -105,6 +105,18 @@ describe('Public program records (#288)', () => {
     for (const id of entries.keys()) expect(html).toContain(`id="${id}"`);
   });
 
+  it('keeps the roadmap ledger milestone count equal to the falsification ledger', () => {
+    const count = getFalsificationLedger().entries.length;
+    const roadmap = JSON.parse(JSON.stringify(getRoadmap()));
+    const milestone = roadmap.pillars.flatMap((pillar: { milestones: { id: string; title: string }[] }) => pillar.milestones)
+      .find((item: { id: string }) => item.id === 'physics-negative');
+    expect(milestone.title).toBe(`${count} typed falsification-ledger entries`);
+    milestone.title = `${count - 1} typed falsification-ledger entries`;
+    expect(validateProgramUpdateObjects(getChangelog(), roadmap).errors).toContain(
+      `roadmap physics-negative: title must be "${count} typed falsification-ledger entries" to match falsification-ledger.json`,
+    );
+  });
+
   it('makes the homepage pillars, latest update, featured works and tiny WebPs visible in exported HTML', async () => {
     const html = renderToStaticMarkup(await HomeHub({ lang: 'en', view: 'kasra' }));
     for (const text of ['Lean 4 formal core', 'Live-system multi-agent coordination', 'The Open System v42', 'Open falsification ledger', '20 entries', 'FRC 566.031', 'FRC 787.101']) expect(html).toContain(text);

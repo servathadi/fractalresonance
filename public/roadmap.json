@@ -428,7 +428,7 @@
         {
           "id": "physics-negative",
           "status": "Closed Negative",
-          "title": "16 typed falsification-ledger entries",
+          "title": "20 typed falsification-ledger entries",
           "description": "Retain closed negative empirical gates, contradictions, obstructions, and demoted claims alongside active work. The ledger also records the live-fleet liveness/provenance failures, R6 backoff losses, and the non-leaking R2 null result, future-target leakage, and comparator-domain erratum. Each entry states its scope; a closed tested claim does not close every future construction. FRC 650.001 v0.2 adds the prior system-only open-ledger confirmation, the thermodynamic non-forcing/sign-reversal boundary with finite-size qualifications, and the source-based soft-amplitude phase-only limitation; none refutes the predeclared Boltzmann bridge.",
           "links": [
             {
