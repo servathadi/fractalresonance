@@ -46,7 +46,7 @@ describe('Public program records (#288)', () => {
 
   it('filters individual changelog changes, preserves dates and sources, and restores all tracks', () => {
     const data = getChangelog();
-    expect(data.entries.map((entry) => entry.date)).toEqual(['2026-12-20', '2026-12-11', '2026-12-10', '2026-12-08', '2026-12-07', '2026-12-05', '2026-12-03', '2026-11-27', '2026-11-24']);
+    expect(data.entries.map((entry) => entry.date)).toEqual(['2026-12-20', '2026-12-12', '2026-12-11', '2026-12-10', '2026-12-08', '2026-12-07', '2026-12-05', '2026-12-03', '2026-11-27', '2026-11-24']);
     render(<ChangelogView data={data} />);
     const filter = screen.getByRole('combobox', { name: 'Filter by track' });
     expect(within(filter).getAllByRole('option').map((option) => option.textContent)).toEqual(['All', ...CHANGELOG_TRACKS]);
