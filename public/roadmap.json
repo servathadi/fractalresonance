@@ -84,6 +84,34 @@
           ]
         },
         {
+          "id": "formal-multi-830-301",
+          "status": "Verified / Shipped",
+          "title": "FRC 830.301 v0.1: multi-way coherence blindness, metric cut bounds and conditional accounting",
+          "description": "Lean 4.36.0 checks the declared binary parity-versus-uniform marginal-blindness witness, elementary three-terminal metric cut bounds and integer cut covering, a channel composition dichotomy with its XOR violation, and a conditional multi-boundary accounting lemma: 51 zero-sorry paper-owned theorems in lean-multi/ (7) and mathlib-real/FRCMulti/ (44), with 0 custom axioms (standard logical foundations only). The reviewed suite records 96/96 axiom reports (51 for this paper, the rest preserved earlier packages), 13/13 Python tests and 438 numerical residuals, max 5.33e-15. General-q distributions, general Shannon/Shearer inequalities and the tensor restriction obstruction are outside the Lean kernel scope; no physical reciprocity theorem is claimed. Published 2026-12-12 on Zenodo (FRC community; manuscript and PDF CC-BY-4.0, code MIT). Source: servathadi/frc-program#66 (private source repo), merged 2026-12-13T00:36:18Z at e3c2ac08b2e97a68cc1ff36d70c5a7e5c243e2a4; formal verification CI run 49037916938 passed on the PR head. Site carrier: servathadi/fractalresonance#355. Human mathematical peer review and physical validation remain open; independent AI review is not human mathematical peer review.",
+          "links": [
+            {
+              "label": "FRC 830.301 v0.1",
+              "url": "/en/papers/FRC-830-301"
+            },
+            {
+              "label": "Published v0.1 PDF",
+              "url": "/paper-pdfs/FRC-830-301.pdf"
+            },
+            {
+              "label": "Version DOI 10.5281/zenodo.25137558",
+              "url": "https://doi.org/10.5281/zenodo.25137558"
+            },
+            {
+              "label": "Concept DOI 10.5281/zenodo.25137557",
+              "url": "https://doi.org/10.5281/zenodo.25137557"
+            },
+            {
+              "label": "alphaXiv (FRC 830.301 v0.1)",
+              "url": "https://www.alphaxiv.org/abs/2612.frc-830-301-multi-way-coherence-blindness-open-ledger"
+            }
+          ]
+        },
+        {
           "id": "formal-next",
           "status": "Active Next",
           "title": "Extend ledger and general phase proofs",
