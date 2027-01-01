@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T20:02:07.664Z",
+  "generated": "2027-01-01T21:56:47.879Z",
   "documents": [
     {
       "id": "FRC-100-000",
@@ -1747,6 +1747,36 @@
       "retrievalPriority": 50
     },
     {
+      "id": "recursive-self-improvement",
+      "type": "topics",
+      "lang": "en",
+      "title": "Recursive Self-Improvement (RSI)",
+      "abstract": "A literature map of recursive self-improvement with an FRC open-bath reading: what grounds the acceptance test, what the loop costs, and what it forgets. A diagnostic and governance lens, not a theory of AI.",
+      "tags": [
+        "recursive-self-improvement",
+        "ai",
+        "multi-agent-systems",
+        "verification",
+        "open-systems"
+      ],
+      "taxons": [
+        "recursive-self-improvement",
+        "ai",
+        "multi-agent-systems",
+        "verification",
+        "open-systems"
+      ],
+      "content": "Recursive Self-Improvement: the Open-Bath Lens A system improves recursively when it changes the procedure that produces its next improvement. The literature below does this with proofs, code rewriting, self-play, synthetic data, harness edits and agent swarms. The FRC reading asks one thing of each: where does the signal that accepts a change come from? We call an outside source of that signal the bath. Scope of this page. This is a diagnostic and governance lens. Under the evidence-direction...",
+      "url": "/en/topics/recursive-self-improvement",
+      "date": "Fri Jan 01 2027 00:00:00 GMT+0000 (Coordinated Universal Time)",
+      "version": null,
+      "muLevel": null,
+      "doi": null,
+      "conceptDoi": null,
+      "epistemicStatus": "conceptual",
+      "retrievalPriority": 50
+    },
+    {
       "id": "topics-intro",
       "type": "topics",
       "lang": "en",
@@ -3264,6 +3294,36 @@
       "retrievalPriority": 50
     },
     {
+      "id": "recursive-self-improvement",
+      "type": "topics",
+      "lang": "es",
+      "title": "Automejora recursiva (RSI)",
+      "abstract": "Un mapa bibliográfico de la automejora recursiva con una lectura FRC de baño abierto: qué fundamenta la prueba de aceptación, cuánto cuesta el bucle y qué olvida. Es una lente de diagnóstico y gobernanza, no una teoría de la IA.",
+      "tags": [
+        "recursive-self-improvement",
+        "ia",
+        "multi-agent-systems",
+        "verificación",
+        "open-systems"
+      ],
+      "taxons": [
+        "recursive-self-improvement",
+        "ai",
+        "multi-agent-systems",
+        "verificación",
+        "open-systems"
+      ],
+      "content": "Automejora recursiva: la lente del baño abierto Un sistema se mejora recursivamente cuando cambia el procedimiento que produce su siguiente mejora. La lectura FRC pregunta: ¿de dónde viene la señal que acepta un cambio? Llamamos baño a una fuente externa de esa señal. Alcance. Es una lente de diagnóstico y gobernanza. Según la regla de dirección de la evidencia de FRC 700.000 §3, los resultados establecidos de forma independiente pueden restringir una interpretación FRC, pero la interpretación...",
+      "url": "/es/topics/recursive-self-improvement",
+      "date": "Fri Jan 01 2027 00:00:00 GMT+0000 (Coordinated Universal Time)",
+      "version": null,
+      "muLevel": null,
+      "doi": null,
+      "conceptDoi": null,
+      "epistemicStatus": "conceptual",
+      "retrievalPriority": 50
+    },
+    {
       "id": "topics-intro",
       "type": "topics",
       "lang": "es",
@@ -3772,6 +3832,36 @@
       "content": "شرط همدوسی جهانی (UCC) شرط همدوسی جهانی (UCC) فرم تراز موضعیِ لگاریتم همدوسی است که در FRC برای بیان انتقال، تولید و اتلاف همدوسی در درون یک مرز سامانه اعلام‌شده استفاده می‌شود. فرم تراز موضعی $$ \\partialt \\ln C = -\\nabla \\cdot JC + SC $$ در بستارهای نفوذی، شار به‌صورت $JC = -DC \\nabla \\ln C$ ($DC > 0$) مدل می‌شود و $S_C$ چشمه، چاه و باقی‌مانده‌های جفت‌شدگی را نشان می‌دهد. دامنه و وضعیت معرفت‌شناختی بر اساس FRC-566-001 v2.2، FRC-100-008، FRC-100-009 و FRC-826-829 v1.5: - بستار عملیاتی: UCC پس...",
       "url": "/fa/concepts/UCC",
       "date": null,
+      "version": null,
+      "muLevel": null,
+      "doi": null,
+      "conceptDoi": null,
+      "epistemicStatus": "conceptual",
+      "retrievalPriority": 50
+    },
+    {
+      "id": "recursive-self-improvement",
+      "type": "topics",
+      "lang": "fa",
+      "title": "خودبهبودی بازگشتی (RSI)",
+      "abstract": "نقشه ادبیات خودبهبودی بازگشتی با خوانش «حمام باز» FRC: آزمون پذیرش بر چه تکیه دارد، حلقه چه هزینه‌ای دارد و چه چیز را فراموش می‌کند. این عدسی تشخیص و حکمرانی است، نه نظریه‌ای درباره هوش مصنوعی.",
+      "tags": [
+        "recursive-self-improvement",
+        "هوش-مصنوعی",
+        "multi-agent-systems",
+        "راستی‌آزمایی",
+        "open-systems"
+      ],
+      "taxons": [
+        "recursive-self-improvement",
+        "هوش-مصنوعی",
+        "multi-agent-systems",
+        "راستی‌آزمایی",
+        "open-systems"
+      ],
+      "content": "خودبهبودی بازگشتی: عدسی حمام باز سامانه زمانی به‌طور بازگشتی بهبود می‌یابد که روشِ تولید بهبود بعدی خود را تغییر دهد. خوانش FRC می‌پرسد: سیگنالی که تغییر را می‌پذیرد از کجا می‌آید؟ منبع بیرونی این سیگنال را حمام می‌نامیم. دامنه. این صفحه عدسی تشخیص و حکمرانی است. طبق قاعده جهت شواهد در FRC 700.000 §3، نتایج مستقلاً تثبیت‌شده می‌توانند تفسیر FRC را محدود کنند، اما تفسیر نمی‌تواند جای شواهد غایب را بگیرد. اینجا ادعا نمی‌شود که ترمودینامیک نظریه‌ای درباره هوش مصنوعی را اثبات می‌کند، و مقدار فون...",
+      "url": "/fa/topics/recursive-self-improvement",
+      "date": "Fri Jan 01 2027 00:00:00 GMT+0000 (Coordinated Universal Time)",
       "version": null,
       "muLevel": null,
       "doi": null,
@@ -4298,6 +4388,36 @@
       "retrievalPriority": 50
     },
     {
+      "id": "recursive-self-improvement",
+      "type": "topics",
+      "lang": "fr",
+      "title": "Auto-amélioration récursive (RSI)",
+      "abstract": "Une cartographie de la littérature sur l’auto-amélioration récursive, lue selon le bain ouvert de FRC : ce qui fonde le test d’acceptation, ce que coûte la boucle et ce qu’elle oublie. C’est une lentille de diagnostic et de gouvernance, pas une théorie de l’IA.",
+      "tags": [
+        "recursive-self-improvement",
+        "ia",
+        "multi-agent-systems",
+        "vérification",
+        "open-systems"
+      ],
+      "taxons": [
+        "recursive-self-improvement",
+        "ai",
+        "multi-agent-systems",
+        "vérification",
+        "open-systems"
+      ],
+      "content": "Auto-amélioration récursive : la lentille du bain ouvert Un système s’améliore récursivement lorsqu’il modifie la procédure qui produit son amélioration suivante. La lecture FRC demande : d’où vient le signal qui accepte un changement ? Nous appelons bain une source extérieure de ce signal. Portée. C’est une lentille de diagnostic et de gouvernance. Selon la règle de direction de la preuve de FRC 700.000 §3, des résultats établis indépendamment peuvent restreindre une interprétation FRC, mais...",
+      "url": "/fr/topics/recursive-self-improvement",
+      "date": "Fri Jan 01 2027 00:00:00 GMT+0000 (Coordinated Universal Time)",
+      "version": null,
+      "muLevel": null,
+      "doi": null,
+      "conceptDoi": null,
+      "epistemicStatus": "conceptual",
+      "retrievalPriority": 50
+    },
+    {
       "id": "topics-intro",
       "type": "topics",
       "lang": "fr",
@@ -4377,18 +4497,18 @@
     }
   ],
   "stats": {
-    "total": 144,
+    "total": 148,
     "byLang": {
-      "en": 90,
-      "es": 18,
-      "fa": 18,
-      "fr": 18
+      "en": 91,
+      "es": 19,
+      "fa": 19,
+      "fr": 19
     },
     "byType": {
       "papers": 76,
       "articles": 4,
       "concepts": 16,
-      "topics": 8,
+      "topics": 12,
       "blog": 7,
       "books": 33
     }

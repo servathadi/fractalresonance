@@ -1367,6 +1367,7 @@ function buildLlmsFullTxt(corpus, root) {
   const roadmap = readPublicJson(root, 'roadmap.json');
   const changelog = readPublicJson(root, 'changelog.json');
   const charter = extractTwoRegisterCharter(root);
+  const rsiMap = readPublicJson(root, 'rsi-literature-map.json');
 
   const bridgeSource = readPaperBody(root, TWO_SERIES_BRIDGE.crossLinkedFrom);
   for (const study of TWO_SERIES_BRIDGE.studies) {
@@ -1628,6 +1629,21 @@ function buildLlmsFullTxt(corpus, root) {
   lines.push(`- Full AI digest: ${SISTER_SITE.llmsFull}`);
   lines.push(`- Content: the bilingual cultural-systems chronicle *${SISTER_SITE.chronicle}* (revision ${SISTER_SITE.chronicleVersion}) and related ${SISTER_SITE.register} writing.`);
   lines.push('- Separation rule: Shabrang is a separate site in a separate register. It is not part of the FRC corpus, is not merged into it, and supplies no evidence for any FRC physics claim; FRC papers do not establish Shabrang\'s cultural or historical readings. Cite each site for its own content.');
+  lines.push('');
+
+  lines.push('## Recursive Self-Improvement literature map');
+  lines.push('');
+  lines.push(`- Topic page: ${SITE_URL}/en/topics/recursive-self-improvement`);
+  lines.push(`- Machine-readable map: ${SITE_URL}/rsi-literature-map.json`);
+  lines.push(`- ${rsiMap.papers.length} external arXiv papers in ${rsiMap.clusters.length} clusters (updated ${rsiMap.updated}). They are third-party works, not part of the FRC corpus; an arXiv listing is not peer review.`);
+  for (const cluster of rsiMap.clusters) {
+    lines.push('');
+    lines.push(`### ${cluster.title}`);
+    lines.push('');
+    for (const p of rsiMap.papers.filter((paper) => paper.cluster === cluster.id)) {
+      lines.push(`- ${p.title} — ${p.authors_short}, ${p.published}. ${p.arxiv_url}`);
+    }
+  }
   lines.push('');
 
   lines.push('## 13. Machine-reading contract');

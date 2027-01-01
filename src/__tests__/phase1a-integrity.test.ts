@@ -26,6 +26,7 @@ function makeTempRepoCopy(mutate?: (tmpRoot: string) => void): string {
     'falsification-ledger.json',
     'roadmap.json',
     'changelog.json',
+    'rsi-literature-map.json',
     'search-index.json',
     'search-index-en.json',
     'search-index-es.json',

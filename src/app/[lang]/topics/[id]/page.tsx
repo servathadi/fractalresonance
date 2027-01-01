@@ -14,6 +14,8 @@ import { RelatedContent } from '@/components/RelatedContent';
 import { EpistemicBadge } from '@/components/EpistemicBadge';
 import { ArchivedContentBanner } from '@/components/ArchivedContentBanner';
 import { TaxonomyLink } from '@/components/TaxonomyLink';
+import { RsiAtlas } from '@/components/RsiAtlas';
+import rsiMap from '../../../../../public/rsi-literature-map.json';
 import {
   estimateReadTime,
   getTopic,
@@ -223,7 +225,7 @@ export default async function TopicPage({ params }: Props) {
         <InlineToc items={tocItems} />
 
         {(fm.question || fm.short_answer || authorities.length || answers.length) && (
-          <section className="grid gap-4 mb-10">
+          <section className="grid grid-cols-1 gap-4 mb-10">
             {fm.question && (
               <SpectrumBlock title="Question">
                 <p className="text-frc-text leading-relaxed">{fm.question}</p>
@@ -328,6 +330,8 @@ export default async function TopicPage({ params }: Props) {
         <div className="content-body min-w-0 max-w-full overflow-x-hidden" suppressHydrationWarning>
           <MarkdownContent html={renderedBody} glossary={glossary} />
         </div>
+
+        {fm.id === 'recursive-self-improvement' && <RsiAtlas lang={lang} data={rsiMap} />}
 
         {pageBacklinks.length > 0 && (
           <section className="backlinks">

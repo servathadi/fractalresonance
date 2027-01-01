@@ -1601,6 +1601,100 @@ Archived / superseded 2025 books (noindex; not current canon): ecr-textbook (Oct
 - Content: the bilingual cultural-systems chronicle *The Liquid Fortress* (revision v2.0) and related philosophy / cultural systems writing.
 - Separation rule: Shabrang is a separate site in a separate register. It is not part of the FRC corpus, is not merged into it, and supplies no evidence for any FRC physics claim; FRC papers do not establish Shabrang's cultural or historical readings. Cite each site for its own content.
 
+## Recursive Self-Improvement literature map
+
+- Topic page: https://fractalresonance.com/en/topics/recursive-self-improvement
+- Machine-readable map: https://fractalresonance.com/rsi-literature-map.json
+- 67 external arXiv papers in 7 clusters (updated 2027-01-01). They are third-party works, not part of the FRC corpus; an arXiv listing is not peer review.
+
+### 1. Theoretical Foundations, Self-Reference & Fundamental Limits
+
+- Goedel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements — Juergen Schmidhuber, 2003-09-25. https://arxiv.org/abs/cs/0309048
+- NOVA: Fundamental Limits and Dynamics of Recursive AI-Driven Knowledge Discovery — Salman Avestimehr et al., 2026-05-12. https://arxiv.org/abs/2605.15219
+- Self-Reference in Large Language Models: The Introspection Threshold for Recursive Self-Improvement — Jiang Zhang et al., 2026-07-05. https://arxiv.org/abs/2607.04277
+- The RSI Tax: When Recursive Self-Improvement Is Not Worth the Cost — Yitong Zhang et al., 2026-11-10. https://arxiv.org/abs/2611.13524
+- Waiting for Gödel: Do Self-Improving Agents Improve at Improving? — Anja Surina et al., 2026-12-03. https://arxiv.org/abs/2612.06167
+- The Goodhart mirage: how frontier benchmarks distort rankings and inflate optimization gains — Fidian Team et al., 2026-12-23. https://arxiv.org/abs/2612.39507
+
+### 2. Surveys & Taxonomies (2024–2026)
+
+- A Survey on Self-play Methods in Reinforcement Learning — Ruize Zhang et al., 2024-08-02. https://arxiv.org/abs/2408.01072
+- Mind the Gap: Examining the Self-Improvement Capabilities of Large Language Models — Yuda Song et al., 2024-12-03. https://arxiv.org/abs/2412.02674
+- A Survey of Agent Memory in the Second Half: Towards Self-Evolving and Long-Horizon Agents — Wei-Chieh Huang et al., 2026-01-14. https://arxiv.org/abs/2602.06052
+- Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops — Mingguang Chen et al., 2026-07-08. https://arxiv.org/abs/2607.07663
+- Self-Improvements in Modern Agentic Systems: A Survey — Zhe Ren et al., 2026-07-14. https://arxiv.org/abs/2607.13104
+- Recursive Self-Improvement in AI — Ying Liu et al., 2026-09-10. https://arxiv.org/abs/2609.11873
+- From Existing Methods to New Research Ideas: Two Perspectives on Recursive Self-Improvement — Leijun Zhou et al., 2026-10-10. https://arxiv.org/abs/2610.14625
+
+### 3. Self-Modifying Code Agents, Gödel Machines & Evolutionary Discovery
+
+- Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation — Eric Zelikman et al., 2023-10-03. https://arxiv.org/abs/2310.02304
+- The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery — Chris Lu et al., 2024-08-12. https://arxiv.org/abs/2408.06292
+- Automated Design of Agentic Systems — Shengran Hu et al., 2024-08-15. https://arxiv.org/abs/2408.08435
+- Gödel Agent: A Self-Referential Agent Framework for Recursive Self-Improvement — Xunjian Yin et al., 2024-10-06. https://arxiv.org/abs/2410.04444
+- The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search — Yutaro Yamada et al., 2025-04-10. https://arxiv.org/abs/2504.08066
+- Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents — Jenny Zhang et al., 2025-05-29. https://arxiv.org/abs/2505.22954
+- AlphaEvolve: A coding agent for scientific and algorithmic discovery — Alexander Novikov et al., 2025-06-16. https://arxiv.org/abs/2506.13131
+- ShinkaEvolve: Towards Open-Ended And Sample-Efficient Program Evolution — Robert Tjarko Lange et al., 2025-09-17. https://arxiv.org/abs/2509.19349
+- The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators — Alex Iacob et al., 2026-06-24. https://arxiv.org/abs/2606.26294
+- Mendel Gödel Machine: Recursive Self-Improving Coding Agents via Comparative Evolution — Changzhi Liu et al., 2026-08-07. https://arxiv.org/abs/2608.07645
+- The Agentic Scientist: Orchestrating Coding Agents for Automated Scientific (Co-)Discovery — Robert Tjarko Lange et al., 2026-10-13. https://arxiv.org/abs/2610.18933
+- Do LLM Agents Still Need to Be Told How to Self-Improve? — Shobhita Sundaram et al., 2026-11-17. https://arxiv.org/abs/2611.23219
+
+### 4. Harness Evolution, Regularization & Co-Evolution (2026 Wave)
+
+- Self-Adapting Language Models — Adam Zweiger et al., 2025-06-12. https://arxiv.org/abs/2506.10943
+- Dream-RSI: Recursive Self-Improvement through Evolving Worlds — Tong Zheng et al., 2026-09-14. https://arxiv.org/abs/2609.14858
+- RSIAgent: Autonomous Exploration for Recursive Self-improvement in New Environments — Sibo Zhu et al., 2026-09-14. https://arxiv.org/abs/2609.15364
+- RRSI: Regularized Recursive Self-Improvement of Agent Harnesses — Peng Xia et al., 2026-09-21. https://arxiv.org/abs/2609.24972
+- RSI-Anything: Unlocking Recursive Self-Improvement with World Models — Taoyong Cui et al., 2026-10-09. https://arxiv.org/abs/2610.13912
+- CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution — Junde Wu et al., 2026-12-04. https://arxiv.org/abs/2612.06756
+- HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses — Jiakang Yu et al., 2026-12-09. https://arxiv.org/abs/2612.15249
+- NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses — Chengzhi Liu et al., 2026-12-16. https://arxiv.org/abs/2612.25663
+- From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses — Ruishan Fang et al., 2026-12-20. https://arxiv.org/abs/2612.33053
+- CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents — Ziyang Zhou et al., 2026-12-21. https://arxiv.org/abs/2612.35114
+- Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate — Guanxu Chen et al., 2026-12-23. https://arxiv.org/abs/2612.39353
+- Cadence: bounded two-tempo recursive self-improvement in language-model agents — Feifan Wang, 2026-12-29. https://arxiv.org/abs/2612.46053
+
+### 5. Self-Play, Zero-Data Reasoning & Model Collapse
+
+- STaR: Bootstrapping Reasoning With Reasoning — Eric Zelikman et al., 2022-03-28. https://arxiv.org/abs/2203.14465
+- The Curse of Recursion: Training on Generated Data Makes Models Forget — Ilia Shumailov et al., 2023-05-27. https://arxiv.org/abs/2305.17493
+- Self-Play Fine-Tuning Converts Weak Language Models to Strong Language Models — Zixiang Chen et al., 2024-01-02. https://arxiv.org/abs/2401.01335
+- Self-Rewarding Language Models — Weizhe Yuan et al., 2024-01-18. https://arxiv.org/abs/2401.10020
+- Absolute Zero: Reinforced Self-play Reasoning with Zero Data — Andrew Zhao et al., 2025-05-06. https://arxiv.org/abs/2505.03335
+- R-Zero: Self-Evolving Reasoning LLM from Zero Data — Chengsong Huang et al., 2025-08-07. https://arxiv.org/abs/2508.05004
+- Scaling Self-Play with Self-Guidance — Luke Bailey et al., 2026-04-22. https://arxiv.org/abs/2604.20209
+- A Theoretical Framework for Self-Play Theorem Proving Algorithms — Thomas Chen et al., 2026-06-01. https://arxiv.org/abs/2606.01861
+- Autodata: An agentic data scientist to create high quality synthetic data — Ilia Kulikov et al., 2026-06-24. https://arxiv.org/abs/2606.25996
+- SPADE: Self-Play in Adaptive Synthetic Executable Environments — Bo Liu et al., 2026-08-19. https://arxiv.org/abs/2608.19197
+- Self-Play Pretraining with Zero Data — Aditya Cowsik et al., 2026-09-24. https://arxiv.org/abs/2609.30063
+- Explorer-Zero: Improving Self-Play for Long-Horizon Tasks with Decomposable Verifiable Rewards — Tianyu Liu et al., 2026-10-14. https://arxiv.org/abs/2610.19868
+- Beyond Self-Consistency: Recursive Self-Improvement at Test Time — Jianyu Wu et al., 2026-11-23. https://arxiv.org/abs/2611.30965
+
+### 6. Self-Evolving Memory, Skill Libraries & Sleep Consolidation
+
+- Reflexion: Language Agents with Verbal Reinforcement Learning — Noah Shinn et al., 2023-03-20. https://arxiv.org/abs/2303.11366
+- Voyager: An Open-Ended Embodied Agent with Large Language Models — Guanzhi Wang et al., 2023-05-25. https://arxiv.org/abs/2305.16291
+- Do agents need to sleep? — Ido Haber et al., 2026-11-01. https://arxiv.org/abs/2611.02216
+- Self-Improvement Memory Enables Continual Recursive Self-Improvement — Xin Yu et al., 2026-11-13. https://arxiv.org/abs/2611.18856
+
+### 7. Evaluation Infrastructure, Multi-Agent Swarms & Benchmarks
+
+- Accelerating scientific discovery with Co-Scientist — Juraj Gottweis et al., 2025-02-26. https://arxiv.org/abs/2502.18864
+- Kosmos: An AI Scientist for Autonomous Discovery — Ludovico Mitchener et al., 2025-11-04. https://arxiv.org/abs/2511.02824
+- RSI-Forge: From Research Papers to Environments for Recursive Self-Improvement — Renxiong Wang et al., 2026-10-07. https://arxiv.org/abs/2610.09426
+- AReaL-RSI: Adaptive Scaling and Coordination of Recursive Self-Improvement — Wenhao Zhou et al., 2026-10-13. https://arxiv.org/abs/2610.18083
+- SwarmRSI: Recursive Self-Improvement through Evolving Scientific Agent Swarm — Qianru Meng et al., 2026-10-14. https://arxiv.org/abs/2610.20431
+- RSI-Env: An Open-Ended Environment for Recursive Self-Improvement of Agents — Wanying Qu et al., 2026-11-01. https://arxiv.org/abs/2611.01736
+- SelfImprove-Bench: Evaluating Generalization in Self-Improving Agents — Bangrui Xu et al., 2026-11-02. https://arxiv.org/abs/2611.02797
+- Flex-RSI: Benchmarking Recursive Self-Improvement of Frontier Agents — Jingdong Zhang et al., 2026-11-06. https://arxiv.org/abs/2611.08946
+- RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research — Xinyu Ye et al., 2026-12-08. https://arxiv.org/abs/2612.12838
+- RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement — Lucian Gu et al., 2026-12-11. https://arxiv.org/abs/2612.18769
+- RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement — Kaizhi Xu et al., 2026-12-15. https://arxiv.org/abs/2612.23623
+- RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents — Weiye Hu et al., 2026-12-15. https://arxiv.org/abs/2612.25122
+- The Firefly Effect: Emergent Temporal Synchronization of Multi-Agent LLMs — Sagi Shaier et al., 2026-12-29. https://arxiv.org/abs/2612.46851
+
 ## 13. Machine-reading contract
 
 1. Prefer the latest version under each declared concept DOI.
