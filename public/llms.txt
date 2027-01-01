@@ -2,13 +2,14 @@
 # https://fractalresonance.com
 # Author: Hadi Servat (ORCID: 0009-0004-7412-5129)
 # Site default license: CC BY-NC-ND 4.0 (per-paper declarations take precedence)
-# Updated: 2026-12-20
-# Source: Derived deterministically from content/en/papers/ and public/catalog.json (45 active papers; 53 published English papers total)
+# Updated: 2027-01-01
+# Source: Derived deterministically from content/en/papers/ and public/catalog.json (46 active papers; 54 published English papers total)
 
 Per-paper license declarations (take precedence over the site default):
 - FRC-650-001: CC-BY-4.0
 - FRC-650-002: CC-BY-4.0
 - FRC-650-004: CC-BY-4.0
+- FRC-650-005: CC-BY-4.0
 - FRC-787-787: CC BY-NC-ND 4.0 (manuscript); mixed-license external audit artifacts
 - FRC-830-301: CC-BY-4.0
 
@@ -88,8 +89,8 @@ Current threshold-framework route (8 papers):
 Current Reciprocity Mathematics series (8 papers):
 - FRC-830-000, FRC-830-001, FRC-830-002, FRC-830-003, FRC-830-004, FRC-830-005, FRC-830-006, FRC-830-301: terminology charter, formal mathematics, and sharp lift obstructions. FRC-830-005 v0.3 (Zenodo DOI 10.5281/zenodo.24572231, live on alphaXiv; 42/42 independent Python verification checks passing, formal human peer review pending) excludes every affine/CPTP qubit channel on any nonempty open coherent subset of the Bloch ball (1D-circle sharp); empty-interior, projective-instrument, and d>=3 gates remain open, and no physical, categorical, Born-style, or Majid-style self-duality is established.
 
-Frontier (13 papers):
-- FRC-100-002-001, FRC-787-787, FRC-826-829, FRC-840-101, FRC-841-004, FRC-841-100, FRC-566-031, FRC-650-001, FRC-650-002, FRC-650-004, FRC-787-101, FRC-841-101, FRC-841-102.
+Frontier (14 papers):
+- FRC-100-002-001, FRC-787-787, FRC-826-829, FRC-840-101, FRC-841-004, FRC-841-100, FRC-566-031, FRC-650-001, FRC-650-002, FRC-650-004, FRC-650-005, FRC-787-101, FRC-841-101, FRC-841-102.
 
 Revision pending (2 living identifiers, not current evidence):
 - FRC-566-010, FRC-566-020.
@@ -323,6 +324,17 @@ Zenodo record: https://zenodo.org/records/25462401
 License: CC-BY-4.0
 PDF: https://fractalresonance.com/paper-pdfs/FRC-650-004.pdf
 Role: Ordinary security wins the synthetic sandbox comparison; coherence adds a narrow Goodhart detector but misses a stalled subgroup. Split-alpha clean FPRs are 1.0% / 0.5%; entropy coherence 0.74 differs from target concentration 0.93. Modeled clean CoT savings of 3,800–190,000 times exclude collection and operations. OOB delay stays 14 h versus 55 h in-band (3.93 times); eight bounded Lean exports. No production-safety claim.
+
+FRC-650-005: Horizon-Escape Non-Commutativity, Tail-Entropy Divergence at Finite Purity, and Conditional Noncomputable Uniform Mass-Truncation Certification v0.1
+URL: https://fractalresonance.com/en/papers/FRC-650-005
+Version: v0.1
+Status: working preprint (v0.1; published on Zenodo; no external human peer review) | canon: frontier | epistemic: elementary-declared-object-results-and-bounded-Lean4-proofs | status label: zenodo-v0.1; bounded-formalization; model-specific
+Concept DOI: 10.5281/zenodo.25875410
+Version DOI: 10.5281/zenodo.25875411
+Zenodo record: https://zenodo.org/records/25875411
+License: CC-BY-4.0
+PDF: https://fractalresonance.com/paper-pdfs/FRC-650-005.pdf
+Role: Finite purity does not bound tail entropy on a declared atom family; a two-block split obeys the exact grouping identity but cannot make a ledger close; and, conditionally, no computable radius selector certifies mass truncation uniformly for a non-computable limit. Upstream openai/math statements are a Comparator-only audit, claimed and not locally compiled. No novelty or physical claim.
 
 FRC-787-101: Quantum Turbulence Dissipation and Reciprocity Scaling: A Preregistered Experimental Interface Proposal v0.1
 URL: https://fractalresonance.com/en/papers/FRC-787-101

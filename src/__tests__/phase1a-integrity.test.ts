@@ -69,7 +69,7 @@ describe('Phase 1A site integrity, books archive, and falsification ledger', () 
     expect(check.ok).toBe(true);
 
     const ledger = getFalsificationLedger();
-    expect(ledger.entries).toHaveLength(20);
+    expect(ledger.entries).toHaveLength(22);
 
     const dispositionSet = new Set(VALID_DISPOSITIONS);
     for (const entry of ledger.entries) {

@@ -1,11 +1,55 @@
 {
   "name": "Program changelog",
   "version": "1.0.0",
-  "updated": "2026-12-20",
+  "updated": "2027-01-01",
   "url": "https://fractalresonance.com/en/changelog",
   "jsonUrl": "https://fractalresonance.com/changelog.json",
   "description": "Dated program milestones with source PRs, commits, and publication records. Source checks, observational results, and publication status retain their separate scopes.",
   "entries": [
+    {
+      "id": "2027-01-01",
+      "date": "2027-01-01",
+      "title": "FRC 650.005 v0.1 · Zenodo publication and scoped negative results",
+      "changes": [
+        {
+          "id": "dialogue-650-005-v01",
+          "tracks": [
+            "Publications",
+            "Formal Core",
+            "Negative Results",
+            "Website"
+          ],
+          "title": "FRC 650.005 v0.1 · bounded results, one loss and one conditional loss",
+          "summary": "FRC 650.005 v0.1 is a scientific dialogue with OpenAI Math Family 391 giving three elementary, classical results about declared objects: on an escaping-cloud family, purity stays above (1-eps)^2 while Shannon entropy grows like eps ln N, so no finite constant k* bounds the closed-box ledger with purity as coherence; a two-block split obeys the exact grouping identity but cannot make a ledger close; and, conditionally, no single computable radius selector certifies mass truncation uniformly when D_0 is computable and the limit is not. Dependency-free Lean 4.36.0 checks the finite cores; 72/72 benchmark checks and 4 unit tests pass. The openai/math statements are a Comparator-only audit, claimed and not locally compiled. FRC 700.000 §3 applies, 0.6218 is not universal, and no novelty or physical claim is made. Published 2027-01-01 on Zenodo (manuscript and PDF CC-BY-4.0, code MIT). No external human peer review.",
+          "links": [
+            {
+              "label": "FRC 650.005 v0.1",
+              "url": "/en/papers/FRC-650-005"
+            },
+            {
+              "label": "Version DOI 10.5281/zenodo.25875411",
+              "url": "https://doi.org/10.5281/zenodo.25875411"
+            },
+            {
+              "label": "Concept DOI 10.5281/zenodo.25875410",
+              "url": "https://doi.org/10.5281/zenodo.25875410"
+            },
+            {
+              "label": "Published Zenodo record",
+              "url": "https://zenodo.org/records/25875411"
+            },
+            {
+              "label": "Published v0.1 PDF",
+              "url": "/paper-pdfs/FRC-650-005.pdf"
+            },
+            {
+              "label": "2:3 house cover",
+              "url": "/media/en/papers/FRC-650-005/cover.png"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-20",
       "date": "2026-12-20",

@@ -1,7 +1,7 @@
 {
   "name": "Research roadmap",
   "version": "1.0.0",
-  "updated": "2026-12-20",
+  "updated": "2027-01-01",
   "url": "https://fractalresonance.com/en/roadmap",
   "jsonUrl": "https://fractalresonance.com/roadmap.json",
   "description": "Four program pillars, shipped records, and the next falsifiable gates. Active next items are plans without promised dates; shipped describes the named artifact, not established physical truth.",
@@ -378,10 +378,42 @@
           ]
         },
         {
-          "id": "dialogue-650-003-005-006-planned",
+          "id": "dialogue-650-005-published",
+          "status": "Verified / Shipped",
+          "title": "FRC 650.005 v0.1: horizon-escape non-commutativity, tail entropy and conditional truncation certification",
+          "description": "FRC 650.005 v0.1 is a scientific dialogue with OpenAI Math Family 391 giving three elementary, classical results about declared objects: on an escaping-cloud family, purity stays above (1-eps)^2 while Shannon entropy grows like eps ln N, so no finite constant k* bounds the closed-box ledger with purity as coherence; a two-block split obeys the exact grouping identity but cannot make a ledger close; and, conditionally, no single computable radius selector certifies mass truncation uniformly when D_0 is computable and the limit is not. Dependency-free Lean 4.36.0 checks the finite cores; 72/72 benchmark checks and 4 unit tests pass. The openai/math statements are a Comparator-only audit, claimed and not locally compiled. FRC 700.000 §3 applies, 0.6218 is not universal, and no novelty or physical claim is made. Published 2027-01-01 on Zenodo (manuscript and PDF CC-BY-4.0, code MIT). No external human peer review.",
+          "links": [
+            {
+              "label": "FRC 650.005 v0.1",
+              "url": "/en/papers/FRC-650-005"
+            },
+            {
+              "label": "Version DOI 10.5281/zenodo.25875411",
+              "url": "https://doi.org/10.5281/zenodo.25875411"
+            },
+            {
+              "label": "Concept DOI 10.5281/zenodo.25875410",
+              "url": "https://doi.org/10.5281/zenodo.25875410"
+            },
+            {
+              "label": "Published Zenodo record",
+              "url": "https://zenodo.org/records/25875411"
+            },
+            {
+              "label": "Published v0.1 PDF",
+              "url": "/paper-pdfs/FRC-650-005.pdf"
+            },
+            {
+              "label": "2:3 house cover",
+              "url": "/media/en/papers/FRC-650-005/cover.png"
+            }
+          ]
+        },
+        {
+          "id": "dialogue-650-003-006-planned",
           "status": "Active Next",
-          "title": "FRC 650.003, 650.005–006 · planned Scientific Dialogue studies",
-          "description": "Planned continuation of the FRC 650.xxx series beyond the separately recorded 650.002 and 650.004 v0.1 carriers. FRC 650.003, 650.005 and 650.006 have no publication or outcome claim here; each needs its own declared comparison, falsifiable boundary and review before promotion. No promised dates.",
+          "title": "FRC 650.003 and 650.006 · planned Scientific Dialogue studies",
+          "description": "Planned continuation of the FRC 650.xxx series beyond the separately recorded 650.002, 650.004 and 650.005 v0.1 carriers. FRC 650.003 and 650.006 have no publication or outcome claim here; each needs its own declared comparison, falsifiable boundary and review before promotion. No promised dates.",
           "links": [
             {
               "label": "Published inaugural benchmark and scope",
@@ -456,7 +488,7 @@
         {
           "id": "physics-negative",
           "status": "Closed Negative",
-          "title": "20 typed falsification-ledger entries",
+          "title": "22 typed falsification-ledger entries",
           "description": "Retain closed negative empirical gates, contradictions, obstructions, and demoted claims alongside active work. The ledger also records the live-fleet liveness/provenance failures, R6 backoff losses, and the non-leaking R2 null result, future-target leakage, and comparator-domain erratum. Each entry states its scope; a closed tested claim does not close every future construction. FRC 650.001 v0.2 adds the prior system-only open-ledger confirmation, the thermodynamic non-forcing/sign-reversal boundary with finite-size qualifications, and the source-based soft-amplitude phase-only limitation; none refutes the predeclared Boltzmann bridge.",
           "links": [
             {

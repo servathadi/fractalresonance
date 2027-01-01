@@ -46,7 +46,7 @@ describe('Public program records (#288)', () => {
 
   it('filters individual changelog changes, preserves dates and sources, and restores all tracks', () => {
     const data = getChangelog();
-    expect(data.entries.map((entry) => entry.date)).toEqual(['2026-12-20', '2026-12-12', '2026-12-11', '2026-12-10', '2026-12-08', '2026-12-07', '2026-12-05', '2026-12-03', '2026-11-27', '2026-11-24']);
+    expect(data.entries.map((entry) => entry.date)).toEqual(['2027-01-01', '2026-12-20', '2026-12-12', '2026-12-11', '2026-12-10', '2026-12-08', '2026-12-07', '2026-12-05', '2026-12-03', '2026-11-27', '2026-11-24']);
     render(<ChangelogView data={data} />);
     const filter = screen.getByRole('combobox', { name: 'Filter by track' });
     expect(within(filter).getAllByRole('option').map((option) => option.textContent)).toEqual(['All', ...CHANGELOG_TRACKS]);
@@ -85,12 +85,12 @@ describe('Public program records (#288)', () => {
     expect(screen.getByText(/^Active next means planned work with no promised dates\./)).toBeTruthy();
   });
 
-  it('keeps 20 unique typed ledger entries, exact negative metrics, boundaries and public source versions', async () => {
+  it('keeps 22 unique typed ledger entries, exact negative metrics, boundaries and public source versions', async () => {
     const ledger = getFalsificationLedger();
-    expect(ledger.entries).toHaveLength(20);
-    expect(new Set(ledger.entries.map((entry) => entry.id)).size).toBe(20);
-    expect(ledger.summary.totalEntries).toBe(20);
-    expect(Object.values(ledger.summary.byDisposition).reduce((a, b) => a + b, 0)).toBe(20);
+    expect(ledger.entries).toHaveLength(22);
+    expect(new Set(ledger.entries.map((entry) => entry.id)).size).toBe(22);
+    expect(ledger.summary.totalEntries).toBe(22);
+    expect(Object.values(ledger.summary.byDisposition).reduce((a, b) => a + b, 0)).toBe(22);
     const entries = new Map(ledger.entries.map((entry) => [entry.id, entry]));
     expect(entries.get('FL-841-101-LIVE-LIVENESS')?.metrics).toMatchObject({ reap_failures: 94, total_failures: 99, scheduled_failures: 47, scheduled_total: 47, unknown_harness_pct: 68.4 });
     expect(entries.get('FL-841-100-R6-BACKOFF')?.metrics).toMatchObject({ held_out_signed_goodput: 7.6124, held_out_backoff_goodput: 7.9240, levels_lost_to_backoff: 7 });
@@ -119,7 +119,7 @@ describe('Public program records (#288)', () => {
 
   it('makes the homepage pillars, latest update, featured works and tiny WebPs visible in exported HTML', async () => {
     const html = renderToStaticMarkup(await HomeHub({ lang: 'en', view: 'kasra' }));
-    for (const text of ['Lean 4 formal core', 'Live-system multi-agent coordination', 'The Open System v42', 'Open falsification ledger', '20 entries', 'FRC 566.031', 'FRC 787.101']) expect(html).toContain(text);
+    for (const text of ['Lean 4 formal core', 'Live-system multi-agent coordination', 'The Open System v42', 'Open falsification ledger', '22 entries', 'FRC 566.031', 'FRC 787.101']) expect(html).toContain(text);
     for (const route of ['changelog', 'roadmap', 'blog/2026-12-05-lean4-live-traces-open-system-v42', 'papers/FRC-830-006', 'papers/FRC-841-100', 'papers/FRC-841-101']) expect(html).toContain(`href="/en/${route}"`);
     expect(html).toContain('cover-thumb.webp');
     expect(html).not.toContain('src="/media/en/papers/FRC-830-006/cover.png"');
@@ -142,7 +142,7 @@ describe('Public program records (#288)', () => {
     const changelog = JSON.parse(JSON.stringify(getChangelog()));
     const roadmap = JSON.parse(JSON.stringify(getRoadmap()));
     changelog.entries[0].changes[0].tracks = ['Invented'];
-    changelog.entries[1].date = '2026-12-21';
+    changelog.entries[1].date = '2027-01-02';
     changelog.entries[1].changes[0].id = changelog.entries[0].changes[0].id;
     changelog.entries[0].changes[0].links = [{ label: 'Unsafe', url: 'javascript:alert(1)' }, { label: 'Missing', url: '/en/papers/not-a-paper' }];
     roadmap.pillars[0].milestones[0].status = 'Established physical truth';

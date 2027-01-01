@@ -1,7 +1,7 @@
 {
   "$schema": "https://fractalresonance.com/catalog.schema.json",
   "version": "1.0.0",
-  "generated": "2026-12-20T20:52:34.707Z",
+  "generated": "2027-01-01T20:02:08.102Z",
   "site": {
     "url": "https://fractalresonance.com",
     "name": "Fractal Resonance Coherence",
@@ -10,9 +10,9 @@
   },
   "statistics": {
     "languages": 4,
-    "totalItems": 184,
+    "totalItems": 185,
     "byType": {
-      "papers": 83,
+      "papers": 84,
       "articles": 28,
       "concepts": 36,
       "topics": 8,
@@ -21,7 +21,7 @@
       "people": 4
     },
     "byLanguage": {
-      "en": 82,
+      "en": 83,
       "es": 34,
       "fa": 34,
       "fr": 34
@@ -1102,6 +1102,44 @@
           ],
           "status": "published",
           "wordCount": 3537
+        },
+        {
+          "id": "FRC-650-005",
+          "title": "Horizon-Escape Non-Commutativity, Tail-Entropy Divergence at Finite Purity, and Conditional Noncomputable Uniform Mass-Truncation Certification",
+          "url": "https://fractalresonance.com/en/papers/FRC-650-005",
+          "path": "/en/papers/FRC-650-005",
+          "abstract": "openai/math states, as Lean Comparator specifications, that six or more Newtonian bodies can escape to infinity in finite time, that a Gaussian survival probability equals a universal halting probability, and that the semiclassical limit and the infinite-radius limit of detection do not commute. We ask what these statements, if true, would require of an entropy–coherence ledger, and answer with three elementary results about declared objects. (1) On the distribution family with one atom of weight $1-\\\\varepsilon$ and $N$ atoms of weight $\\\\varepsilon/N$, purity stays above $(1-\\\\varepsilon)^2$ while Shannon entropy grows like $\\\\varepsilon\\\\ln N$. So no finite $k^*>0$ keeps $S+k^*\\\\ln C_\\\\mathrm{pur}$ bounded when $C$ is taken to be purity. (2) A two-block split obeys the exact grouping identity $S=H_2(D)+D\\\\,S_\\\\mathrm{in}+(1-D)S_\\\\mathrm{esc}$; a ledger that keeps only the inside block misses the other terms. This is bookkeeping, not a law of reciprocity. (3) Conditional noncomputable uniform mass-truncation certification: if $D_0$ is computable and $p$ is not, no single computable radius selector certifies $0\\\\le p-D_0(R(\\\\varepsilon))<\\\\varepsilon$ for all $\\\\varepsilon$. This concerns truncation of mass, not closure of an entropy ledger. The finite cores are checked in dependency-free Lean 4.36.0. All three are classical in substance; no novelty or physical claim is made.",
+          "date": "2027-01-01",
+          "author": "Hadi Servat",
+          "doi": "10.5281/zenodo.25875411",
+          "conceptDoi": "10.5281/zenodo.25875410",
+          "version": "v0.1",
+          "statusLabel": "zenodo-v0.1; bounded-formalization; model-specific",
+          "statusNote": "Published 2027-01-01 on Zenodo: version DOI 10.5281/zenodo.25875411, concept DOI 10.5281/zenodo.25875410; record https://zenodo.org/records/25875411, CC-BY-4.0. The site PDF matches the published version of record byte for byte. Independent site review remains separate; there is no external human peer review. Upstream openai/math theorems are claimed and not locally compiled; FRC 700.000 §3 applies and 0.6218 is not universal.",
+          "publicationState": "working preprint (v0.1; published on Zenodo; no external human peer review)",
+          "epistemicStatus": "frontier",
+          "retrievalPriority": 80,
+          "canonStatus": "frontier",
+          "cover": "/media/en/papers/FRC-650-005/cover.png",
+          "tier": "applied",
+          "series": "FRC 650 — Stochastic Oscillator Benchmarks",
+          "tags": [
+            "entropy",
+            "coherence",
+            "computability",
+            "newtonian-escape",
+            "lean4"
+          ],
+          "taxons": [
+            "entropy",
+            "coherence",
+            "computability",
+            "newtonian-escape",
+            "lean4",
+            "frc-650"
+          ],
+          "status": "published",
+          "wordCount": 2501
         },
         {
           "id": "FRC-700-000",
