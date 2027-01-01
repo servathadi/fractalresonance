@@ -20,8 +20,8 @@ const inventory = content.getLanguages().flatMap((lang) => {
 });
 
 describe('Complete published corpus math parity', () => {
-  it('matches the previous auto-render formula and error counts on all 531 documents', () => {
-    expect(inventory).toHaveLength(531);
+  it('matches the previous auto-render formula and error counts on all 535 documents', () => {
+    expect(inventory).toHaveLength(535);
     const failures: string[] = [];
     const measured = new Map<string, { actual: number; reference: number }>();
     let formulas = 0;

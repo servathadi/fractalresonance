@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" width="760" height="560" role="img" aria-labelledby="t d" font-family="JetBrains Mono, monospace" font-size="13" text-anchor="middle">
+  <title id="t">Closed self-grading loop versus open-bath verifier-grounded loop</title>
+  <desc id="d">Left: a model proposes, grades itself and retrains on what it accepted, with no outside signal, risking echo-lock, model collapse and a Goodhart mirage. Right: a proposer sends candidates to an external verifier bath of proofs, tests and an untouched holdout; an independent gate then writes accepted changes to pruned memory and rejected ones to a kept negative ledger.</desc>
+  <rect width="760" height="560" fill="#0D1114"/>
+  <line x1="380" y1="24" x2="380" y2="536" stroke="#C6A769" stroke-dasharray="3 6"/>
+
+  <g fill="#C45B43">
+    <text x="190" y="40" font-size="15">CLOSED SELF-GRADING LOOP</text>
+  </g>
+  <g fill="none" stroke="#C45B43" stroke-width="2">
+    <rect x="95" y="96" width="190" height="56"/>
+    <rect x="95" y="216" width="190" height="56"/>
+    <rect x="95" y="336" width="190" height="56"/>
+    <path d="M190 152V208M190 272V328"/>
+    <path d="M95 364H52V124H87"/>
+    <rect x="48" y="450" width="284" height="80" stroke-dasharray="6 4"/>
+    <path d="M190 392V442"/>
+  </g>
+  <g fill="#C45B43">
+    <path d="M190 216l-6-10h12zM190 336l-6-10h12zM95 124l-10-6v12zM190 450l-6-10h12z"/>
+    <text x="190" y="129">proposer</text>
+    <text x="190" y="249">self-evaluation</text>
+    <text x="190" y="369">retrain on accepted</text>
+    <text x="190" y="476">echo-lock</text>
+    <text x="190" y="496">model collapse</text>
+    <text x="190" y="516">Goodhart mirage</text>
+  </g>
+
+  <g fill="#6CB4AF">
+    <text x="570" y="40" font-size="15">OPEN-BATH GROUNDED LOOP</text>
+  </g>
+  <g fill="none" stroke="#6CB4AF" stroke-width="2">
+    <rect x="475" y="96" width="190" height="56"/>
+    <rect x="440" y="208" width="260" height="72"/>
+    <path d="M570 152V200M570 280V328"/>
+    <path d="M440 476H408V124H467"/>
+  </g>
+  <g fill="none" stroke="#C6A769" stroke-width="2">
+    <rect x="475" y="336" width="190" height="72"/>
+    <rect x="440" y="450" width="125" height="64"/>
+    <rect x="575" y="450" width="125" height="64"/>
+    <path d="M530 408V442M610 408V442"/>
+  </g>
+  <g fill="#6CB4AF">
+    <path d="M570 208l-6-10h12zM475 124l-10-6v12z"/>
+    <text x="570" y="129">proposer</text>
+    <text x="570" y="232">external verifier bath</text>
+    <text x="570" y="252" font-size="12">Lean proofs · tests</text>
+    <text x="570" y="268" font-size="12">untouched holdout</text>
+  </g>
+  <g fill="#C6A769">
+    <path d="M570 336l-6-10h12zM530 450l-6-10h12zM610 450l-6-10h12z"/>
+    <text x="570" y="367">independent gate</text>
+    <text x="570" y="388" font-size="12">proposer cannot edit it</text>
+    <text x="502" y="478" font-size="12">accept:</text>
+    <text x="502" y="496" font-size="12">pruned memory</text>
+    <text x="638" y="478" font-size="12">reject: kept</text>
+    <text x="638" y="496" font-size="12">negative ledger</text>
+  </g>
+</svg>

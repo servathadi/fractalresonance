@@ -182,6 +182,7 @@ describe('AI-facing entrypoints generation and drift checks', () => {
         'falsification-ledger.json',
         'roadmap.json',
         'changelog.json',
+        'rsi-literature-map.json',
         'llms.txt',
         'llms-full.txt',
         'agent.md',
