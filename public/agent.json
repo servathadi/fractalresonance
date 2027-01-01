@@ -1,11 +1,12 @@
 {
   "name": "Fractal Resonance Coherence (FRC) Agent Quickstart",
   "version": "2.2.0",
-  "updated": "2026-12-20",
+  "updated": "2027-01-01",
   "paper_license_overrides": {
     "FRC-650-001": "CC-BY-4.0",
     "FRC-650-002": "CC-BY-4.0",
     "FRC-650-004": "CC-BY-4.0",
+    "FRC-650-005": "CC-BY-4.0",
     "FRC-787-787": "CC BY-NC-ND 4.0 (manuscript); mixed-license external audit artifacts",
     "FRC-830-301": "CC-BY-4.0"
   },
@@ -32,8 +33,8 @@
     "generator": "scripts/generate-ai-entrypoints.mjs"
   },
   "catalog_summary": {
-    "published_english_papers": 53,
-    "active_papers": 45,
+    "published_english_papers": 54,
+    "active_papers": 46,
     "revision_pending": 2,
     "superseded_origin": 3,
     "archive": 3
@@ -147,6 +148,7 @@
       "FRC-650-001",
       "FRC-650-002",
       "FRC-650-004",
+      "FRC-650-005",
       "FRC-787-101",
       "FRC-841-101",
       "FRC-841-102"
@@ -646,6 +648,15 @@
       "epistemic_status": "calibrated-synthetic-replay-and-bounded-finite-Lean4-proofs",
       "status_label": "zenodo-v0.1-live; bounded-formalization; model-specific",
       "url": "/en/papers/FRC-650-004"
+    },
+    {
+      "id": "FRC-650-005",
+      "version": "v0.1",
+      "publication_state": "working preprint (v0.1; published on Zenodo; no external human peer review)",
+      "canon_status": "frontier",
+      "epistemic_status": "elementary-declared-object-results-and-bounded-Lean4-proofs",
+      "status_label": "zenodo-v0.1; bounded-formalization; model-specific",
+      "url": "/en/papers/FRC-650-005"
     },
     {
       "id": "FRC-700-000",
@@ -1251,6 +1262,23 @@
       "license": "CC-BY-4.0",
       "pdf_url": "/paper-pdfs/FRC-650-004.pdf",
       "role": "Ordinary security wins the synthetic sandbox comparison; coherence adds a narrow Goodhart detector but misses a stalled subgroup. Split-alpha clean FPRs are 1.0% / 0.5%; entropy coherence 0.74 differs from target concentration 0.93. Modeled clean CoT savings of 3,800–190,000 times exclude collection and operations. OOB delay stays 14 h versus 55 h in-band (3.93 times); eight bounded Lean exports. No production-safety claim."
+    },
+    {
+      "id": "FRC-650-005",
+      "title": "Horizon-Escape Non-Commutativity, Tail-Entropy Divergence at Finite Purity, and Conditional Noncomputable Uniform Mass-Truncation Certification",
+      "url": "/en/papers/FRC-650-005",
+      "version": "v0.1",
+      "date": "2027-01-01",
+      "publication_state": "working preprint (v0.1; published on Zenodo; no external human peer review)",
+      "canon_status": "frontier",
+      "epistemic_status": "elementary-declared-object-results-and-bounded-Lean4-proofs",
+      "status_label": "zenodo-v0.1; bounded-formalization; model-specific",
+      "concept_doi": "10.5281/zenodo.25875410",
+      "doi": "10.5281/zenodo.25875411",
+      "zenodo_url": "https://zenodo.org/records/25875411",
+      "license": "CC-BY-4.0",
+      "pdf_url": "/paper-pdfs/FRC-650-005.pdf",
+      "role": "Finite purity does not bound tail entropy on a declared atom family; a two-block split obeys the exact grouping identity but cannot make a ledger close; and, conditionally, no computable radius selector certifies mass truncation uniformly for a non-computable limit. Upstream openai/math statements are a Comparator-only audit, claimed and not locally compiled. No novelty or physical claim."
     },
     {
       "id": "FRC-787-101",

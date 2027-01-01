@@ -1,7 +1,7 @@
 {
   "name": "Fractal Resonance Coherence (FRC) Public Falsification & Negative-Gate Ledger",
   "version": "1.1.0",
-  "updated": "2026-12-20",
+  "updated": "2027-01-01",
   "url": "https://fractalresonance.com/en/falsifications",
   "jsonUrl": "https://fractalresonance.com/falsification-ledger.json",
   "generator": "scripts/generate-falsification-ledger.mjs",
@@ -14,16 +14,75 @@
     "DEMOTED": "Earlier claim, origin note, or book edition superseded by the 2026 status-labeled corpus and quarantined to historical archive (noindex)."
   },
   "summary": {
-    "totalEntries": 20,
+    "totalEntries": 22,
     "byDisposition": {
       "NO_GAIN": 4,
       "CONTRADICTED": 7,
       "UNDERPOWERED": 1,
-      "STRUCTURAL_OBSTRUCTION": 3,
+      "STRUCTURAL_OBSTRUCTION": 5,
       "DEMOTED": 5
     }
   },
   "entries": [
+    {
+      "id": "FL-650-005-CLOSED-BOX-PURITY",
+      "title": "Escaping Cloud: Finite Purity Does Not Bound Tail Entropy",
+      "sourceIds": [
+        "FRC-650-005"
+      ],
+      "sourceVersions": [
+        "v0.1"
+      ],
+      "dateRecorded": "2027-01-01",
+      "disposition": "STRUCTURAL_OBSTRUCTION",
+      "domain": "Entropy–Coherence Accounting / Declared Discrete Distributions",
+      "claimTested": "That a closed-box, system-only law with finite constant k* keeps S + k* ln C bounded when C is taken to be purity.",
+      "evidenceSummary": "FRC 650.005 v0.1 §§3,7: with one atom of weight 1-eps and N atoms of weight eps/N, purity stays above (1-eps)^2 while Shannon entropy is H_2(eps) + eps ln N, so the residual is unbounded for every finite k*>0. Dependency-free Lean 4.36.0 checks an integer bit form; the real-constant step is on paper. The benchmark passes 72/72 checks and 4 unit tests.",
+      "metrics": {
+        "benchmark_checks_passed": 72,
+        "unit_tests_passed": 4,
+        "residual_nats_eps_0_30_k_40": 8.215281
+      },
+      "scopeBoundary": "Applies to purity with Shannon/von Neumann entropy in a closed-box, constant-k* law. It does not address other coherence functionals or S_2, is not a time evolution, and is not derived from Newtonian dynamics. Classical in substance; no novelty or physical claim. Zenodo publication is separate from scientific validation.",
+      "urls": [
+        "/en/papers/FRC-650-005"
+      ],
+      "dois": [
+        "10.5281/zenodo.25875411"
+      ],
+      "externalLinks": [
+        {
+          "label": "Published version DOI",
+          "url": "https://doi.org/10.5281/zenodo.25875411"
+        }
+      ]
+    },
+    {
+      "id": "FL-650-005-UNIFORM-TRUNCATION",
+      "title": "Conditional: No Uniform Computable Mass-Truncation Certificate for a Non-Computable Limit",
+      "sourceIds": [
+        "FRC-650-005"
+      ],
+      "sourceVersions": [
+        "v0.1"
+      ],
+      "dateRecorded": "2027-01-01",
+      "disposition": "STRUCTURAL_OBSTRUCTION",
+      "domain": "Computability / Mass-Truncation Certification",
+      "claimTested": "That a single computable radius selector certifies 0 <= p - D_0(R(eps)) < eps for every eps when D_0 is computable and p is not.",
+      "evidenceSummary": "FRC 650.005 v0.1 §5: such a selector would yield a computable approximation of p. Lean treats computability as an abstract predicate with a stated closure property (selector_gives_scheme, no_computable_selector), so the formal content is deliberately thin.",
+      "metrics": {
+        "toy_limit_p": 0.7,
+        "lean_selector_theorems": 2
+      },
+      "scopeBoundary": "Conditional and about truncation of mass, not entropy closure. A single eps always has a constant-program radius. Applying it to a halting probability additionally needs the uncompiled upstream openai/math proofs, a common launch law, uniform computability of D_0 and Chaitin non-computability; it is not a result about the six-body problem. Zenodo publication is separate from scientific validation.",
+      "urls": [
+        "/en/papers/FRC-650-005"
+      ],
+      "dois": [
+        "10.5281/zenodo.25875411"
+      ]
+    },
     {
       "id": "FL-650-002-SCALAR-ORDER",
       "title": "Non-Normal OU: Scalar Order Does Not Identify Oscillator Phase Locking",

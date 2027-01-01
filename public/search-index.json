@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T20:52:34.408Z",
+  "generated": "2027-01-01T20:02:07.664Z",
   "documents": [
     {
       "id": "FRC-100-000",
@@ -755,6 +755,37 @@
       "muLevel": null,
       "doi": "10.5281/zenodo.25462401",
       "conceptDoi": "10.5281/zenodo.25462400",
+      "epistemicStatus": "frontier",
+      "retrievalPriority": 80
+    },
+    {
+      "id": "FRC-650-005",
+      "type": "papers",
+      "lang": "en",
+      "title": "Horizon-Escape Non-Commutativity, Tail-Entropy Divergence at Finite Purity, and Conditional Noncomputable Uniform Mass-Truncation Certification",
+      "abstract": "openai/math states, as Lean Comparator specifications, that six or more Newtonian bodies can escape to infinity in finite time, that a Gaussian survival probability equals a universal halting probability, and that the semiclassical limit and the infinite-radius limit of detection do not commute. We ask what these statements, if true, would require of an entropy–coherence ledger, and answer with three elementary results about declared objects. (1) On the distribution family with one atom of weight $1-\\varepsilon$ and $N$ atoms of weight $\\varepsilon/N$, purity stays above $(1-\\varepsilon)^2$ while Shannon entropy grows like $\\varepsilon\\ln N$. So no finite $k^*>0$ keeps $S+k^*\\ln C_\\mathrm{pur}$ bounded when $C$ is taken to be purity. (2) A two-block split obeys the exact grouping identity $S=H_2(D)+D\\,S_\\mathrm{in}+(1-D)S_\\mathrm{esc}$; a ledger that keeps only the inside block misses the other terms. This is bookkeeping, not a law of reciprocity. (3) Conditional noncomputable uniform mass-truncation certification: if $D_0$ is computable and $p$ is not, no single computable radius selector certifies $0\\le p-D_0(R(\\varepsilon))<\\varepsilon$ for all $\\varepsilon$. This concerns truncation of mass, not closure of an entropy ledger. The finite cores are checked in dependency-free Lean 4.36.0. All three are classical in substance; no novelty or physical claim is made.",
+      "tags": [
+        "entropy",
+        "coherence",
+        "computability",
+        "newtonian-escape",
+        "lean4"
+      ],
+      "taxons": [
+        "entropy",
+        "coherence",
+        "computability",
+        "newtonian-escape",
+        "lean4",
+        "frc-650"
+      ],
+      "content": "> Published working preprint · v0.1 · 2027-01-01. Zenodo record 25875411 · version DOI 10.5281/zenodo.25875411 · concept DOI 10.5281/zenodo.25875410. > > Download the published v0.1 PDF, byte-identical to the Zenodo version of record. Manuscript/PDF: CC-BY-4.0; Lean 4 and Python code: MIT. Companion source and evidence are available through the public archive record. Independent site review is separate from manuscript review. There has been no external human peer review. > > AI disclosure....",
+      "url": "/en/papers/FRC-650-005",
+      "date": "2027-01-01",
+      "version": "v0.1",
+      "muLevel": null,
+      "doi": "10.5281/zenodo.25875411",
+      "conceptDoi": "10.5281/zenodo.25875410",
       "epistemicStatus": "frontier",
       "retrievalPriority": 80
     },
@@ -4346,15 +4377,15 @@
     }
   ],
   "stats": {
-    "total": 143,
+    "total": 144,
     "byLang": {
-      "en": 89,
+      "en": 90,
       "es": 18,
       "fa": 18,
       "fr": 18
     },
     "byType": {
-      "papers": 75,
+      "papers": 76,
       "articles": 4,
       "concepts": 16,
       "topics": 8,

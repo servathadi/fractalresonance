@@ -164,7 +164,7 @@ describe('/llms-full.txt full AI corpus digest', () => {
 
 describe('/llms.txt, /agent.md and /agent.json advertise the digest and the sister site', () => {
   it('puts /llms-full.txt and the Shabrang pointer at the top of /llms.txt', () => {
-    const head = read('llms.txt').split('\n').slice(0, 25).join('\n');
+    const head = read('llms.txt').split('\n').slice(0, 26).join('\n');
     expect(head).toContain(`> Full corpus digest for AI context windows: ${LLMS_FULL_URL}`);
     expect(head).toContain('## Sister Site (Separate Cultural/Philosophy Chronicle)');
     expect(head).toContain(SHABRANG_LLMS);
